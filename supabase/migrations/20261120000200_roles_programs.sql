@@ -355,6 +355,14 @@ create policy "organizers and moderators read credentials" on storage.objects
 create policy "organizers delete their credential files" on storage.objects
   for delete to authenticated using (bucket_id = 'organizer-credentials' and (storage.foldername(name))[1] = auth.uid()::text);
 
+-- "Today" for expiry dates: the calendar date in the last US time zone (Hawaii), so a
+-- credential counts through its whole expiry date wherever the organizer is (the
+-- server's current_date is UTC, already tomorrow on a US evening).
+create or replace function public.us_today()
+returns date
+language sql stable
+as $$ select (now() at time zone 'Pacific/Honolulu')::date $$;
+
 -- Badges an organizer has right now, each naming exactly what was checked:
 --   email_confirmed, organizer_basics, id_verified (vendor, later),
 --   background_check, safesport, cpr_first_aid, insurance (approved and not expired).
@@ -369,7 +377,7 @@ as $$
   ], null) || coalesce((
     select array_agg(k order by array_position(array['background_check', 'safesport', 'cpr_first_aid', 'insurance'], k))
       from (select distinct c.kind k from public.organizer_credentials c
-             where c.user_id = uid and c.status = 'approved' and c.expires_on >= current_date) x
+             where c.user_id = uid and c.status = 'approved' and c.expires_on >= public.us_today()) x
   ), '{}');
 $$;
 revoke all on function public.organizer_badges(uuid) from public;
@@ -395,7 +403,7 @@ begin
   if char_length(btrim(coalesce(issuer, ''))) < 2 then
     raise exception 'Add who issued it' using errcode = '22023';
   end if;
-  if expires_on is null or expires_on <= current_date then
+  if expires_on is null or expires_on <= public.us_today() then
     raise exception 'Add an expiry date in the future' using errcode = '22023';
   end if;
   if issued_on is not null and (issued_on > current_date or issued_on > expires_on) then

@@ -271,7 +271,7 @@ describe('credentials', () => {
   it('submitting needs the file, an issuer and a future expiry', async () => {
     const args = { kind: 'background_check', issuer: 'Sterling Volunteers', issued_on: today(), expires_on: inDays(365), file_path: path(), file_name: 'bg.pdf' };
     expect((await org.rpc('submit_credential', { ...args, file_path: `${orgId}/missing.pdf` })).error?.message).toMatch(/Upload the document/);
-    expect((await org.rpc('submit_credential', { ...args, expires_on: today() })).error?.message).toMatch(/future/);
+    expect((await org.rpc('submit_credential', { ...args, expires_on: inDays(-2) })).error?.message).toMatch(/future/);
     expect((await org.rpc('submit_credential', { ...args, issuer: '' })).error?.message).toMatch(/issued/);
     expect((await org2.rpc('submit_credential', args)).error?.message).toMatch(/Upload the document/);
     expect((await fam.rpc('submit_credential', args)).error?.message).toMatch(/Organizers only/);
@@ -289,9 +289,9 @@ describe('credentials', () => {
     ok(await mod.rpc('decide_credential', { cred: credId, decision: 'approve' }));
     expect(ok(await anon().rpc('organizer_badges', { uid: orgId }))).toEqual(['email_confirmed', 'organizer_basics', 'background_check']);
     // Expiry drops it with no one doing anything.
-    sql(`update public.organizer_credentials set issued_on = null, expires_on = current_date - 1 where id = '${credId}'`);
+    sql(`update public.organizer_credentials set issued_on = null, expires_on = public.us_today() - 1 where id = '${credId}'`);
     expect(ok(await anon().rpc('organizer_badges', { uid: orgId }))).toEqual(['email_confirmed', 'organizer_basics']);
-    sql(`update public.organizer_credentials set expires_on = current_date where id = '${credId}'`);
+    sql(`update public.organizer_credentials set expires_on = public.us_today() where id = '${credId}'`);
     expect(ok(await anon().rpc('organizer_badges', { uid: orgId }))).toContain('background_check');
   });
 
