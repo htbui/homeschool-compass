@@ -40,6 +40,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   'rays-primary-arithmetic': () => import('./content/rays-primary-arithmetic.json'),
   'seven-little-sisters': () => import('./content/seven-little-sisters.json'),
   'story-book-of-science': () => import('./content/story-book-of-science.json'),
+  'story-of-the-english': () => import('./content/story-of-the-english.json'),
   'story-of-the-great-republic': () => import('./content/story-of-the-great-republic.json'),
   'story-of-the-greeks': () => import('./content/story-of-the-greeks.json'),
   'story-of-the-romans': () => import('./content/story-of-the-romans.json'),
