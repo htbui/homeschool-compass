@@ -52,4 +52,12 @@ describe('subject coverage', () => {
     expect(missingSubjects('AK', coverage)).toEqual([]); // no list for this state
     expect(missingSentence('TX', missingSubjects('TX', []))).toMatch(/^Texas asks for Reading, Spelling & grammar, Math and Civics & citizenship/);
   });
+
+  it('follows the 2026 statute check (docs/state-law-check.md)', () => {
+    expect(requiredSubjects('UT')).toEqual([]); // Utah Code 53G-6-204(2): no subject list
+    expect(requiredSubjects('NH')).toEqual([]); // RSA 193-A rewritten, eff. 2026-07-01
+    expect(requiredSubjects('IL').map((r) => r.label)).toContain('Physical education'); // 105 ILCS 5/27-1
+    expect(requiredSubjects('SC').map((r) => r.label)).toContain('Literature'); // S.C. Code 59-65-40(A)(3), grades 7–12
+    expect(requiredSubjects('NY').map((r) => r.label)).toEqual(expect.arrayContaining(['Language arts', 'Civics & citizenship'])); // 8 NYCRR 100.10(e)(2)
+  });
 });

@@ -101,7 +101,7 @@ describe('compliance radar', () => {
   it('C-10: every item that needs something has a next step, and the NOI carries the state’s deadline', () => {
     const { items } = complianceStatus(input({}), today);
     for (const i of items.filter((x) => !x.ok)) expect(i.action?.label, i.label).toBeTruthy();
-    expect(items[0]).toMatchObject({ status: 'todo', detail: 'Due: Notice of intent 14 days before starting, then annually.', action: { label: 'Start letter', route: '/records/noi' } });
+    expect(items[0]).toMatchObject({ status: 'todo', detail: "Due: Notice of intent 14 days before starting, then annually, to any Colorado school district (each child's name, age, address and hours).", action: { label: 'Start letter', route: '/records/noi' } });
     expect(items.find((i) => i.label.startsWith('Plan this year'))).toMatchObject({ action: { kind: 'assessment' }, detail: expect.stringMatching(/Evaluation in grades/) });
   });
 
