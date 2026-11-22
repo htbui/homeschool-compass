@@ -61,7 +61,7 @@ _Last updated: 2026-11-11_
 - [ ] **Real identity checks for meetups:** plug in a vendor (e.g. Stripe Identity) at `record_vendor_verification()`. Needs your account. Until then, moderators verify families by hand.
 - [ ] **Push notifications** (needs a dev build and Expo account); in-app notifications are built.
 - [ ] **Gift emails:** send gift codes by email once there's an email provider. Today the giver shares the code or link.
-- [ ] **Check the state subject lists** in `src/lib/standards.ts` (28 states, a simplified summary) against each state's statute.
+- [x] **Check the state subject lists** in `src/lib/standards.ts` (28 states, a simplified summary) against each state's statute. **Done (partly), `3503499`:** all 28 checked with citations in `docs/state-law-check.md`. Utah and New Hampshire no longer set subjects; Illinois, South Carolina and New York gained subjects. Still uncertain: Kentucky and Oklahoma (lists come from state guidance, not statute), plus wording for MA/IL/MD and New York's grade bands. Needs a lawyer's review.
 - [ ] **Tune limits:** web import allows 20 fetches a minute and 300 a day; messages allow 10 a minute and 200 a day.
 - [ ] **Ask NASA / Oak National Academy / MVP:**
   - **NASA:** its 2026 policy bars attributing AI-assisted output to NASA. Two NASA units (46 lessons) are held.
