@@ -9,6 +9,7 @@ import { supabase } from './cloud';
 import { nearbyEvents } from './communityApi';
 import { refreshPurchases } from './marketApi';
 import { messagesLive, moderationEvents, myConversations, orderEvents } from './messagesApi';
+import { syncOrganizerHours } from './resourcesApi';
 
 /**
  * Keeps the signed-in parent's inbox fresh: conversations (with unread
@@ -57,7 +58,8 @@ async function refreshGoing() {
 
 export async function refreshInbox() {
   if (!messagesLive()) return;
-  await Promise.all([refreshConversations(), refreshDecisions(), refreshOrders(), refreshGoing()]);
+  // Organizer-confirmed program attendance becomes hours without opening Resources.
+  await Promise.all([refreshConversations(), refreshDecisions(), refreshOrders(), refreshGoing(), syncOrganizerHours().catch(() => false)]);
 }
 
 function start(familyId: string) {
@@ -73,6 +75,7 @@ function start(familyId: string) {
     })
     .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'moderation_events' }, () => refreshDecisions())
     .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'order_events' }, () => refreshOrders())
+    .on('postgres_changes', { event: '*', schema: 'public', table: 'program_attendance' }, () => void syncOrganizerHours().catch(() => false))
     .subscribe();
   poll = setInterval(() => refreshInbox(), 60_000);
 }

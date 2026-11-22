@@ -13,7 +13,9 @@ export interface HoursSummary {
 
 /**
  * Attendance & Subject Hours Counter. Completed tasks log their timer minutes
- * (or planned duration) automatically; manual logs cover off-app learning.
+ * (or planned duration) automatically; manual logs cover off-app learning, and
+ * program sessions count through the logs their confirmed attendance adds
+ * (family- or organizer-confirmed), never from the calendar.
  */
 export function summarizeHours(
   tasks: Task[],
@@ -37,7 +39,8 @@ export function summarizeHours(
   };
 
   for (const t of tasks) {
-    if (t.status !== 'done' || t.hoursExcluded || !forChild(t.childId) || !inRange(t.date)) continue;
+    // Program sessions never count as tasks: only confirmed attendance (logged below) does.
+    if (t.status !== 'done' || t.hoursExcluded || t.programRef || !forChild(t.childId) || !inRange(t.date)) continue;
     add(t.subject, t.minutesSpent && t.minutesSpent > 0 ? t.minutesSpent : t.durationMin, t.date);
   }
   for (const l of logs) {
@@ -59,3 +62,28 @@ export function subjectHoursLabel(subject: Subject, minutes: number): string {
 
 /** "22.5 of 688 hrs" (or "22.5 hrs" when the state sets no goal). */
 export const hoursOfGoal = (minutes: number, goal?: number) => `${toHours(minutes)}${goal ? ` of ${goal}` : ''} hrs`;
+
+export type HoursSource = 'manual' | 'family_confirmed' | 'organizer_confirmed';
+
+/** Logged minutes by who said so (in range, optionally for one child). */
+export function hoursBySource(logs: HoursLog[], opts: { childId?: ID; from?: DateKey; to?: DateKey } = {}): Record<HoursSource, number> {
+  const out: Record<HoursSource, number> = { manual: 0, family_confirmed: 0, organizer_confirmed: 0 };
+  for (const l of logs) {
+    if (opts.childId && l.childId !== opts.childId) continue;
+    if ((opts.from && l.date < opts.from) || (opts.to && l.date > opts.to)) continue;
+    out[l.source ?? 'manual'] += Math.max(0, l.minutes);
+  }
+  return out;
+}
+
+export const SOURCE_LABEL: Record<HoursSource, string> = {
+  manual: 'logged by you',
+  family_confirmed: 'family confirmed',
+  organizer_confirmed: 'organizer confirmed',
+};
+
+/** "Programs: 3 h organizer confirmed, 1.5 h family confirmed" (empty when no program hours). */
+export function programHoursNote(by: Record<HoursSource, number>): string {
+  const parts = (['organizer_confirmed', 'family_confirmed'] as const).filter((k) => by[k] > 0).map((k) => `${toHours(by[k])} h ${SOURCE_LABEL[k]}`);
+  return parts.length ? `Programs: ${parts.join(', ')}` : '';
+}

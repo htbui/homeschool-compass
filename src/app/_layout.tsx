@@ -77,6 +77,7 @@ export default function RootLayout() {
           <Stack.Screen name="organizer" />
           <Stack.Screen name="programs/index" options={{ headerShown: true, title: 'Programs' }} />
           <Stack.Screen name="programs/[id]" options={{ headerShown: true, title: 'Program' }} />
+          <Stack.Screen name="programs/mine/[id]" options={{ headerShown: true, title: 'Your program' }} />
         </Stack.Protected>
       </Stack>
       <PrintSetupSheet />

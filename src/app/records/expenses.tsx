@@ -12,7 +12,7 @@ import { exportHtml } from '@/services/exportDoc';
 import { pickPhoto } from '@/services/media';
 import { Actions, Button, Card, Chip, DateField, Empty, Field, MoneyField, Pill, Progress, Row, Screen, Section, Sheet, space, Stack, Stat, T, useColors } from '@/ui';
 
-const CATEGORIES: Expense['category'][] = ['curriculum', 'supplies', 'tutoring', 'technology', 'field_trip', 'testing', 'other'];
+const CATEGORIES: Expense['category'][] = ['curriculum', 'supplies', 'tutoring', 'classes', 'technology', 'field_trip', 'testing', 'other'];
 const SOURCES: { value: FundingSource; label: string }[] = [
   { value: 'esa', label: 'ESA / voucher' },
   { value: 'tax', label: 'Tax credit / deduction' },

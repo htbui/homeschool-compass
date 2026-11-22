@@ -121,7 +121,7 @@ export function roleOfPath(pathname: string): Role | undefined {
   const path = pathname.split(/[?#]/)[0];
   if (/^\/studio(\/|$)/.test(path)) return 'creator';
   if (/^\/organizer(\/|$)/.test(path)) return 'organizer';
-  if (/^\/(today|schedule|learn|market|compliance|community|records)(\/|$)/.test(path)) return 'family';
+  if (/^\/(today|schedule|learn|market|compliance|community|resources|programs|records)(\/|$)/.test(path)) return 'family';
   return undefined;
 }
 

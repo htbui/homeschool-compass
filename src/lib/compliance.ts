@@ -1,5 +1,5 @@
 import { formatDate, schoolDatesBetween, todayKey, localDateKey } from './dates';
-import { summarizeHours } from './hours';
+import { hoursBySource, programHoursNote, summarizeHours } from './hours';
 import { missingSubjects, requiredSubjects, subjectCoverage } from './standards';
 import { getStateLaw } from './states';
 import type { Child, Curriculum, Evidence, FamilyProfile, HoursLog, NoiDraft, RhythmBlock, Task, Weekday } from './types';
@@ -92,13 +92,15 @@ export function complianceStatus({ family, tasks, logs, children, evidence, noi,
       urgency: p.status === 'behind' ? 2 : 80,
     });
   }
+  // Program hours (Resources) count only once confirmed; the radar says who confirmed them.
+  const programNote = programHoursNote(hoursBySource(logs, { from, to }));
   if (law?.requiredHours) {
     const have = Math.round(minChildHours);
     const p = pace(have, law.requiredHours, progress);
     push({
       status: p.status,
       label: `Hours: ${have} of ${law.requiredHours}${children.length > 1 ? ' (lowest child)' : ''}`,
-      detail: p.status === 'done' ? 'all required hours done ✓' : p.status === 'on_track' ? 'on pace ✓' : `about ${p.expected} expected by now`,
+      detail: [p.status === 'done' ? 'all required hours done ✓' : p.status === 'on_track' ? 'on pace ✓' : `about ${p.expected} expected by now`, programNote].filter(Boolean).join(' · '),
       action: p.status === 'behind' ? { label: 'Log time', route: '/records/hours' } : undefined,
       route: '/records/hours',
       urgency: p.status === 'behind' ? 2 : 81,

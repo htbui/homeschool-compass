@@ -5,6 +5,7 @@ import { Pressable, Text, View } from 'react-native';
 import { KidHelp } from '@/components/KidHelp';
 import { KidPrintButton } from '@/components/KidPrint';
 import { PinPad } from '@/components/PinPad';
+import { KidSession } from '@/components/resources/KidSession';
 import { helpSentText, MISSION_STATUS_TEXT, missionLabel, missionStatus } from '@/lib/kidRules';
 import { timerBadge } from '@/lib/timer';
 import { addDays, ageOn, formatClock, formatDate, isDateKey, relativeDayLabel, stepDay, toMinutes, todayKey, weekdayOf, localDateKey } from '@/lib/dates';
@@ -51,12 +52,14 @@ export default function DailyAdventure() {
   const tasks = allTasks.filter((t) => t.childId === id && t.date === date && t.status !== 'skipped').sort((a, b) => toMinutes(a.start) - toMinutes(b.start));
   // Running mission timers show on their cards ("⏱ 12 min"), so keep the minutes fresh.
   const [now, setNow] = useState(() => Date.now());
-  const timing = tasks.some((t) => t.timer?.startedAt);
+  const timing = tasks.some((t) => t.timer?.startedAt || (t.programRef && !t.attendance));
   useEffect(() => {
     if (!timing) return;
     const tick = setInterval(() => setNow(Date.now()), 15_000);
     return () => clearInterval(tick);
   }, [timing]);
+  const nowDate = new Date(now);
+  const nowMin = nowDate.getHours() * 60 + nowDate.getMinutes();
 
   // Navigable days: school days (or any day this child has work) from when the
   // family started, up to three weeks ahead within the school year.
@@ -85,7 +88,7 @@ export default function DailyAdventure() {
   const nonReader = age <= 6;
   const done = tasks.filter((t) => t.status === 'done').length;
   const allDone = tasks.length > 0 && done === tasks.length;
-  const current = tasks.find((t) => t.status === 'in_progress') ?? tasks.find((t) => t.status === 'todo');
+  const current = tasks.find((t) => !t.programRef && t.status === 'in_progress') ?? tasks.find((t) => !t.programRef && t.status === 'todo');
   const hour = new Date().getHours();
   const greet = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
   const greetEmoji = hour < 17 ? '☀️' : '🌙';
@@ -200,6 +203,8 @@ export default function DailyAdventure() {
           </Card>
         ) : null}
         {tasks.map((t, i) => {
+          // Programs (soccer, nature club): when to leave, then "Did you go?" once it's over.
+          if (t.programRef) return <KidSession key={t.id} task={t} nowMin={nowMin} nonReader={nonReader} />;
           const isCurrent = isToday && current?.id === t.id;
           const isDone = t.status === 'done';
           const withWho = companions(t.groupKey);

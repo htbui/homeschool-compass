@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react';
 import { View } from 'react-native';
 
 import { needsAccount } from '@/components/AccountNote';
+import { CommunitySwitcher } from '@/components/CommunitySwitcher';
 import { LiveCommunity } from '@/components/community/LiveCommunity';
 import { useMeetupTips } from '@/components/community/SafetyTips';
 import { VerifiedBadge } from '@/components/community/VerifiedBadge';
@@ -35,10 +36,13 @@ export default function CommunityHub() {
         <NotificationBell />
       </Row>
       <T muted>Local families, co-ops, and field trips. Exact addresses are never shared — only distance bands.</T>
-      {/* Until the Resources tab arrives, organizers' programs are browsed from here. */}
-      <Card onPress={() => router.push('/programs')} label="Programs near you" style={{ marginTop: space.md }}>
+      <View style={{ marginTop: space.md }}>
+        <CommunitySwitcher value="people" />
+      </View>
+      {/* Organizers' programs live in Resources → Find & join. */}
+      <Card onPress={() => router.navigate({ pathname: '/resources', params: { part: 'find' } })} label="Programs near you" style={{ marginTop: space.md }}>
         <T v="heading">📣 Programs near you ›</T>
-        <T v="caption" muted>Classes, clubs and camps from local organizers, with what Freerange checked about each.</T>
+        <T v="caption" muted>Classes, clubs and camps from local organizers, with what Freerange checked about each. In Resources, with benefits for your state.</T>
       </Card>
       {live ? <LiveCommunity /> : <PreviewCommunity />}
     </Screen>

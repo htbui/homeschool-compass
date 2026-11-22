@@ -121,7 +121,27 @@ export interface RhythmBlock {
   icon: string;
   steps: string[];
   curriculumId?: ID;
+  /** A program from Resources (the family's PlanProgram id): its hours count only once attendance is confirmed. */
+  programRef?: ID;
+  /** First and last day it runs (inclusive), when it doesn't run all year. */
+  startsOn?: DateKey;
+  endsOn?: DateKey;
+  /** Every N weeks (counted from the week of `startsOn`), for programs that meet every other week. */
+  everyWeeks?: number;
+  /** Minutes to get there, shown as "leave 12:40". */
+  travelMin?: number;
+  /** How a program's hours split across subjects (percents adding up to 100). */
+  split?: SubjectShare[];
 }
+
+/** One subject's share of a program's hours. */
+export interface SubjectShare {
+  subject: Subject;
+  percent: number;
+}
+
+/** Who confirmed a program session happened (hours count only then). */
+export type AttendanceSource = 'family_confirmed' | 'organizer_confirmed';
 
 export type TaskStatus = 'todo' | 'in_progress' | 'done' | 'skipped';
 
@@ -158,6 +178,12 @@ export interface Task {
   startedEarlyAt?: string;
   /** Left out of the hours records (e.g. logged by mistake). */
   hoursExcluded?: boolean;
+  /** A program session (from Resources): never counted as a task, only through confirmed attendance. */
+  programRef?: ID;
+  travelMin?: number;
+  split?: SubjectShare[];
+  /** Whether the kid went, and who said so. */
+  attendance?: { attended: boolean; source: AttendanceSource; at: string };
 }
 
 export interface HelpRequest {
@@ -197,6 +223,11 @@ export interface HoursLog {
   subject: Subject;
   minutes: number;
   note?: string;
+  /** Typed in by a parent (the default), or a program session someone confirmed. */
+  source?: 'manual' | AttendanceSource;
+  /** The program (PlanProgram id) and session ("<programRef>|<date>|<childId>") it came from. */
+  programRef?: ID;
+  sessionKey?: string;
 }
 
 export interface Curriculum {
@@ -257,7 +288,7 @@ export interface Expense {
   vendor: string;
   description: string;
   amount: number;
-  category: 'curriculum' | 'supplies' | 'tutoring' | 'technology' | 'field_trip' | 'testing' | 'other';
+  category: 'curriculum' | 'supplies' | 'tutoring' | 'technology' | 'field_trip' | 'testing' | 'classes' | 'other';
   fundingSource: FundingSource;
   childId?: ID;
   approvedVendor: boolean;
@@ -266,6 +297,8 @@ export interface Expense {
   receiptPath?: string;
   /** Recorded automatically for this Marketplace purchase (one expense per purchase, on every device). */
   purchaseId?: ID;
+  /** Added from a program in Resources (its PlanProgram id). */
+  programRef?: ID;
 }
 
 /**

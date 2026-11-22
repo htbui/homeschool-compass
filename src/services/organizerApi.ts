@@ -90,7 +90,8 @@ export async function organizerPage(userId: string): Promise<OrganizerPage | und
 // ───────────────────────────── Programs (the organizer's own)
 
 export async function myPrograms(): Promise<Program[]> {
-  const rows = check(await db().from('programs').select('*').eq('created_by', await me()).order('updated_at', { ascending: false })) as ProgramRow[];
+  // The organizer's own listings (a parent's shared family entries live in Resources).
+  const rows = check(await db().from('programs').select('*').eq('created_by', await me()).eq('lister_kind', 'organizer').order('updated_at', { ascending: false })) as ProgramRow[];
   return rows.map(programFromRow);
 }
 
@@ -127,13 +128,17 @@ export async function confirmProgram(id: string) {
 
 // ───────────────────────────── Browsing (anyone)
 
-export async function browsePrograms(state?: string): Promise<PublicProgram[]> {
-  const rows = check(await db().rpc('browse_programs', { state: state || null })) as ProgramRow[];
+/** Listed programs (organizers' and families' shared entries) confirmed recently, with miles from `nearZip`. */
+export async function browsePrograms(state?: string, nearZip?: string): Promise<PublicProgram[]> {
+  const rows = check(await db().rpc('browse_programs', { state: state || null, near_zip: nearZip || null })) as ProgramRow[];
   return rows.map(publicFromRow);
 }
 
-export async function publicProgram(id: string): Promise<PublicProgram | undefined> {
-  return (await browsePrograms()).find((p) => p.id === id);
+/** One listed program's page (stale ones too, flagged `stale`). */
+export async function publicProgram(id: string, nearZip?: string): Promise<PublicProgram | undefined> {
+  if (!/^[0-9a-f-]{36}$/i.test(id)) return undefined;
+  const rows = check(await db().rpc('program_detail', { pid: id, near_zip: nearZip || null })) as ProgramRow[];
+  return rows[0] ? publicFromRow(rows[0]) : undefined;
 }
 
 // ───────────────────────────── Credentials

@@ -8,7 +8,7 @@ import type { Child, Curriculum, DateKey, HelpRequest, ID, Task } from './types'
  * own; only which notifications were read (by id) is remembered.
  */
 
-export type NoticeKind = 'message' | 'help' | 'event' | 'plan' | 'moderation' | 'early' | 'payment';
+export type NoticeKind = 'message' | 'help' | 'event' | 'plan' | 'moderation' | 'early' | 'payment' | 'reminder';
 
 /** Where tapping a notification goes. */
 export type NoticeLink =
@@ -17,7 +17,8 @@ export type NoticeLink =
   | { to: 'community' }
   | { to: 'learn'; curriculumId: ID }
   | { to: 'market' }
-  | { to: 'messages' };
+  | { to: 'messages' }
+  | { to: 'resources'; resourceId?: string; programId?: string };
 
 export interface Notice {
   id: string;
@@ -54,7 +55,7 @@ export type ModerationAction = 'hidden' | 'auto_hidden' | 'restored' | 'verified
 
 export interface ModerationEvent {
   id: string;
-  targetKind: 'listing' | 'review' | 'message' | 'family' | 'verification';
+  targetKind: 'listing' | 'review' | 'message' | 'family' | 'verification' | 'program';
   targetId: string;
   action: ModerationAction;
   title: string;
@@ -167,8 +168,9 @@ export function messageNotices(conversations: ConversationSummary[]): Notice[] {
     }));
 }
 
-const THING: Record<'listing' | 'review' | 'message' | 'family', (title: string) => string> = {
+const THING: Record<'listing' | 'review' | 'message' | 'family' | 'program', (title: string) => string> = {
   listing: (t) => `your listing “${t}”`,
+  program: (t) => `the program you shared, “${t}”`,
   review: (t) => (t ? `your review of “${t}”` : 'your review'),
   message: () => 'one of your messages',
   family: () => 'your family’s community profile',
@@ -182,7 +184,8 @@ export function moderationNotice(e: ModerationEvent): Notice {
     return { ...base, icon: '🛡️', title: 'We couldn’t verify your family yet', body: 'You can ask again tomorrow.', link: { to: 'community' } };
   }
   const thing = THING[e.targetKind](e.title);
-  const link: NoticeLink = e.targetKind === 'message' ? { to: 'messages' } : e.targetKind === 'family' ? { to: 'community' } : { to: 'market' };
+  const link: NoticeLink =
+    e.targetKind === 'message' ? { to: 'messages' } : e.targetKind === 'family' ? { to: 'community' } : e.targetKind === 'program' ? { to: 'resources' } : { to: 'market' };
   const quote = e.targetKind === 'message' && e.title ? `“${e.title}”` : undefined;
   if (e.action === 'restored') return { ...base, icon: '👍', title: `A moderator restored ${thing}`, body: quote ?? 'Everyone can see it again.', link };
   if (e.action === 'auto_hidden') return { ...base, icon: '⏸️', title: `${cap(thing)} is hidden for review`, body: 'Several families reported it. A moderator will decide soon.', link };

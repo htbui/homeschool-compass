@@ -179,7 +179,7 @@ export default function ProgramEditor() {
           <Field label="Sign-up page" value={d.signupUrl} onChangeText={(signupUrl) => set({ signupUrl })} autoCapitalize="none" keyboardType="url" placeholder="https://example.com/signup" />
         ) : (
           <Card tint={c.surfaceAlt}>
-            <T v="caption">Signing up (and paying, if it costs money) inside Freerange is coming soon. Until then families see the program with “Sign-ups in Freerange open soon”; add a sign-up link if you want sign-ups now.</T>
+            <T v="caption">Families sign up (and pay the price above per kid, if it costs money) inside Freerange. You see who’s coming under Rosters, with kids’ first names and ages, and mark attendance there: their hours land in each family’s records.</T>
           </Card>
         )}
       </Section>

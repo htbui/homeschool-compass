@@ -1,6 +1,8 @@
-// Starts a purchase: a paid listing, a creator's bundle, or either as a gift
-// for another family. Prices (sales, bundle price, coupon codes) come from
-// checkout_record() in the database, never from the app.
+// Starts a purchase: a paid listing, a creator's bundle, either as a gift
+// for another family, or a family's sign-up for a program listed with "sign up
+// in Freerange" (Resources). Prices (sales, bundle price, coupon codes, the
+// program's listed price × kids) come from checkout_record() and
+// program_signup_record() in the database, never from the app.
 //
 // - STRIPE_SECRET_KEY set: records a pending order and a Stripe Checkout
 //   session; the stripe-webhook function marks it paid (or cancels it).
@@ -29,6 +31,7 @@ Deno.serve(async (req) => {
 
     const body = await req.json();
     const { fundingSource, returnUrl, coupon } = body;
+    if (typeof body.programSignupId === 'string') return await programSignup(admin, user, body);
     // A single listing (`listingId`) or a creator's bundle (`bundleId`), optionally as a gift.
     const kind = typeof body.bundleId === 'string' ? 'bundle' : 'listing';
     const targetId = kind === 'bundle' ? body.bundleId : body.listingId;
@@ -104,3 +107,53 @@ Deno.serve(async (req) => {
 
 /** A reason the database refused the order (unavailable, your own, a bad coupon…), shown to the buyer. */
 class CheckoutError extends Error {}
+
+type Admin = ReturnType<typeof createClient>;
+
+/**
+ * A program sign-up (program_signups, status pending_payment): priced on the server, then paid
+ * the same three ways as an order: Stripe Checkout (settle_order() activates it from the
+ * webhook), a demo payment in local development (active at once, flagged `demo`), or refused.
+ */
+async function programSignup(admin: Admin, user: { id: string; email?: string }, body: { programSignupId: string; fundingSource?: unknown; returnUrl?: unknown }) {
+  const { programSignupId, returnUrl } = body;
+  if (!/^[0-9a-f-]{36}$/i.test(programSignupId)) return json({ error: 'Bad request' }, 400);
+  if (typeof returnUrl !== 'string' || !allowedReturn(returnUrl, Deno.env.get('CHECKOUT_RETURN_ORIGINS') ?? DEFAULT_RETURN_ORIGINS)) return json({ error: 'Return address not allowed' }, 400);
+  const { data: member } = await admin.from('family_members').select('family_id').eq('user_id', user.id).maybeSingle();
+  if (!member) return json({ error: 'Finish setting up your family first.' }, 400);
+  const stripeKey = Deno.env.get('STRIPE_SECRET_KEY');
+  const demo = !stripeKey && Deno.env.get('PAYMENTS_MODE') === 'demo';
+  const record = async (payStatus: 'paid' | 'pending') => {
+    const { data, error } = await admin.rpc('program_signup_record', { signup: programSignupId, buyer_family: (member as { family_id: string }).family_id, pay_status: payStatus, is_demo: demo });
+    if (error) throw new CheckoutError(error.message);
+    return data as { order_id: string; total: number | string; title: string; owned?: boolean; signup: Record<string, unknown> };
+  };
+  if (stripeKey) {
+    const o = await record('pending');
+    if (o.owned || Number(o.total) === 0) return json({ signup: o.signup, total: Number(o.total) });
+    const sep = returnUrl.includes('?') ? '&' : '?';
+    const form = new URLSearchParams({
+      mode: 'payment',
+      'line_items[0][quantity]': '1',
+      'line_items[0][price_data][currency]': 'usd',
+      'line_items[0][price_data][unit_amount]': String(Math.round(Number(o.total) * 100)),
+      'line_items[0][price_data][product_data][name]': `Sign-up: ${o.title}`.slice(0, 250),
+      success_url: `${returnUrl}${sep}checkout=success`,
+      cancel_url: `${returnUrl}${sep}checkout=cancelled`,
+      client_reference_id: o.order_id,
+      'metadata[order_id]': o.order_id,
+    });
+    if (user.email) form.set('customer_email', user.email);
+    const res = await fetch('https://api.stripe.com/v1/checkout/sessions', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${stripeKey}`, 'Content-Type': 'application/x-www-form-urlencoded', 'Idempotency-Key': `${o.order_id}-${Date.now()}` },
+      body: form,
+    });
+    const session = await res.json();
+    if (!res.ok) return json({ error: session?.error?.message ?? 'Checkout failed to start' }, 502);
+    await admin.from('program_signups').update({ provider_session: session.id }).eq('id', programSignupId);
+    return json({ url: session.url });
+  }
+  if (demo) return json({ signup: (await record('paid')).signup });
+  return json({ error: 'Payments aren’t set up yet, so paid programs can’t be paid for through Freerange. Ask the organizer how to pay.' }, 503);
+}

@@ -16,8 +16,8 @@ import { Platform } from 'react-native';
 import { useAccount } from '@/store/useAccount';
 import { Button, Card, Empty, Field, Pill, Row, Screen, Section, Segmented, Stack, T, useColors } from '@/ui';
 
-const KIND_LABEL: Record<QueueItem['kind'], string> = { listing: '📦 Listing', review: '💬 Review', message: '✉️ Message', family: '👪 Family' };
-const HIDE_LABEL: Record<QueueItem['kind'], string> = { listing: 'Take it down', review: 'Hide review', message: 'Hide message', family: 'Hide from the finder' };
+const KIND_LABEL: Record<QueueItem['kind'], string> = { listing: '📦 Listing', review: '💬 Review', message: '✉️ Message', family: '👪 Family', program: '📣 Program' };
+const HIDE_LABEL: Record<QueueItem['kind'], string> = { listing: 'Take it down', review: 'Hide review', message: 'Hide message', family: 'Hide from the finder', program: 'Hide the program' };
 
 const REASON_LABEL: Record<ReportReason, string> = {
   copyright: '©️ Copyright / license',
@@ -292,7 +292,7 @@ function QueueCard({ item, onDone }: { item: QueueItem; onDone: () => void }) {
         <Pill text={`${item.count} report${item.count === 1 ? '' : 's'}`} />
       </Row>
       <T v="heading">{item.kind === 'review' ? `Review on “${item.title}”` : item.title}</T>
-      <T v="caption" muted>{item.kind === 'listing' ? `Seller: ${item.owner}` : `By ${item.owner}`} · latest {formatDate(item.latest.slice(0, 10), { month: 'short', day: 'numeric' })}</T>
+      <T v="caption" muted>{item.kind === 'listing' ? `Seller: ${item.owner}` : `By ${item.owner}`} · latest {formatDate(localDateKey(item.latest), { month: 'short', day: 'numeric' })}</T>
       {item.excerpt ? <T v="caption">“{item.excerpt}”</T> : null}
       <Stack gap={4}>
         {item.reports.map((r, i) => (
@@ -338,11 +338,12 @@ function ProgramCard({ program: p, onDone }: { program: ProgramQueueItem; onDone
   return (
     <Card>
       <Row wrap gap={6}>
-        <Pill text="📣 Program" />
+        <Pill text={p.listerKind === 'family' ? '👪 Shared by a family' : '📣 Program'} />
         <Pill text={p.approvedCount ? `${p.approvedCount} approved before` : 'First listing'} />
       </Row>
       <T v="heading">{p.title}</T>
-      <T v="caption" muted>by {p.organizerName} · {p.organizerEmail} · {p.organizerPhone}</T>
+      <T v="caption" muted>by {[p.organizerName, p.organizerEmail, p.organizerPhone].filter(Boolean).join(' · ')}</T>
+      {p.listerKind === 'family' ? <T v="caption" muted>A family shared a program it goes to. Check that it’s real, public, and that families nearby could join; the family’s name is never shown.</T> : null}
       <OrganizerBadges badges={p.organizerBadges} />
       <T v="caption">{programAges(p.ageMin, p.ageMax)} · {scheduleLabel(p.schedule)}</T>
       <T v="caption">{programPlace(p)} · {costLabel(p)} · {SIGNUP_LABEL[p.signupMode]}{p.signupUrl ? `: ${p.signupUrl}` : ''}</T>

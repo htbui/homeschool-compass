@@ -4,7 +4,7 @@ import { View } from 'react-native';
 import { LessonCard } from '@/components/LessonMaterials';
 import { usePrint } from '@/hooks/usePrint';
 import { hasAnswerKey } from '@/lib/worksheet';
-import { formatClock, formatDate } from '@/lib/dates';
+import { formatClock, formatDate, todayKey } from '@/lib/dates';
 import { parseCount } from '@/lib/parse';
 import { subjectLabel } from '@/lib/subjects';
 import type { Task } from '@/lib/types';
@@ -23,6 +23,23 @@ export function TaskSheet({ task, onClose }: { task?: Task; onClose: () => void 
       {/* Keyed so the time fields re-initialize when the task's time changes. */}
       <TaskDetail key={`${live.id}-${live.start}-${live.durationMin}`} task={live} onClose={onClose} />
     </Sheet>
+  );
+}
+
+/** A program session: hours count only once someone says the kid went (never from "done"). */
+function ProgramAttendance({ task, name }: { task: Task; name: string }) {
+  const { confirmAttendance } = useStore.getState();
+  const a = task.attendance;
+  if (a?.source === 'organizer_confirmed') return <T v="caption" muted>{a.attended ? `✓ ${name} went (organizer confirmed)` : `${name} missed it (organizer confirmed)`}. The organizer’s roster sets the hours.</T>;
+  const future = task.date > todayKey();
+  return (
+    <Stack gap={6}>
+      {a ? <T v="caption" muted>{a.attended ? `✓ ${name} went (family confirmed)` : `${name} missed it`}.</T> : <T v="caption" muted>Hours count once you confirm {name} went.</T>}
+      <Row wrap>
+        <Button title={`✓ ${name} went`} size="sm" kind={a?.attended ? 'secondary' : 'primary'} disabled={future || a?.attended === true} reason={future ? 'You can confirm once the day comes' : undefined} onPress={() => confirmAttendance(task.id, true)} />
+        <Button title="Missed it" size="sm" kind="secondary" disabled={future || a?.attended === false} onPress={() => confirmAttendance(task.id, false)} />
+      </Row>
+    </Stack>
   );
 }
 
@@ -89,7 +106,9 @@ function TaskDetail({ task: live, onClose }: { task: Task; onClose: () => void }
         <Button title={more ? 'Less' : 'More…'} kind="ghost" size="sm" onPress={() => setMore(!more)} accessibilityLabel={more ? 'Fewer actions' : 'More actions'} />
       </Row>
       {/* The everyday action: full width, at the bottom where a thumb reaches it. */}
-      {live.status === 'done' ? (
+      {live.programRef ? (
+        <ProgramAttendance task={live} name={child?.name ?? 'your kid'} />
+      ) : live.status === 'done' ? (
         <Button title="Reopen" kind="secondary" size="lg" onPress={() => reopenTask(live.id)} />
       ) : live.status === 'skipped' ? null : (
         <Button title="Mark done ✓" size="lg" onPress={() => completeTask(live.id)} />

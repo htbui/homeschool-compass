@@ -12,15 +12,17 @@ import { RoleSwitcher } from './RoleSwitcher';
 type IconName = keyof typeof Ionicons.glyphMap;
 
 /**
- * The parent's five sections. "Plan" is the weekly rhythm and the curricula together
- * (two routes, one tab), so every label fits on one line on a phone.
+ * The parent's five sections. "Plan" is the weekly rhythm and the curricula together, and
+ * "Community" is local families and co-ops together with Resources (programs & benefits, and
+ * programs to find and join): two routes each, one tab, so every label fits on one line on
+ * a phone and the desktop sidebar lists the same five.
  */
 export const PARENT_TABS: { key: string; title: string; icon: IconName; routes: string[] }[] = [
   { key: 'today', title: 'Today', icon: 'sunny-outline', routes: ['today'] },
   { key: 'plan', title: 'Plan', icon: 'calendar-outline', routes: ['schedule', 'learn'] },
   { key: 'market', title: 'Marketplace', icon: 'storefront-outline', routes: ['market'] },
   { key: 'compliance', title: 'Compass', icon: 'compass-outline', routes: ['compliance'] },
-  { key: 'community', title: 'Community', icon: 'people-outline', routes: ['community'] },
+  { key: 'community', title: 'Community', icon: 'people-outline', routes: ['community', 'resources'] },
 ];
 
 /** Which tab a route belongs to. */
@@ -39,7 +41,7 @@ export function ParentTabBar({ state, descriptors, emitter, navigateToTab, inset
 
   const go = (tabKey: string) => {
     const tab = PARENT_TABS.find((t) => t.key === tabKey)!;
-    // Plan opens where the parent last was inside it (the week, or the curricula).
+    // Plan and Community open where the parent last was inside them.
     const target = tab.routes.includes(focusedName) ? state.routes.find((r) => r.name === focusedName) : state.routes.find((r) => r.name === tab.routes[0]);
     if (!target) return;
     const event = emitter.emit({ type: 'tabPress', target: target.key, canPreventDefault: true });

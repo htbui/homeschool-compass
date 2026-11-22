@@ -132,7 +132,7 @@ describe('explicit grants (auto-expose off)', () => {
     expect(notCallable).toEqual([]);
     const edgeMissing = [...edgeRpcs].filter((r) => q(`select coalesce(has_function_privilege('service_role', ${fn(r)}, 'EXECUTE'), false)`) !== 't');
     expect(edgeMissing).toEqual([]);
-    for (const r of ['checkout_record', 'settle_order', 'settle_delayed_payment', 'claim_page_fetch', 'quote_order', 'record_vendor_verification']) {
+    for (const r of ['checkout_record', 'settle_order', 'settle_delayed_payment', 'claim_page_fetch', 'quote_order', 'record_vendor_verification', 'program_signup_record']) {
       expect(q(`select has_function_privilege('authenticated', ${fn(r)}, 'EXECUTE') or has_function_privilege('anon', ${fn(r)}, 'EXECUTE')`), r).toBe('f');
     }
   });
@@ -167,5 +167,20 @@ describe('explicit grants (auto-expose off)', () => {
     expect(() => q(`set role anon; select phone from public.organizer_profiles`)).toThrow(/permission denied/);
     expect(() => as(`select phone from public.organizer_profiles`)).toThrow(/permission denied/);
     expect(as(`select array_to_string(public.my_roles(), ',')`).split('\n').at(-1)).toBe('family');
+    // Resources: browsing and a program's page signed out; the family's own sign-ups,
+    // attendance and bookmarks signed in (written only through functions, bookmarks directly).
+    expect(q(`set role anon; select count(*) >= 0 from public.browse_programs(null, '80202'); select count(*) from public.program_detail(gen_random_uuid());`)).toBe('t\n0');
+    expect(() => q(`set role anon; select * from public.program_signups`)).toThrow(/permission denied/);
+    expect(() => q(`set role anon; select * from public.resource_bookmarks`)).toThrow(/permission denied/);
+    expect(as(`select count(*) from public.program_signups`).split('\n').at(-1)).toBe('0');
+    expect(as(`select count(*) from public.program_attendance`).split('\n').at(-1)).toBe('0');
+    expect(as(`select count(*) from public.program_confirmations`).split('\n').at(-1)).toBe('0');
+    as(`insert into public.resource_bookmarks (family_id, ref, created_by) values ('${fid}', 'curated:co-esa', '${uid}')`);
+    expect(as(`select ref from public.resource_bookmarks`).split('\n').at(-1)).toBe('curated:co-esa');
+    as(`delete from public.resource_bookmarks where ref = 'curated:co-esa'`);
+    expect(() => as(`insert into public.program_signups (program_id, family_id, family_label, kids) values (gen_random_uuid(), '${fid}', 'x', '[{"ref":"a","name":"A"}]')`)).toThrow(/permission denied/);
+    expect(() => as(`update public.program_attendance set minutes = 600`)).toThrow(/permission denied/);
+    const entry = as(`insert into public.programs (lister_kind, family_id, title, schedule, location_kind, location_name, signup_mode) values ('family', '${fid}', 'Swim club', '{"kind":"flexible","notes":"Most Tuesdays"}', 'public_place', 'City pool', 'none') returning id`).split('\n').at(-1)!;
+    expect(as(`select status from public.my_shared_entries() where id = '${entry}'`).split('\n').at(-1)).toBe('draft');
   });
 });

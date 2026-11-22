@@ -9,7 +9,7 @@ import { rememberRole } from '@/store/useRoles';
 import { useStore } from '@/store/useStore';
 import { useColors } from '@/ui';
 
-const ROUTES = ['today', 'schedule', 'learn', 'market', 'compliance', 'community'];
+const ROUTES = ['today', 'schedule', 'learn', 'market', 'compliance', 'community', 'resources'];
 
 export default function ParentTabs() {
   const c = useColors();
@@ -31,7 +31,8 @@ export default function ParentTabs() {
 
   return (
     <Tabs
-      // Five tabs with one-word labels; the weekly rhythm and the curricula share "Plan".
+      // Five tabs with one-word labels; the weekly rhythm and the curricula share "Plan", and
+      // families & co-ops share "Community" with Resources.
       tabBar={(props) => <ParentTabBar {...props} wide={wide} />}
       screenOptions={{
         headerShown: false,

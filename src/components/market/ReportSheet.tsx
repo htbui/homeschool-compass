@@ -15,7 +15,7 @@ const REASONS: { value: ReportReason; label: string; listingOnly?: boolean }[] =
   { value: 'other', label: 'Something else' },
 ];
 
-const TITLE: Record<ReportTarget['kind'], string> = { listing: 'Report this listing', review: 'Report this review', message: 'Report this message', family: 'Report this family' };
+const TITLE: Record<ReportTarget['kind'], string> = { listing: 'Report this listing', review: 'Report this review', message: 'Report this message', family: 'Report this family', program: 'Report this program' };
 
 /** Report a listing, review, message, or family to the Freerange moderators. `details` starts the details box (e.g. a connection note). */
 export function ReportSheet({ target, name, details, onClose }: { target?: ReportTarget; name?: string; details?: string; onClose: () => void }) {
