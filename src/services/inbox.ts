@@ -7,7 +7,8 @@ import { emptyInbox, useInbox } from '@/store/useInbox';
 
 import { supabase } from './cloud';
 import { nearbyEvents } from './communityApi';
-import { messagesLive, moderationEvents, myConversations } from './messagesApi';
+import { refreshPurchases } from './marketApi';
+import { messagesLive, moderationEvents, myConversations, orderEvents } from './messagesApi';
 
 /**
  * Keeps the signed-in parent's inbox fresh: conversations (with unread
@@ -40,6 +41,15 @@ async function refreshDecisions() {
   if (decisions) useInbox.setState({ decisions });
 }
 
+async function refreshOrders() {
+  const orders = await orderEvents().catch(() => undefined);
+  if (!orders) return;
+  const known = new Set(useInbox.getState().orders.map((o) => o.id));
+  useInbox.setState({ orders });
+  // A delayed payment went through: pull the purchase in (and its expense).
+  if (orders.some((o) => o.kind === 'payment_succeeded' && !known.has(o.id))) await refreshPurchases().catch(() => {});
+}
+
 async function refreshGoing() {
   const events = await nearbyEvents(25).catch(() => undefined);
   if (events) useInbox.setState({ going: events.filter((e) => e.iAmGoing && e.date >= todayKey()).map((e) => ({ id: e.id, title: e.title, date: e.date, location: e.location })) });
@@ -47,7 +57,7 @@ async function refreshGoing() {
 
 export async function refreshInbox() {
   if (!messagesLive()) return;
-  await Promise.all([refreshConversations(), refreshDecisions(), refreshGoing()]);
+  await Promise.all([refreshConversations(), refreshDecisions(), refreshOrders(), refreshGoing()]);
 }
 
 function start(familyId: string) {
@@ -62,6 +72,7 @@ function start(familyId: string) {
       if (row?.conversation_id) listeners.forEach((fn) => fn(row.conversation_id!));
     })
     .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'moderation_events' }, () => refreshDecisions())
+    .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'order_events' }, () => refreshOrders())
     .subscribe();
   poll = setInterval(() => refreshInbox(), 60_000);
 }

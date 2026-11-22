@@ -1,4 +1,4 @@
-import type { ConversationSummary, ModerationEvent } from '@/lib/notifications';
+import type { ConversationSummary, ModerationEvent, OrderEvent } from '@/lib/notifications';
 import { useAccount } from '@/store/useAccount';
 
 import { friendlyError, supabase } from './cloud';
@@ -101,6 +101,15 @@ export async function myBlocks(): Promise<{ familyId: string; displayName: strin
 
 export async function unblockFamily(other: string): Promise<void> {
   check(await db().from('family_blocks').delete().eq('blocker_family', fid()).eq('blocked_family', other));
+}
+
+/** Delayed payments for this family's orders that went through or failed (last 60 days). */
+export async function orderEvents(): Promise<OrderEvent[]> {
+  const since = new Date(Date.now() - 60 * 864e5).toISOString();
+  const rows = check(await db().from('order_events').select('id, kind, title, gift, created_at').gte('created_at', since).order('created_at', { ascending: false }).limit(50)) as {
+    id: string; kind: OrderEvent['kind']; title: string; gift: boolean; created_at: string;
+  }[];
+  return rows.map((r) => ({ id: r.id, kind: r.kind, title: r.title, gift: r.gift, at: r.created_at }));
 }
 
 /** Moderators' decisions about this family's listings, reviews, messages, and verification. */

@@ -8,7 +8,7 @@ import type { Child, Curriculum, DateKey, HelpRequest, ID, Task } from './types'
  * own; only which notifications were read (by id) is remembered.
  */
 
-export type NoticeKind = 'message' | 'help' | 'event' | 'plan' | 'moderation' | 'early';
+export type NoticeKind = 'message' | 'help' | 'event' | 'plan' | 'moderation' | 'early' | 'payment';
 
 /** Where tapping a notification goes. */
 export type NoticeLink =
@@ -192,6 +192,29 @@ export function moderationNotice(e: ModerationEvent): Notice {
     title: `A moderator hid ${thing}`,
     body: [quote, 'If you think this is a mistake, write to support@freerangehomeschooling.com.'].filter(Boolean).join(' '),
     link,
+  };
+}
+
+/** A delayed payment (e.g. a bank debit) for this family's order went through, or didn't. */
+export interface OrderEvent {
+  id: string;
+  kind: 'payment_succeeded' | 'payment_failed';
+  title: string;
+  gift: boolean;
+  at: string;
+}
+
+export function orderNotice(e: OrderEvent): Notice {
+  const base = { id: `order:${e.id}`, kind: 'payment' as const, at: e.at, link: { to: 'market' } as NoticeLink };
+  const what = e.title ? `“${e.title}”` : 'your order';
+  if (e.kind === 'payment_succeeded') {
+    return { ...base, icon: '✅', title: `Payment went through for ${what}`, body: e.gift ? 'Your gift is ready to claim.' : 'It’s in your library now.' };
+  }
+  return {
+    ...base,
+    icon: '⚠️',
+    title: `Your payment for ${what} didn’t go through`,
+    body: `${e.gift ? 'The gift was cancelled' : 'The order was cancelled'} and you weren’t charged. Try again with another payment method.`,
   };
 }
 

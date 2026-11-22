@@ -30,15 +30,58 @@ export function timingSafeEqual(a: string, b: string): boolean {
   return diff === 0;
 }
 
+/** How to settle an order: paid or not, and whether it was a delayed payment (the buyer is told in the app). */
+export interface Settlement {
+  session: string;
+  paid: boolean;
+  /** A delayed payment method (e.g. a bank debit) finished later: succeeded or failed. */
+  delayed?: true;
+}
+
 /**
  * What an event means for its order: paid, gave up, or nothing to do (null). A completed
- * session that hasn't actually been paid (a delayed payment method) settles nothing yet.
+ * session that hasn't actually been paid (a delayed payment method) settles nothing yet;
+ * Stripe follows it with checkout.session.async_payment_succeeded or ..._failed.
  */
-export function settlementFor(event: unknown): { session: string; paid: boolean } | null {
+export function settlementFor(event: unknown): Settlement | null {
   const e = event as { type?: string; data?: { object?: { id?: unknown; payment_status?: unknown } } } | null;
   const session = e?.data?.object;
   if (!session || typeof session.id !== 'string' || !session.id) return null;
   if (e?.type === 'checkout.session.completed' && session.payment_status === 'paid') return { session: session.id, paid: true };
   if (e?.type === 'checkout.session.expired') return { session: session.id, paid: false };
+  if (e?.type === 'checkout.session.async_payment_succeeded') return { session: session.id, paid: true, delayed: true };
+  if (e?.type === 'checkout.session.async_payment_failed') return { session: session.id, paid: false, delayed: true };
   return null;
+}
+
+type RpcResult = { error: { message: string } | null };
+export type SettleRpc = (fn: 'settle_order' | 'settle_delayed_payment', args: { sid: string; paid: boolean }) => Promise<RpcResult>;
+
+/**
+ * The webhook itself, without Deno APIs (index.ts wires in the secret and a
+ * service-role client): checks Stripe's signature, then settles the order.
+ * settle_order() settles the whole order (every purchase in a bundle, or a
+ * gift) and gives back the coupon use when it didn't go through;
+ * settle_delayed_payment() does the same for delayed payments and also tells
+ * the buyer in the app.
+ */
+export async function handleStripeWebhook(
+  body: string,
+  signature: string,
+  deps: { secret?: string; rpc: SettleRpc; nowSeconds?: number },
+): Promise<{ status: number; body: Record<string, unknown> }> {
+  if (!deps.secret) return { status: 503, body: { error: 'Webhook not configured' } };
+  if (!(await verifyStripeSignature(body, signature, deps.secret, deps.nowSeconds))) return { status: 400, body: { error: 'Bad signature' } };
+  let event: unknown;
+  try {
+    event = JSON.parse(body);
+  } catch {
+    return { status: 400, body: { error: 'Bad request' } };
+  }
+  const settle = settlementFor(event);
+  if (settle) {
+    const { error } = await deps.rpc(settle.delayed ? 'settle_delayed_payment' : 'settle_order', { sid: settle.session, paid: settle.paid });
+    if (error) return { status: 500, body: { error: error.message } };
+  }
+  return { status: 200, body: { received: true } };
 }

@@ -10,6 +10,8 @@ import { readFileSync } from 'node:fs';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { beforeAll, describe, expect, it } from 'vitest';
 
+import { handleStripeWebhook, hmacHex } from '../functions/stripe-webhook/stripe';
+
 const URL = process.env.EXPO_PUBLIC_SUPABASE_URL ?? 'http://127.0.0.1:55421';
 const KEY = process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? '';
 const run = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
@@ -553,6 +555,100 @@ describe('payment settlement', () => {
     }
     expect(await status(d.c, other)).toEqual(['pending']);
     settle(sid, false);
+  });
+});
+
+// ───────────────────────────── Delayed payment methods (Stripe webhook, signed test events)
+
+describe('delayed payments through the webhook', () => {
+  // The real webhook handler (supabase/functions/stripe-webhook/stripe.ts), fed events signed
+  // with a test secret, settling through the database as the service role does.
+  const SECRET = 'whsec_test_delayed';
+  const signed = async (type: string, object: Record<string, unknown>) => {
+    const body = JSON.stringify({ id: `evt_${Math.random().toString(36).slice(2)}`, type, data: { object } });
+    const t = Math.floor(Date.now() / 1000);
+    return { body, sig: `t=${t},v1=${await hmacHex(SECRET, `${t}.${body}`)}` };
+  };
+  const rpc = async (fn: string, args: { sid: string; paid: boolean }) => {
+    try {
+      sql(`select public.${fn === 'settle_delayed_payment' ? 'settle_delayed_payment' : 'settle_order'}(${lit(args.sid)}, ${args.paid})`);
+      return { error: null };
+    } catch (e) {
+      return { error: { message: String(e) } };
+    }
+  };
+  const deliver = async (type: string, object: Record<string, unknown>, secret = SECRET) => {
+    const { body, sig } = await signed(type, object);
+    return handleStripeWebhook(body, sig, { secret, rpc });
+  };
+  const pending = (f: Awaited<ReturnType<typeof family>>, lid: string, sid: string, coupon: string | null = null, gift: Record<string, unknown> | null = null) => {
+    const o = JSON.parse(sql(`select public.checkout_record(${lit(f.fid)}, ${lit(f.uid)}, 'listing', ${lit(lid)}, ${coupon ? lit(coupon) : 'null'}, 'esa', 'pending', false, ${gift ? `${lit(JSON.stringify(gift))}::jsonb` : 'null'})`)) as { order_id: string; gift?: { id: string; code: string } };
+    sql(gift ? `update public.gifts set provider_session = ${lit(sid)} where id = ${lit(o.gift!.id)}` : `update public.purchases set provider_session = ${lit(sid)} where id = ${lit(o.order_id)}`);
+    return o;
+  };
+  const events = async (cl: SupabaseClient) => ok(await cl.from('order_events').select('kind, title, gift, order_id').order('created_at')) as { kind: string; title: string; gift: boolean; order_id: string }[];
+  const mine = async (cl: SupabaseClient, lid: string) => (ok(await cl.from('purchases').select('status').eq('listing_id', lid)) as { status: string }[]).map((r) => r.status);
+
+  it('a failed bank debit cancels the order, gives the coupon back, and tells the buyer once', async () => {
+    const f = await family('bank1');
+    const cp = `BANK${run}`.toUpperCase().slice(0, 24);
+    ok(await creator.from('coupons').insert({ code: cp, kind: 'percent', amount: 10, max_uses: 1 }));
+    const sid = `cs_${run}_bank1`;
+    const o = pending(f, birds, sid, cp);
+    // Checkout completes unpaid (the debit is still clearing): nothing changes.
+    expect(await deliver('checkout.session.completed', { id: sid, payment_status: 'unpaid' })).toEqual({ status: 200, body: { received: true } });
+    expect(await mine(f.c, birds)).toEqual(['pending']);
+    expect(await events(f.c)).toEqual([]);
+    expect((await deliver('checkout.session.async_payment_failed', { id: sid, payment_status: 'unpaid' })).status).toBe(200);
+    expect(await mine(f.c, birds)).toEqual(['cancelled']);
+    expect(ok(await creator.from('coupons').select('uses').eq('code', cp).single())).toEqual({ uses: 0 });
+    expect(await events(f.c)).toEqual([{ kind: 'payment_failed', title: 'Bird Math', gift: false, order_id: o.order_id }]);
+    // Stripe retries deliveries: a replay changes nothing and doesn't notify again; nor can a late success revive it.
+    await deliver('checkout.session.async_payment_failed', { id: sid, payment_status: 'unpaid' });
+    await deliver('checkout.session.async_payment_succeeded', { id: sid, payment_status: 'paid' });
+    expect(await mine(f.c, birds)).toEqual(['cancelled']);
+    expect(await events(f.c)).toHaveLength(1);
+    // Only the buyer's family sees it.
+    expect(await events(a.c)).toEqual([]);
+    expect(ok(await anon.from('order_events').select('id'))).toEqual([]);
+    expect((await f.c.from('order_events').insert({ family_id: f.fid, order_id: 'x', kind: 'payment_succeeded' })).error).toBeTruthy();
+  });
+
+  it('a bank debit that clears unlocks the curriculum and tells the buyer', async () => {
+    const f = await family('bank2');
+    const sid = `cs_${run}_bank2`;
+    pending(f, pricey, sid);
+    expect((await f.c.rpc('package_content', { lid: pricey })).error).toBeTruthy();
+    expect((await deliver('checkout.session.async_payment_succeeded', { id: sid, payment_status: 'paid' })).status).toBe(200);
+    expect(await mine(f.c, pricey)).toEqual(['paid']);
+    expect((ok(await f.c.rpc('package_content', { lid: pricey })) as { units: unknown[] }).units.length).toBeGreaterThan(0);
+    expect(await events(f.c)).toMatchObject([{ kind: 'payment_succeeded', title: 'Big Pond Year', gift: false }]);
+  });
+
+  it('a failed debit for a gift cancels it and tells the giver', async () => {
+    const sid = `cs_${run}_bank3`;
+    const before = (await events(a.c)).length;
+    const o = pending(a, pond, sid, null, { email: `friend-${run}@example.test`, note: 'For you' });
+    await deliver('checkout.session.async_payment_failed', { id: sid, payment_status: 'unpaid' });
+    expect(ok(await a.c.from('gifts').select('status').eq('id', o.gift!.id).single())).toEqual({ status: 'cancelled' });
+    expect(errOf(await b.c.rpc('claim_gift', { gift_code: o.gift!.code }))).toMatch(/isn't valid/);
+    const ev = await events(a.c);
+    expect(ev).toHaveLength(before + 1);
+    expect(ev.at(-1)).toMatchObject({ kind: 'payment_failed', title: 'Pond Life', gift: true, order_id: o.gift!.id });
+  });
+
+  it('settles nothing for unsigned, forged or wrongly signed events', async () => {
+    const f = await family('bank4');
+    const sid = `cs_${run}_bank4`;
+    pending(f, birds, sid);
+    const { body } = await signed('checkout.session.async_payment_succeeded', { id: sid, payment_status: 'paid' });
+    for (const sig of ['', 't=1,v1=deadbeef', `t=${Math.floor(Date.now() / 1000)},v1=${'0'.repeat(64)}`]) expect((await handleStripeWebhook(body, sig, { secret: SECRET, rpc })).status).toBe(400);
+    expect((await deliver('checkout.session.async_payment_succeeded', { id: sid, payment_status: 'paid' }, 'whsec_wrong')).status).toBe(400);
+    expect(await mine(f.c, birds)).toEqual(['pending']);
+    // The function itself is service-role only.
+    expect((await f.c.rpc('settle_delayed_payment', { sid, paid: true })).error).toBeTruthy();
+    expect((await anon.rpc('settle_delayed_payment', { sid, paid: true })).error).toBeTruthy();
+    sql(`select public.settle_order(${lit(sid)}, false)`);
   });
 });
 

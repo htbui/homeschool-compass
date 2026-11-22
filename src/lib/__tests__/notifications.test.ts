@@ -6,6 +6,7 @@ import {
   helpNotices,
   messageNotices,
   moderationNotice,
+  orderNotice,
   planNotices,
   pruneRead,
   timeAgo,
@@ -97,5 +98,16 @@ describe('arranging and read marks', () => {
     expect(timeAgo('2026-11-14T09:00:00Z', now)).toBe('3 h ago');
     expect(timeAgo('2026-11-13T12:00:00Z', now)).toBe('1 day ago');
     expect(timeAgo('nope', now)).toBe('');
+  });
+});
+
+describe('delayed payments', () => {
+  const ev = (p: object) => ({ id: 'o1', kind: 'payment_failed', title: 'Pond Life', gift: false, at: '2026-11-20T10:00:00Z', ...p }) as Parameters<typeof orderNotice>[0];
+  it('tell the buyer a bank debit failed (not charged, try again) or went through', () => {
+    expect(orderNotice(ev({}))).toMatchObject({ id: 'order:o1', kind: 'payment', title: 'Your payment for “Pond Life” didn’t go through', link: { to: 'market' } });
+    expect(orderNotice(ev({})).body).toMatch(/order was cancelled and you weren’t charged/);
+    expect(orderNotice(ev({ gift: true })).body).toMatch(/gift was cancelled/);
+    expect(orderNotice(ev({ kind: 'payment_succeeded' }))).toMatchObject({ title: 'Payment went through for “Pond Life”', body: 'It’s in your library now.' });
+    expect(orderNotice(ev({ kind: 'payment_succeeded', gift: true, title: '' })).title).toBe('Payment went through for your order');
   });
 });
