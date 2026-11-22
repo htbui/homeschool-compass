@@ -1,0 +1,307 @@
+{
+  "key": "wikijunior-human-body",
+  "seller": "Wikijunior (Wikibooks contributors)",
+  "title": "Wikijunior Human Body",
+  "sourceTitle": "Wikijunior Human Body",
+  "author": "Wikibooks contributors",
+  "year": 2007,
+  "sourceUrl": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body",
+  "license": { "kind": "cc_by_sa", "version": "4.0" },
+  "licenseEvidence": "Wikibooks:Copyrights (en.wikibooks.org/wiki/Wikibooks:Copyrights, checked 2026-11-20): 'Most of Wikibooks' text is dual licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (\"CC BY-SA 4.0\") and the GNU Free Documentation License (GFDL)' and content 'can be copied, modified, and redistributed if and only if the copied version is made available on the same terms to others and acknowledgment of the authors of the work used is included'. Wikimedia Foundation Terms of Use §7 (checked 2026-11-14 for wikijunior-bugs): the licenses 'do allow commercial uses'; reusers attribute by hyperlink or URL and mark changes. No clause bars AI use, derivatives, commercial use, or linking. Pages read through the MediaWiki API with a descriptive User-Agent (book first created 2007-04-01). The Lungs page cites Gray's Anatomy (1918, public domain) for an image; no images are used here. 'Wikibooks' is a Wikimedia trademark, so no logos are used and no endorsement is implied. Only page titles, links, and Freerange's own steps and questions; no text reproduced. Skipped as lessons: Hands (two sentences), Excretory System (a duplicate of ExcretorySystem with broken headings), Medical - Laparoscopic Surgery (speculative and off-topic), Authors, Contributing, and Stub Template.",
+  "attribution": "Wikijunior Human Body is adapted from “Wikijunior Human Body” (https://en.wikibooks.org/wiki/Wikijunior:Human_Body) by Wikibooks contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Each lesson links to the page it uses; the full list of authors is in each page's history. Changes: pages grouped into daily lessons, with new steps, activities, questions and notes, by Freerange. This adapted lesson plan is also released under CC BY-SA 4.0 (ShareAlike). Not endorsed by or affiliated with the Wikimedia Foundation or the Wikibooks community.",
+  "subjects": ["science", "health"],
+  "gradeMin": 3,
+  "gradeMax": 6,
+  "philosophies": ["unit_study", "charlotte_mason", "traditional"],
+  "lessonsPerWeek": 3,
+  "minutesPerLesson": 30,
+  "parentInvolvement": "high",
+  "familyStyle": true,
+  "cover": "🫀",
+  "color": "#C0392B",
+  "description": "A tour of the human body for 8–12 year olds, written by Wikijunior volunteers: bones and muscles, heart and blood, lungs, the long road of digestion, kidneys, brain, senses, skin and the immune system. Each day you read one page together, then do something with your own body: take your pulse before and after jumping jacks, build a paper lung, trace food's nine-metre journey with string, or test your blind spot. Every page asks how you can keep that part healthy. The book is free to read on Wikibooks; it's a volunteer work in progress, so parent notes flag the places where pages are thin or get a fact wrong.",
+  "includes": [
+    "18 lessons in 5 units, from cells and organ systems to the immune system",
+    "Link to the free Wikibooks page for every lesson",
+    "A hands-on body experiment in every lesson, using household things",
+    "A life-size body outline you fill in organ by organ",
+    "Questions with answers for every lesson",
+    "Parent notes correcting the few mistakes in the volunteer-written pages, and a heads-up where puberty or reproduction is mentioned"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: How the Body Is Built",
+      "lessons": [
+        {
+          "title": "Lesson 1: Your Amazing Body",
+          "steps": [
+            "Read the Introduction, then the opening and the Movement Apparatus section of Anatomy",
+            "Lie on a long sheet of paper and have someone trace you; this body outline will get a new organ each lesson",
+            "Talk about the difference between an organ and an organ system, using the heart team as the example"
+          ],
+          "links": [
+            { "label": "Read: Introduction", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Introduction" },
+            { "label": "Read: Anatomy", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Anatomy" }
+          ],
+          "questions": ["What is anatomy?", "What is an organ system?", "What three parts make up the movement apparatus?"],
+          "answers": ["The study of how our bodies are put together: their parts, where they are, and how they work together", "A team of organs that work together, like the heart, blood vessels and blood", "Bones, muscles and tendons"],
+          "notes": "The Anatomy page is an overview of every system, including a short, non-graphic paragraph on the reproductive system and pregnancy. Read it ahead and decide whether to read that section aloud now, later, or not at all. You'll return to the other sections in later lessons."
+        },
+        {
+          "title": "Lesson 2: The Skeleton",
+          "steps": [
+            "Read the Skeleton page together",
+            "Play 'touch the bone': call out a bone name from the list (femur, patella, clavicle, mandible...) and touch it on your own body",
+            "Draw the skull, ribcage, spine, arm and leg bones on your body outline",
+            "Bend your elbow, twist your neck and swing your arm in a circle; decide which joint type each one is"
+          ],
+          "links": [{ "label": "Read: Skeleton", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Skeleton" }],
+          "questions": ["How many bones does an adult skeleton have?", "Name the five jobs of the skeleton.", "What does the ribcage protect?"],
+          "answers": ["206", "Support, attachment for muscles, movement, protection, and making blood cells", "The heart and lungs"],
+          "notes": "Babies are born with around 300 bones or bone parts that fuse together as they grow, which is why the page says 'adult'."
+        },
+        {
+          "title": "Lesson 3: The Spinal Column",
+          "steps": [
+            "Read the Spinal Column page together",
+            "Feel the bumps down the middle of a family member's back as they bend forward",
+            "Thread cotton reels or pasta tubes on a pipe cleaner to make a bendy model spine",
+            "Add the spine to your body outline"
+          ],
+          "links": [{ "label": "Read: Spinal Column", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Spinal_Column" }],
+          "questions": ["What is a vertebrate?", "What does the spinal column protect?", "Why can a broken back be so serious?"],
+          "answers": ["An animal with a backbone (a spinal column)", "The spinal cord, the bundle of nerves that carries messages between the brain and body", "Damage to the spinal cord can stop messages getting past the break, so a person may not be able to move below it"],
+          "notes": "The page lists 33 vertebrae; in adults the five sacral and four tail vertebrae are fused into the sacrum and tailbone, so people often say adults have 26 spine bones. The page also calls the mid-back vertebrae 'dorsal'; the usual name is thoracic."
+        },
+        {
+          "title": "Lesson 4: Muscles",
+          "steps": [
+            "Read the Muscles page together",
+            "Hold your upper arm while you bend and straighten your elbow; feel the biceps get shorter and fatter",
+            "Make a model: two cardboard strips joined with a brad (bones), with a rubber band (muscle) to pull them",
+            "Name three muscles that work without you thinking about them"
+          ],
+          "links": [{ "label": "Read: Muscles", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Muscles" }],
+          "questions": ["What attaches a muscle to a bone?", "Do muscles push or pull to move bones?", "Name two muscles that work automatically."],
+          "answers": ["A tendon", "They pull, by getting shorter", "Any two of: the heart, the diaphragm (breathing), stomach and gut muscles"]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Heart, Blood and Breath",
+      "lessons": [
+        {
+          "title": "Lesson 5: The Heart",
+          "steps": [
+            "Read the Heart page together",
+            "Find your pulse at your wrist or neck; count beats for 15 seconds and multiply by 4",
+            "Do 30 jumping jacks and count again; record both numbers",
+            "Squeeze a tennis ball once a second for a minute to feel how hard your heart works"
+          ],
+          "links": [{ "label": "Read: Heart", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Heart" }],
+          "questions": ["How big is your heart?", "What are the top and bottom chambers of each side called?", "Which side of the heart pumps blood to the lungs?"],
+          "answers": ["About the size of your clenched fist", "Atrium (top) and ventricle (bottom)", "The right side"],
+          "notes": "The page lists 'controlling how much you smoke' as heart advice; for children the answer is simply never to start smoking or vaping."
+        },
+        {
+          "title": "Lesson 6: The Circulatory System and Blood Vessels",
+          "steps": [
+            "Read the Circulatory System page, then Blood Vessels",
+            "Draw the loop on your body outline: heart, out through arteries, capillaries, back through veins",
+            "Remember 'A for Away': arteries carry blood away from the heart",
+            "Look at the veins on your wrist and talk about why they look blue"
+          ],
+          "links": [
+            { "label": "Read: Circulatory System", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/CirculatorySystem" },
+            { "label": "Read: Blood Vessels", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Blood_Vessels" }
+          ],
+          "questions": ["Name the three kinds of blood vessels.", "Which vessels are so thin that oxygen passes through their walls into body cells?", "What do the valves in veins do?"],
+          "answers": ["Arteries, veins and capillaries", "Capillaries", "They stop blood flowing backwards"],
+          "notes": "The Blood Vessels page says arteries have valves; arteries don't (except right where they leave the heart). Veins have them. It also says veins look blue because of 'carbon dioxide rich cells'; blood is always red, and veins look blue because of how skin scatters light."
+        },
+        {
+          "title": "Lesson 7: Blood",
+          "steps": [
+            "Read the Blood page together",
+            "Make 'blood in a jar': water with a little yellow food color (plasma), red cinnamon candies or cereal (red cells), a few white beans (white cells), and a pinch of lentils (platelets)",
+            "Talk about how a scab forms after a cut"
+          ],
+          "links": [{ "label": "Read: Blood", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Blood" }],
+          "questions": ["Name the four parts of blood.", "What do platelets do?", "Where is blood made?"],
+          "answers": ["Red blood cells, white blood cells, platelets and plasma", "Help blood clot to stop bleeding after a cut", "In the bone marrow, inside the bones"],
+          "notes": "The page says plasma is about 92% water and 8% proteins; the 8% also includes sugars, salts and other dissolved things. It is fine to keep it simple: plasma is mostly water."
+        },
+        {
+          "title": "Lesson 8: The Lungs",
+          "steps": [
+            "Read the Lungs page together",
+            "Build a model lung: a plastic bottle with the bottom cut off, a balloon inside the neck, and a stretched balloon or glove over the bottom as the diaphragm; pull down and watch the 'lung' fill",
+            "Blow into a balloon in one breath and compare sizes across the family (vital capacity)",
+            "Add the lungs and diaphragm to your body outline"
+          ],
+          "links": [{ "label": "Read: Lungs", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Lungs" }],
+          "questions": ["What gas do lungs take in, and what gas do they give out?", "What are the tiny air sacs in the lungs called?", "How many lobes does each lung have?"],
+          "answers": ["They take in oxygen and give out carbon dioxide", "Alveoli", "Three on the right, two on the left"],
+          "notes": "The 'How do the lungs interact' section is written at a higher level than the rest; skim it. It says the diaphragm forces air out during exercise; it is mostly the belly and rib muscles that push air out hard."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Food's Long Journey",
+      "lessons": [
+        {
+          "title": "Lesson 9: The Digestive System",
+          "steps": [
+            "Read the Digestive System page together",
+            "Cut a piece of string or yarn about 9 metres long and lay it out in the yard: that's how far food travels",
+            "Chew a plain cracker for a full minute without swallowing; notice it start to taste sweet as saliva works on the starch",
+            "Draw the digestive tract on your body outline"
+          ],
+          "links": [{ "label": "Read: Digestive System", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Digestive_System" }],
+          "questions": ["Where does digestion begin?", "What is the tube from the mouth to the stomach called?", "Where are most nutrients absorbed into the blood?"],
+          "answers": ["In the mouth, where teeth and saliva start breaking food down", "The esophagus (oesophagus)", "In the small intestine"],
+          "notes": "This page uses some advanced words (pepsin, trypsin, succus entericus). Read the first two sections closely and skim the enzyme names."
+        },
+        {
+          "title": "Lesson 10: The Stomach",
+          "steps": [
+            "Read the Stomach page together",
+            "Put a few crackers and some water in a zip bag and squish it for two minutes to see how the stomach mashes food",
+            "Point to where your stomach really is (just under your lower ribs on the left)"
+          ],
+          "links": [{ "label": "Read: Stomach", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Digestive_System/Stomach" }],
+          "questions": ["Is your stomach behind your belly button?", "What is the wave-like squeezing that moves food along called?", "What does gastric juice contain that helps break down food?"],
+          "answers": ["No, it's higher, behind the lower ribs", "Peristalsis", "Acid (and enzymes)"]
+        },
+        {
+          "title": "Lesson 11: Intestines and Liver",
+          "steps": [
+            "Read the Small Intestine, Large Intestine and Liver pages",
+            "Compare a towel's surface with a flat sheet of paper to see why villi (like a carpet) help absorb more food",
+            "Add the intestines and liver to your body outline"
+          ],
+          "links": [
+            { "label": "Read: Small Intestine", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Digestive_System/Small_Intestine" },
+            { "label": "Read: Large Intestine", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Digestive_System/Large_Intestine" },
+            { "label": "Read: Liver", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Digestive_System/Livers" }
+          ],
+          "questions": ["About how long is the small intestine?", "What does the large intestine mostly absorb?", "What liquid does the liver make to help digest fat?"],
+          "answers": ["About 6 to 7 metres (over 20 feet)", "Water (and some minerals)", "Bile"],
+          "notes": "The Liver page opens with a long quotation copied from Wikipedia; skip to 'What do they do?'. The Large Intestine page says the rectum is the opening; the opening is the anus, at the end of the rectum. It also says the appendix does nothing; scientists now think it may store helpful gut bacteria."
+        },
+        {
+          "title": "Lesson 12: Kidneys and the Excretory System",
+          "steps": [
+            "Read the Excretory System page, then Kidneys",
+            "Filter muddy water through a coffee filter or paper towel to see how a filter keeps some things and lets others through",
+            "Make a 'drink water' chart for the week",
+            "Add two bean-shaped kidneys to your body outline, near the back"
+          ],
+          "links": [
+            { "label": "Read: Excretory System", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/ExcretorySystem" },
+            { "label": "Read: Kidneys", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Digestive_System/Kidneys" }
+          ],
+          "questions": ["What do the kidneys do?", "What carries urine from the kidneys to the bladder?", "Name two other organs that help get rid of waste."],
+          "answers": ["Filter waste and extra water out of the blood to make urine", "The ureters", "Any two of: lungs (carbon dioxide), skin (sweat), large intestine, liver"],
+          "notes": "The Kidneys page has a mistake: it calls the tube to the bladder the 'uterus'; the right word is ureter. It also says holding in urine will give you kidney stones; that's an overstatement. Kidneys belong to the urinary system, not the digestive system, even though the page is filed there."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Brain and Senses",
+      "lessons": [
+        {
+          "title": "Lesson 13: The Brain and Nerves",
+          "steps": [
+            "Read the Brain page, and the Nervous System section of Anatomy again",
+            "Ruler-drop reaction test: someone drops a ruler between your fingers and you catch it; record how far it fell and try three times",
+            "List three things your brain controls that you never think about"
+          ],
+          "links": [
+            { "label": "Read: Brain", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Brain" },
+            { "label": "Read: Anatomy (Nervous system section)", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Anatomy" }
+          ],
+          "questions": ["What are the cells that carry electrical signals in the brain called?", "What are grey matter and white matter?", "Name two ways to keep your brain healthy."],
+          "answers": ["Neurons", "The outer grey part of the brain, mostly cell bodies, and the inner white part, mostly fatty-coated nerve fibres", "Any two of: reading, puzzles, being active outdoors or in sports, eating well, wearing a helmet, sleep"],
+          "notes": "The Brain page uses some advanced words (medulla, sliding filament hypothesis); skim those. Add 'wear a helmet' to its advice."
+        },
+        {
+          "title": "Lesson 14: Pain",
+          "steps": [
+            "Read the Pain page together",
+            "Talk about a time pain protected you (pulling your hand from something hot)",
+            "Two-point test: gently touch two pencil tips on the back of a hand, then a fingertip, with eyes closed; where can you tell there are two?"
+          ],
+          "links": [{ "label": "Read: Pain", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Pain" }],
+          "questions": ["What are the tiny pain sensors called?", "Why is pain useful?", "What is phantom pain?"],
+          "answers": ["Nociceptors", "It warns us that something might be damaging our body so we can protect it", "Pain that feels as if it's in a limb a person has lost"]
+        },
+        {
+          "title": "Lesson 15: Eyes",
+          "steps": [
+            "Read the Eyes page together",
+            "Watch your pupils in a mirror as you turn a light on and off",
+            "Find your blind spot: draw an X and a dot 6 cm apart, close your left eye, stare at the X and move the paper slowly toward you until the dot vanishes",
+            "Try catching a ball with one eye closed to feel stereoscopic vision at work"
+          ],
+          "links": [{ "label": "Read: Eyes", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Eyes" }],
+          "questions": ["What is the pupil?", "Which part of the eye turns light into signals for the brain?", "Why do two eyes help us judge distance?"],
+          "answers": ["The black hole in the middle of the iris that lets light in", "The retina (with its rods and cones)", "Each eye sees a slightly different view and the brain combines them (stereoscopic vision)"],
+          "notes": "The page says most 'reflection' happens in the cornea; it means refraction (bending of light). Never look straight at the sun, even through sunglasses."
+        },
+        {
+          "title": "Lesson 16: Ears, Nose and Mouth",
+          "steps": [
+            "Read the Ears, Nose and Mouth pages (all short)",
+            "Stretch plastic wrap over a bowl, sprinkle rice on it and bang a pot nearby: sound waves make it jump, like your eardrum",
+            "Taste test with your nose pinched: can you tell an apple slice from a potato slice?",
+            "Spin gently in place, stop, and notice the dizzy feeling from your inner ear's balance sense"
+          ],
+          "links": [
+            { "label": "Read: Ears", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Ears" },
+            { "label": "Read: Nose", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Nose" },
+            { "label": "Read: Mouth", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Mouth" }
+          ],
+          "questions": ["What are the tiny bones of the middle ear called?", "Besides hearing, what does the inner ear help with?", "Why does food taste dull when you have a blocked nose?"],
+          "answers": ["The ossicles", "Balance", "Much of what we call taste is really smell"],
+          "notes": "The Nose and Mouth pages are unfinished stubs. The Mouth page says the mouth has 32 teeth; that's an adult's full set. Children have 20 baby teeth."
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Skin and Defenses",
+      "lessons": [
+        {
+          "title": "Lesson 17: Skin",
+          "steps": [
+            "Read the Skin page together",
+            "Look at your fingertips with a magnifying glass, and make fingerprints with a pencil smudge and tape",
+            "Blow on the back of a wet hand and a dry hand to feel how sweat cools you",
+            "Talk about sunscreen, and add skin around your whole body outline"
+          ],
+          "links": [{ "label": "Read: Skin", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Skin" }],
+          "questions": ["What is the largest organ in the body?", "Name the three layers of skin.", "What does melanin do?"],
+          "answers": ["The skin", "Epidermis, dermis and subcutis", "It colors the skin and protects it from sunburn"],
+          "notes": "The page briefly mentions puberty (body hair, pimples) in a matter-of-fact way."
+        },
+        {
+          "title": "Lesson 18: The Immune System, and Putting It All Together",
+          "steps": [
+            "Read the Immune System page, then the Finale",
+            "Glitter germs: put a little glitter on your hands, shake hands around the family, then see how much soap and water takes to wash it off",
+            "Act out the 'police force': one person is a macrophage, one a T-cell, one a B-cell making antibodies",
+            "Finish your body outline and give a five-minute tour of it to someone"
+          ],
+          "links": [
+            { "label": "Read: Immune System", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Immune_System" },
+            { "label": "Read: Finale", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Finale" },
+            { "label": "Glossary", "url": "https://en.wikibooks.org/wiki/Wikijunior:Human_Body/Glossary" }
+          ],
+          "questions": ["Which immune cells eat germs?", "What do B-cells make?", "Why don't you usually catch chickenpox twice?"],
+          "answers": ["Macrophages", "Antibodies", "After the first time, the immune system remembers the germ and fights it off quickly"],
+          "notes": "The page says you become immune to 'a common cold' after having it; there are hundreds of different cold viruses, which is why people catch colds again and again."
+        }
+      ]
+    }
+  ]
+}
