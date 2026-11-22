@@ -225,6 +225,37 @@ labelled with its finding id.
 | SC-23–SC-29, SC-31–SC-33 copy and layout | e2e local (each labelled), cloud (SC-31, SC-32); unit *SC-23*, *SC-26*, *SC-28* | — |
 | SC-30 moderation shows nothing until access is known | e2e local and cloud *Moderation* | — |
 
+## Roles, organizers & programs
+
+An account can be a family, a curriculum creator, an event organizer, or any mix. Roles are
+picked at sign-up and changed in Settings; each role has its own tabs and home, the device
+remembers the last one, and kid mode stays separate. Organizers need the Basic tier to list
+programs, their first two programs go through moderation, and child-safety credentials
+(private files, moderator-approved) show as precise badges until they expire.
+
+How to run: `npx vitest run src/lib/__tests__/roles.test.ts` (unit), `npm run test:cloud -- supabase/tests/roles.test.ts` (server),
+`BASE_URL=http://localhost:8096 node e2e/roles.mjs` against `npm run web:local -- --port 8096`, and
+`BASE_URL=http://localhost:8097 node e2e/roles-cloud.mjs` against `npx expo start --web --port 8097`. Run each e2e file again with `W=390 H=844`.
+
+Files: unit `src/lib/__tests__/roles.test.ts` (roles, tabs and homes, setup steps, organizer basics, badges, credential expiry, program labels/validation/row mapping, back buttons);
+server `supabase/tests/roles.test.ts`; e2e `e2e/roles.mjs` (local), `e2e/roles-cloud.mjs` (accounts).
+
+| Feature | Covered by | Known gaps |
+| --- | --- | --- |
+| Roles at sign-up | server `roles` › roles (metadata → roles, unknown roles dropped, family default); e2e `roles-cloud` › Sign-up asks which roles (family default, "All of these", organizer-only → organizer onboarding, family + all roles keeps the family) | Sign-ups that need email confirmation are only covered by the server trigger (local auth confirms at once) |
+| Roles in Settings | unit `roles` (toggle keeps one, device-only roles); server `roles` › can be changed (at least one, unknown role, signed out), private (no reading others, no direct inserts), creator profile adds the creator role; e2e `roles` (device-only wording, no organizer offered), `roles-cloud` › Roles change in Settings (remove creator, add family, dropping organizer hides programs) | — |
+| Switching and remembering per device | unit `roles` (pickActive, roleHome, roleTabFor, roleOfPath, canSwitchRoles); e2e `roles` › Switching and remembering (header button on phones, sidebar on desktop, reopen), `roles-cloud` › All roles (three-role menu on phones, sidebar on desktop) | Native header/sidebar look is only checked on the web |
+| Creator area (Studio, Sales, Payouts) | e2e `roles` › Creator onboarding (storefront setup, tabs, Payouts "coming soon", Sales); existing Studio suites | Payouts need Stripe Connect (placeholder) |
+| Organizer onboarding gate (Basic tier) | unit `roles` › organizer basics (phone, missing items, policies marked draft); server `roles` › organizer profiles (role needed, phone/place/agreements, edits keep agreements, unconfirmed email blocks the tier); e2e `roles-cloud` › Organizer onboarding gate | Phone numbers aren't verified (SMS needs a provider) |
+| Organizer privacy | server `roles` › public face to anyone, phone/agreements private, no edits by others, vendor hook not callable | — |
+| Programs: create, moderate, list | unit `roles` › programs (schedule labels incl. every-N-weeks, cost/ages/place, subject split, problems, row round trip, actions); server `roles` › programs (organizers only, drafts private, status not settable, bad schedules/splits/links/costs rejected, first listings to the queue, moderators only, decline + resubmit, trusted after two approvals, untrusted edits go back to review, pause/confirm/take-down, dropping the role hides them); e2e `roles-cloud` › Program creation → moderation → public | No report button on programs yet; distance filtering waits for the Resources tab |
+| Credentials, badges, expiry | unit `roles` › credentials expire with a warning, latest per kind; server `roles` › credentials (own folder only, no overwrite, owner + moderators read, no public URL, file must exist, future expiry, moderator approval → badge, expiry drops it, decline/revoke/withdraw); e2e `roles-cloud` › Credential upload → approval → badge → expiry (file chooser, private bucket, moderator opens a signed link) | — |
+| Kid mode separation | e2e `roles` › Kid mode stays separate (/studio, /studio/sales, /organizer, /programs, /settings → kid's day; no switcher; PIN to leave), `roles-cloud` › Kid mode stays separate | — |
+| ID verification, paid checks | — (stub: `record_organizer_vendor_verification()`, `startOrganizerIdCheck()`) | Needs a vendor account and fee decision |
+
+Bugs these tests found and fixed: credential expiry used the server's UTC date, so a badge
+dropped off on a US evening a day early (now `us_today()`, the last US time zone).
+
 ## Shared UI foundations (design review)
 
 The cross-cutting fixes from the UI/UX review live in the shared components, so they are

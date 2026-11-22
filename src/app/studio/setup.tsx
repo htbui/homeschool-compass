@@ -3,7 +3,9 @@ import { useState } from 'react';
 
 import { normalizeUrl } from '@/lib/curriculum';
 import { cloudEnabled } from '@/services/cloud';
+import { noteCreatorRole } from '@/services/roles';
 import { saveCreatorProfile } from '@/services/studioApi';
+import { useRoles } from '@/store/useRoles';
 import { useAccount } from '@/store/useAccount';
 import { useStudio } from '@/store/useStudio';
 import { Actions, Button, Card, Field, Row, Screen, Section, space, Stack, T, useColors } from '@/ui';
@@ -26,6 +28,9 @@ export default function CreatorSetup() {
     setError('');
     try {
       await saveCreatorProfile({ name, bio, website: site || undefined });
+      // Setting up a storefront makes this account a creator (the server adds the role too).
+      noteCreatorRole();
+      useRoles.getState().setLast('creator');
       useStudio.getState().setActive(true);
       if (router.canGoBack() && profile) router.back();
       else router.replace('/studio');

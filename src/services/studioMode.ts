@@ -2,13 +2,13 @@ import { router } from 'expo-router';
 
 import { useStudio } from '@/store/useStudio';
 
-/** Switch this device to Studio (setting up a creator profile the first time). */
+import { switchRole } from './roles';
+
+/** Switch this device to Studio, the creator role (setting up a creator profile the first time). */
 export function enterStudio() {
-  const studio = useStudio.getState();
-  if (!studio.profile) {
+  if (!useStudio.getState().profile) {
     router.push('/studio/setup');
     return;
   }
-  studio.setActive(true);
-  router.replace('/studio');
+  switchRole('creator');
 }

@@ -12,6 +12,7 @@ import { PrintSetupSheet } from '@/components/PrintSetupSheet';
 import { startInsights } from '@/services/insights';
 import { startSync } from '@/services/sync';
 import { useAccount } from '@/store/useAccount';
+import { useRoles } from '@/store/useRoles';
 import { useStore } from '@/store/useStore';
 import { useStudio } from '@/store/useStudio';
 import { useColors } from '@/ui';
@@ -26,7 +27,8 @@ export default function RootLayout() {
   const header = useHeaderOptions();
   const familyHydrated = useStore((s) => s.hydrated);
   const studioHydrated = useStudio((s) => s.hydrated);
-  const hydrated = familyHydrated && studioHydrated;
+  const rolesHydrated = useRoles((s) => s.hydrated);
+  const hydrated = familyHydrated && studioHydrated && rolesHydrated;
   // While a kid is using the device, only their day is reachable (typed URLs and deep links included);
   // everything else sends them back to it through the index route.
   const kidMode = useStore((s) => !!s.family && s.mode.kind === 'kid');
@@ -72,6 +74,9 @@ export default function RootLayout() {
           <Stack.Screen name="coop/[code]" options={{ headerShown: true, title: 'Join a co-op class' }} />
           <Stack.Screen name="creator/[id]" options={{ headerShown: true, title: 'Creator' }} />
           <Stack.Screen name="studio" />
+          <Stack.Screen name="organizer" />
+          <Stack.Screen name="programs/index" options={{ headerShown: true, title: 'Programs' }} />
+          <Stack.Screen name="programs/[id]" options={{ headerShown: true, title: 'Program' }} />
         </Stack.Protected>
       </Stack>
       <PrintSetupSheet />

@@ -4,6 +4,7 @@ import { View } from 'react-native';
 
 import { needsAccount } from '@/components/AccountNote';
 import { ChildForm } from '@/components/ChildForm';
+import { RolesSettings } from '@/components/RolesSettings';
 import { StatePicker } from '@/components/StatePicker';
 import { SwitchRow } from '@/components/SwitchRow';
 import { ageOn, WEEKDAY_SHORT } from '@/lib/dates';
@@ -65,7 +66,8 @@ export default function Settings() {
     };
   }, [account.userId]);
 
-  if (!family) return null;
+  // Creator- or organizer-only accounts have no family: just roles, the account and Studio.
+  if (!family) return <AccountOnlySettings moderator={moderator} />;
   const toggleDay = (d: Weekday) => updateFamily({ schoolDays: family.schoolDays.includes(d) ? family.schoolDays.filter((x) => x !== d) : [...family.schoolDays, d].sort() });
   const toggle = (list: string[], v: string) => (list.includes(v) ? list.filter((x) => x !== v) : [...list, v]);
   const style = family.philosophy ? leanHeadline(family.philosophy) : undefined;
@@ -196,6 +198,8 @@ export default function Settings() {
             {printer.lastError ? <T v="caption" color={c.danger}>{printer.lastError}</T> : null}
           </Card>
         </Section>
+
+        <RolesSettings />
 
         {cloudEnabled ? (
           <Section title="Account & sync">
@@ -328,6 +332,44 @@ export default function Settings() {
         />
       </Sheet>
       {confirm.element}
+    </Screen>
+  );
+}
+
+/** Settings for an account with no family on this device (a creator or organizer only). */
+function AccountOnlySettings({ moderator }: { moderator: boolean }) {
+  const account = useAccount();
+  const studioName = useStudio((s) => s.profile?.name);
+  return (
+    <Screen edges={[]}>
+      <View style={{ width: '100%', maxWidth: FORM_WIDTH }}>
+        <RolesSettings />
+        {cloudEnabled ? (
+          <Section title="Account & sync">
+            <Card onPress={() => router.push('/account')}>
+              <Row wrap style={{ justifyContent: 'space-between' }}>
+                <T v="heading">{account.userId ? account.email : 'Not signed in'}</T>
+                <T v="label">{account.userId ? 'Account ›' : 'Sign in ›'}</T>
+              </Row>
+            </Card>
+          </Section>
+        ) : null}
+        {moderator ? (
+          <Section title="Freerange team">
+            <Card onPress={() => router.push('/moderation')}>
+              <T v="heading">🚩 Moderation queue ›</T>
+            </Card>
+          </Section>
+        ) : null}
+        <Section title="Freerange Studio">
+          <Card onPress={enterStudio}>
+            <Row wrap style={{ justifyContent: 'space-between' }}>
+              <T v="heading">🎨 {studioName ?? 'Make your own curricula'}</T>
+              <T v="label">Switch to Studio ›</T>
+            </Row>
+          </Card>
+        </Section>
+      </View>
     </Screen>
   );
 }
