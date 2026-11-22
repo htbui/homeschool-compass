@@ -6,7 +6,7 @@ import { attributionFor, lessonTotal, publishRules, type CurriculumPackage } fro
 import type { ID } from '@/lib/types';
 import { useAccount } from '@/store/useAccount';
 import { useStore } from '@/store/useStore';
-import { useStudio, type LocalClass } from '@/store/useStudio';
+import { useStudio, type LocalClass, type RemovedFamily } from '@/store/useStudio';
 
 import { friendlyError, supabase } from './cloud';
 import { pushPackageNow } from './studioApi';
@@ -19,6 +19,9 @@ import { pushPackageNow } from './studioApi';
  * device, and this device's own family can join it to try things out.
  */
 
+/** Same words as the server's refusal. */
+export const REMOVED_MESSAGE = 'The teacher removed your family from this class. Ask them to let you back in.';
+
 const signedIn = () => !!supabase && !!useAccount.getState().userId;
 /** The family on this device, in a class kept on this device. */
 const HERE = 'this-device';
@@ -30,7 +33,7 @@ const fail = (e: unknown): never => {
 type ClassRow = {
   id: string; code?: string; title: string; teacher_name: string; package_id?: string | null; description?: string; subjects?: string[]; grade_min?: number; grade_max?: number;
   lessons_per_week?: number; minutes_per_lesson?: number; parent_involvement?: CoopClass['parentInvolvement']; family_style?: boolean; cover: string; color: string;
-  max_families: number; status: CoopClass['status']; version: number; families?: number | string; lessons?: number | string; joined?: boolean; created_at?: string; updated_at?: string;
+  max_families: number; status: CoopClass['status']; version: number; families?: number | string; lessons?: number | string; joined?: boolean; removed?: boolean; created_at?: string; updated_at?: string;
 };
 
 const toClass = (r: ClassRow): CoopClass => ({
@@ -55,15 +58,17 @@ const toClass = (r: ClassRow): CoopClass => ({
   families: Number(r.families ?? 0),
   lessons: r.lessons === undefined ? undefined : Number(r.lessons),
   joined: r.joined,
+  removed: r.removed,
   createdAt: r.created_at,
   updatedAt: r.updated_at,
 });
 
-const fromLocal = ({ releases, members, ...c }: LocalClass): CoopClass => ({
+const fromLocal = ({ releases, members, removedFamilies, ...c }: LocalClass): CoopClass => ({
   ...c,
   families: members.length,
   lessons: lessonTotal(releases.at(-1)?.units),
   joined: members.some((m) => m.familyId === HERE),
+  removed: !!removedFamilies?.some((r) => r.familyId === HERE),
 });
 
 function patchLocal(id: ID, fn: (c: LocalClass) => LocalClass | undefined) {
@@ -206,7 +211,29 @@ export async function removeFamily(cls: CoopClass, familyId: ID): Promise<void> 
     if (error) fail(error);
     return;
   }
-  patchLocal(cls.id, (c) => ({ ...c, members: c.members.filter((m) => m.familyId !== familyId) }));
+  patchLocal(cls.id, (c) => {
+    const gone = c.members.find((m) => m.familyId === familyId);
+    const removed = (c.removedFamilies ?? []).filter((r) => r.familyId !== familyId);
+    return { ...c, members: c.members.filter((m) => m.familyId !== familyId), removedFamilies: gone ? [{ familyId, label: gone.label, removedAt: new Date().toISOString() }, ...removed] : c.removedFamilies };
+  });
+}
+
+/** Families the teacher removed. They can't rejoin, with any code, until let back in. */
+export async function removedFamilies(cls: CoopClass): Promise<RemovedFamily[]> {
+  if (!signedIn()) return findLocal(cls.id)?.removedFamilies ?? [];
+  const { data, error } = await supabase!.rpc('coop_removed_families', { cid: cls.id });
+  if (error) fail(error);
+  return (data as { family_id: string; family_label: string; removed_at: string }[]).map((r) => ({ familyId: r.family_id, label: r.family_label, removedAt: r.removed_at }));
+}
+
+/** Let a removed family join again (with the class's current code). */
+export async function readmitFamily(cls: CoopClass, familyId: ID): Promise<void> {
+  if (signedIn()) {
+    const { error } = await supabase!.rpc('coop_readmit_family', { cid: cls.id, fid: familyId });
+    if (error) fail(error);
+    return;
+  }
+  patchLocal(cls.id, (c) => ({ ...c, removedFamilies: (c.removedFamilies ?? []).filter((r) => r.familyId !== familyId) }));
 }
 
 /** The class's latest lessons (for the teacher, and families in it). */
@@ -241,6 +268,7 @@ export async function joinClass(code: string, label: string, shareNames: boolean
     const found = useStudio.getState().classes.find((x) => x.code === c);
     if (!found) throw new Error('That class code isn’t valid');
     if (!found.members.some((m) => m.familyId === HERE)) {
+      if (found.removedFamilies?.some((r) => r.familyId === HERE)) throw new Error(REMOVED_MESSAGE);
       if (found.status !== 'open') throw new Error('This class isn’t taking new families');
       if (found.members.length >= found.maxFamilies) throw new Error('This class is full');
       const now = new Date().toISOString();

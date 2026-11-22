@@ -334,6 +334,19 @@ async function run() {
   await sleep(2500);
   await expect('class has ended (or you were removed)', 'family sees the class ended');
   log((await store()).curricula.find((k) => k.coopClassId === cls.id)?.coopEnded === true, 'curriculum marked as ended');
+
+  scenario('A removed family can’t rejoin until the teacher lets them back in');
+  log((await studio()).classes[0].removedFamilies?.length === 1, 'removal remembered');
+  await go(`/coop/${cls.code}`);
+  await expect('The teacher removed your family from this class. Ask them to let you back in.', 'join page explains why');
+  log(!(await has('Join the class')), 'no Join button for a removed family');
+  await go(`/studio/class/${cls.id}`);
+  await expect('Removed families', 'teacher sees who was removed');
+  await click('back in');
+  await sleep(500);
+  log(!(await has('Removed families')), 'removed list empty after letting them back in');
+  await go(`/coop/${cls.code}`);
+  await expect('Join the class', 'family can join again');
 }
 
 try {

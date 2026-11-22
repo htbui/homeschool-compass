@@ -38,6 +38,8 @@ export interface CoopClass {
   lessons?: number;
   /** This family is in it. */
   joined?: boolean;
+  /** The teacher removed this family; only the teacher can let them back in. */
+  removed?: boolean;
   createdAt?: string;
   updatedAt?: string;
 }

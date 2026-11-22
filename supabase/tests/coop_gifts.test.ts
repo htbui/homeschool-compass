@@ -224,4 +224,27 @@ describe('co-op classes', () => {
     ok(await teacher.rpc('coop_class_settings', { cid, max_fam: 30, is_open: false }));
     expect((await c.rpc('coop_join_class', { class_code: fresh, label: 'The Cs' })).error?.message).toMatch(/isn't taking/);
   });
+
+  it('keep a removed family out, even with the old or a new code, until the teacher lets them back in', async () => {
+    ok(await teacher.rpc('coop_class_settings', { cid, max_fam: 30, is_open: true }));
+    const current = (ok(await teacher.rpc('coop_teaching')) as { id: string; code: string }[]).find((x) => x.id === cid)!.code;
+    // The removed family (A) is refused with the old code and the new one; the preview says why.
+    expect((await a.rpc('coop_join_class', { class_code: code, label: 'The As' })).error?.message).toMatch(/isn't valid/);
+    expect((await a.rpc('coop_join_class', { class_code: current, label: 'The As' })).error?.message).toMatch(/removed your family/);
+    expect(ok(await a.rpc('coop_class_preview', { class_code: current }))).toMatchObject({ removed: true, joined: false });
+    const another = ok(await teacher.rpc('coop_new_code', { cid })) as string;
+    expect((await a.rpc('coop_join_class', { class_code: another, label: 'The As' })).error?.message).toMatch(/removed your family/);
+    // A family that left on its own (B) can come back.
+    ok(await b.rpc('coop_join_class', { class_code: another, label: 'The Bs' }));
+    // Only the teacher sees and changes the removed list; families can't touch the table.
+    expect(ok(await teacher.rpc('coop_removed_families', { cid }))).toMatchObject([{ family_id: famA, family_label: 'The As' }]);
+    expect((await a.rpc('coop_removed_families', { cid })).error?.message).toMatch(/not found/);
+    expect((await a.rpc('coop_readmit_family', { cid, fid: famA })).error?.message).toMatch(/not found/);
+    expect((await a.from('coop_class_removals').select('*')).data ?? []).toEqual([]);
+    await a.from('coop_class_removals').delete().eq('family_id', famA);
+    expect(ok(await teacher.rpc('coop_removed_families', { cid }))).toHaveLength(1);
+    ok(await teacher.rpc('coop_readmit_family', { cid, fid: famA }));
+    expect(ok(await teacher.rpc('coop_removed_families', { cid }))).toEqual([]);
+    expect(ok(await a.rpc('coop_join_class', { class_code: another, label: 'The As' }))).toMatchObject({ joined: true, removed: false });
+  });
 });

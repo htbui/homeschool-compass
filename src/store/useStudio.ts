@@ -27,10 +27,19 @@ export interface CreatorProfile {
 }
 
 /** A co-op class kept on this device (no account): its versions and the families in it. */
+/** A family the teacher removed from a class. */
+export interface RemovedFamily {
+  familyId: string;
+  label: string;
+  removedAt: string;
+}
+
 export interface LocalClass extends CoopClass {
   code: string;
   releases: PackageContent[];
   members: ClassMember[];
+  /** Families the teacher removed: they can't rejoin until let back in. */
+  removedFamilies?: RemovedFamily[];
 }
 
 interface StudioState {
