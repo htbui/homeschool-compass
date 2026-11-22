@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 
-import { agendaSlots, fitScale, nowAndNext, timelineSpan, timelineTicks } from '@/lib/agenda';
+import { agendaSlots, fitScale, nowAndNext, tickStride, timelineSpan, timelineTicks } from '@/lib/agenda';
 import { formatClock, toMinutes } from '@/lib/dates';
 import type { Child, Task } from '@/lib/types';
 import { MODE_META, modeColors, Row, space, T, useColors } from '@/ui';
@@ -77,6 +77,7 @@ export function DayTimeline({ tasks, kids, onOpen, conflictIds = new Set(), nowM
   const LANE = 92;
   const px = fitScale(span, Math.max(0, room - LANE - 8));
   const width = (span.end - span.start) * px;
+  const stride = tickStride(px);
   const showNow = nowMin !== undefined && nowMin >= span.start && nowMin <= span.end;
   return (
     <View onLayout={(e) => setRoom(e.nativeEvent.layout.width)} style={{ gap: space.sm }}>
@@ -84,8 +85,8 @@ export function DayTimeline({ tasks, kids, onOpen, conflictIds = new Set(), nowM
         <>
           <View style={{ marginLeft: LANE, width, height: 16 }}>
             {timelineTicks(span).map((tick, i, all) =>
-              // Skip labels that would collide when the scale is tight.
-              px * 30 < 46 && i % 2 === 1 && i !== all.length - 1 ? null : (
+              // Skip labels that would collide when the scale is tight; the last one stays unless it would crowd its neighbour.
+              i % stride !== 0 && !(i === all.length - 1 && i % stride >= stride / 2) ? null : (
                 <T key={tick.min} v="caption" muted style={{ position: 'absolute', left: (tick.min - span.start) * px, width: 60 }}>{tick.label}</T>
               ),
             )}

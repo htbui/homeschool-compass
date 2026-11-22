@@ -6,7 +6,7 @@ import { hoursOfGoal, subjectHoursLabel, summarizeHours } from '../hours';
 import { paceSummary, rateWords } from '../pacing';
 import { leanHeadline } from '../quiz';
 import { getStateLaw } from '../states';
-import { agendaSlots, fitScale, isPlannedDay, nextPlannedDay, nowAndNext, timelineSpan, timelineTicks } from '../agenda';
+import { agendaSlots, fitScale, isPlannedDay, nextPlannedDay, nowAndNext, tickStride, timelineSpan, timelineTicks } from '../agenda';
 import { addDays, weekdayOf } from '../dates';
 import { canStartEarly, helpSentText, kidsMayPrint, missionLabel, missionStatus, startEarlyBlocked } from '../kidRules';
 import { earlyStartNotices } from '../notifications';
@@ -88,8 +88,13 @@ describe('C-25 / C-23: timeline axis and width', () => {
   });
   it('fits the whole day into the room available, within readable limits', () => {
     expect(fitScale({ start: 9 * 60, end: 15 * 60 }, 720)).toBe(2);
-    expect(fitScale({ start: 9 * 60, end: 15 * 60 }, 100)).toBe(1.2);
+    // A long day in a narrow card shrinks to fit instead of running off the edge.
+    expect(fitScale({ start: 7 * 60, end: 21 * 60 }, 1000) * 14 * 60).toBeCloseTo(1000);
+    expect(fitScale({ start: 9 * 60, end: 15 * 60 }, 0)).toBe(0);
     expect(fitScale({ start: 9 * 60, end: 9 * 60 + 30 }, 2000)).toBe(4);
+    expect(tickStride(2)).toBe(1);
+    expect(tickStride(1)).toBe(2);
+    expect(tickStride(0.5)).toBe(4);
   });
 });
 

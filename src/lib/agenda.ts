@@ -82,8 +82,13 @@ export function timelineTicks(span: { start: number; end: number }): { min: numb
   return out;
 }
 
-/** Pixels per minute so the whole day fits the room available, within readable limits. */
-export function fitScale(span: { start: number; end: number }, room: number, min = 1.2, max = 4): number {
+/** Pixels per minute so the whole day fits the room available, never wider than the room and never more than `max`. */
+export function fitScale(span: { start: number; end: number }, room: number, max = 4): number {
   const minutes = Math.max(30, span.end - span.start);
-  return Math.max(min, Math.min(max, room / minutes));
+  return Math.max(0, Math.min(max, room / minutes));
+}
+
+/** How many half-hour ticks to step between axis labels so labels at least `gap` px apart never collide. */
+export function tickStride(px: number, gap = 46): number {
+  return px > 0 ? Math.max(1, Math.ceil(gap / (px * 30))) : 1;
 }
