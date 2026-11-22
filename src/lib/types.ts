@@ -264,7 +264,16 @@ export interface Expense {
   receiptUri?: string;
   /** Path in family cloud storage once the receipt is uploaded. */
   receiptPath?: string;
+  /** Recorded automatically for this Marketplace purchase (one expense per purchase, on every device). */
+  purchaseId?: ID;
 }
+
+/**
+ * The expense for a Marketplace purchase has an id made from the purchase id, so two
+ * devices that each record the same purchase (one refreshing purchases from the server
+ * before the other's workspace sync arrives) write the same record, and sync merges them.
+ */
+export const purchaseExpenseId = (purchaseId: ID) => `x-p-${purchaseId}`;
 
 export interface NoiDraft {
   schoolYear: string;

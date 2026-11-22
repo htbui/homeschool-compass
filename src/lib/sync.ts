@@ -132,10 +132,23 @@ function finishedStayPut(tasks: Json[], local: unknown, remote: unknown): Json[]
   });
 }
 
+/** One automatic expense per Marketplace purchase, however many devices recorded it. */
+function onePerPurchase(expenses: Json[]): Json[] {
+  const seen = new Set<unknown>();
+  return expenses.filter((e) => {
+    const pid = isObj(e) ? e.purchaseId : undefined;
+    if (typeof pid !== 'string') return true;
+    if (seen.has(pid)) return false;
+    seen.add(pid);
+    return true;
+  });
+}
+
 /** Merge whole workspace documents (top-level keys are collections or values). */
 export function mergeWorkspace<T extends Record<string, unknown>>(base: Partial<T>, local: T, remote: Partial<T>): T {
   const out = mergeObject(base as Obj, local as unknown as Obj, remote as Obj);
   if (Array.isArray(out.tasks)) out.tasks = finishedStayPut(out.tasks, (local as Obj).tasks, (remote as Obj).tasks);
+  if (Array.isArray(out.expenses)) out.expenses = onePerPurchase(out.expenses);
   return out as unknown as T;
 }
 

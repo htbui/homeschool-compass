@@ -28,6 +28,7 @@ import type {
   RhythmBlock,
   Task,
 } from '@/lib/types';
+import { purchaseExpenseId } from '@/lib/types';
 import { planFromListing, type Listing, type PackageContent, type PlanOptions, type Purchase, type Review } from '@/lib/market';
 import type { VersionPick } from '@/lib/package';
 
@@ -396,9 +397,12 @@ export const useStore = create<Store>()(
       recordPurchase: (p) =>
         set((s) => {
           // Paid purchases land in the expense tracker for ESA / tax records.
+          // Keyed on the purchase, so recording it again (here or on another device) never adds a second one.
+          const id = purchaseExpenseId(p.id);
+          const have = s.expenses.some((x) => x.id === id || x.purchaseId === p.id);
           const expense: Expense | undefined =
-            p.price > 0
-              ? { id: uid('x'), date: p.purchasedAt.slice(0, 10), vendor: p.seller, description: p.title, amount: p.price, category: 'curriculum', fundingSource: p.fundingSource, approvedVendor: p.esaEligible }
+            p.price > 0 && !have
+              ? { id, purchaseId: p.id, date: p.purchasedAt.slice(0, 10), vendor: p.seller, description: p.title, amount: p.price, category: 'curriculum', fundingSource: p.fundingSource, approvedVendor: p.esaEligible }
               : undefined;
           return { purchases: [p, ...s.purchases.filter((x) => x.id !== p.id)], expenses: expense ? [expense, ...s.expenses] : s.expenses };
         }),
