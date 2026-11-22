@@ -40,9 +40,14 @@ _Last updated: 2026-11-11_
 - [ ] **Studio: AI drafting with Claude, approved by a parent or creator.** _Waiting on an Anthropic API key (paid per use); parked until you're ready to pay for services._ Drafts lesson steps, worksheet questions, answer keys, and versions for younger and older kids. Every draft stays marked "draft" until a person approves it.
 - [ ] **Studio: photo → table of contents in the app.** _Needs an on-device text-recognition module, so it waits for the first Expo development build._ Read the text on the device so there's no need to copy it with Live Text or Google Lens first.
 - [ ] **Free & open curricula: keep converting.** Only works anyone may adapt and sell (public domain, CC0, CC BY, CC BY-SA), and only from sites whose terms allow it. Each is listed under its original author. Next candidates:
-  - more NOAA, National Park Service, and USGS units
-  - more public-domain classics, e.g. the Story of the English and Story of the Great Republic (Guerber), Our Little Cousin series, Burgess Seashore Book
-  - more Wikijunior and Wikibooks books as they're completed
+  - **NOAA:** the Ocean Service Geodesy and Nautical Charts tutorials (staff-written). Corals and Coastal Pollution are out, because contractors helped write them.
+  - **NPS:** a Civil Rights Movement unit. The westward lessons by outside authors stay out.
+  - **USGS:** a maps or topography unit, if USGS publishes enough teaching pages for one.
+  - **Guerber:** The Story of the Chosen People (1896), with careful parent notes.
+  - **Our Little Cousin series:** more volumes (French, English, Swedish, Danish). Our Little Japanese Cousin is out: it has no chapters and is stereotyped throughout.
+  - **More Burgess:** the Mother West Wind "Why", "How" and "When" story books.
+  - **Wikijunior:** Kings and Queens of England, The Elements, Asia, and other books as they're completed
+  - www.gutenberg.org returns 503 from our machine, so the newest books link to Project Gutenberg's official mirror (gutenberg.pglaf.org) or to archive.org scans. Recheck gutenberg.org later and switch the links back.
 
   **Decided, 2026-11-12:** non-commercial or restricted sources stay out of the Marketplace. Families can still build private plans from them in Studio. The list:
   - Khan Academy, Core Knowledge, EngageNY / Eureka Math, CK-12, IM v.360, and OER Project
@@ -175,6 +180,16 @@ _New ideas land here, then get a priority._
 - [x] Family messaging (connected families only, block, report, limits), the verified-family badge, meetup safety tips, and in-app notifications (`75ef599`)
 - [x] Co-op classes, gifts, bundles, sales, and coupons, priced on the server (`aebc714`)
 - [x] Free & open curricula: 48 curricula, 3,374 lessons, adding NOAA, NPS, USGS, the Library of Congress, MVP Math I, and Wikijunior (`b065d6e`)
+- [x] Free & open curricula: 67 curricula and 4,020 lessons. New this round:
+  - **Guerber:** The Story of the English, The Story of the Great Republic, The Story of Old France, The Story of Modern France
+  - **Burgess:** the Seashore Book, Old Mother West Wind, Mother West Wind's Children
+  - six Our Little Cousin volumes
+  - **NOAA:** Tides, Currents & Estuaries
+  - **NPS:** Westward Expansion
+  - **USGS:** Earthshots
+  - **Wikijunior:** Dinosaurs, Human Body, How Things Work
+
+  (`92b0c09`…`309f281`)
 - [x] Design review: 95 findings, 13 of them P1, with screenshots and a suggested order (https://claude.ai/artifact/8qLz8ns8mJDs2wsRaxBbDK)
 - [x] Design review fixes: all 95 findings across the shared components, Compass, Marketplace and Studio & Community. A few parts are left over (see the ideas inbox). Every fix has a labelled browser check at phone and desktop sizes, plus unit and server tests where there's logic (`6bf1f36`, `4cc4de9` and the merges before it)
 - [x] Test suite for every area: 533 unit, 191 server, and 16 browser suites at phone and desktop sizes; 92% statement coverage, mapped in docs/TESTING.md. It found and fixed 25 bugs, including kid mode reaching parent screens, connection-request hijacking, coupon overuse, and NC licenses read as CC BY (`91ef5c3`, `69eee3a`, and the Compass suite)
