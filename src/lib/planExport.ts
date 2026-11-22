@@ -52,7 +52,8 @@ export function planCsv(pkg: Pick<CurriculumPackage, 'units'>): string {
     { header: 'Notes', cell: (l) => l.notes },
     ...(lessons.some((l) => l.standards?.length) ? [{ header: 'Standards', cell: (l: PackageLesson) => (l.standards ?? []).join('; ') }] : []),
     ...planLevels(pkg.units).flatMap((lv) => versionCols(lv === 'easier' ? 'Easier' : 'Harder', (l) => l.versions?.[lv])),
-    ...planThemes(pkg.units).flatMap((t) => versionCols(t, (l) => l.themes?.find((x) => x.theme.toLowerCase() === t.toLowerCase()))),
+    // "Theme: …" so a theme named "Easy" or "Student" comes back as a theme, not a level or the main lesson.
+    ...planThemes(pkg.units).flatMap((t) => versionCols(`Theme: ${t}`, (l) => l.themes?.find((x) => x.theme.toLowerCase() === t.toLowerCase()))),
   ];
   const rows = lessons.map((l) => cols.map((c) => csvCell(c.cell(l, l.unit))).join(','));
   return [cols.map((c) => csvCell(c.header)).join(','), ...rows].join('\n') + '\n';

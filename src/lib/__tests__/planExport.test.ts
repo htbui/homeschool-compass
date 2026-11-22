@@ -33,10 +33,37 @@ const strip = (u: PackageUnit[]) => JSON.parse(JSON.stringify(u.map((x) => ({ ti
 describe('plan export', () => {
   it('round-trips through the spreadsheet importer', () => {
     const csv = planCsv({ units });
-    expect(splitRows(csv)[0]).toEqual(['Unit', 'Lesson', 'Pages', 'Minutes', 'Link', 'Steps', 'Questions', 'Answers', 'Notes', 'Standards', 'Easier steps', 'Easier questions', 'Easier answers', 'Harder steps', 'Harder questions', 'Harder answers', 'Dinosaurs steps', 'Dinosaurs questions', 'Dinosaurs answers']);
+    expect(splitRows(csv)[0]).toEqual(['Unit', 'Lesson', 'Pages', 'Minutes', 'Link', 'Steps', 'Questions', 'Answers', 'Notes', 'Standards', 'Easier steps', 'Easier questions', 'Easier answers', 'Harder steps', 'Harder questions', 'Harder answers', 'Theme: Dinosaurs steps', 'Theme: Dinosaurs questions', 'Theme: Dinosaurs answers']);
     const back = parseTable(csv);
     expect(back.warnings).toEqual([]);
     expect(strip(back.units)).toEqual(strip(units));
+  });
+
+  it('round-trips themes named like a level or the main lesson ("Easy", "Hard", "Student")', () => {
+    const themed: PackageUnit[] = [
+      {
+        id: 'u',
+        title: 'Space',
+        lessons: [
+          {
+            id: 'x',
+            title: 'Orbits',
+            steps: ['Read'],
+            links: [],
+            questions: ['Main Q'],
+            versions: { easier: { steps: ['Level step'], questions: [] } },
+            themes: [
+              { theme: 'Easy', steps: ['Easy theme'], questions: [] },
+              { theme: 'Hard', steps: [], questions: ['Hard theme Q'], answers: ['A'] },
+              { theme: 'Student', steps: ['Student theme'], questions: [] },
+            ],
+          },
+        ],
+      },
+    ];
+    const back = parseTable(planCsv({ units: themed }));
+    expect(back.warnings).toEqual([]);
+    expect(strip(back.units)).toEqual(strip(themed));
   });
 
   it('keeps a plain plan to the usual columns', () => {
