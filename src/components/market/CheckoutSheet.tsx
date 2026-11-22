@@ -179,6 +179,7 @@ function CheckoutForm({ item: given, asGift, onClose, onPurchased }: { item: Che
             </T>
           ) : null}
           {q.couponCode ? <T v="caption" color={c.successInk}>✓ Coupon {q.couponCode}: −{money(q.discount)}</T> : null}
+          {q.couponUnused ? <T v="caption" muted>There’s nothing to pay, so your coupon isn’t used. Keep it for another order.</T> : null}
           {q.kind === 'bundle' ? (
             <Stack gap={2}>
               {q.items.map((i) => (

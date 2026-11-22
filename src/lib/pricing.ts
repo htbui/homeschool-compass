@@ -67,6 +67,8 @@ export interface Quote {
   couponId?: ID;
   couponCode?: string;
   discount: number;
+  /** A code was typed but there was nothing to pay, so it wasn't applied (and none of its uses was taken). */
+  couponUnused?: boolean;
   total: number;
   items: QuoteItem[];
   /** Bundle curricula this family already has (not charged again). */
@@ -207,7 +209,9 @@ export function quote(target: PriceTarget, ctx: QuoteContext): Quote {
   let coupon: Coupon | undefined;
   let discount = 0;
   const code = ctx.code ? normalizeCode(ctx.code) : '';
-  if (code) {
+  // Already free: the code isn't applied, so it never uses one up (same rule as the server).
+  const couponUnused = !!code && base.price <= 0;
+  if (code && !couponUnused) {
     coupon = ctx.coupons.find((c) => c.code === code);
     const problem = couponProblem(coupon, target, now);
     if (problem) throw new Error(problem);
@@ -216,7 +220,7 @@ export function quote(target: PriceTarget, ctx: QuoteContext): Quote {
   const total = Math.max(0, fromCents(toCents(base.price) - toCents(discount)));
   const shares = allocate(total, base.lines.map((x) => x.weight));
   const { lines, ...rest } = base;
-  return { ...rest, couponId: coupon?.id, couponCode: coupon?.code, discount, total, items: lines.map(({ weight: _w, ...x }, i) => ({ ...x, price: shares[i] })) };
+  return { ...rest, couponId: coupon?.id, couponCode: coupon?.code, discount, ...(couponUnused ? { couponUnused } : {}), total, items: lines.map(({ weight: _w, ...x }, i) => ({ ...x, price: shares[i] })) };
 }
 
 // ───────────────────────────── Forms

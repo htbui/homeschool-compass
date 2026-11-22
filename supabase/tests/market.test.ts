@@ -381,6 +381,51 @@ describe('coupons', () => {
   });
 });
 
+// ───────────────────────────── Coupons on orders that are already free
+
+describe('a coupon on an order that’s already free', () => {
+  const cpCode = (s: string) => `${s}${run}`.toUpperCase().slice(0, 24);
+  const uses = async (cp: string) => (ok(await creator.from('coupons').select('uses').eq('code', cp).single()) as { uses: number }).uses;
+
+  it('isn’t applied to a free listing and keeps all its uses', async () => {
+    const cp = cpCode('FREEONE');
+    ok(await creator.from('coupons').insert({ code: cp, kind: 'percent', amount: 50, max_uses: 1 }));
+    const f = await family('free1');
+    expect(ok(await quote(f.c, 'listing', notes, cp))).toMatchObject({ price: 0, total: 0, discount: 0, coupon_id: null, coupon_unused: true });
+    const { data, error } = await buy(f.c, { listingId: notes, coupon: cp });
+    expect(error).toBeNull();
+    expect(data.purchase).toMatchObject({ status: 'free', coupon_id: null });
+    expect(await uses(cp)).toBe(0);
+    // The only use is still there for a paid order.
+    expect(ok(await quote(f.c, 'listing', birds, cp))).toMatchObject({ total: 5, coupon_unused: false });
+    ok(await buy(f.c, { listingId: birds, coupon: cp }));
+    expect(await uses(cp)).toBe(1);
+  });
+
+  it('isn’t applied to a bundle whose remaining curricula cost nothing', async () => {
+    const cp = cpCode('FREEBUN');
+    ok(await creator.from('coupons').insert({ code: cp, kind: 'fixed', amount: 3, max_uses: 1 }));
+    const bundle = (ok(await creator.from('bundles').insert({ title: P('Notes and birds'), listing_ids: [notes, birds], price: 8 }).select().single()) as { id: string }).id;
+    const f = await family('free2');
+    ok(await buy(f.c, { listingId: birds }));
+    expect(ok(await quote(f.c, 'bundle', bundle, cp))).toMatchObject({ price: 0, total: 0, coupon_id: null, coupon_unused: true, owned: [birds] });
+    ok(await buy(f.c, { bundleId: bundle, coupon: cp }));
+    expect(await uses(cp)).toBe(0);
+    ok(await creator.from('bundles').delete().eq('id', bundle));
+  });
+
+  it('never takes a use even when free checkouts with the code overlap in the database', async () => {
+    const cp = cpCode('FREERACE');
+    ok(await creator.from('coupons').insert({ code: cp, kind: 'percent', amount: 10, max_uses: 1 }));
+    const fams = await Promise.all(['fr1', 'fr2', 'fr3'].map((n) => family(n)));
+    const call = (f: (typeof fams)[number]) => `select public.checkout_record(${lit(f.fid)}, ${lit(f.uid)}, 'listing', ${lit(notes)}, ${lit(cp)}, 'tax', 'paid', true, null)`;
+    const out = await Promise.all(fams.map((f) => sqlAsync(`begin; ${call(f)}; select pg_sleep(0.5); commit;`)));
+    for (const o of out) expect(o).not.toMatch(/ERROR/);
+    expect(await uses(cp)).toBe(0);
+    for (const f of fams) expect(ok(await f.c.from('purchases').select('status').eq('listing_id', notes))).toEqual([{ status: 'free' }]);
+  });
+});
+
 // ───────────────────────────── Bundles
 
 describe('bundles', () => {
