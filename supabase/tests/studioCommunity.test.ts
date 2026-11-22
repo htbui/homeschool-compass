@@ -22,6 +22,14 @@ const ok = <T,>(r: { data: T; error: unknown }) => {
   if (r.error) throw r.error;
   return r.data;
 };
+/** Rows this client can see: none when the table isn't even granted to its role (signed out), or when RLS hides them. */
+const seen = <T,>(r: { data: T | null; error: { message: string } | null }): T | [] => {
+  if (r.error) {
+    if (/permission denied/.test(r.error.message)) return [];
+    throw r.error;
+  }
+  return r.data ?? [];
+};
 const msg = (r: { error: unknown }) => String((r.error as { message?: string } | null)?.message ?? '');
 /** Refused outright, or matched no rows. */
 const refused = (r: { data: unknown; error: unknown }) => r.error !== null || (Array.isArray(r.data) && r.data.length === 0);
@@ -113,7 +121,7 @@ describe('drafts', () => {
   it('are invisible to other creators, families and anon, who can’t write or delete them either', async () => {
     ok(await save(creator, pkg(P('draft'))));
     for (const c of [rival, ana, anon()]) {
-      expect(ok(await c.from('packages').select('id').eq('id', P('draft')))).toHaveLength(0);
+      expect(seen(await c.from('packages').select('id').eq('id', P('draft')))).toHaveLength(0);
       expect(refused(await c.from('packages').update({ title: 'x' }).eq('id', P('draft')).select())).toBe(true);
       expect(refused(await c.from('packages').delete().eq('id', P('draft')).select())).toBe(true);
     }
@@ -297,7 +305,7 @@ describe('co-op classes', () => {
     expect(roster[1].progress).toEqual([{ done: 2, name: 'B'.repeat(40) }]);
     // Members can't see each other or the roster.
     expect((await ana.rpc('coop_roster', { cid })).error).toBeTruthy();
-    expect(ok(await ana.from('coop_class_members').select('family_id'))).toEqual([]);
+    expect(seen(await ana.from('coop_class_members').select('family_id'))).toEqual([]);
   });
 
   it('a full class turns new families away, and a deleted class reaches no one', async () => {
@@ -325,8 +333,8 @@ describe('co-op classes', () => {
 describe('profiles and the family finder', () => {
   it('profiles, locations and contact details are private to the family', async () => {
     for (const c of [ben, anon()]) {
-      expect(ok(await c.from('community_profiles').select('*').eq('family_id', famA))).toHaveLength(0);
-      expect(ok(await c.from('family_locations').select('*').eq('family_id', famA))).toHaveLength(0);
+      expect(seen(await c.from('community_profiles').select('*').eq('family_id', famA))).toHaveLength(0);
+      expect(seen(await c.from('family_locations').select('*').eq('family_id', famA))).toHaveLength(0);
     }
     expect(refused(await ben.from('community_profiles').update({ display_name: 'Hijacked' }).eq('family_id', famA).select())).toBe(true);
     expect((await ben.from('community_profiles').insert({ family_id: famA, display_name: 'Fake' })).error).toBeTruthy();

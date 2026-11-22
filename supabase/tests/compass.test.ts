@@ -18,6 +18,14 @@ const ok = <T,>(r: { data: T; error: unknown }) => {
   if (r.error) throw r.error;
   return r.data;
 };
+/** Rows this client can see: none when the table isn't even granted to its role (signed out), or when RLS hides them. */
+const seen = <T,>(r: { data: T | null; error: { message: string } | null }): T | [] => {
+  if (r.error) {
+    if (/permission denied/.test(r.error.message)) return [];
+    throw r.error;
+  }
+  return r.data ?? [];
+};
 type PushRow = { ok: boolean; version: number; data: Record<string, unknown> | null };
 const push = async (c: SupabaseClient, fid: string, base: number, data: unknown) => (ok(await c.rpc('push_workspace', { fid, base_version: base, new_data: data })) as PushRow[])[0];
 const version = async (c: SupabaseClient, fid: string) => Number((ok(await c.from('workspaces').select('version').eq('family_id', fid).single()) as { version: number }).version);
@@ -100,9 +108,9 @@ describe('workspace sync', () => {
 
   it('other families, strangers and visitors can neither read nor write it', async () => {
     for (const c of [other, stranger, anon]) {
-      expect(ok(await c.from('workspaces').select('data').eq('family_id', fam))).toEqual([]);
-      expect(ok(await c.from('families').select('name').eq('id', fam))).toEqual([]);
-      expect(ok(await c.from('family_members').select('user_id').eq('family_id', fam))).toEqual([]);
+      expect(seen(await c.from('workspaces').select('data').eq('family_id', fam))).toEqual([]);
+      expect(seen(await c.from('families').select('name').eq('id', fam))).toEqual([]);
+      expect(seen(await c.from('family_members').select('user_id').eq('family_id', fam))).toEqual([]);
     }
     expect((await other.rpc('push_workspace', { fid: fam, base_version: 1, new_data: {} })).error?.message).toMatch(/Not a member/);
     expect((await stranger.rpc('push_workspace', { fid: fam, base_version: 1, new_data: {} })).error?.message).toMatch(/Not a member/);
@@ -113,7 +121,8 @@ describe('workspace sync', () => {
     const v = await version(owner, fam);
     // Row-level security: no write policies, so these change nothing.
     expect((await owner.from('workspaces').update({ data: {}, version: 999 }).eq('family_id', fam).select()).data ?? []).toEqual([]);
-    expect((await owner.from('workspaces').insert({ family_id: otherFam, data: {} })).error?.message).toMatch(/row-level security/);
+    // No insert grant at all (writes go through push_workspace).
+    expect((await owner.from('workspaces').insert({ family_id: otherFam, data: {} })).error?.message).toMatch(/row-level security|permission denied/);
     expect((await owner.from('workspaces').delete().eq('family_id', fam).select()).data ?? []).toEqual([]);
     expect((await other.from('workspaces').delete().eq('family_id', fam).select()).data ?? []).toEqual([]);
     expect(await version(owner, fam)).toBe(v);
@@ -154,9 +163,9 @@ describe('invites: a second parent', () => {
     code = ok(await owner.rpc('create_family_invite')) as string;
     expect(code).toMatch(/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{8}$/);
     expect(ok(await owner.from('family_invites').select('code').eq('code', code))).toHaveLength(1);
-    for (const c of [other, stranger, anon]) expect(ok(await c.from('family_invites').select('code').eq('code', code))).toEqual([]);
+    for (const c of [other, stranger, anon]) expect(seen(await c.from('family_invites').select('code').eq('code', code))).toEqual([]);
     expect((await owner.from('family_invites').insert({ code: 'AAAAAAAA', family_id: fam })).error).toBeTruthy();
-    expect(ok(await owner.from('family_invites').update({ expires_at: '2100-01-01T00:00:00Z' }).eq('code', code).select())).toEqual([]);
+    expect(seen(await owner.from('family_invites').update({ expires_at: '2100-01-01T00:00:00Z' }).eq('code', code).select())).toEqual([]);
   });
 
   it('a bad code, a visitor, or someone already in a family cannot use it', async () => {

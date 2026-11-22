@@ -34,6 +34,14 @@ const ok = <T,>(r: { data: T; error: unknown }) => {
   if (r.error) throw r.error;
   return r.data;
 };
+/** Rows this client can see: none when the table isn't even granted to its role (signed out), or when RLS hides them. */
+const seen = <T,>(r: { data: T | null; error: { message: string } | null }): T | [] => {
+  if (r.error) {
+    if (/permission denied/.test(r.error.message)) return [];
+    throw r.error;
+  }
+  return r.data ?? [];
+};
 const errOf = (r: { error: { message?: string } | null }) => r.error?.message ?? '';
 /** SQL as the database owner: fixtures, and the service-role-only functions the payment webhooks call. */
 const sql = (cmd: string) => execFileSync('docker', ['exec', '-i', 'supabase_db_freerange', 'psql', '-U', 'postgres', '-tAqc', cmd]).toString().trim();
@@ -217,11 +225,11 @@ describe('claiming free curricula', () => {
     expect(again.id).toBe(first.id);
     expect(ok(await c.c.from('purchases').select('id').eq('listing_id', notes))).toHaveLength(1);
     // Purchases are only ever written by the server, and stay private to the family.
-    expect(ok(await c.c.from('purchases').update({ price: 99, status: 'paid' }).eq('id', first.id).select())).toHaveLength(0);
+    expect(seen(await c.c.from('purchases').update({ price: 99, status: 'paid' }).eq('id', first.id).select())).toHaveLength(0);
     await c.c.from('purchases').delete().eq('id', first.id);
     expect(ok(await c.c.from('purchases').select('id').eq('id', first.id))).toHaveLength(1);
     expect(ok(await d.c.from('purchases').select('id').eq('id', first.id))).toHaveLength(0);
-    expect(ok(await anon.from('purchases').select('id'))).toHaveLength(0);
+    expect(seen(await anon.from('purchases').select('id'))).toHaveLength(0);
   });
 
   it('refuses paid listings, even ones a coupon would make free', async () => {
@@ -610,7 +618,7 @@ describe('delayed payments through the webhook', () => {
     expect(await events(f.c)).toHaveLength(1);
     // Only the buyer's family sees it.
     expect(await events(a.c)).toEqual([]);
-    expect(ok(await anon.from('order_events').select('id'))).toEqual([]);
+    expect(seen(await anon.from('order_events').select('id'))).toEqual([]);
     expect((await f.c.from('order_events').insert({ family_id: f.fid, order_id: 'x', kind: 'payment_succeeded' })).error).toBeTruthy();
   });
 
