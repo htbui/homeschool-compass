@@ -206,7 +206,7 @@ try {
   const orgTabs = await O.page.evaluate(() => [...document.querySelectorAll('[role="tab"]')].filter((e) => e.offsetParent).map((e) => e.innerText.trim().split('\n').at(-1)));
   log(orgTabs.join() === 'Programs,Rosters,Verification', `organizer tabs (${orgTabs})`);
   await O.click('Rosters');
-  await O.expect('Coming soon', 'rosters placeholder');
+  await O.expect('No in-app sign-ups yet', 'rosters explain in-app sign-ups (e2e/resources-cloud.mjs covers the roster itself)');
 
   scenario('Program creation → moderation → public');
   await O.goto('/organizer');

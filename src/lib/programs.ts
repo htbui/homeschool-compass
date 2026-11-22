@@ -103,8 +103,8 @@ export function scheduleLabel(s: ProgramSchedule): string {
   if (s.kind === 'once') return `${formatDate(s.date, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })}, ${time(s.start, s.end)}`;
   const days = [...s.days].sort();
   const every = s.every && s.every > 1 ? s.every : 1;
-  const which = days.length === 1 && every === 1 ? DAY_PLURAL[days[0]] : days.map((d) => DAY_SHORT[d]).join(' & ');
-  const lead = every > 1 ? `Every ${every} weeks on ${which}` : days.length === 1 ? which : `Weekly on ${which}`;
+  const which = days.length === 1 && every === 1 ? DAY_PLURAL[days[0]] : days.length === 7 ? 'every day' : days.map((d) => DAY_SHORT[d]).join(' & ');
+  const lead = days.length === 7 && every === 1 ? 'Every day' : every > 1 ? `Every ${every} weeks on ${which}` : days.length === 1 ? which : `Weekly on ${which}`;
   const range = s.endsOn ? `${day(s.startsOn)} – ${day(s.endsOn)}` : `from ${day(s.startsOn)}`;
   return `${lead}, ${time(s.start, s.end)} · ${range}`;
 }

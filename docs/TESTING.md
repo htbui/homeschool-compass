@@ -248,13 +248,55 @@ server `supabase/tests/roles.test.ts`; e2e `e2e/roles.mjs` (local), `e2e/roles-c
 | Creator area (Studio, Sales, Payouts) | e2e `roles` › Creator onboarding (storefront setup, tabs, Payouts "coming soon", Sales); existing Studio suites | Payouts need Stripe Connect (placeholder) |
 | Organizer onboarding gate (Basic tier) | unit `roles` › organizer basics (phone, missing items, policies marked draft); server `roles` › organizer profiles (role needed, phone/place/agreements, edits keep agreements, unconfirmed email blocks the tier); e2e `roles-cloud` › Organizer onboarding gate | Phone numbers aren't verified (SMS needs a provider) |
 | Organizer privacy | server `roles` › public face to anyone, phone/agreements private, no edits by others, vendor hook not callable | — |
-| Programs: create, moderate, list | unit `roles` › programs (schedule labels incl. every-N-weeks, cost/ages/place, subject split, problems, row round trip, actions); server `roles` › programs (organizers only, drafts private, status not settable, bad schedules/splits/links/costs rejected, first listings to the queue, moderators only, decline + resubmit, trusted after two approvals, untrusted edits go back to review, pause/confirm/take-down, dropping the role hides them); e2e `roles-cloud` › Program creation → moderation → public | No report button on programs yet; distance filtering waits for the Resources tab |
+| Programs: create, moderate, list | unit `roles` › programs (schedule labels incl. every-N-weeks, cost/ages/place, subject split, problems, row round trip, actions); server `roles` › programs (organizers only, drafts private, status not settable, bad schedules/splits/links/costs rejected, first listings to the queue, moderators only, decline + resubmit, trusted after two approvals, untrusted edits go back to review, pause/confirm/take-down, dropping the role hides them); e2e `roles-cloud` › Program creation → moderation → public | Reports, distance, rosters and sign-ups: see Resources tab below |
 | Credentials, badges, expiry | unit `roles` › credentials expire with a warning, latest per kind; server `roles` › credentials (own folder only, no overwrite, owner + moderators read, no public URL, file must exist, future expiry, moderator approval → badge, expiry drops it, decline/revoke/withdraw); e2e `roles-cloud` › Credential upload → approval → badge → expiry (file chooser, private bucket, moderator opens a signed link) | — |
 | Kid mode separation | e2e `roles` › Kid mode stays separate (/studio, /studio/sales, /organizer, /programs, /settings → kid's day; no switcher; PIN to leave), `roles-cloud` › Kid mode stays separate | — |
 | ID verification, paid checks | — (stub: `record_organizer_vendor_verification()`, `startOrganizerIdCheck()`) | Needs a vendor account and fee decision |
 
 Bugs these tests found and fixed: credential expiry used the server's UTC date, so a badge
 dropped off on a US evening a day early (now `us_today()`, the last US time zone).
+
+## Resources tab
+
+Families see what's available to them, in the Community tab (a switcher: Families & co-ops |
+Resources). **Programs & benefits** is the hand-checked list for the family's state (federal
+everywhere; CO, TX, FL, AZ in full; other states federal + the law summary + a "coming" note),
+with Save and "Remind me". **Find & join** is organizers' listings, families' shared entries and
+the family's own, with filters; a program page has sign-up per mode (organizer link, or in
+Freerange with checkout for paid ones), Add to plan, Still happening?, and Report. Sessions show
+in the kids' days; hours count only once attendance is confirmed, by the family (Today, the task
+sheet, kid mode) or by the organizer (Rosters), and the records note which.
+
+How to run: `npx vitest run src/lib/__tests__/resourcesTab.test.ts src/store/__tests__/resources.test.ts` (unit),
+`npm run test:cloud -- supabase/tests/resources.test.ts` (server), `BASE_URL=http://localhost:8094 node e2e/resources.mjs`
+against `npm run web:local -- --port 8094`, and `BASE_URL=http://localhost:8095 node e2e/resources-cloud.mjs` against
+`npx expo start --web --port 8095`. Run each e2e file again with `W=390 H=844`. The cloud suite's paid sign-up goes
+through `create-checkout` (demo payments); set `CHECKOUT_FN_URL` to point it at another copy of the function, e.g. a
+branch's served by its own edge runtime before the local stack serves it.
+
+Files: unit `src/lib/__tests__/resourcesTab.test.ts` (split math, curated grouping and freshness, reminders, filters and
+distance, staleness and Still happening?, schedules, Add to plan, attendance → hours, sources in records and the radar),
+`src/store/__tests__/resources.test.ts` (Add to plan → sessions → confirmation → hours through the store; saves,
+reminders, own entries, backups); server `supabase/tests/resources.test.ts`; e2e `e2e/resources.mjs` (device-only),
+`e2e/resources-cloud.mjs` (accounts).
+
+| Feature | Covered by | Known gaps |
+| --- | --- | --- |
+| Tab placement (inside Community, five tabs) | e2e `resources` › Resources lives in the Community tab (five tabs, Community selected, switcher both ways); `roles` (family tabs unchanged) | — |
+| Programs & benefits by state | unit `resourcesTab` › programs & benefits by state (launch states own + federal, other states federal only, group order), may be out of date; e2e `resources` › launch state (details, sources, last checked, confidence), another state (law summary, "coming" note, no CO entries) | The "may be out of date" note is unit-tested only (today's data is all fresh) |
+| Save / bookmarks | unit `resourcesTab`, store `resources` › saves; server `resources` › bookmarks (own family only, no writing into another family, bad refs rejected, anon denied); e2e `resources` › Saved only, `resources-cloud` › saved to the account | — |
+| Remind me | unit `resourcesTab` › Remind me (next date: opens/closes/date, lead days, today clamp, notice window, drops off); store › one reminder per entry; e2e `resources` › Remind me (notification or scheduled, opens Resources, cancel), `resources-cloud` › the reminder syncs | Push notifications wait for a dev build (in-app only) |
+| Find & join filters and distance | unit `resourcesTab` › filters (distance, ages, subject, free, day, sort), ZIP fallback; server `resources` › browsing (state, distance from the family's ZIP, exact address for public places); e2e `resources-cloud` › Browse by state (distance band, Free only, Everywhere) | Distances use the ZIP-prefix fallback until ZCTA data is loaded |
+| Stale listings hidden | unit `resourcesTab` › freshness; server `resources` › stale listings drop out until "still happening"; e2e `resources-cloud` › stale listing hidden, its page flagged | — |
+| Still happening? | unit `resourcesTab` (due, snooze); server `resources` (one answer per family per day, own answers only, yes refreshes); e2e `resources` › Still happening? | "No" answers wait for the review queue (not built) |
+| Family-made entries and sharing | unit `resourcesTab` (as a listing); server `resources` › family entries (own family, private drafts, no in-app sign-up, moderated sharing, no family name or id exposed, edits back to review), `roles` (family entries are drafts); e2e `resources` › own program, `resources-cloud` › shared with families nearby (moderator first, anonymous) | — |
+| Report a program | server `resources` › reports (not your own, no copyright reason, hidden after three, owner told, moderator queue, restore); e2e `resources-cloud` › Report a program | — |
+| Link-out sign-up | e2e `resources-cloud` › Link-out sign-up (opens the organizer's page) | — |
+| In-app sign-up (free and paid) | server `resources` › sign-ups (free active, link-out refused, duplicates, own only, no direct writes, paid priced on the server, only the service role pays, Stripe settles through settle_order, failed payment cancels); e2e `resources-cloud` › free sign-up, paid → demo checkout → Expenses | Real Stripe payments need keys; no refunds in the app |
+| Add to plan | unit `resourcesTab` › Add to plan (weekly block from today, every-N cycle, one-off sessions, flexible days, expenses with the ESA flag), schedules; store › Add to plan; e2e `resources` › own program → Add to plan (kids, travel, icon, edited split), `resources-cloud` › Add to plan with the family's split (sent to the server) | — |
+| Kid's day and attendance → hours | unit `resourcesTab` › attendance prompts, hours from confirmed attendance only (calendar never counts, family confirmed, missed, organizer replaces family, absent removes, idempotent); store › confirmation; e2e `resources` › kid's day "at … · leave …", kid confirms, parent confirms on Today, records + Compass note the source | — |
+| Organizer roster → family's hours | server `resources` › rosters (own programs only, first names and ages), attendance (organizer only, met that day, not future, last 60 days, roster kids only, split by the family's split, upserts, flexible minutes, RLS both ways, cancelled leaves the roster); e2e `resources-cloud` › roster → attendance → organizer-confirmed hours | — |
+| Explicit grants | `grants.test.ts` (new tables/RPCs reachable, `program_signup_record` service role only, sign-ups/attendance not writable directly) | — |
 
 ## Shared UI foundations (design review)
 

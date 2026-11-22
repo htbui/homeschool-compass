@@ -8,7 +8,7 @@ import { complianceStatus } from '../compliance';
 import { addDays, weekdayOf } from '../dates';
 import { hoursBySource, programHoursNote, summarizeHours } from '../hours';
 import { arrangeNotices, moderationNotice } from '../notifications';
-import { emptyProgram, publicFromRow, type ProgramSchedule, type PublicProgram } from '../programs';
+import { emptyProgram, publicFromRow, scheduleLabel, type ProgramSchedule, type PublicProgram } from '../programs';
 import { RESOURCES } from '../resources';
 import { ATTENDANCE_PROMPT_DAYS, attendancePrompts, confirmSession, groupPrompts, mergeOrganizerAttendance, sessionKey, sessionOver, type AttendanceRow } from '../resources/attendance';
 import { groupedResources, isLaunchState, liveReminders, makeReminder, mayBeOutOfDate, nextReminderDate, REMIND_LEAD_DAYS, reminderNotices, sourceHost } from '../resources/curated';
@@ -263,6 +263,10 @@ describe('program schedules in the rhythm', () => {
     expect(programMeetsOn(sched, '2026-11-11')).toBe(false);
     expect(recentSessions(sched, TODAY, 3)).toEqual(['2026-11-18', '2026-11-04']);
     expect(recentSessions({ kind: 'once', date: '2026-11-20', start: '10:00', end: '11:00' }, TODAY)).toEqual(['2026-11-20']);
+  });
+
+  it('a program that meets daily reads "Every day"', () => {
+    expect(scheduleLabel({ kind: 'weekly', days: [0, 1, 2, 3, 4, 5, 6], start: '06:00', end: '07:00', startsOn: '2026-11-07' })).toBe('Every day, 6:00 AM–7:00 AM · from Nov 7, 2026');
   });
 
   it('their sessions carry the program, travel time and split', () => {

@@ -127,7 +127,7 @@ function Roster({ program }: { program: InApp }) {
             ))}
           </Row>
           <View style={{ maxWidth: 260 }}>
-            <DateField label="Another date" value={date} onChange={setDate} validate={(d) => (d > today ? 'Mark attendance after the session' : !programMeetsOn(program.schedule, d) ? 'The program doesn’t meet that day' : undefined)} />
+            <DateField key={date ?? ''} label="Another date" value={date} onChange={setDate} validate={(d) => (d > today ? 'Mark attendance after the session' : !programMeetsOn(program.schedule, d) ? 'The program doesn’t meet that day' : undefined)} />
           </View>
           {program.schedule.kind === 'flexible' ? <View style={{ width: 160 }}><Field label="Minutes" keyboardType="number-pad" value={minutes} onChangeText={setMinutes} maxLength={4} /></View> : null}
           <Card>
