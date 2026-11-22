@@ -55,6 +55,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   'tanglewood-tales': () => import('./content/tanglewood-tales.json'),
   'this-country-of-ours': () => import('./content/this-country-of-ours.json'),
   'usgs-earth-science': () => import('./content/usgs-earth-science.json'),
+  'usgs-earthshots': () => import('./content/usgs-earthshots.json'),
   'usgs-water-science-school': () => import('./content/usgs-water-science-school.json'),
   'viking-tales': () => import('./content/viking-tales.json'),
   'webster-speller': () => import('./content/webster-speller.json'),
