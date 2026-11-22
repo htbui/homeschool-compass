@@ -7,6 +7,8 @@ import { cloudEnabled } from '@/services/cloud';
 import { selectOpenHelp, useStore } from '@/store/useStore';
 import { fonts, space, useColors } from '@/ui';
 
+import { RoleSwitcher } from './RoleSwitcher';
+
 type IconName = keyof typeof Ionicons.glyphMap;
 
 /**
@@ -103,6 +105,7 @@ export function ParentTabBar({ state, descriptors, emitter, navigateToTab, inset
           <Text style={{ color: c.textMuted, fontSize: 12, fontFamily: fonts.body }}>🧭 Freerange</Text>
           <Text numberOfLines={2} style={{ color: c.text, fontSize: 17, fontWeight: '800', fontFamily: fonts.display }}>{familyName ?? 'Your family'}</Text>
         </View>
+        <RoleSwitcher variant="sidebar" />
         <View role="tablist" style={{ gap: 2 }}>{items}</View>
       </View>
       <View style={{ gap: 2, borderTopWidth: 1, borderColor: c.border, paddingTop: space.sm }}>

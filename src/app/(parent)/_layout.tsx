@@ -1,9 +1,11 @@
 import { Redirect, Tabs } from 'expo-router';
+import { useEffect } from 'react';
 import { useWindowDimensions } from 'react-native';
 
 import { ParentTabBar, tabForRoute } from '@/components/ParentTabBar';
 import { useCoopSync } from '@/hooks/useCoopSync';
 import { useInboxLive } from '@/services/inbox';
+import { rememberRole } from '@/store/useRoles';
 import { useStore } from '@/store/useStore';
 import { useColors } from '@/ui';
 
@@ -18,6 +20,10 @@ export default function ParentTabs() {
   useCoopSync();
   // Messages and moderators' decisions stay live while a parent is here (never in kid mode).
   useInboxLive(!!family && mode.kind === 'parent');
+  const parent = !!family && mode.kind === 'parent';
+  useEffect(() => {
+    if (parent) rememberRole('family');
+  }, [parent]);
 
   // Parent area is locked while a kid is using the device.
   if (!family) return <Redirect href="/onboarding" />;

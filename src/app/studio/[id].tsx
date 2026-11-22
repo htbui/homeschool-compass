@@ -48,6 +48,7 @@ import { exportHtml, shareText } from '@/services/exportDoc';
 import { lessonInsights, type InsightsResult } from '@/services/insights';
 import { deletePackage, publishPackage, savePackage, unpublishPackage } from '@/services/studioApi';
 import { useStore } from '@/store/useStore';
+import { useRoles } from '@/store/useRoles';
 import { useStudio } from '@/store/useStudio';
 import { Actions, Button, Card, Chip, ConfirmButton, Empty, Field, Pill, Row, Screen, Section, Segmented, Sheet, space, Stack, T, useColors, useConfirm } from '@/ui';
 
@@ -696,7 +697,7 @@ function Publish({ pkg, update }: { pkg: CurriculumPackage; update: Update }) {
             <T>Set up your family to schedule this for your kids.</T>
             <T v="caption" muted>Studio works on its own; the family planner (Compass) is where lessons land on your kids’ days.</T>
             <Row>
-              <Button size="sm" kind="secondary" title="Set up my family" onPress={() => { useStudio.getState().setActive(false); router.push('/onboarding'); }} />
+              <Button size="sm" kind="secondary" title="Set up my family" onPress={() => { useRoles.getState().setLast('family'); useStudio.getState().setActive(false); router.push('/onboarding'); }} />
             </Row>
           </Card>
         </Section>

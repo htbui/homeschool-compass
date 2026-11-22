@@ -5,11 +5,15 @@ import { View } from 'react-native';
 import { PasswordField } from '@/components/PasswordField';
 import { passwordProblems, validEmail as isEmail } from '@/lib/authLinks';
 import { formatDate } from '@/lib/dates';
+import { afterSignUp, availableRoles, normalizeRoles, pendingSetups, ROLE_INFO, ROLE_ORDER, type Role } from '@/lib/roles';
 import { cloudEnabled } from '@/services/cloud';
 import { changeEmail, changePassword, createInvite, joinFamily, leaveFamily, pull, push, resolveConflict, sendPasswordReset, signIn, signOut, signUp } from '@/services/sync';
+import { loadMyRoles, setupState } from '@/services/roles';
 import { STATUS_LABEL, useAccount } from '@/store/useAccount';
+import { useMyRoles, useRoles } from '@/store/useRoles';
+import { useStudio } from '@/store/useStudio';
 import { useStore } from '@/store/useStore';
-import { Button, Card, Field, Pill, Row, Screen, Section, Segmented, Stack, T, useColors, useConfirm } from '@/ui';
+import { Button, Card, Chip, Field, Pill, Row, Screen, Section, Segmented, Stack, T, useColors, useConfirm } from '@/ui';
 
 
 /** Sign in, create an account, and manage cloud sync for this device. */
@@ -46,8 +50,10 @@ function SignInForm() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
+  // Most people are a family; creators and organizers add their roles here (or later in Settings).
+  const [roles, setRoles] = useState<Role[]>(['family']);
   const validEmail = isEmail(email);
-  const missing = [!validEmail && 'a valid email', password.length < 6 && 'a password of 6+ characters'].filter(Boolean);
+  const missing = [!validEmail && 'a valid email', password.length < 6 && 'a password of 6+ characters', mode === 'up' && !roles.length && 'at least one role'].filter(Boolean);
 
   const go = async () => {
     setBusy(true);
@@ -56,9 +62,14 @@ function SignInForm() {
     try {
       if (mode === 'in') {
         await signIn(email, password);
-      } else if (await signUp(email, password)) {
+      } else if (await signUp(email, password, roles)) {
         setNotice(`We sent a confirmation link to ${email.trim()}. Open it, then sign in here.`);
         setMode('in');
+      } else {
+        // Signed in right away: creators and organizers (without the family role) go to their setup.
+        const picked = (await loadMyRoles().catch(() => undefined)) ?? roles;
+        const next = afterSignUp(picked, setupState());
+        if (next) router.replace(next);
       }
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
@@ -109,6 +120,7 @@ function SignInForm() {
         <Card>
           <Field label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" autoComplete="email" keyboardType="email-address" textContentType="emailAddress" />
           <PasswordField label="Password" value={password} onChangeText={setPassword} autoComplete={mode === 'in' ? 'current-password' : 'new-password'} textContentType={mode === 'in' ? 'password' : 'newPassword'} />
+          {mode === 'up' ? <RolePicker value={roles} onChange={setRoles} /> : null}
           {mode === 'in' ? (
             <Row>
               <Button kind="ghost" size="sm" title="Forgot password?" onPress={() => { setForgot(true); setError(''); setNotice(''); }} />
@@ -129,10 +141,49 @@ function SignInForm() {
   );
 }
 
+/** Sign-up: which roles this account has (several, or all, are fine). */
+function RolePicker({ value, onChange }: { value: Role[]; onChange: (r: Role[]) => void }) {
+  const offered = availableRoles(true);
+  const all = offered.every((r) => value.includes(r));
+  return (
+    <Stack gap={6}>
+      <T v="label">I’m here as…</T>
+      <Row wrap gap={6}>
+        {offered.map((r) => (
+          <Chip key={r} role="checkbox" label={`${ROLE_INFO[r].icon} ${r === 'family' ? 'A parent or family' : r === 'creator' ? 'A curriculum creator' : 'An event organizer'}`} selected={value.includes(r)} onPress={() => onChange(normalizeRoles(value.includes(r) ? value.filter((x) => x !== r) : [...value, r]))} />
+        ))}
+        <Chip role="checkbox" label="All of these" selected={all} onPress={() => onChange(all ? ['family'] : [...ROLE_ORDER])} />
+      </Row>
+      <T v="caption" muted>Pick one or more. You can change this later in Settings, and switch between them any time.</T>
+    </Stack>
+  );
+}
+
+/** After sign-up: the setups still to do for the roles picked (creator storefront, organizer profile). */
+function RoleSetups() {
+  const roles = useMyRoles();
+  const hasFamily = useStore((s) => !!s.family);
+  const hasCreator = useStudio((s) => !!s.profile);
+  const hasOrganizer = useRoles((s) => !!s.organizer);
+  // The family's own setup button is on the card above.
+  const todo = pendingSetups(roles, { hasFamily, hasCreatorProfile: hasCreator, hasOrganizerProfile: hasOrganizer }).filter((x) => x.role !== 'family');
+  if (!todo.length) return null;
+  return (
+    <Section title="Finish setting up" subtitle="For the roles you picked.">
+      <Row wrap>
+        {todo.map((t) => (
+          <Button key={t.role} kind="secondary" icon={ROLE_INFO[t.role].icon} title={t.title} onPress={() => router.push(t.href)} />
+        ))}
+      </Row>
+    </Section>
+  );
+}
+
 function SignedIn() {
   const c = useColors();
   const acct = useAccount();
   const family = useStore((s) => s.family);
+  const roles = useMyRoles();
   const confirm = useConfirm();
   const [invite, setInvite] = useState('');
   const [code, setCode] = useState('');
@@ -188,17 +239,21 @@ function SignedIn() {
             </T>
           ) : family ? (
             <T muted>Setting up your family in the cloud…</T>
-          ) : (
+          ) : roles.includes('family') ? (
             <T muted>No family on this account yet. Set one up, or join another parent&apos;s family with an invite code.</T>
+          ) : (
+            <T muted>Signed in as {roles.map((r) => ROLE_INFO[r].label.toLowerCase()).join(' and ')}. Add the family role in Settings to plan your own homeschool.</T>
           )}
           {acct.error ? <T color={c.danger}>{acct.error}</T> : null}
           <Row wrap>
             {acct.familyId ? <Button size="sm" kind="secondary" title="Sync now" loading={busy === 'sync'} onPress={() => run('sync', async () => { await pull(); await push(); })} /> : null}
-            {!family ? <Button size="sm" title="Set up my family" onPress={() => router.push('/onboarding')} /> : null}
+            {!family && roles.includes('family') ? <Button size="sm" title="Set up my family" onPress={() => router.push('/onboarding')} /> : null}
             {family && acct.familyId ? <Button size="sm" title="Go to Today" onPress={() => router.replace('/today')} /> : null}
           </Row>
         </Card>
       </Section>
+
+      <RoleSetups />
 
       {acct.familyId ? (
         <Section title="Add another parent or caregiver" subtitle="They create their own Freerange account, then enter this code to share your family's planner.">

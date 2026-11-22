@@ -6,6 +6,7 @@ import { View, useWindowDimensions, type HostInstance, type ScrollViewInstance }
 import { RadarTopItem } from '@/components/ComplianceRadar';
 import { AgendaList, DayTimeline, NowNext } from '@/components/DayAgenda';
 import { NotificationBell } from '@/components/NotificationBell';
+import { RoleSwitcher } from '@/components/RoleSwitcher';
 import { OneOffTaskSheet } from '@/components/OneOffTaskSheet';
 import { reveal } from '@/components/reveal';
 import { TaskSheet } from '@/components/TaskSheet';
@@ -158,6 +159,8 @@ export default function FlightDeck() {
         <View style={{ flex: 1, minWidth: 220 }}>
           <T v="caption" muted>{family.familyName}{law ? ` · ${law.name}` : ''}</T>
           <T v="display">Family Flight Deck</T>
+          {/* On wide screens the sidebar has the role switcher. */}
+          {width >= 900 ? null : <View style={{ alignSelf: 'flex-start', marginLeft: -12 }}><RoleSwitcher /></View>}
         </View>
         <Row gap={space.sm}>
           <NotificationBell />

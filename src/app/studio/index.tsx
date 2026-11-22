@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 
 import { AccountNote } from '@/components/AccountNote';
+import { RoleSwitcher } from '@/components/RoleSwitcher';
 import { money } from '@/components/market/ListingCard';
 import { formatDate } from '@/lib/dates';
 import { licenseLabel } from '@/lib/license';
@@ -12,7 +13,6 @@ import { LOCAL_CREATOR_ID, stateList, type ApplicationStatus, type BadgeApplicat
 import { followerCount, myBadges, type MyBadges } from '@/services/creatorApi';
 import { creatorStats, loadStudio, type ListingStats } from '@/services/studioApi';
 import { useAccount } from '@/store/useAccount';
-import { useStore } from '@/store/useStore';
 import { useStudio } from '@/store/useStudio';
 import { Button, Card, Empty, Pill, Row, Screen, Section, space, Stack, Stat, T, useColors } from '@/ui';
 
@@ -25,7 +25,6 @@ export default function StudioHome() {
   const c = useColors();
   const profile = useStudio((s) => s.profile);
   const packages = useStudio((s) => s.packages);
-  const family = useStore((s) => s.family);
   const userId = useAccount((s) => s.userId);
   const [stats, setStats] = useState<Record<string, ListingStats>>({});
   const [followers, setFollowers] = useState<number>();
@@ -56,14 +55,9 @@ export default function StudioHome() {
   const recent = packages.filter((p) => p.status !== 'published').sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0];
   const totals = Object.values(stats).reduce((a, s) => ({ sales: a.sales + s.sales, revenue: a.revenue + s.revenue }), { sales: 0, revenue: 0 });
 
-  const toCompass = () => {
-    useStudio.getState().setActive(false);
-    router.replace(family ? '/today' : '/onboarding');
-  };
-
   return (
     <Screen edges={[]}>
-      <RouterStack.Screen options={{ headerRight: () => <Button size="sm" kind="ghost" title={family ? '🧭 Switch to Compass' : '🧭 Set up a family'} onPress={toCompass} /> }} />
+      <RouterStack.Screen options={{ headerRight: () => <RoleSwitcher /> }} />
       <Row style={{ justifyContent: 'space-between' }} wrap>
         <Stack gap={2} style={{ flex: 1, minWidth: 220 }}>
           <T v="display">🎨 {profile.name}</T>

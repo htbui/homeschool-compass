@@ -6,6 +6,7 @@ import { AppState, Platform } from 'react-native';
 import { parseAuthRedirect, resetRedirect } from '@/lib/authLinks';
 import { deepEqual, mergeWorkspace } from '@/lib/sync';
 import { useAccount } from '@/store/useAccount';
+import { useRoles } from '@/store/useRoles';
 import { useStore, type Store } from '@/store/useStore';
 import { useStudio } from '@/store/useStudio';
 
@@ -124,6 +125,8 @@ async function connect(userId: string, email?: string) {
   account().set({ userId, email, status: 'syncing', error: undefined });
   // Studio drafts and the creator profile belong to the account, not the family.
   import('./studioApi').then((m) => m.loadStudio()).catch(() => {});
+  // Roles (family, creator, organizer) belong to the account too.
+  import('./roles').then((m) => m.loadMyRoles()).catch(() => {});
   try {
     const { data, error } = await supabase.from('family_members').select('family_id, families(name)').eq('user_id', userId).maybeSingle();
     if (error) throw error;
@@ -460,9 +463,10 @@ export async function signIn(email: string, password: string) {
 }
 
 /** Returns true when the account needs email confirmation before signing in. */
-export async function signUp(email: string, password: string): Promise<boolean> {
+/** Create an account with the roles picked on the form (the server stores them). */
+export async function signUp(email: string, password: string, roles: string[] = ['family']): Promise<boolean> {
   if (!supabase) throw new Error('Cloud sync isn’t set up for this build.');
-  const { data, error } = await supabase.auth.signUp({ email: email.trim(), password });
+  const { data, error } = await supabase.auth.signUp({ email: email.trim(), password, options: { data: { roles } } });
   if (error) throw new Error(friendlyError(error));
   return !data.session;
 }
@@ -473,6 +477,7 @@ export async function signOut(keepData: boolean) {
   await push().catch(() => {});
   await supabase?.auth.signOut();
   account().reset();
+  useRoles.getState().reset();
   base = {};
   await AsyncStorage.removeItem(BASE_KEY);
   if (!keepData) {
