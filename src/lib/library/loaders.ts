@@ -46,6 +46,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   'wikijunior-ancient-civilizations': () => import('./content/wikijunior-ancient-civilizations.json'),
   'wikijunior-big-cats': () => import('./content/wikijunior-big-cats.json'),
   'wikijunior-bugs': () => import('./content/wikijunior-bugs.json'),
+  'wikijunior-dinosaurs': () => import('./content/wikijunior-dinosaurs.json'),
   'wikijunior-europe': () => import('./content/wikijunior-europe.json'),
   'wikijunior-solar-system': () => import('./content/wikijunior-solar-system.json'),
 };
