@@ -10,7 +10,7 @@ import { doneFor, forChild } from '@/lib/curriculum';
 import { formatDate } from '@/lib/dates';
 import { uid } from '@/lib/id';
 import { LEVEL_LABEL, planLevels, planThemes } from '@/lib/package';
-import { CURRICULUM_PRESETS, paceSummary, pacing } from '@/lib/pacing';
+import { CURRICULUM_PRESETS, paceSummary, pacing, rateWords } from '@/lib/pacing';
 import { parseCount } from '@/lib/parse';
 import { PHILOSOPHY_INFO } from '@/lib/quiz';
 import { SUBJECT_LIST, SUBJECTS, subjectLabel } from '@/lib/subjects';
@@ -28,6 +28,7 @@ const STATE_LABEL = {
   behind: { text: 'Re-paced', emoji: '🌿' },
   done: { text: 'Finished', emoji: '🎓' },
   not_started: { text: 'Starts soon', emoji: '⏳' },
+  overdue: { text: 'Behind schedule', emoji: '🗓️' },
 } as const;
 
 export default function CurriculumHub() {
@@ -289,7 +290,7 @@ function CoopInfo({ curriculum: k, onLeave }: { curriculum: Curriculum; onLeave:
 function KidProgress({ curriculum, childId, named }: { curriculum: Curriculum; childId: string; named: boolean }) {
   const c = useColors();
   const kid = useStore((s) => s.children.find((x) => x.id === childId));
-  const { adjustLessons } = useStore.getState();
+  const { adjustLessons, upsertCurriculum } = useStore.getState();
   const done = doneFor(curriculum, childId);
   const p = pacing(forChild(curriculum, childId), undefined);
   const st = STATE_LABEL[p.state];
@@ -306,10 +307,19 @@ function KidProgress({ curriculum, childId, named }: { curriculum: Curriculum; c
     <Stack gap={4} style={named ? { borderTopWidth: 1, borderColor: c.border, paddingTop: space.sm } : undefined}>
       <Row style={{ justifyContent: 'space-between' }} wrap>
         <T v="label" style={{ flex: 1 }}>{named ? `${kid?.avatar ?? ''} ${kid?.name ?? 'Student'} · ` : ''}{done} / {curriculum.totalLessons} lessons</T>
-        <Pill text={`${st.emoji} ${st.text}`} bg={p.state === 'behind' ? c.accentSoft : c.primarySoft} fg={p.state === 'behind' ? c.accentInk : c.text} />
+        <Pill text={`${st.emoji} ${st.text}`} bg={p.state === 'behind' || p.state === 'overdue' ? c.accentSoft : c.primarySoft} fg={p.state === 'behind' || p.state === 'overdue' ? c.accentInk : c.text} />
       </Row>
       <Progress value={done / curriculum.totalLessons} />
       <T v="caption" style={{ fontWeight: '700' }}>{summary.lead}</T>
+      {p.state === 'overdue' && p.projectedFinish ? (
+        <Card tint={c.accentSoft}>
+          <T v="label" color={c.accentInk}>Behind schedule — extend the end date to {formatDate(p.projectedFinish, { month: 'short', day: 'numeric', year: 'numeric' })}?</T>
+          <T v="caption" color={c.accentInk}>That keeps {rateWords(p.lessonsPerWeek)}{named ? ` for ${kid?.name ?? 'this student'}` : ''}.</T>
+          <Row wrap>
+            <Button size="sm" title={`Extend to ${formatDate(p.projectedFinish, { month: 'short', day: 'numeric' })}`} onPress={() => upsertCurriculum({ ...curriculum, targetEndDate: p.projectedFinish! })} />
+          </Row>
+        </Card>
+      ) : null}
       {summary.details.length ? (
         details ? (
           <Stack gap={2}>
