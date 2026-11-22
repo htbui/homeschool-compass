@@ -654,11 +654,32 @@ describe('reviews', () => {
     expect(ok(await anon.from('reviews').select('id').eq('id', rid))).toHaveLength(1);
     // One review per family per curriculum.
     expect((await review(c, pond)).error).toBeTruthy();
-    // After buying it, saving the review again derives the badge.
+    // Buying it afterwards turns the badge on by itself, without editing the review.
     ok(await buy(c.c, { listingId: pond }));
-    expect(ok(await c.c.from('reviews').update({ body: 'Even better now that we bought the plan.' }).eq('id', rid).select('verified').single())).toEqual({ verified: true });
+    expect(ok(await anon.from('reviews').select('verified').eq('id', rid).single())).toEqual({ verified: true });
+    // Saving the review again keeps it, and it still can't be switched off by hand.
+    expect(ok(await c.c.from('reviews').update({ body: 'Even better now that we bought the plan.', verified: false }).eq('id', rid).select('verified').single())).toEqual({ verified: true });
     const verified = ok(await review(a, pond)) as { verified: boolean };
     expect(verified.verified).toBe(true);
+  });
+
+  it('turn verified when a pending (delayed) payment settles or a gift is claimed, not before', async () => {
+    const f = await family('rev-late');
+    const r = ok(await review(f, birds)) as { id: string; verified: boolean };
+    expect(r.verified).toBe(false);
+    // A checkout still waiting for payment isn't a purchase yet.
+    const order = JSON.parse(sql(`select public.checkout_record(${lit(f.fid)}, ${lit(f.uid)}, 'listing', ${lit(birds)}, null, 'esa', 'pending', false, null)`)) as { order_id: string };
+    expect(ok(await anon.from('reviews').select('verified').eq('id', r.id).single())).toEqual({ verified: false });
+    sql(`select public.settle_order(null, true, ${lit(order.order_id)})`);
+    expect(ok(await anon.from('reviews').select('verified').eq('id', r.id).single())).toEqual({ verified: true });
+    // Another family's purchase never verifies this family's review, and a cancelled one doesn't either.
+    const g = await family('rev-other');
+    const r2 = ok(await review(g, pricey)) as { id: string };
+    ok(await buy(f.c, { listingId: pricey }));
+    expect(ok(await anon.from('reviews').select('verified').eq('id', r2.id).single())).toEqual({ verified: false });
+    const o2 = JSON.parse(sql(`select public.checkout_record(${lit(g.fid)}, ${lit(g.uid)}, 'listing', ${lit(pricey)}, null, 'esa', 'pending', false, null)`)) as { order_id: string };
+    sql(`select public.settle_order(null, false, ${lit(o2.order_id)})`);
+    expect(ok(await anon.from('reviews').select('verified').eq('id', r2.id).single())).toEqual({ verified: false });
   });
 
   it('show progress worked out from the family’s own plan, never typed in', async () => {

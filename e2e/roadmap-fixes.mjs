@@ -1,10 +1,11 @@
 // Roadmap fixes from the Compass, Studio and Marketplace test suites, on the
 // local-only web build: wrong-PIN throttling (kid and parent, survives a reload,
 // a grown-up can unlock a kid), the "behind schedule" prompt for a curriculum
-// past its end date, and spreadsheet import reading "30 min" and "Theme: Easy".
+// past its end date, spreadsheet import reading "30 min" and "Theme: Easy", and a
+// review written before owning the curriculum turning verified when it lands.
 // Run: `EXPO_PUBLIC_FREERANGE_LOCAL_ONLY=1 npx expo start --web --port 8094`, then
 // `BASE_URL=http://localhost:8094 node e2e/roadmap-fixes.mjs` (W=390 H=844 for phone size).
-import { ADA, click, day, expect, expectNot, finish, goto, load, log, OUT, page, pin, run, scenario, seed, sleep, store, W, bodyText } from './compass-helpers.mjs';
+import { ADA, click, clickLabel, day, expect, expectNot, fill, finish, goto, load, log, OUT, page, pin, run, scenario, seed, sleep, store, W, bodyText } from './compass-helpers.mjs';
 
 const locks = () => page.evaluate(() => JSON.parse(localStorage.getItem('freerange-pinlock') ?? '{}').state?.locks ?? {});
 const noSideScroll = async (label) => log(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), `${label}: no sideways scrolling`);
@@ -18,6 +19,8 @@ const keyDisabled = (d) => page.evaluate((d) => {
   return el ? el.getAttribute('aria-disabled') === 'true' || el.disabled === true : null;
 }, d);
 const wrongTimes = async (n, code) => { for (let i = 0; i < n; i++) { await pin(code); await sleep(500); } };
+
+const AESOP = 'l-lib-aesop-for-children';
 
 async function journeys() {
   await load(seed);
@@ -141,6 +144,20 @@ async function journeys() {
   const ls = pkg?.units[0].lessons ?? [];
   log(ls.map((l) => l.minutes).join() === '30,90,45', `“30 min”, “1h 30m”, “45 minutes” read as minutes (${ls.map((l) => l.minutes).join()})`);
   log(ls[0]?.themes?.[0]?.theme === 'Easy' && ls[0]?.versions?.easier?.steps[0] === 'Easier step', 'a theme called “Easy” stays a theme next to the easier level');
+
+  scenario('A review written before getting the curriculum turns verified when it lands');
+  await goto(`/listing/${AESOP}`);
+  await click('Write a review');
+  await expect('won’t carry a verified-purchase badge', 'not owned yet, so no badge promised');
+  await clickLabel('4 stars');
+  await fill("What worked, what didn't, and who it's best for.", `Read these before we owned them ${run}.`);
+  await click('Post review', { exact: true });
+  await expect('4.0 · 1 review');
+  await expectNot('Verified purchase', 'no badge before owning it');
+  await click('Get it free', { exact: true });
+  await expect('It’s in your library');
+  await click('Later', { exact: true });
+  await expect('Verified purchase', 'badge appears once it’s owned, without editing the review');
 }
 
 await finish(journeys, 'roadmap-fixes');

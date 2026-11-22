@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { create } from 'zustand';
 
-import { reviewProgress, withReviews, type Listing, type Review } from '@/lib/market';
+import { reviewProgress, verifyMyReview, withReviews, type Listing, type Review } from '@/lib/market';
 import type { Bundle } from '@/lib/pricing';
 import { libraryListings } from '@/lib/library';
 
@@ -43,13 +43,17 @@ export function useCatalog(): { listings: Listing[]; reviews: Review[]; source: 
   const reviews = useMarket((s) => s.reviews);
   const source = useMarket((s) => s.source);
   const myListings = useStore((s) => s.myListings);
-  const myReviews = useStore((s) => s.myReviews);
+  const savedReviews = useStore((s) => s.myReviews);
   const votes = useStore((s) => s.helpfulVotes);
   const curricula = useStore((s) => s.curricula);
+  const purchases = useStore((s) => s.purchases);
 
   return useMemo(() => {
     const mineIds = new Set(myListings.map((l) => l.id));
-    const catalogReviewIds = new Set(reviews.map((r) => r.id));
+    const catalogReviews = new Map(reviews.map((r) => [r.id, r]));
+    const catalogReviewIds = new Set(catalogReviews.keys());
+    // The badge follows purchases made after the review was written.
+    const myReviews = savedReviews.map((r) => verifyMyReview(r, purchases, catalogReviews.get(r.id)));
     const myReviewIds = new Set(myReviews.map((r) => r.id));
     // My reviews the catalog doesn't know about yet still count toward the rating.
     const pending = myReviews.filter((r) => !catalogReviewIds.has(r.id));
@@ -62,7 +66,7 @@ export function useCatalog(): { listings: Listing[]; reviews: Review[]; source: 
       source === 'sample' && votes.includes(r.id) ? { ...r, helpful: r.helpful + 1 } : r,
     );
     return { listings: merged, reviews: allReviews, source };
-  }, [listings, reviews, source, myListings, myReviews, votes, curricula]);
+  }, [listings, reviews, source, myListings, savedReviews, votes, curricula, purchases]);
 }
 
 /** Bundles to show: the live ones, plus any this device's Studio made without an account. */

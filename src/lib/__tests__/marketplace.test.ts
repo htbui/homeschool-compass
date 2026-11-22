@@ -7,10 +7,12 @@ import {
   gradeRangeLabel,
   listingIssues,
   matchListing,
+  ownsListing,
   ratingSummary,
   reviewProgress,
   sortListings,
   sortReviews,
+  verifyMyReview,
   withReviews,
   type Listing,
   type Review,
@@ -174,6 +176,19 @@ describe('matching a family', () => {
 });
 
 describe('reviews', () => {
+  it('re-derive "verified purchase" on my own review when the purchase lands after it', () => {
+    const mine = R('r1', { listingId: 'l1' });
+    expect(verifyMyReview(mine, [])).toBe(mine);
+    // A checkout waiting for payment doesn't count; once paid (or free) it does.
+    expect(verifyMyReview(mine, [{ listingId: 'l1', status: 'pending' }]).verified).toBe(false);
+    expect(verifyMyReview(mine, [{ listingId: 'l1', status: 'paid' }]).verified).toBe(true);
+    expect(verifyMyReview(mine, [{ listingId: 'l1', status: 'free' }]).verified).toBe(true);
+    expect(verifyMyReview(mine, [{ listingId: 'other', status: 'paid' }]).verified).toBe(false);
+    // The server's copy wins when it already says verified (e.g. bought on another device).
+    expect(verifyMyReview(mine, [], { verified: true }).verified).toBe(true);
+    expect(ownsListing([{ listingId: 'l1', status: 'pending' }], 'l1')).toBe(false);
+  });
+
   it('summarize to nothing when there are none', () => {
     expect(ratingSummary([])).toEqual({ avg: 0, count: 0, histogram: { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 } });
     expect(withReviews(base, [])).toBe(base);
