@@ -41,7 +41,7 @@ export function RoleSwitcher({ variant = 'header' }: { variant?: 'header' | 'sid
               aria-checked={on}
               accessibilityLabel={on ? `${ROLE_INFO[r].label} (current role)` : `Switch to ${ROLE_INFO[r].label}`}
               onPress={() => (on ? undefined : switchRole(r))}
-              style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: space.sm, minHeight: 36, paddingHorizontal: space.sm, borderRadius: 10, borderWidth: 1, borderColor: on ? c.primary : 'transparent', backgroundColor: on ? c.primarySoft : 'transparent', opacity: pressed ? 0.75 : 1 })}>
+              style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', gap: space.sm, minHeight: 44, paddingHorizontal: space.sm, borderRadius: 10, borderWidth: 1, borderColor: on ? c.primary : 'transparent', backgroundColor: on ? c.primarySoft : 'transparent', opacity: pressed ? 0.75 : 1 })}>
               <Text style={{ fontSize: 15 }}>{ROLE_INFO[r].icon}</Text>
               <Text style={{ color: c.text, fontSize: 14, fontWeight: on ? '700' : '500', fontFamily: fonts.body }}>{ROLE_INFO[r].label}</Text>
             </Pressable>

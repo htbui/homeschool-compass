@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
+import { parentRoute } from '../nav';
 import { BADGE_LABEL, badgeList, basicsMissing, CHILD_SAFETY_POLICY, CODE_OF_CONDUCT, credentialState, emptyOrganizerDraft, latestByKind, placeLine, POLICY_VERSION, validPhone, type Credential } from '../organizer';
 import {
   costLabel, draftFromRow, emptyProgram, evenSplit, programActions, programAges, programFromRow, programPlace, programProblems, publicFromRow, scheduleLabel, splitLabel, splitProblem, submitMessage, toRow, type ProgramDraft,
@@ -76,6 +77,14 @@ describe('roles', () => {
     expect(roleOfPath('/records/hours')).toBe('family');
     expect(roleOfPath('/settings')).toBeUndefined();
     expect(roleOfPath('/studios')).toBeUndefined();
+  });
+
+  it('back buttons in the new areas go up to their home, then Community', () => {
+    expect(parentRoute('/organizer/program/abc')).toEqual({ href: '/organizer', label: 'Programs' });
+    expect(parentRoute('/organizer/verification')).toEqual({ href: '/organizer', label: 'Programs' });
+    expect(parentRoute('/programs/123')).toEqual({ href: '/programs', label: 'Programs' });
+    expect(parentRoute('/programs')).toEqual({ href: '/community', label: 'Community' });
+    expect(parentRoute('/studio/sales')).toEqual({ href: '/studio', label: 'Studio' });
   });
 
   it('switching needs two roles and is never available in kid mode', () => {
