@@ -1,0 +1,1663 @@
+{
+  "key": "story-of-modern-france",
+  "seller": "H. A. Guerber",
+  "title": "The Story of Modern France",
+  "sourceTitle": "The Story of Modern France",
+  "author": "H. A. Guerber",
+  "year": 1910,
+  "sourceUrl": "https://archive.org/details/storyofmodernfra00guer",
+  "readUrl": "https://archive.org/details/storyofmodernfra00guer/page/n19/mode/1up",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "Published 1910 by American Book Company; the scan's title-page verso reads 'Copyright, 1910, by H. A. Guerber.' Published before 1931, so public domain in the USA. Not on Project Gutenberg (checked the PGLAF mirror's GUTINDEX.ALL on 2026-11-20; gutenberg.org itself returned 503). Lessons link to the Internet Archive scan storyofmodernfra00guer (Library of Congress copy; archive.org metadata: 'The Library of Congress is unaware of any copyright restrictions for this item'); the loans API reports is_readable true and is_login_required false (checked 2026-11-21). Chapter start pages were matched to the scan's OCR. No text is reproduced; lesson steps, questions and answers are Freerange's own.",
+  "subjects": [
+    "history",
+    "geography"
+  ],
+  "gradeMin": 5,
+  "gradeMax": 8,
+  "philosophies": [
+    "classical",
+    "charlotte_mason"
+  ],
+  "lessonsPerWeek": 4,
+  "minutesPerLesson": 25,
+  "parentInvolvement": "medium",
+  "familyStyle": true,
+  "cover": "🗼",
+  "color": "#8C2F39",
+  "description": "The sequel to The Story of Old France: H. A. Guerber's 1910 history carries the story from the death of Louis XIV through Louis XV, the French Revolution, Napoleon's rise and fall, the restored kings, Napoleon III, the Franco-Prussian War, and the early Third Republic up to 1910. It suits grades 5–8 and can be read by siblings together. Each day you read one chapter aloud (or an older child reads it alone), your child narrates it back, finds the places on a map, and adds the dates to a timeline. The full scanned book is free online.",
+  "includes": [
+    "68 lessons in 8 units, one chapter per lesson",
+    "Link to the exact page where each chapter starts in the free scanned book",
+    "Narration prompt, map work, and timeline entry for each lesson",
+    "Comprehension questions with answers",
+    "Parent notes on the Revolution's violence, colonial views, and the Dreyfus Affair"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: Louis XV and the Old Regime (Chapters 1–9)",
+      "lessons": [
+        {
+          "title": "Chapter 1: The Old Monarchy",
+          "steps": [
+            "Read Chapter I, \"The Old Monarchy,\" aloud together (starts p. 11)",
+            "Narration: tell how France was governed before 1715 and who the three estates were",
+            "Map work: Find France's borders: the Atlantic, the Alps, the Pyrenees, and the Rhine",
+            "Timeline: Add \"Louis XIV dies (1715)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter I (p. 11)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n19/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which Germanic tribe gave France its name?",
+            "Which ancient people gave France its language and civilization?"
+          ],
+          "answers": [
+            "The Franks",
+            "The Romans (with Latin)"
+          ],
+          "notes": "This chapter reviews The Story of Old France; it's a good bridge if you read that book first."
+        },
+        {
+          "title": "Chapter 2: The Minority of Louis XV",
+          "steps": [
+            "Read Chapter II, \"The Minority of Louis XV,\" aloud together (starts p. 16)",
+            "Narration: tell what happened when five-year-old Louis XV became king",
+            "Map work: Find Paris and Versailles",
+            "Timeline: Add \"Regency of the Duke of Orleans (1715–1723)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter II (p. 16)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n24/mode/1up"
+            }
+          ],
+          "questions": [
+            "How old was Louis XV when he became king?",
+            "Who became regent?"
+          ],
+          "answers": [
+            "Five",
+            "Philip, Duke of Orleans"
+          ]
+        },
+        {
+          "title": "Chapter 3: War of the Austrian Succession",
+          "steps": [
+            "Read Chapter III, \"War of the Austrian Succession,\" aloud together (starts p. 23)",
+            "Narration: tell about Louis XV's marriage and the war over Austria's throne",
+            "Map work: Find Austria, Poland, and Fontenoy (in Belgium)",
+            "Timeline: Add \"Louis XV marries Marie Leszczynska (1725); War of the Austrian Succession (1740–1748)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter III (p. 23)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n31/mode/1up"
+            }
+          ],
+          "questions": [
+            "Whom did Louis XV marry?",
+            "Why was the Spanish princess sent home?"
+          ],
+          "answers": [
+            "Marie, daughter of a dethroned King of Poland",
+            "She was too young; it would take years for her to grow up"
+          ]
+        },
+        {
+          "title": "Chapter 4: The Misgovernment of Louis XV",
+          "steps": [
+            "Read Chapter IV, \"The Misgovernment of Louis XV,\" aloud together (starts p. 28)",
+            "Narration: explain what a blank warrant (lettre de cachet) was and why it was unfair",
+            "Map work: Find the Bastille in Paris; find Canada, which France lost",
+            "Timeline: Add \"Seven Years' War; France gives Canada to England (1763)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IV (p. 28)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n36/mode/1up"
+            }
+          ],
+          "questions": [
+            "What was a lettre de cachet?",
+            "Which novel does Guerber suggest for the story of such a prisoner?"
+          ],
+          "answers": [
+            "A signed royal warrant with a blank line, used to imprison anyone without trial",
+            "A Tale of Two Cities by Charles Dickens"
+          ]
+        },
+        {
+          "title": "Chapter 5: Marriage of Marie Antoinette",
+          "steps": [
+            "Read Chapter V, \"Marriage of Marie Antoinette,\" aloud together (starts p. 33)",
+            "Narration: tell about the young Marie Antoinette and the last years of Louis XV",
+            "Map work: Find Vienna, Marie Antoinette's home",
+            "Timeline: Add \"Marie Antoinette marries the Dauphin (1770); Louis XV dies (1774)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V (p. 33)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n41/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Louis XV do when told a man had died of hunger?",
+            "When had the States-General last met?"
+          ],
+          "answers": [
+            "He shrugged his shoulders and passed on",
+            "1614"
+          ]
+        },
+        {
+          "title": "Chapter 6: Beginning of Louis XVI's Reign",
+          "steps": [
+            "Read Chapter VI, \"Beginning of Louis XVI's Reign,\" aloud together (starts p. 37)",
+            "Narration: describe Louis XVI's character",
+            "Map work: Find Versailles and the Trianon",
+            "Timeline: Add \"Louis XVI king (1774)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VI (p. 37)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n45/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did the young king and queen pray when Louis XV died?",
+            "Name one good quality of Louis XVI."
+          ],
+          "answers": [
+            "'Oh, God, guide us and protect us! We are too young to reign!'",
+            "Any of: pious, virtuous, modest, wanted to help the people"
+          ]
+        },
+        {
+          "title": "Chapter 7: Turgot's Ministry",
+          "steps": [
+            "Read Chapter VII, \"Turgot's Ministry,\" aloud together (starts p. 40)",
+            "Narration: tell how potatoes became popular in France and what Turgot tried to do",
+            "Map work: Find Limoges in central France, where Turgot had governed",
+            "Timeline: Add \"Turgot minister of finance (1774–1776)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII (p. 40)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n48/mode/1up"
+            }
+          ],
+          "questions": [
+            "How did Turgot save his province from hunger?",
+            "What trick made people want to grow potatoes?"
+          ],
+          "answers": [
+            "By planting potatoes",
+            "A potato field was guarded as if precious, so people stole and planted them"
+          ]
+        },
+        {
+          "title": "Chapter 8: The American Revolution",
+          "steps": [
+            "Read Chapter VIII, \"The American Revolution,\" aloud together (starts p. 43)",
+            "Narration: tell how France helped the American colonies",
+            "Map work: Find Paris, the Thirteen Colonies, and Yorktown",
+            "Timeline: Add \"France allies with the United States (1778); Yorktown (1781)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VIII (p. 43)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n51/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which American came to Paris to ask for help?",
+            "Why were the French eager to help?"
+          ],
+          "answers": [
+            "Benjamin Franklin",
+            "They were still sore about losing Canada to England"
+          ]
+        },
+        {
+          "title": "Chapter 9: The Queen's Necklace",
+          "steps": [
+            "Read Chapter IX, \"The Queen's Necklace,\" aloud together (starts p. 46)",
+            "Narration: tell the story of the Diamond Necklace and why it hurt the queen",
+            "Map work: Find Versailles",
+            "Timeline: Add \"Affair of the Diamond Necklace (1784–1786)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IX (p. 46)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n54/mode/1up"
+            }
+          ],
+          "questions": [
+            "For whom had the necklace first been ordered?",
+            "What did Marie Antoinette say the money would be better spent on?"
+          ],
+          "answers": [
+            "Madame du Barry, by Louis XV",
+            "Ships for the navy"
+          ],
+          "notes": "Marie Antoinette was innocent in this swindle; discuss how rumors can ruin someone's name."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: The French Revolution (Chapters 10–24)",
+      "lessons": [
+        {
+          "title": "Chapter 10: The Fall of the Bastille",
+          "steps": [
+            "Read Chapter X, \"The Fall of the Bastille,\" aloud together (starts p. 53)",
+            "Narration: tell how the States-General became the National Assembly and how the Bastille fell",
+            "Map work: Find the Bastille and the Tennis Court at Versailles",
+            "Timeline: Add \"States-General meets (May 1789); Bastille falls (July 14, 1789)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter X (p. 53)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n61/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did Louis XVI call the States-General?",
+            "What French holiday marks the fall of the Bastille?"
+          ],
+          "answers": [
+            "The government was out of money",
+            "July 14 (Bastille Day)"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 11: The Mob at Versailles",
+          "steps": [
+            "Read Chapter XI, \"The Mob at Versailles,\" aloud together (starts p. 61)",
+            "Narration: tell about the tricolor cockade and the march on Versailles",
+            "Map work: Trace the march from Paris to Versailles",
+            "Timeline: Add \"Women march on Versailles (October 1789)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XI (p. 61)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n69/mode/1up"
+            }
+          ],
+          "questions": [
+            "What colors were in the cockade Louis accepted?",
+            "Who was made general of the National Guard?"
+          ],
+          "answers": [
+            "Blue and red for Paris with the royal white between them",
+            "Lafayette"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 12: Death of Mirabeau",
+          "steps": [
+            "Read Chapter XII, \"Death of Mirabeau,\" aloud together (starts p. 66)",
+            "Narration: tell what the Assembly did to the Church and who Mirabeau was",
+            "Map work: Find Avignon, which France took from the Pope",
+            "Timeline: Add \"Church property seized (1789); Mirabeau dies (1791)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XII (p. 66)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n74/mode/1up"
+            }
+          ],
+          "questions": [
+            "What oath were priests required to take?",
+            "About how many priests took it?"
+          ],
+          "answers": [
+            "A 'civic oath' to the new law on the Church",
+            "About a tenth"
+          ]
+        },
+        {
+          "title": "Chapter 13: The Flight to Varennes",
+          "steps": [
+            "Read Chapter XIII, \"The Flight to Varennes,\" aloud together (starts p. 71)",
+            "Narration: tell how the royal family tried to escape and was caught",
+            "Map work: Trace the route from Paris to Varennes",
+            "Timeline: Add \"Flight to Varennes (June 1791)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XIII (p. 71)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n79/mode/1up"
+            }
+          ],
+          "questions": [
+            "How was Louis XVI recognized?",
+            "How was the Dauphin disguised?"
+          ],
+          "answers": [
+            "From his face, which was stamped on every coin",
+            "As a girl"
+          ]
+        },
+        {
+          "title": "Chapter 14: Mobs Raid the Tuileries",
+          "steps": [
+            "Read Chapter XIV, \"Mobs Raid the Tuileries,\" aloud together (starts p. 77)",
+            "Narration: tell about the attacks on the Tuileries and the end of the monarchy",
+            "Map work: Find the Tuileries palace and the Temple in Paris",
+            "Timeline: Add \"Tuileries stormed (August 10, 1792); France a republic (September 1792)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XIV (p. 77)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n85/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did the king say he would do when the mob made demands?",
+            "What did a man give the king to put on?"
+          ],
+          "answers": [
+            "All that the constitution prescribes, and nothing more",
+            "A red cap"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 15: The King's Trial",
+          "steps": [
+            "Read Chapter XV, \"The King's Trial,\" aloud together (starts p. 86)",
+            "Narration: tell how Louis XVI was tried",
+            "Map work: Find the Temple prison",
+            "Timeline: Add \"Trial of Louis XVI (December 1792)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XV (p. 86)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n94/mode/1up"
+            }
+          ],
+          "questions": [
+            "What were the deputies now calling the king?",
+            "What did his lawyer say he found among the judges?"
+          ],
+          "answers": [
+            "'Louis' or 'Louis Capet'",
+            "Nothing but accusers"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 16: The King's Execution",
+          "steps": [
+            "Read Chapter XVI, \"The King's Execution,\" aloud together (starts p. 88)",
+            "Narration: tell about Louis XVI's last day",
+            "Map work: Find the Place de la Concorde (then Place de la Revolution)",
+            "Timeline: Add \"Louis XVI executed (January 21, 1793)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XVI (p. 88)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n96/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Louis tell his son?",
+            "How old was the Dauphin?"
+          ],
+          "answers": [
+            "That he must forgive his oppressors",
+            "Not quite eight"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 17: Story of Charlotte Corday",
+          "steps": [
+            "Read Chapter XVII, \"Story of Charlotte Corday,\" aloud together (starts p. 92)",
+            "Narration: tell about the Vendee rising and Charlotte Corday",
+            "Map work: Find the Vendee and Normandy (Caen)",
+            "Timeline: Add \"Vendee revolt (1793); Marat killed (July 1793)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XVII (p. 92)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n100/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why were the Vendee royalists called Chouans?",
+            "Whom did Charlotte Corday kill?"
+          ],
+          "answers": [
+            "It means 'screech owls'; they hooted like owls as signals",
+            "Marat"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 18: The Queen Parted from her Children",
+          "steps": [
+            "Read Chapter XVIII, \"The Queen Parted from her Children,\" aloud together (starts p. 97)",
+            "Narration: tell how Marie Antoinette lived in the Temple and lost her son",
+            "Map work: Find the Temple and the Conciergerie",
+            "Timeline: Add \"The Dauphin taken from his mother (July 1793)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XVIII (p. 97)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n105/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who helped amuse and teach little Louis in prison?",
+            "To whom was the boy given?"
+          ],
+          "answers": [
+            "His sister and his aunt, Madam Elizabeth",
+            "A rough shoemaker named Simon"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 19: Death of Marie Antoinette",
+          "steps": [
+            "Read Chapter XIX, \"Death of Marie Antoinette,\" aloud together (starts p. 101)",
+            "Narration: tell about the queen's trial and how Madam Royal protected her",
+            "Map work: Find the Conciergerie",
+            "Timeline: Add \"Marie Antoinette executed (October 16, 1793)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XIX (p. 101)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n109/mode/1up"
+            }
+          ],
+          "questions": [
+            "How did Madam Royal behave when questioned?",
+            "Name one charge against the queen."
+          ],
+          "answers": [
+            "She would not say a word against her mother",
+            "Any of: meddling in government, giving bad advice, treating her son as king"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 20: Many Executions",
+          "steps": [
+            "Read Chapter XX, \"Many Executions,\" aloud together (starts p. 107)",
+            "Narration: tell about the Worship of Reason and the Reign of Terror",
+            "Map work: Find Toulon, where young Bonaparte made his name",
+            "Timeline: Add \"Worship of Reason (1793); Toulon retaken (December 1793)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XX (p. 107)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n115/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which church was turned into a Temple of Reason?",
+            "What did Junot say when a cannon ball scattered dirt on his paper?"
+          ],
+          "answers": [
+            "Notre Dame",
+            "That he would need no sand to dry the ink"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 21: Death of Madam Elizabeth",
+          "steps": [
+            "Read Chapter XXI, \"Death of Madam Elizabeth,\" aloud together (starts p. 111)",
+            "Narration: tell how Madam Elizabeth cared for her niece",
+            "Map work: Find the Temple again",
+            "Timeline: Add \"Madam Elizabeth executed (May 1794)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXI (p. 111)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n119/mode/1up"
+            }
+          ],
+          "questions": [
+            "How did Madam Elizabeth keep her niece healthy?",
+            "What did the princesses do to pass the time?"
+          ],
+          "answers": [
+            "Made her keep their rooms tidy and walk for exercise every day",
+            "Read devotional books, knitted, and sewed"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 22: Death of Robespierre",
+          "steps": [
+            "Read Chapter XXII, \"Death of Robespierre,\" aloud together (starts p. 113)",
+            "Narration: tell about the Festival of the Supreme Being and Robespierre's fall",
+            "Map work: Find the Field of Mars (Champ de Mars)",
+            "Timeline: Add \"Festival of the Supreme Being (June 1794); Robespierre falls (July 1794)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXII (p. 113)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n121/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who led the Festival of the Supreme Being?",
+            "What figures were burned at the festival?"
+          ],
+          "answers": [
+            "Robespierre",
+            "Straw figures of Atheism and Egotism"
+          ],
+          "notes": "The Revolution chapters describe mob violence and executions; preview them, and read aloud selectively with younger children."
+        },
+        {
+          "title": "Chapter 23: End of the Revolution",
+          "steps": [
+            "Read Chapter XXIII, \"End of the Revolution,\" aloud together (starts p. 119)",
+            "Narration: tell how French armies did in 1795 and how the Convention ended",
+            "Map work: Find Holland and the Zuider Zee",
+            "Timeline: Add \"French conquer Holland (1795); Directory begins\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXIII (p. 119)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n127/mode/1up"
+            }
+          ],
+          "questions": [
+            "How did French cavalry capture the Dutch fleet?",
+            "Which countries made peace with France in 1795?"
+          ],
+          "answers": [
+            "The ships were frozen fast in the ice",
+            "Prussia and Spain"
+          ]
+        },
+        {
+          "title": "Chapter 24: The Orphans of the Temple",
+          "steps": [
+            "Read Chapter XXIV, \"The Orphans of the Temple,\" aloud together (starts p. 123)",
+            "Narration: tell what became of the Dauphin and his sister",
+            "Map work: Find Vienna, where Madam Royal was sent",
+            "Timeline: Add \"Louis XVII dies (1795)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXIV (p. 123)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n131/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Royalists call the little Dauphin after his father's death?",
+            "Where was Madam Royal sent?"
+          ],
+          "answers": [
+            "Louis XVII",
+            "To Austria (Vienna)"
+          ],
+          "notes": "A very sad chapter about a child's neglect and death."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Bonaparte's Rise (Chapters 25–32)",
+      "lessons": [
+        {
+          "title": "Chapter 25: The Youth of Napoleon",
+          "steps": [
+            "Read Chapter XXV, \"The Youth of Napoleon,\" aloud together (starts p. 127)",
+            "Narration: tell about Napoleon's boyhood and his rise",
+            "Map work: Find Corsica and Brienne",
+            "Timeline: Add \"Napoleon born (1769); Directory (1795–1799)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXV (p. 127)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n135/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where was Napoleon born?",
+            "What furniture did the Directors find in the Luxembourg palace?"
+          ],
+          "answers": [
+            "Corsica",
+            "None; they borrowed a pine table and straw chairs"
+          ]
+        },
+        {
+          "title": "Chapter 26: Bonaparte in Italy",
+          "steps": [
+            "Read Chapter XXVI, \"Bonaparte in Italy,\" aloud together (starts p. 132)",
+            "Narration: tell how Bonaparte won over his army in Italy",
+            "Map work: Find Nice, the Alps, and Lodi",
+            "Timeline: Add \"Bonaparte's Italian campaign (1796)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXVI (p. 132)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n140/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did an officer say after Bonaparte's first council?",
+            "What did Bonaparte promise his ragged soldiers?"
+          ],
+          "answers": [
+            "'Gentlemen, we have found our master!'",
+            "The most fertile country in the world, with honor, glory, and riches"
+          ]
+        },
+        {
+          "title": "Chapter 27: End of the Italian War",
+          "steps": [
+            "Read Chapter XXVII, \"End of the Italian War,\" aloud together (starts p. 135)",
+            "Narration: tell about the bridge at Arcole and the peace with Austria",
+            "Map work: Find Arcole, Mantua, and Venice",
+            "Timeline: Add \"Arcole (1796); Treaty of Campo Formio (1797)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXVII (p. 135)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n143/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Bonaparte do at the bridge of Arcole?",
+            "Which Austrian stronghold did he besiege?"
+          ],
+          "answers": [
+            "Seized a flag and led his men across",
+            "Mantua"
+          ]
+        },
+        {
+          "title": "Chapter 28: Expedition to Egypt",
+          "steps": [
+            "Read Chapter XXVIII, \"Expedition to Egypt,\" aloud together (starts p. 141)",
+            "Narration: tell about the Egyptian expedition and the battle of the Nile",
+            "Map work: Find Malta, Alexandria, Cairo, and the pyramids",
+            "Timeline: Add \"Battle of the Pyramids and battle of the Nile (1798)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXVIII (p. 141)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n149/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did Bonaparte want to conquer Egypt?",
+            "Which English admiral hunted the French fleet?"
+          ],
+          "answers": [
+            "To block England's shortest way to India",
+            "Nelson"
+          ]
+        },
+        {
+          "title": "Chapter 29: Bonaparte's Coup d'Etat",
+          "steps": [
+            "Read Chapter XXIX, \"Bonaparte's Coup d'Etat,\" aloud together (starts p. 147)",
+            "Narration: tell how Bonaparte returned from Egypt and took power",
+            "Map work: Trace a ship's route from Egypt to southern France, then find St. Cloud near Paris",
+            "Timeline: Add \"Coup of 18 Brumaire (November 1799)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXIX (p. 147)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n155/mode/1up"
+            }
+          ],
+          "questions": [
+            "How did Bonaparte learn of the troubles in France?",
+            "Whom did he leave in charge in Egypt?"
+          ],
+          "answers": [
+            "An English officer, Sir Sidney Smith, sent him a bundle of newspapers",
+            "General Kleber"
+          ]
+        },
+        {
+          "title": "Chapter 30: The Consulate",
+          "steps": [
+            "Read Chapter XXX, \"The Consulate,\" aloud together (starts p. 151)",
+            "Narration: tell how the Consulate worked and what Bonaparte said about parties",
+            "Map work: Find Paris and the Tuileries",
+            "Timeline: Add \"Consulate (1799); plebiscite approves it\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXX (p. 151)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n159/mode/1up"
+            }
+          ],
+          "questions": [
+            "What was Bonaparte's title in the new government?",
+            "What did he say about parties?"
+          ],
+          "answers": [
+            "First Consul",
+            "No Jacobins, no Royalists, only Frenchmen"
+          ]
+        },
+        {
+          "title": "Chapter 31: Second Italian Campaign",
+          "steps": [
+            "Read Chapter XXXI, \"Second Italian Campaign,\" aloud together (starts p. 156)",
+            "Narration: tell about crossing the Alps and the battle of Marengo",
+            "Map work: Trace the route over the Great St. Bernard Pass to Marengo",
+            "Timeline: Add \"Battle of Marengo (1800)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXI (p. 156)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n164/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which pass did the army cross?",
+            "Whose death spoiled Bonaparte's joy at Marengo?"
+          ],
+          "answers": [
+            "The St. Bernard",
+            "General Desaix"
+          ]
+        },
+        {
+          "title": "Chapter 32: Murder of the Duke of Enghien",
+          "steps": [
+            "Read Chapter XXXII, \"Murder of the Duke of Enghien,\" aloud together (starts p. 161)",
+            "Narration: tell about the plots against Bonaparte and the Duke of Enghien",
+            "Map work: Find Boulogne and the English Channel",
+            "Timeline: Add \"Bonaparte consul for life (1802); Enghien executed (1804)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXII (p. 161)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n169/mode/1up"
+            }
+          ],
+          "questions": [
+            "What was set off in a street to kill Bonaparte in 1800?",
+            "Why did Bonaparte gather a camp at Boulogne?"
+          ],
+          "answers": [
+            "An 'infernal machine' (a bomb)",
+            "To prepare to invade England"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: The Empire of Napoleon (Chapters 33–44)",
+      "lessons": [
+        {
+          "title": "Chapter 33: The First Empire",
+          "steps": [
+            "Read Chapter XXXIII, \"The First Empire,\" aloud together (starts p. 166)",
+            "Narration: tell about Napoleon's crowning and his family",
+            "Map work: Find Notre Dame",
+            "Timeline: Add \"Empire proclaimed and coronation (1804)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXIII (p. 166)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n174/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Napoleon's mother say when he held out his hand to her?",
+            "To whom did Napoleon say he owed everything?"
+          ],
+          "answers": [
+            "That it was his duty to kiss the hand of the mother who gave him life",
+            "His mother"
+          ]
+        },
+        {
+          "title": "Chapter 34: The Battle of Austerlitz",
+          "steps": [
+            "Read Chapter XXXIV, \"The Battle of Austerlitz,\" aloud together (starts p. 171)",
+            "Narration: tell about Trafalgar and Austerlitz",
+            "Map work: Find Trafalgar and Austerlitz",
+            "Timeline: Add \"Trafalgar and Austerlitz (1805)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXIV (p. 171)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n179/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which inventor offered steamboats to France?",
+            "Name one way people proposed to cross the Channel."
+          ],
+          "answers": [
+            "Fulton (and Papin)",
+            "Any of: balloons, a tunnel under the sea"
+          ]
+        },
+        {
+          "title": "Chapter 35: Entry into Berlin",
+          "steps": [
+            "Read Chapter XXXV, \"Entry into Berlin,\" aloud together (starts p. 177)",
+            "Narration: tell how Napoleon defeated Prussia",
+            "Map work: Find Jena and Berlin",
+            "Timeline: Add \"Jena (1806); Continental Blockade\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXV (p. 177)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n185/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which queen did Napoleon's newspapers insult?",
+            "Which nations formed the Fourth Coalition?"
+          ],
+          "answers": [
+            "Queen Louise of Prussia",
+            "England, Prussia, and Russia"
+          ]
+        },
+        {
+          "title": "Chapter 36: Death of Queen Louise",
+          "steps": [
+            "Read Chapter XXXVI, \"Death of Queen Louise,\" aloud together (starts p. 181)",
+            "Narration: tell about the meeting on the raft at Tilsit",
+            "Map work: Find Warsaw, Eylau, Friedland, and Tilsit on the Niemen",
+            "Timeline: Add \"Treaty of Tilsit (1807)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXVI (p. 181)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n189/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where did Napoleon and Alexander meet?",
+            "What did Alexander say first?"
+          ],
+          "answers": [
+            "On a raft in the river Niemen",
+            "'I hate the English as much as you do!'"
+          ]
+        },
+        {
+          "title": "Chapter 37: Jerome's Marriages",
+          "steps": [
+            "Read Chapter XXXVII, \"Jerome's Marriages,\" aloud together (starts p. 185)",
+            "Narration: tell how Napoleon ruled at the height of his power",
+            "Map work: Find the Arc de Triomphe and the Madeleine",
+            "Timeline: Add \"Arc de Triomphe begun (1806)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXVII (p. 185)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n193/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did Talleyrand leave Napoleon's service?",
+            "What did the 'Temple of Glory' become?"
+          ],
+          "answers": [
+            "Napoleon's arrogance and rudeness became unbearable",
+            "The Church of the Madeleine"
+          ]
+        },
+        {
+          "title": "Chapter 38: Josephine Divorced",
+          "steps": [
+            "Read Chapter XXXVIII, \"Josephine Divorced,\" aloud together (starts p. 190)",
+            "Narration: tell about the war in Spain and Napoleon's divorce",
+            "Map work: Find Spain, Portugal, and Madrid",
+            "Timeline: Add \"Peninsular War begins (1808); Josephine divorced (1809)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXVIII (p. 190)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n198/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which English general fought the French in Spain?",
+            "What did Napoleon later say the Spanish war did?"
+          ],
+          "answers": [
+            "Wellesley (later Wellington), and Sir John Moore",
+            "Divided his strength, opened a way for the English, and hurt his reputation"
+          ]
+        },
+        {
+          "title": "Chapter 39: Napoleon's Second Marriage",
+          "steps": [
+            "Read Chapter XXXIX, \"Napoleon's Second Marriage,\" aloud together (starts p. 196)",
+            "Narration: tell about Marie Louise and the King of Rome",
+            "Map work: Find Vienna and the Tuileries",
+            "Timeline: Add \"Napoleon marries Marie Louise (1810); King of Rome born (1811)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXIX (p. 196)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n204/mode/1up"
+            }
+          ],
+          "questions": [
+            "Whom did Napoleon marry second?",
+            "Who first agreed to the marriage for Austria?"
+          ],
+          "answers": [
+            "Marie Louise of Austria",
+            "The Austrian emperor and his minister Metternich"
+          ]
+        },
+        {
+          "title": "Chapter 40: The Russian Campaign",
+          "steps": [
+            "Read Chapter XL, \"The Russian Campaign,\" aloud together (starts p. 201)",
+            "Narration: list the reasons Guerber gives for Napoleon's downfall",
+            "Map work: Trace the march from the Niemen to Moscow",
+            "Timeline: Add \"Invasion of Russia (1812)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XL (p. 201)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n209/mode/1up"
+            }
+          ],
+          "questions": [
+            "Name two reasons for Napoleon's downfall.",
+            "Which nations began the Sixth Coalition?"
+          ],
+          "answers": [
+            "Any two of: measureless ambition, refusing advice, the Continental Blockade, the war in Spain, attacking Russia",
+            "England, Russia, and Spain"
+          ]
+        },
+        {
+          "title": "Chapter 41: The Retreat!",
+          "steps": [
+            "Read Chapter XLI, \"The Retreat!,\" aloud together (starts p. 204)",
+            "Narration: tell about the burning of Moscow and the retreat",
+            "Map work: Trace the long road back from Moscow to the Niemen River",
+            "Timeline: Add \"Moscow burns; retreat (1812)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLI (p. 204)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n212/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who set Moscow on fire?",
+            "Why did the retreat go so badly?"
+          ],
+          "answers": [
+            "The Russians themselves",
+            "Early winter, snow, little food, and troops not equipped for cold"
+          ]
+        },
+        {
+          "title": "Chapter 42: The Campaign of 1813",
+          "steps": [
+            "Read Chapter XLII, \"The Campaign of 1813,\" aloud together (starts p. 209)",
+            "Narration: tell how Europe rose against Napoleon in 1813",
+            "Map work: Find Lutzen, Bautzen, Dresden, and Leipzig",
+            "Timeline: Add \"Battle of the Nations at Leipzig (1813)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLII (p. 209)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n217/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Prussian women give for the war?",
+            "What saying meant 'a lie'?"
+          ],
+          "answers": [
+            "Their hair and wedding rings",
+            "'As false as the bulletin'"
+          ]
+        },
+        {
+          "title": "Chapter 43: The Campaign of 1814",
+          "steps": [
+            "Read Chapter XLIII, \"The Campaign of 1814,\" aloud together (starts p. 213)",
+            "Narration: tell how the allies invaded France",
+            "Map work: Mark the three invading armies heading for Paris",
+            "Timeline: Add \"Allies enter Paris (1814)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLIII (p. 213)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n221/mode/1up"
+            }
+          ],
+          "questions": [
+            "What borders did the allies offer to leave France?",
+            "What did Napoleon answer?"
+          ],
+          "answers": [
+            "Those of 1789",
+            "'Leave France smaller than I found her? Never!'"
+          ]
+        },
+        {
+          "title": "Chapter 44: Farewells at Fontainebleau",
+          "steps": [
+            "Read Chapter XLIV, \"Farewells at Fontainebleau,\" aloud together (starts p. 218)",
+            "Narration: tell about Napoleon's farewell to his Guard",
+            "Map work: Find Fontainebleau and Elba",
+            "Timeline: Add \"Napoleon abdicates and goes to Elba (1814)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLIV (p. 218)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n226/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where was Napoleon sent?",
+            "What did he say his remaining mission was?"
+          ],
+          "answers": [
+            "The island of Elba",
+            "To tell the world the great things they had done together"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: The Hundred Days and Waterloo (Chapters 45–49)",
+      "lessons": [
+        {
+          "title": "Chapter 45: The Return from Elba",
+          "steps": [
+            "Read Chapter XLV, \"The Return from Elba,\" aloud together (starts p. 221)",
+            "Narration: tell why Napoleon left Elba and how he returned",
+            "Map work: Trace his route from Elba across the sea to southern France and north through Lyons to Paris",
+            "Timeline: Add \"Napoleon lands in France (March 1815)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLV (p. 221)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n229/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Napoleon say about the Bourbons?",
+            "Who carried secret messages for him?"
+          ],
+          "answers": [
+            "They had learned nothing and forgotten nothing",
+            "His sister Pauline"
+          ]
+        },
+        {
+          "title": "Chapter 46: The Hundred Days",
+          "steps": [
+            "Read Chapter XLVI, \"The Hundred Days,\" aloud together (starts p. 226)",
+            "Narration: tell how the army went over to Napoleon",
+            "Map work: Find Bordeaux",
+            "Timeline: Add \"The Hundred Days (1815)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLVI (p. 226)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n234/mode/1up"
+            }
+          ],
+          "questions": [
+            "What had Ney promised Louis XVIII?",
+            "Whom did Napoleon call 'the only man of her family'?"
+          ],
+          "answers": [
+            "To bring Napoleon back to Paris in a cage",
+            "The Duchess of Angouleme"
+          ]
+        },
+        {
+          "title": "Chapter 47: Waterloo",
+          "steps": [
+            "Read Chapter XLVII, \"Waterloo,\" aloud together (starts p. 229)",
+            "Narration: tell the story of Waterloo",
+            "Map work: Find Brussels, Ligny, and Waterloo",
+            "Timeline: Add \"Battle of Waterloo (June 18, 1815)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLVII (p. 229)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n237/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where was Wellington when the news came?",
+            "Which general led the Prussians?"
+          ],
+          "answers": [
+            "At a ball in Brussels",
+            "Blucher"
+          ]
+        },
+        {
+          "title": "Chapter 48: Napoleon Deported",
+          "steps": [
+            "Read Chapter XLVIII, \"Napoleon Deported,\" aloud together (starts p. 233)",
+            "Narration: tell how Napoleon surrendered and was sent to St. Helena",
+            "Map work: Find Rochefort and St. Helena",
+            "Timeline: Add \"Napoleon sent to St. Helena (1815); dies (1821)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLVIII (p. 233)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n241/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where had Napoleon hoped to go?",
+            "About how many French lives did his wars cost?"
+          ],
+          "answers": [
+            "The United States",
+            "About 1,700,000"
+          ]
+        },
+        {
+          "title": "Chapter 49: Ney Shot",
+          "steps": [
+            "Read Chapter XLIX, \"Ney Shot,\" aloud together (starts p. 239)",
+            "Narration: tell what happened in France after Waterloo",
+            "Map work: Find the Bridge of Jena and the Louvre",
+            "Timeline: Add \"Second Restoration; Ney executed (1815)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLIX (p. 239)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n247/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did the Prussians want to blow up?",
+            "What did the allies take back from the Louvre?"
+          ],
+          "answers": [
+            "The Bridge of Jena",
+            "The art treasures Napoleon had carried off"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: Kings Again: Restoration and July Monarchy (Chapters 50–57)",
+      "lessons": [
+        {
+          "title": "Chapter 50: Death of Louis XVIII",
+          "steps": [
+            "Read Chapter L, \"Death of Louis XVIII,\" aloud together (starts p. 243)",
+            "Narration: tell about Louis XVIII's reign",
+            "Map work: Find Paris and Naples",
+            "Timeline: Add \"Duke of Berry killed (1820); Louis XVIII dies (1824)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter L (p. 243)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n251/mode/1up"
+            }
+          ],
+          "questions": [
+            "What law was passed about the Bonapartes?",
+            "Why was the Duchess of Angouleme's voice hoarse?"
+          ],
+          "answers": [
+            "They were banned from France forever",
+            "It was said to come from her long imprisonment in the Temple"
+          ]
+        },
+        {
+          "title": "Chapter 51: Charles X",
+          "steps": [
+            "Read Chapter LI, \"Charles X,\" aloud together (starts p. 247)",
+            "Narration: describe Charles X and his ideas about kingship",
+            "Map work: Find Rheims",
+            "Timeline: Add \"Charles X crowned at Rheims (1825)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LI (p. 247)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n255/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Charles X say about himself and Lafayette?",
+            "Where was he crowned?"
+          ],
+          "answers": [
+            "They were the only men who had not changed since 1789",
+            "At Rheims, with the old ceremonies"
+          ]
+        },
+        {
+          "title": "Chapter 52: Revolution of 1830",
+          "steps": [
+            "Read Chapter LII, \"Revolution of 1830,\" aloud together (starts p. 251)",
+            "Narration: tell about the taking of Algiers and the July Revolution",
+            "Map work: Find Algiers and Toulon",
+            "Timeline: Add \"Algiers taken; July Revolution (1830)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LII (p. 251)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n259/mode/1up"
+            }
+          ],
+          "questions": [
+            "What insult started the Algiers expedition?",
+            "On which three days of July did Paris rise?"
+          ],
+          "answers": [
+            "The Dey of Algiers struck the French consul",
+            "July 27, 28, and 29, 1830"
+          ],
+          "notes": "The book presents French conquest of Algeria as a success; talk about how the Algerians saw it."
+        },
+        {
+          "title": "Chapter 53: The Orleanists",
+          "steps": [
+            "Read Chapter LIII, \"The Orleanists,\" aloud together (starts p. 256)",
+            "Narration: tell about Louis Philippe, the citizen king",
+            "Map work: Find Switzerland, where he taught school",
+            "Timeline: Add \"Louis Philippe king (1830)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LIII (p. 256)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n264/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Louis Philippe do in exile?",
+            "Which constitution did Lafayette praise?"
+          ],
+          "answers": [
+            "Taught school in Switzerland and traveled in the United States",
+            "The American constitution"
+          ]
+        },
+        {
+          "title": "Chapter 54: Interesting Events",
+          "steps": [
+            "Read Chapter LIV, \"Interesting Events,\" aloud together (starts p. 260)",
+            "Narration: tell about the Duke of Reichstadt",
+            "Map work: Find Vienna and the palace of Schonbrunn",
+            "Timeline: Add \"Duke of Reichstadt dies (1832)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LIV (p. 260)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n268/mode/1up"
+            }
+          ],
+          "questions": [
+            "What title did Napoleon's son have in Austria?",
+            "What illness did he have?"
+          ],
+          "answers": [
+            "Duke of Reichstadt",
+            "Consumption"
+          ]
+        },
+        {
+          "title": "Chapter 55: Second Funeral of Napoleon",
+          "steps": [
+            "Read Chapter LV, \"Second Funeral of Napoleon,\" aloud together (starts p. 265)",
+            "Narration: tell how Napoleon's body was brought home",
+            "Map work: Find St. Helena and the Invalides",
+            "Timeline: Add \"Napoleon's remains return to Paris (1840)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LV (p. 265)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n273/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who brought Napoleon's remains back?",
+            "What did Louis Napoleon ask when sentenced to perpetual imprisonment?"
+          ],
+          "answers": [
+            "The Prince of Joinville",
+            "'How long does perpetual last?'"
+          ]
+        },
+        {
+          "title": "Chapter 56: The Algerian Campaign",
+          "steps": [
+            "Read Chapter LVI, \"The Algerian Campaign,\" aloud together (starts p. 269)",
+            "Narration: tell about the long war in Algeria and Abd-el-Kader",
+            "Map work: Find Algiers and Oran",
+            "Timeline: Add \"Algerian war (1830s–1847)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LVI (p. 269)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n277/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who were the first Zouaves?",
+            "Who led the Algerians against the French?"
+          ],
+          "answers": [
+            "Native troops raised by the French in Algeria",
+            "Abd-el-Kader"
+          ],
+          "notes": "Abd-el-Kader is admired today as a brave leader and humanitarian; balance the book's French viewpoint."
+        },
+        {
+          "title": "Chapter 57: The Revolution of 1848",
+          "steps": [
+            "Read Chapter LVII, \"The Revolution of 1848,\" aloud together (starts p. 273)",
+            "Narration: tell why Paris rose in 1848",
+            "Map work: Find the boulevards of Paris",
+            "Timeline: Add \"Revolution of 1848; Second Republic\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LVII (p. 273)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n281/mode/1up"
+            }
+          ],
+          "questions": [
+            "What were the reformers' banquets for?",
+            "How many voters were there before 1848?"
+          ],
+          "answers": [
+            "Speeches demanding a fairer vote",
+            "About two hundred thousand, only the rich"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 7: The Second Empire (Chapters 58–62)",
+      "lessons": [
+        {
+          "title": "Chapter 58: The Second Empire",
+          "steps": [
+            "Read Chapter LVIII, \"The Second Empire,\" aloud together (starts p. 278)",
+            "Narration: tell about Napoleon III and Empress Eugenie",
+            "Map work: Find Spain (Eugenie's home) and the Crimea",
+            "Timeline: Add \"Napoleon III emperor (1852); marries Eugenie (1853)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LVIII (p. 278)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n286/mode/1up"
+            }
+          ],
+          "questions": [
+            "Whom did Napoleon III marry?",
+            "What did Eugenie do with the money for wedding gifts?"
+          ],
+          "answers": [
+            "Eugenie de Montijo",
+            "Founded a charity"
+          ]
+        },
+        {
+          "title": "Chapter 59: The Italian War",
+          "steps": [
+            "Read Chapter LIX, \"The Italian War,\" aloud together (starts p. 284)",
+            "Narration: tell how France helped Italy against Austria",
+            "Map work: Find Mont Cenis, Magenta, and Solferino",
+            "Timeline: Add \"Magenta and Solferino (1859)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LIX (p. 284)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n292/mode/1up"
+            }
+          ],
+          "questions": [
+            "What happened on the way to the opera in 1858?",
+            "Which tunnel was begun in 1857?"
+          ],
+          "answers": [
+            "A bomb exploded near the emperor's carriage",
+            "The railroad tunnel through Mont Cenis"
+          ]
+        },
+        {
+          "title": "Chapter 60: The Mexican War",
+          "steps": [
+            "Read Chapter LX, \"The Mexican War,\" aloud together (starts p. 290)",
+            "Narration: tell what happened to Maximilian in Mexico",
+            "Map work: Find Mexico City",
+            "Timeline: Add \"Maximilian emperor of Mexico (1863–1867)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LX (p. 290)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n298/mode/1up"
+            }
+          ],
+          "questions": [
+            "Whom did France make Emperor of Mexico?",
+            "Which two nations first joined France and then made terms?"
+          ],
+          "answers": [
+            "Maximilian of Austria",
+            "England and Spain"
+          ]
+        },
+        {
+          "title": "Chapter 61: The Franco-Prussian War",
+          "steps": [
+            "Read Chapter LXI, \"The Franco-Prussian War,\" aloud together (starts p. 294)",
+            "Narration: tell how the war with Prussia began and how Sedan ended it",
+            "Map work: Find Alsace, Lorraine, Metz, and Sedan",
+            "Timeline: Add \"Franco-Prussian War; Sedan (1870)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXI (p. 294)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n302/mode/1up"
+            }
+          ],
+          "questions": [
+            "What news about Spain alarmed the French?",
+            "Who was building German unity?"
+          ],
+          "answers": [
+            "Its crown had been offered to a cousin of the Prussian king",
+            "The Prussian king (with Bismarck)"
+          ]
+        },
+        {
+          "title": "Chapter 62: The End of the Second Empire",
+          "steps": [
+            "Read Chapter LXII, \"The End of the Second Empire,\" aloud together (starts p. 302)",
+            "Narration: tell what Paris did after Sedan",
+            "Map work: Find Paris and England (where Eugenie fled)",
+            "Timeline: Add \"Third Republic proclaimed (September 4, 1870)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXII (p. 302)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n310/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did the crowd say about an emperor who surrenders?",
+            "Who told the people to save their arms for the enemy?"
+          ],
+          "answers": [
+            "'An emperor gets killed, but does not give up!'",
+            "Jules Favre"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 8: The Third Republic (Chapters 63–68)",
+      "lessons": [
+        {
+          "title": "Chapter 63: The Siege of Paris",
+          "steps": [
+            "Read Chapter LXIII, \"The Siege of Paris,\" aloud together (starts p. 305)",
+            "Narration: tell how besieged Paris got news",
+            "Map work: Find Toul, Strasbourg, Metz, and Belfort",
+            "Timeline: Add \"Siege of Paris (1870–1871)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXIII (p. 305)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n313/mode/1up"
+            }
+          ],
+          "questions": [
+            "How did news get in and out of Paris?",
+            "Who surrendered Metz?"
+          ],
+          "answers": [
+            "By carrier pigeons and balloons",
+            "Bazaine"
+          ]
+        },
+        {
+          "title": "Chapter 64: The Commune",
+          "steps": [
+            "Read Chapter LXIV, \"The Commune,\" aloud together (starts p. 309)",
+            "Narration: tell about the peace treaty and the Commune",
+            "Map work: Shade Alsace and the part of Lorraine France lost",
+            "Timeline: Add \"Peace of Frankfurt; the Commune (1871)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXIV (p. 309)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n317/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did France have to give up?",
+            "Who headed the new government?"
+          ],
+          "answers": [
+            "All Alsace and part of Lorraine, plus a billion dollars",
+            "Thiers"
+          ],
+          "notes": "The Commune's fighting was bloody on both sides."
+        },
+        {
+          "title": "Chapter 65: Four Presidents",
+          "steps": [
+            "Read Chapter LXV, \"Four Presidents,\" aloud together (starts p. 316)",
+            "Narration: tell how France paid the war debt and rebuilt",
+            "Map work: Find the frontier the last Germans crossed",
+            "Timeline: Add \"War debt paid; Germans leave (1873)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXV (p. 316)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n324/mode/1up"
+            }
+          ],
+          "questions": [
+            "When was the indemnity fully paid?",
+            "Why was the money raised so fast?"
+          ],
+          "answers": [
+            "September 5, 1873",
+            "French people subscribed more than was asked for every loan"
+          ]
+        },
+        {
+          "title": "Chapter 66: The Panama Scandal",
+          "steps": [
+            "Read Chapter LXVI, \"The Panama Scandal,\" aloud together (starts p. 323)",
+            "Narration: tell about the Suez Canal and the Panama scandal",
+            "Map work: Find the Suez Canal and Panama",
+            "Timeline: Add \"Suez Canal opens (1869); Panama scandal (1892)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXVI (p. 323)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n331/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which Frenchman built the Suez Canal?",
+            "How did the Suez Canal help England?"
+          ],
+          "answers": [
+            "De Lesseps",
+            "It cut the route to India in half"
+          ]
+        },
+        {
+          "title": "Chapter 67: The Dreyfus Affair",
+          "steps": [
+            "Read Chapter LXVII, \"The Dreyfus Affair,\" aloud together (starts p. 325)",
+            "Narration: tell what happened to Alfred Dreyfus",
+            "Map work: Find Alsace and Devil's Island (off French Guiana)",
+            "Timeline: Add \"Dreyfus convicted (1894); cleared (1906)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXVII (p. 325)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n333/mode/1up"
+            }
+          ],
+          "questions": [
+            "What was Dreyfus accused of?",
+            "Where was he sent?"
+          ],
+          "answers": [
+            "Selling military secrets to the Germans",
+            "Devil's Island"
+          ],
+          "notes": "Dreyfus was innocent; his conviction grew out of antisemitism, which Guerber names. A good place to talk about prejudice and justice."
+        },
+        {
+          "title": "Chapter 68: France in Our Day",
+          "steps": [
+            "Read Chapter LXVIII, \"France in Our Day,\" aloud together (starts p. 329)",
+            "Narration: tell about France around 1910",
+            "Map work: Find Fashoda on the Nile and the French Congo",
+            "Timeline: Add \"Paris Exposition (1900); Fashoda (1898)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXVIII (p. 329)",
+              "url": "https://archive.org/details/storyofmodernfra00guer/page/n337/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which country did France ally with in 1895?",
+            "What nearly caused war with England in 1898?"
+          ],
+          "answers": [
+            "Russia",
+            "The Fashoda Incident on the White Nile"
+          ],
+          "notes": "'Our day' means 1910. Finish by adding World War I, World War II, and today's Fifth Republic to the timeline."
+        }
+      ]
+    }
+  ]
+}

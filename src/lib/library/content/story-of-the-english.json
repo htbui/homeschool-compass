@@ -1,0 +1,3055 @@
+{
+  "key": "story-of-the-english",
+  "seller": "H. A. Guerber",
+  "title": "The Story of the English",
+  "sourceTitle": "The Story of the English",
+  "author": "H. A. Guerber",
+  "year": 1898,
+  "sourceUrl": "https://archive.org/details/storyofenglish00guerrich",
+  "readUrl": "https://archive.org/details/storyofenglish00guerrich/page/n21/mode/1up",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "Internet Archive scan storyofenglish00guerrich (University of California Libraries copy, digitized 2008) of the American Book Company edition (\"Eclectic School Readings\"); the title-page verso reads \"Copyright, 1898, by American Book Company.\" archive.org metadata: date [1898], possible-copyright-status NOT_IN_COPYRIGHT, copyright-region US; loan availability (checked 2026-11-21): is_readable true, is_login_required false. Published before 1930, so public domain in the USA. Not on Project Gutenberg (not in GUTINDEX.ALL on the PGLAF mirror, checked 2026-11-20). Chapter page links were mapped from the scan's OCR page index (viewer page n = printed page + 10) and spot-checked. Lessons link to the scan; no text or illustrations are reproduced.",
+  "subjects": [
+    "history",
+    "geography"
+  ],
+  "gradeMin": 3,
+  "gradeMax": 7,
+  "philosophies": [
+    "classical",
+    "charlotte_mason"
+  ],
+  "lessonsPerWeek": 4,
+  "minutesPerLesson": 20,
+  "parentInvolvement": "high",
+  "familyStyle": true,
+  "cover": "🏰",
+  "color": "#8E2C48",
+  "description": "H. A. Guerber's 1898 read-aloud tells the story of England in 111 short, lively chapters, from the Druids, Caesar, and Boadicea through Alfred, the Norman Conquest, Magna Carta, the Black Prince, Joan of Arc, the Tudors, the Armada, the Civil War, Nelson, and Waterloo to Queen Victoria's Jubilee. It suits the whole family in grades 3–7: each day you read one chapter aloud, your child narrates it back, finds the places on a map, and adds the events to a timeline. A good companion to American history, since it explains the English story behind the colonies. The full scanned book is free online.",
+  "includes": [
+    "111 lessons in 11 units, one chapter per lesson",
+    "Link to the exact page where each chapter starts in the free scanned book",
+    "Narration prompt, map work, and timeline entry for each lesson",
+    "Comprehension questions with answers",
+    "Parent notes flagging legend told as history, dated dates, the book's Protestant and imperial viewpoint, and violent or mature passages"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: Ancient Britain and the Romans (Chapters 1–7)",
+      "lessons": [
+        {
+          "title": "Chapter 1: Early Times",
+          "steps": [
+            "Read Chapter I, “Early Times,” aloud together (pp. 11–13)",
+            "Narration: tell what the British Isles are like and who the first people living there were",
+            "Map work: Find the British Isles, the English Channel, the North Sea, the Atlantic, and France; find Dover's white cliffs",
+            "Timeline: Begin an England timeline: Stone Age and Bronze Age peoples in Britain (long ago, before written records)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter I (scan, p. 11)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n21/mode/1up"
+            }
+          ],
+          "pages": "pp. 11–13",
+          "questions": [
+            "Why did the Romans call Britain \"Albion\"?",
+            "How do we know about the people who lived in Britain before writing?",
+            "Who were the Gaels, and how did they reach Britain?"
+          ],
+          "answers": [
+            "Because of its dazzling white chalk cliffs; Albion means the White Land",
+            "From stone and bronze tools, bones, and the ashes of their fires dug up by farmers",
+            "A Celtic people from France who crossed in small willow-and-skin boats"
+          ],
+          "notes": "Guerber calls the early peoples \"rude\" (rough, uncivilized). Talk about how archaeologists today see these peoples as skilled farmers and builders."
+        },
+        {
+          "title": "Chapter 2: The Druids",
+          "steps": [
+            "Read Chapter II, “The Druids,” aloud together (pp. 13–17)",
+            "Narration: tell who the Druids were and how they taught and worshipped",
+            "Map work: Find Salisbury Plain and Stonehenge on a map of England",
+            "Timeline: Add \"Stonehenge built\" (about 3000–2000 BC by modern estimates)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter II (scan, p. 13)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n23/mode/1up"
+            }
+          ],
+          "pages": "pp. 13–17",
+          "questions": [
+            "Why did the Druids put their knowledge into rhyme?",
+            "What did the oak and the mistletoe stand for in the Druids' teaching?",
+            "What is Stonehenge?"
+          ],
+          "answers": [
+            "Because poetry is easier to remember than anything else",
+            "The oak stood for the great God, and the small mistletoe for weak man, who needs God's help",
+            "A great circle of standing stones on Salisbury Plain"
+          ],
+          "notes": "The chapter describes human sacrifice. Modern archaeologists date Stonehenge to long before the Druids, so it was not built by them as the book suggests. Preview the passage if your child is sensitive."
+        },
+        {
+          "title": "Chapter 3: The Britons",
+          "steps": [
+            "Read Chapter III, “The Britons,” aloud together (pp. 17–21)",
+            "Narration: tell about the Britons, their war chariots, and the Phoenician tin traders",
+            "Map work: Find Cornwall, Wales, the island of Anglesey, Spain, and Phoenicia (modern Lebanon)",
+            "Timeline: Add \"Phoenicians trade for tin in Britain\" (about 1000 BC, according to old stories)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter III (scan, p. 17)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n27/mode/1up"
+            }
+          ],
+          "pages": "pp. 17–21",
+          "questions": [
+            "How did the Britons try to frighten their enemies?",
+            "Why did the Phoenicians come to Britain?",
+            "What did the Phoenician captain do when a Roman ship followed him?"
+          ],
+          "answers": [
+            "They painted themselves blue, shouted, and shook rattles on their spears",
+            "To get tin, which they mixed with copper to make hard bronze",
+            "He led it onto a reef so the secret of the Tin Islands would stay safe, even though he wrecked his own ship"
+          ]
+        },
+        {
+          "title": "Chapter 4: Caesar in Britain",
+          "steps": [
+            "Read Chapter IV, “Caesar in Britain,” aloud together (pp. 21–24)",
+            "Narration: tell how Julius Caesar came to Britain and what happened to Caractacus",
+            "Map work: Find Gaul (France), Dover, and Rome; trace Caesar's crossing of the Channel",
+            "Timeline: Add \"Caesar lands in Britain, 55 and 54 BC\" and \"Caractacus taken to Rome\" (about AD 51)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IV (scan, p. 21)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n31/mode/1up"
+            }
+          ],
+          "pages": "pp. 21–24",
+          "questions": [
+            "Why did Caesar decide to invade Britain?",
+            "What did Caractacus say when he saw Rome?",
+            "What did the Emperor Claudius do after hearing him?"
+          ],
+          "answers": [
+            "The Britons had sent help to the Gauls, whom Caesar was fighting",
+            "He asked how people with such splendid things could envy him his humble cottage in Britain",
+            "He set Caractacus and the other captives free"
+          ]
+        },
+        {
+          "title": "Chapter 5: Queen Boadicea",
+          "steps": [
+            "Read Chapter V, “Queen Boadicea,” aloud together (pp. 24–26)",
+            "Narration: tell the story of Queen Boadicea and her revolt against the Romans",
+            "Map work: Find Anglesey, Exeter, Chester, and York; trace a Roman road between them",
+            "Timeline: Add \"Boadicea's revolt\" (AD 60–61)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V (scan, p. 24)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n34/mode/1up"
+            }
+          ],
+          "pages": "pp. 24–26",
+          "questions": [
+            "Why did Boadicea call the Britons to war?",
+            "Why did Suetonius attack Anglesey?",
+            "Name one thing the Romans built in Britain that can still be traced."
+          ],
+          "answers": [
+            "Roman soldiers had mistreated her and her daughters",
+            "He believed the Druids there were urging the Britons to rebel",
+            "Roads, or the remains of houses, temples, and baths in their camps such as York"
+          ],
+          "notes": "Boadicea is often spelled Boudica today. The chapter ends with her taking her own life; you may want to read it first."
+        },
+        {
+          "title": "Chapter 6: The Great Walls",
+          "steps": [
+            "Read Chapter VI, “The Great Walls,” aloud together (pp. 26–29)",
+            "Narration: tell why the Romans built walls across Britain and what happened when they left",
+            "Map work: Find Hadrian's Wall on a map, from the Solway Firth to the Tyne; find Caledonia (Scotland)",
+            "Timeline: Add \"Hadrian's Wall begun\" (AD 122) and \"Roman legions leave Britain\" (about AD 410)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VI (scan, p. 26)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n36/mode/1up"
+            }
+          ],
+          "pages": "pp. 26–29",
+          "questions": [
+            "Who were the walls meant to keep out?",
+            "Why did the Roman legions leave Britain?",
+            "What was \"The Groans of the Britons\"?"
+          ],
+          "answers": [
+            "The Picts and Scots from the north",
+            "Rome itself was threatened by barbarians and needed all its soldiers",
+            "A letter begging the Roman general in Gaul for help against the invaders"
+          ]
+        },
+        {
+          "title": "Chapter 7: The Great Irish Saint",
+          "steps": [
+            "Read Chapter VII, “The Great Irish Saint,” aloud together (pp. 29–31)",
+            "Narration: tell the life of Patrick, from captive shepherd to missionary",
+            "Map work: Find Ireland (Hibernia), the Irish Sea, Meath, and the hill of Slane",
+            "Timeline: Add \"Patrick preaches in Ireland\" (400s)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII (scan, p. 29)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n39/mode/1up"
+            }
+          ],
+          "pages": "pp. 29–31",
+          "questions": [
+            "How did Patrick first come to Ireland?",
+            "Why was the Irish king angry about Patrick's fire?",
+            "What does Guerber say we can be sure of about Patrick?"
+          ],
+          "answers": [
+            "He was carried off by raiders and sold as a slave, tending sheep for six years",
+            "No fire was allowed until the king lit his own",
+            "That he converted the Irish and founded churches, monasteries, and schools"
+          ],
+          "notes": "Guerber separates legend (the snakes, the miracles) from fact. Make a two-column list of \"story\" and \"history\" together."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Saxons, Danes, and Alfred the Great (Chapters 8–20)",
+      "lessons": [
+        {
+          "title": "Chapter 8: The Anglo-Saxons",
+          "steps": [
+            "Read Chapter VIII, “The Anglo-Saxons,” aloud together (pp. 31–34)",
+            "Narration: tell how the Jutes, Saxons, and Angles came to Britain",
+            "Map work: Find Jutland (Denmark), the Baltic Sea, the island of Thanet, and Kent",
+            "Timeline: Add \"Hengist and Horsa land in Britain\" (449, the traditional date)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VIII (scan, p. 31)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n41/mode/1up"
+            }
+          ],
+          "pages": "pp. 31–34",
+          "questions": [
+            "Why did Vortigern invite the Jutes?",
+            "What did the Teutons call the sea, and why?",
+            "Where do our names for the days of the week come from?"
+          ],
+          "answers": [
+            "To help drive back the Picts and Scots",
+            "The \"Swan Road,\" because they watched swans travel over it",
+            "Mostly from Anglo-Saxon gods such as Tiw, Woden, Thor, and Frea, plus the sun, the moon, and Saturn"
+          ],
+          "notes": "The book speaks of the English as \"their own race.\" Talk about how many peoples have mixed to make up modern Britain."
+        },
+        {
+          "title": "Chapter 9: Brave King Arthur",
+          "steps": [
+            "Read Chapter IX, “Brave King Arthur,” aloud together (pp. 34–36)",
+            "Narration: tell what is known and what is legend about King Arthur",
+            "Map work: Find the old kingdoms Northumbria, Mercia, East Anglia, Essex, Wessex, Sussex, and Kent; find Glastonbury and Brittany",
+            "Timeline: Add \"King Arthur, legendary British leader\" (around 500) on your legend strip"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IX (scan, p. 34)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n44/mode/1up"
+            }
+          ],
+          "pages": "pp. 34–36",
+          "questions": [
+            "How did England get its name?",
+            "Where did the Britons say Arthur was carried when he fell?",
+            "What was the Round Table?"
+          ],
+          "answers": [
+            "From \"the Angles' land\"",
+            "To the fairy island of Avalon, to be healed",
+            "In later stories, the table where Arthur's knights sat together as equals at Caerleon"
+          ],
+          "notes": "Historians are not sure Arthur was a real person. If your child loves him, a children's retelling of the Arthur legends makes a good free-reading book alongside this one."
+        },
+        {
+          "title": "Chapter 10: The Laws of the Saxons",
+          "steps": [
+            "Read Chapter X, “The Laws of the Saxons,” aloud together (pp. 36–38)",
+            "Narration: tell how the Anglo-Saxons chose kings, made laws, and judged people",
+            "Map work: On your map of the Seven Kingdoms (the Heptarchy), color each kingdom a different color",
+            "Timeline: Add \"The Heptarchy: seven Anglo-Saxon kingdoms\" (about 500–850)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter X (scan, p. 36)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n46/mode/1up"
+            }
+          ],
+          "pages": "pp. 36–38",
+          "questions": [
+            "What was the Witenagemot?",
+            "Name the classes of Anglo-Saxon people, from highest to lowest.",
+            "What was a trial by ordeal, and why was it unfair?"
+          ],
+          "answers": [
+            "The council of wise men that chose the king and helped make laws",
+            "King, earls, thanes, churls, and slaves (serfs)",
+            "A painful test, such as holding hot iron, meant to show guilt or innocence; it could not really tell, and the executioner could be bribed"
+          ]
+        },
+        {
+          "title": "Chapter 11: The Story of St. Augustine",
+          "steps": [
+            "Read Chapter XI, “The Story of St. Augustine,” aloud together (pp. 38–41)",
+            "Narration: tell how Gregory saw the English boys in Rome and sent Augustine to England",
+            "Map work: Find Rome, Canterbury, and London",
+            "Timeline: Add \"Augustine arrives in England\" (597)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XI (scan, p. 38)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n48/mode/1up"
+            }
+          ],
+          "pages": "pp. 38–41",
+          "questions": [
+            "What pun did Gregory make about the English boys?",
+            "Why did King Ethelbert meet Augustine under an oak?",
+            "Which great cathedral stands where Augustine's church was?"
+          ],
+          "answers": [
+            "Not Angles but angels, if only they were Christians",
+            "He feared magic, and thought a holy tree would protect him from spells",
+            "Canterbury Cathedral"
+          ]
+        },
+        {
+          "title": "Chapter 12: Three Great Men",
+          "steps": [
+            "Read Chapter XII, “Three Great Men,” aloud together (pp. 41–42)",
+            "Narration: tell about Gildas, Caedmon, and the Venerable Bede",
+            "Map work: Find Whitby on the Yorkshire coast (where Abbess Hilda's abbey stood) and Jarrow, where Bede lived",
+            "Timeline: Add \"Caedmon's hymn, the first English poem\" (about 670) and \"Bede dies\" (735)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XII (scan, p. 41)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n51/mode/1up"
+            }
+          ],
+          "pages": "pp. 41–42",
+          "questions": [
+            "What happened to Caedmon in the stable?",
+            "What was Bede translating when he died?",
+            "Why are these men remembered?"
+          ],
+          "answers": [
+            "A voice told him to sing of the beginning of created things, and he found he could make a poem",
+            "One of the Gospels, into English",
+            "They wrote the earliest English history, poetry, and prose"
+          ]
+        },
+        {
+          "title": "Chapter 13: The Danish Pirates",
+          "steps": [
+            "Read Chapter XIII, “The Danish Pirates,” aloud together (pp. 42–46)",
+            "Narration: tell who the Vikings were and the story of Ragnar Lodbrog",
+            "Map work: Find Denmark, Norway, Sweden, and the Baltic Sea; draw arrows for the Vikings' raids on England",
+            "Timeline: Add \"Viking raids on England begin\" (late 700s)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XIII (scan, p. 42)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n52/mode/1up"
+            }
+          ],
+          "pages": "pp. 42–46",
+          "questions": [
+            "What does \"viking\" mean, according to Guerber?",
+            "What prayer did the English add to the Litany?",
+            "What was the Danelagh?"
+          ],
+          "answers": [
+            "Bay-men, from the bays where their ships sheltered",
+            "From the fury of the Northmen, good Lord, deliver us",
+            "The part of England where the Danes settled"
+          ],
+          "notes": "Ragnar's death in a snake pit is a saga legend. The chapter includes violent deaths."
+        },
+        {
+          "title": "Chapter 14: King Alfred and the Cakes",
+          "steps": [
+            "Read Chapter XIV, “King Alfred and the Cakes,” aloud together (pp. 46–49)",
+            "Narration: tell how Alfred learned to read, and the story of the cakes",
+            "Map work: Find Wessex and Winchester",
+            "Timeline: Add \"Alfred becomes king\" (871)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XIV (scan, p. 46)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n56/mode/1up"
+            }
+          ],
+          "pages": "pp. 46–49",
+          "questions": [
+            "How did young Alfred win his mother's book?",
+            "Why were books so precious then?",
+            "What did Alfred do when the herdsman's wife scolded him?"
+          ],
+          "answers": [
+            "He learned to read it and recited most of its poems to her",
+            "They were written and painted by hand on parchment and cost as much as a farm",
+            "He said he was sorry and did better next time"
+          ]
+        },
+        {
+          "title": "Chapter 15: Alfred conquers the Danes",
+          "steps": [
+            "Read Chapter XV, “Alfred conquers the Danes,” aloud together (pp. 49–53)",
+            "Narration: tell how Alfred beat the Danes and what he did for his people in peace",
+            "Map work: Find Watling Street, the old Roman road from Dover to Chester through London; shade the Danelaw on its northeast side",
+            "Timeline: Add \"Battle of Ethandun and the treaty of Wedmore\" (878) and \"Alfred dies\" (899; the book says 901)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XV (scan, p. 49)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n59/mode/1up"
+            }
+          ],
+          "pages": "pp. 49–53",
+          "questions": [
+            "How did Alfred spy on the Danish camp?",
+            "How did Alfred measure time without clocks?",
+            "Why is Alfred called \"the Great\"?"
+          ],
+          "answers": [
+            "He disguised himself as a harper and sang for the Danes",
+            "With marked candles, kept in horn lanterns so they would burn evenly",
+            "He was a brave general, a wise lawmaker, a teacher and translator, and an honest man"
+          ],
+          "notes": "Alfred died in 899; the book's date of 901 is one of several older dates you may notice."
+        },
+        {
+          "title": "Chapter 16: A King's Narrow Escape",
+          "steps": [
+            "Read Chapter XVI, “A King's Narrow Escape,” aloud together (pp. 53–55)",
+            "Narration: tell how Athelstan escaped Anlaf's night attack",
+            "Map work: Find the Humber and the north of England, near where the battle of Brunanburh was fought",
+            "Timeline: Add \"Battle of Brunanburh\" (937)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XVI (scan, p. 53)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n63/mode/1up"
+            }
+          ],
+          "pages": "pp. 53–55",
+          "questions": [
+            "How was Anlaf recognized?",
+            "Why didn't the soldier tell Athelstan sooner?",
+            "How did Athelstan encourage trade?"
+          ],
+          "answers": [
+            "A soldier who once served him saw him bury the king's coin",
+            "He would not betray his old master, so the king could trust he would not be betrayed either",
+            "He made a merchant who traveled to the Mediterranean three times a thane"
+          ]
+        },
+        {
+          "title": "Chapter 17: The King and the Outlaw",
+          "steps": [
+            "Read Chapter XVII, “The King and the Outlaw,” aloud together (pp. 55–57)",
+            "Narration: tell how King Edmund died, and what people believed about Dunstan",
+            "Map work: Find Glastonbury, where Dunstan lived as a young man",
+            "Timeline: Add \"Edmund killed by an outlaw\" (946)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XVII (scan, p. 55)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n65/mode/1up"
+            }
+          ],
+          "pages": "pp. 55–57",
+          "questions": [
+            "How did King Edmund die?",
+            "Why did people think Dunstan was more than an ordinary man?",
+            "What is Dunstan supposed to have done to the devil?"
+          ],
+          "answers": [
+            "He was stabbed while trying to throw an outlaw out of his hall",
+            "He was clever, walked in his sleep, and lived in a tiny cell praying and working at a forge",
+            "Seized him by the nose with red-hot pincers"
+          ],
+          "notes": "Guerber writes of Dunstan very critically, from a Protestant viewpoint. Catholic and modern historians see him as a great reformer and saint."
+        },
+        {
+          "title": "Chapter 18: The Monasteries",
+          "steps": [
+            "Read Chapter XVIII, “The Monasteries,” aloud together (pp. 57–58)",
+            "Narration: describe a day in a medieval monastery or nunnery",
+            "Map work: Draw a simple plan of a monastery: church, refectory, cells, library (scriptorium), gardens",
+            "Timeline: Add \"Monasteries spread in England\" (900s)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XVIII (scan, p. 57)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n67/mode/1up"
+            }
+          ],
+          "pages": "pp. 57–58",
+          "questions": [
+            "What were the three promises a monk made?",
+            "Name three kinds of work monks did.",
+            "What did nuns become famous for?"
+          ],
+          "answers": [
+            "Never to marry, always to obey the abbot, and to live a simple, holy life",
+            "Any three: studying, preaching, copying books, cooking, weaving, farming, tending animals",
+            "Needlework, lace, and embroidery, and caring for the poor and sick"
+          ]
+        },
+        {
+          "title": "Chapter 19: An Unlucky Couple",
+          "steps": [
+            "Read Chapter XIX, “An Unlucky Couple,” aloud together (pp. 58–61)",
+            "Narration: tell the sad story of Edwy and Elgiva, and about King Edgar",
+            "Map work: Find the river Dee, near Chester, where eight princes are said to have rowed Edgar's barge",
+            "Timeline: Add \"Edgar the Peaceful reigns\" (959–975)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XIX (scan, p. 58)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n68/mode/1up"
+            }
+          ],
+          "pages": "pp. 58–61",
+          "questions": [
+            "Why did Dunstan want to separate Edwy and Elgiva?",
+            "What tribute did Edgar take from the Welsh king?",
+            "How did the courtier deceive Edgar about Elfrida?"
+          ],
+          "answers": [
+            "They were cousins and had married without the pope's permission",
+            "Three hundred wolfskins a year, until the wolves were gone",
+            "He said she was not beautiful, then married her himself"
+          ],
+          "notes": "The stories of Elgiva's branding and murder come from later, partisan chroniclers. The chapter includes cruelty and a murder."
+        },
+        {
+          "title": "Chapter 20: St. Dunstan",
+          "steps": [
+            "Read Chapter XX, “St. Dunstan,” aloud together (pp. 61–63)",
+            "Narration: tell how Edward the Martyr died, how Dunstan's power ended, and how Rollo won Normandy",
+            "Map work: Find Corfe Castle in Dorset, Canterbury, and Normandy in northern France",
+            "Timeline: Add \"Edward the Martyr killed at Corfe\" (978) and \"Dunstan dies\" (988)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XX (scan, p. 61)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n71/mode/1up"
+            }
+          ],
+          "pages": "pp. 61–63",
+          "questions": [
+            "Who had King Edward killed, and why?",
+            "How did the monks remember Dunstan?",
+            "How did Normandy get its name, and what did Rollo's man do when told to kiss the French king's foot?"
+          ],
+          "answers": [
+            "His stepmother Elfrida, so her own son could reign",
+            "As a good man; he was named a saint",
+            "It became the home of the Northmen (Normans); he jerked the king's foot up to his lips and tipped the king over backward"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Canute to the Norman Conquest (Chapters 21–27)",
+      "lessons": [
+        {
+          "title": "Chapter 21: King Canute and the Waves",
+          "steps": [
+            "Read Chapter XXI, “King Canute and the Waves,” aloud together (pp. 63–67)",
+            "Narration: tell about Ethelred the Unready, the Danegeld, and how Canute taught his courtiers a lesson",
+            "Map work: Find Denmark and Norway, the two other lands Canute ruled; find Southampton, where the wave story is often set",
+            "Timeline: Add \"Massacre of St. Brice's Day\" (1002) and \"Canute becomes king of all England\" (1016)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXI (scan, p. 63)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n73/mode/1up"
+            }
+          ],
+          "pages": "pp. 63–67",
+          "questions": [
+            "What was the Danegeld?",
+            "Why was Ethelred called \"the Unready\"?",
+            "What lesson did Canute teach by the sea?"
+          ],
+          "answers": [
+            "A yearly tax raised to pay the Danes to go away",
+            "He was weak and never able to decide wisely what to do",
+            "That God alone is master of the sea, so his courtiers should stop flattering him"
+          ],
+          "notes": "The St. Brice's Day massacre was a real, terrible event; the chapter mentions it briefly."
+        },
+        {
+          "title": "Chapter 22: A Saxon Nobleman",
+          "steps": [
+            "Read Chapter XXII, “A Saxon Nobleman,” aloud together (pp. 67–70)",
+            "Narration: tell how Godwin rose from a peasant's son to the greatest earl in England, and about Edward the Confessor",
+            "Map work: Find Westminster Abbey in London and the Goodwin Sands off the Kent coast",
+            "Timeline: Add \"Edward the Confessor becomes king\" (1042)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXII (scan, p. 67)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n77/mode/1up"
+            }
+          ],
+          "pages": "pp. 67–70",
+          "questions": [
+            "How did young Godwin come into the service of the Danes?",
+            "Why was King Edward called \"the Confessor\"?",
+            "Name two of the stories about how Godwin died."
+          ],
+          "answers": [
+            "He guided a lost Danish nobleman back to his camp, and stayed in his service",
+            "He was gentle and pious and spent much time in prayer and penance",
+            "Any two: he choked on his food after swearing an oath; he was killed by Normans at Goodwin Sands; he died of a stroke at the king's table"
+          ]
+        },
+        {
+          "title": "Chapter 23: Lady Godiva's Ride",
+          "steps": [
+            "Read Chapter XXIII, “Lady Godiva's Ride,” aloud together (pp. 70–73)",
+            "Narration: tell the stories of Lady Godiva and of Macbeth",
+            "Map work: Find Coventry in England, and Birnam and Dunsinane in Scotland",
+            "Timeline: Add \"Macbeth, King of Scotland\" (1040–1057)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXIII (scan, p. 70)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n80/mode/1up"
+            }
+          ],
+          "pages": "pp. 70–73",
+          "questions": [
+            "Why did Lady Godiva ride through Coventry?",
+            "What prophecy did Macbeth trust?",
+            "Which famous writers used these two stories?"
+          ],
+          "answers": [
+            "So her husband would not put a crushing tax on the people",
+            "That he would be king until Birnam Wood came to Dunsinane",
+            "Tennyson wrote a poem about Godiva and Shakespeare wrote the play Macbeth"
+          ],
+          "notes": "Godiva rode \"clad only in her long hair\"; the book tells it modestly. Both tales are legends attached to real people."
+        },
+        {
+          "title": "Chapter 24: The Battle of Hastings",
+          "steps": [
+            "Read Chapter XXIV, “The Battle of Hastings,” aloud together (pp. 73–76)",
+            "Narration: tell how Harold became king and lost the Battle of Hastings",
+            "Map work: Find Stamford Bridge near York, then Hastings on the south coast; measure how far Harold's army marched in a few days",
+            "Timeline: Add \"Battle of Stamford Bridge\" and \"Battle of Hastings\" (1066)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXIV (scan, p. 73)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n83/mode/1up"
+            }
+          ],
+          "pages": "pp. 73–76",
+          "questions": [
+            "Why did William of Normandy say the crown was his?",
+            "What did William do when he stumbled on landing?",
+            "Why did the Normans take heart when they heard a rumor William was dead?"
+          ],
+          "answers": [
+            "He said Edward had promised it to him and that Harold had sworn on holy relics to help him",
+            "He grabbed handfuls of sand and said he now held England fast",
+            "He took off his helmet and rode through the ranks to show he was alive"
+          ],
+          "notes": "Draw or act out the march from Stamford Bridge to Hastings to feel how tired Harold's army was."
+        },
+        {
+          "title": "Chapter 25: The Conquest",
+          "steps": [
+            "Read Chapter XXV, “The Conquest,” aloud together (pp. 76–79)",
+            "Narration: tell how William became king and describe a Norman castle",
+            "Map work: Find Bayeux in Normandy, where the great tapestry is kept",
+            "Timeline: Add \"William crowned on Christmas Day\" (1066)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXV (scan, p. 76)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n86/mode/1up"
+            }
+          ],
+          "pages": "pp. 76–79",
+          "questions": [
+            "What is the Bayeux Tapestry?",
+            "What language did the new Norman lords speak?",
+            "Name the parts of a Norman castle."
+          ],
+          "answers": [
+            "A long embroidered cloth showing the Norman landing and the battle of Hastings",
+            "Norman French; the common people kept speaking Anglo-Saxon",
+            "The keep (donjon), the hall, the inner court, the thick walls and towers, the moat, the drawbridge, and the portcullis"
+          ],
+          "notes": "Draw or build a Norman castle with a keep, walls, and moat. (Today historians think the tapestry was probably made in England, not by Queen Matilda.)"
+        },
+        {
+          "title": "Chapter 26: Lords and Vassals",
+          "steps": [
+            "Read Chapter XXVI, “Lords and Vassals,” aloud together (pp. 79–82)",
+            "Narration: explain the feudal system, the curfew, and the Domesday Book",
+            "Map work: Find the New Forest in southern England and the Tower of London",
+            "Timeline: Add \"Domesday Book\" (1086)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXVI (scan, p. 79)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n89/mode/1up"
+            }
+          ],
+          "pages": "pp. 79–82",
+          "questions": [
+            "What did a vassal promise in return for land?",
+            "What was the curfew bell for?",
+            "Why did William have the Domesday Book written?"
+          ],
+          "answers": [
+            "To serve his lord and send money and men in time of war",
+            "It told everyone to put out fires and lights for the night",
+            "To know who owned every field and house and how much tax each could pay"
+          ],
+          "notes": "Make a feudal pyramid drawing: king, barons, knights, and peasants."
+        },
+        {
+          "title": "Chapter 27: Death of William",
+          "steps": [
+            "Read Chapter XXVII, “Death of William,” aloud together (pp. 82–84)",
+            "Narration: tell how William quarreled with his son Robert and how he died",
+            "Map work: Find Mantes, near Paris, and Caen in Normandy",
+            "Timeline: Add \"Death of William the Conqueror\" (1087)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXVII (scan, p. 82)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n92/mode/1up"
+            }
+          ],
+          "pages": "pp. 82–84",
+          "questions": [
+            "How did the quarrel between the brothers begin?",
+            "How was William hurt?",
+            "Why was his burial so sad?"
+          ],
+          "answers": [
+            "The two younger boys threw water on Robert from a window",
+            "His horse stepped on hot ashes in burning Mantes and threw him against his saddle",
+            "His sons and servants left him, his things were stolen, and his grave was too small"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Norman and Plantagenet Kings, to Magna Carta (Chapters 28–40)",
+      "lessons": [
+        {
+          "title": "Chapter 28: The Brothers' Quarrels",
+          "steps": [
+            "Read Chapter XXVIII, “The Brothers' Quarrels,” aloud together (pp. 84–88)",
+            "Narration: tell about William Rufus, the siege of Mont St. Michel, and the First Crusade",
+            "Map work: Find Mont St. Michel off the coast of Normandy, and Jerusalem",
+            "Timeline: Add \"First Crusade begins\" (1096) and \"William Rufus killed in the New Forest\" (1100)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXVIII (scan, p. 84)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n94/mode/1up"
+            }
+          ],
+          "pages": "pp. 84–88",
+          "questions": [
+            "What did Robert send to his besieged brother Henry, and why?",
+            "Where did the word \"crusade\" come from?",
+            "How did William Rufus die?"
+          ],
+          "answers": [
+            "Water and wine, because he would not let his brother die of thirst",
+            "From crux, the Latin word for cross, which crusaders wore",
+            "He was shot by an arrow while hunting in the New Forest, perhaps by accident"
+          ]
+        },
+        {
+          "title": "Chapter 29: Arms and Armour",
+          "steps": [
+            "Read Chapter XXIX, “Arms and Armour,” aloud together (pp. 88–91)",
+            "Narration: tell how Henry I won England and Normandy, and describe a knight's armour",
+            "Map work: Find Tinchebrai in Normandy and Cardiff in Wales",
+            "Timeline: Add \"Henry I becomes king\" (1100) and \"Battle of Tinchebrai\" (1106)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXIX (scan, p. 88)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n98/mode/1up"
+            }
+          ],
+          "pages": "pp. 88–91",
+          "questions": [
+            "Why was Henry I called Beauclerc?",
+            "Name the three kinds of armour Guerber describes.",
+            "What happened to a knight knocked off his horse?"
+          ],
+          "answers": [
+            "Because he was more learned than most men of his day",
+            "Plate, chain (mail), and scale armour",
+            "He could not get up alone and could be killed or held for ransom"
+          ],
+          "notes": "Robert's blinding is mentioned briefly. Look at pictures of medieval armour in a museum book or online collection."
+        },
+        {
+          "title": "Chapter 30: The “White Ship”",
+          "steps": [
+            "Read Chapter XXX, “The “White Ship”,” aloud together (pp. 91–93)",
+            "Narration: tell the story of the wreck of the White Ship",
+            "Map work: Find Barfleur in Normandy and trace the Channel crossing to England",
+            "Timeline: Add \"Wreck of the White Ship\" (1120)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXX (scan, p. 91)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n101/mode/1up"
+            }
+          ],
+          "pages": "pp. 91–93",
+          "questions": [
+            "Why did the White Ship sink?",
+            "Why did Prince William go back to the sinking ship?",
+            "Who was the only survivor, and how did the king take the news?"
+          ],
+          "answers": [
+            "Its half-drunk crew rowed it onto a sunken rock",
+            "He heard his sister calling for help",
+            "A butcher; the king never smiled again"
+          ]
+        },
+        {
+          "title": "Chapter 31: Matilda's Narrow Escapes",
+          "steps": [
+            "Read Chapter XXXI, “Matilda's Narrow Escapes,” aloud together (pp. 93–96)",
+            "Narration: tell about the war between Stephen and Matilda and her narrow escapes",
+            "Map work: Find Bristol, Lincoln, Winchester, Oxford, and Wallingford",
+            "Timeline: Add \"Stephen seizes the crown\" (1135) and \"Treaty of Wallingford\" (1153)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXI (scan, p. 93)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n103/mode/1up"
+            }
+          ],
+          "pages": "pp. 93–96",
+          "questions": [
+            "Why did many barons not want a queen?",
+            "Who were the robber barons?",
+            "How did Matilda escape from Oxford Castle?"
+          ],
+          "answers": [
+            "They thought only a strong man and warrior could keep the country safe",
+            "Nobles who used the civil war as an excuse to rob and burn from their castles",
+            "Dressed in white, she crept out over the snow and crossed the frozen river"
+          ],
+          "notes": "Count Matilda's escapes as you read and act one out."
+        },
+        {
+          "title": "Chapter 32: The Story of Fair Rosamond",
+          "steps": [
+            "Read Chapter XXXII, “The Story of Fair Rosamond,” aloud together (pp. 96–99)",
+            "Narration: tell about Henry II, the legend of Fair Rosamond, and his new laws",
+            "Map work: Map the lands Henry II ruled in France (Normandy, Anjou, Aquitaine) and see how they compare with the French king's",
+            "Timeline: Add \"Henry II, first Plantagenet king\" (1154)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXII (scan, p. 96)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n106/mode/1up"
+            }
+          ],
+          "pages": "pp. 96–99",
+          "questions": [
+            "How did Henry II bring back order?",
+            "What change did Henry make to trials?",
+            "What were the Constitutions of Clarendon about?"
+          ],
+          "answers": [
+            "He fought disobedient barons and pulled down their castles",
+            "Criminals were tried by a jury of twelve men",
+            "That priests who did wrong should be tried and punished like other men"
+          ],
+          "notes": "The Rosamond story is a legend; Guerber says no one knows if it is true. Eleanor of Aquitaine was a remarkable queen whom the book treats harshly."
+        },
+        {
+          "title": "Chapter 33: Thomas à Becket",
+          "steps": [
+            "Read Chapter XXXIII, “Thomas à Becket,” aloud together (pp. 99–101)",
+            "Narration: tell how Thomas Becket rose to power and changed when he became archbishop",
+            "Map work: Find Canterbury and London; trace the road between them",
+            "Timeline: Add \"Becket becomes Archbishop of Canterbury\" (1162)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXIII (scan, p. 99)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n109/mode/1up"
+            }
+          ],
+          "pages": "pp. 99–101",
+          "questions": [
+            "How did Becket's mother find his father in London?",
+            "What happened with the king and the beggar's cloak?",
+            "How did Becket change as archbishop?"
+          ],
+          "answers": [
+            "She walked the streets crying \"Gilbert!\", one of the only English words she knew",
+            "The king pulled Becket's fine cloak off in a tussle and gave it to the beggar",
+            "He gave up fine living for plain clothes, prayer, and charity, and stood against the king"
+          ],
+          "notes": "The story of Becket's mother is a legend."
+        },
+        {
+          "title": "Chapter 34: The Murder of Thomas à Becket",
+          "steps": [
+            "Read Chapter XXXIV, “The Murder of Thomas à Becket,” aloud together (pp. 101–105)",
+            "Narration: tell how Becket was killed and what happened afterward",
+            "Map work: Find Canterbury Cathedral and Ireland",
+            "Timeline: Add \"Murder of Thomas Becket\" (1170)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXIV (scan, p. 101)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n111/mode/1up"
+            }
+          ],
+          "pages": "pp. 101–105",
+          "questions": [
+            "What words of the king sent four knights to Canterbury?",
+            "Why did pilgrims flock to Canterbury?",
+            "How did Henry do penance?"
+          ],
+          "answers": [
+            "Asking if none of his men would free him from this turbulent priest",
+            "They believed Becket was a saint and that his tomb healed the sick",
+            "He walked barefoot to Canterbury, prayed all night, and let the monks beat him"
+          ],
+          "notes": "The murder is described briefly. Chaucer's Canterbury Tales are about pilgrims going to this very shrine."
+        },
+        {
+          "title": "Chapter 35: Richard's Adventures",
+          "steps": [
+            "Read Chapter XXXV, “Richard's Adventures,” aloud together (pp. 105–107)",
+            "Narration: tell how Richard became king and set out on the Third Crusade",
+            "Map work: Find Messina in Sicily, the island of Cyprus, and Acre in the Holy Land; trace Richard's route",
+            "Timeline: Add \"Richard the Lionheart becomes king\" (1189)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXV (scan, p. 105)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n115/mode/1up"
+            }
+          ],
+          "pages": "pp. 105–107",
+          "questions": [
+            "How did Richard earn the name Coeur de Lion?",
+            "How did Richard raise money for the crusade?",
+            "Why did Richard seize Cyprus?"
+          ],
+          "answers": [
+            "By his remarkable courage",
+            "He sold offices, castles, and estates and made people lend him money; he joked he would sell London itself",
+            "Its king was rude to his bride, Berengaria, and cruel to shipwrecked sailors"
+          ],
+          "notes": "The chapter tells of the massacres of Jews at Richard's coronation and at York. Guerber rightly calls them cruel; this is a good place to talk about prejudice and injustice."
+        },
+        {
+          "title": "Chapter 36: Richard and the Saracens",
+          "steps": [
+            "Read Chapter XXXVI, “Richard and the Saracens,” aloud together (pp. 107–110)",
+            "Narration: tell about Richard and Saladin at Acre and Arsuf",
+            "Map work: Find Acre, Jaffa (Joppa), Ascalon, Arsuf, Jerusalem, and Mount Lebanon",
+            "Timeline: Add \"Siege of Acre ends\" (1191) and \"Battle of Arsuf\" (1191)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXVI (scan, p. 107)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n117/mode/1up"
+            }
+          ],
+          "pages": "pp. 107–110",
+          "questions": [
+            "What did Saladin send Richard when he was sick?",
+            "How did Richard and Saladin show off their skill with swords?",
+            "Why did Leopold of Austria go home angry?"
+          ],
+          "answers": [
+            "Fresh fruit and snow and ice from Mount Lebanon",
+            "Richard cut an iron bar in two; Saladin sliced a cushion and a floating veil",
+            "Richard insulted him, perhaps by kicking him or over a flag, after Leopold sneered at Richard for carrying stones"
+          ],
+          "notes": "The chapter tells of prisoners killed on both sides. Guerber is fair to Saladin; notice that she calls both leaders brave, generous, and sometimes cruel."
+        },
+        {
+          "title": "Chapter 37: The Faithful Minstrel",
+          "steps": [
+            "Read Chapter XXXVII, “The Faithful Minstrel,” aloud together (pp. 110–113)",
+            "Narration: tell how Richard was captured on his way home and how Blondel found him",
+            "Map work: Find the Adriatic Sea, Austria, and Germany; trace Richard's trip home on foot",
+            "Timeline: Add \"Richard held prisoner in Germany\" (1192–1194)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXVII (scan, p. 110)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n120/mode/1up"
+            }
+          ],
+          "pages": "pp. 110–113",
+          "questions": [
+            "How was Richard recognized in disguise?",
+            "How did Blondel find his master?",
+            "What did the German noblemen say when they saw London?"
+          ],
+          "answers": [
+            "By a ring he always wore",
+            "He sang the first verse of a song only they knew, and Richard sang the second from his window",
+            "That the emperor would have asked a bigger ransom if he had known how rich England was"
+          ],
+          "notes": "The Blondel story is a much-loved legend; the capture and ransom are history."
+        },
+        {
+          "title": "Chapter 38: Death of Richard",
+          "steps": [
+            "Read Chapter XXXVIII, “Death of Richard,” aloud together (pp. 113–117)",
+            "Narration: tell about Robin Hood, Richard's pardon of John, and Richard's death at Chalus",
+            "Map work: Find Sherwood Forest and Nottingham; then find Chalus and Rouen in France",
+            "Timeline: Add \"Richard dies at Chalus\" (1199)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXVIII (scan, p. 113)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n123/mode/1up"
+            }
+          ],
+          "pages": "pp. 113–117",
+          "questions": [
+            "What does \"all around Robin Hood's barn\" mean?",
+            "What did Richard say about forgiving John?",
+            "What did Richard do with the archer who shot him?"
+          ],
+          "answers": [
+            "Going a long, roundabout way",
+            "He hoped to forget John's wrongs as fast as John would forget the pardon",
+            "He set him free, though his men killed the archer after Richard died"
+          ],
+          "notes": "Guerber asks whether Richard was really a hero. Discuss: what makes a good king, bravery or care for the people? The archer's death is cruel."
+        },
+        {
+          "title": "Chapter 39: The Murder of Arthur",
+          "steps": [
+            "Read Chapter XXXIX, “The Murder of Arthur,” aloud together (pp. 117–119)",
+            "Narration: tell how John became king and what happened to his nephew Arthur",
+            "Map work: Find Brittany and Rouen; shade the French lands John lost, leaving only Guienne (Gascony)",
+            "Timeline: Add \"John loses Normandy\" (1204)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXIX (scan, p. 117)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n127/mode/1up"
+            }
+          ],
+          "pages": "pp. 117–119",
+          "questions": [
+            "Who should have been king after Richard?",
+            "What do most people believe happened to Arthur?",
+            "What was an interdict?"
+          ],
+          "answers": [
+            "Richard's young nephew Arthur, son of Geoffrey",
+            "That John himself drowned him in the river at Rouen",
+            "A ban by the pope that closed churches and stopped services, weddings, and funerals"
+          ],
+          "notes": "No one knows exactly how Arthur died. Shakespeare's play King John tells a gentler version where the jailer spares his eyes."
+        },
+        {
+          "title": "Chapter 40: The Great Charter",
+          "steps": [
+            "Read Chapter XL, “The Great Charter,” aloud together (pp. 119–124)",
+            "Narration: tell how the barons made King John sign Magna Carta",
+            "Map work: Find Runnymede on the Thames, the Wash, and Bouvines in Flanders",
+            "Timeline: Add \"Magna Carta signed at Runnymede\" (1215) and \"John dies\" (1216)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XL (scan, p. 119)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n129/mode/1up"
+            }
+          ],
+          "pages": "pp. 119–124",
+          "questions": [
+            "Why were the barons angry with John?",
+            "Name one promise in Magna Carta.",
+            "What happened to John's treasure?"
+          ],
+          "answers": [
+            "He was untruthful and greedy, made himself the pope's vassal, and took money unjustly",
+            "That no man should be imprisoned unless tried and found guilty",
+            "It was swept away by the tide as he crossed the Wash"
+          ],
+          "notes": "The chapter describes John torturing a Jewish man for money. Look at a picture of a surviving copy of Magna Carta and talk about why fair trials matter."
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Parliament, Wales, and Scotland (Chapters 41–50)",
+      "lessons": [
+        {
+          "title": "Chapter 41: The Weak Rule of Henry III",
+          "steps": [
+            "Read Chapter XLI, “The Weak Rule of Henry III,” aloud together (pp. 124–126)",
+            "Narration: tell about Henry III's weak rule and how Simon de Montfort stood up to him",
+            "Map work: Find Lincoln, Winchester, and Westminster",
+            "Timeline: Add \"Henry III becomes king, age nine\" (1216) and \"the Mad Parliament\" (1258)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLI (scan, p. 124)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n134/mode/1up"
+            }
+          ],
+          "pages": "pp. 124–126",
+          "questions": [
+            "Why was Henry III crowned with a plain gold circlet?",
+            "Why did Parliament refuse to give Henry more money?",
+            "What did Simon de Montfort answer when the king asked, \"Am I your prisoner?\""
+          ],
+          "answers": [
+            "The crown had been lost with John's treasure",
+            "His foreign favorites and courtiers wasted it",
+            "No, you are our sovereign, but the kingdom must be governed properly"
+          ]
+        },
+        {
+          "title": "Chapter 42: A Race",
+          "steps": [
+            "Read Chapter XLII, “A Race,” aloud together (pp. 126–128)",
+            "Narration: tell how the House of Commons began and how Prince Edward escaped",
+            "Map work: Find Lewes and Evesham",
+            "Timeline: Add \"Battle of Lewes\" (1264), \"Montfort's Parliament\" (1265), and \"Battle of Evesham\" (1265)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLII (scan, p. 126)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n136/mode/1up"
+            }
+          ],
+          "pages": "pp. 126–128",
+          "questions": [
+            "Who sat in Simon de Montfort's new Parliament?",
+            "How did Prince Edward escape his guards?",
+            "Name one of Roger Bacon's discoveries."
+          ],
+          "answers": [
+            "Bishops and nobles, plus two knights from each county and two men from each city and borough",
+            "He had them race their horses until they were tired, then rode off on his fresh one",
+            "Any one: gunpowder, reading glasses, the telescope, or other instruments (as the book says)"
+          ],
+          "notes": "Historians now credit gunpowder to China and don't think Bacon invented the telescope; he did write about these things. Try making a model of a lens with a glass of water."
+        },
+        {
+          "title": "Chapter 43: Persecution of the Jews",
+          "steps": [
+            "Read Chapter XLIII, “Persecution of the Jews,” aloud together (pp. 128–131)",
+            "Narration: tell how Edward I came home, restored order, and drove the Jews out of England",
+            "Map work: Find Sicily, Burgundy, and Lombard Street in London",
+            "Timeline: Add \"Edward I becomes king\" (1272) and \"Jews expelled from England\" (1290)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLIII (scan, p. 128)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n138/mode/1up"
+            }
+          ],
+          "pages": "pp. 128–131",
+          "questions": [
+            "What happened at the \"Little Battle of Chalons\"?",
+            "What did the earl show the king as proof of his right to his land?",
+            "Why does Guerber call the treatment of the Jews unjust?"
+          ],
+          "answers": [
+            "A tournament turned out to be a trap, and Edward and his knights won a real fight",
+            "His sword",
+            "They were hated without cause and 16,000 were driven out of their homes"
+          ],
+          "notes": "This chapter is about real persecution. Talk about how Jewish people were treated in medieval Europe, and that they were allowed back in England in 1656."
+        },
+        {
+          "title": "Chapter 44: The Conquest of Wales",
+          "steps": [
+            "Read Chapter XLIV, “The Conquest of Wales,” aloud together (pp. 131–134)",
+            "Narration: tell how Edward conquered Wales and how the first Prince of Wales was named",
+            "Map work: Find Wales, Mount Snowdon, the Menai Strait, Anglesey, and Caernarfon Castle",
+            "Timeline: Add \"Edward conquers Wales\" (1283) and \"First English Prince of Wales born\" (1284)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLIV (scan, p. 131)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n141/mode/1up"
+            }
+          ],
+          "pages": "pp. 131–134",
+          "questions": [
+            "What old prophecy encouraged the Welsh?",
+            "What did Edward promise the Welsh lords for a ruler?",
+            "Why is the king's eldest son called the Prince of Wales?"
+          ],
+          "answers": [
+            "That a Welsh prince would be crowned in London when all money was round",
+            "A prince born in Wales who spoke no French or English, and he showed them his baby son",
+            "Because Edward's son, born at Caernarfon, was the first, and the custom continued"
+          ],
+          "notes": "The chapter describes David being hanged, drawn, and quartered. Skip or summarize that paragraph for younger children."
+        },
+        {
+          "title": "Chapter 45: A Quarrel with France",
+          "steps": [
+            "Read Chapter XLV, “A Quarrel with France,” aloud together (pp. 134–137)",
+            "Narration: tell how a sailors' fight led to war with France, and how Parliament won the right to tax",
+            "Map work: Find Guienne (Gascony) in France, Lincoln, and Charing Cross in London",
+            "Timeline: Add \"Model Parliament: Lords and Commons\" (1295) and \"Eleanor crosses built\" (1290s)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLV (scan, p. 134)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n144/mode/1up"
+            }
+          ],
+          "pages": "pp. 134–137",
+          "questions": [
+            "How did the quarrel with France start?",
+            "What did the Earl of Hereford answer the king?",
+            "Why were the Eleanor crosses built?"
+          ],
+          "answers": [
+            "Two sailors fought while filling water casks, and it grew into fights between English and Normans",
+            "That he would neither go nor be hanged",
+            "To mark each place Queen Eleanor's body rested on the way to Westminster"
+          ]
+        },
+        {
+          "title": "Chapter 46: The Coronation Stone",
+          "steps": [
+            "Read Chapter XLVI, “The Coronation Stone,” aloud together (pp. 137–140)",
+            "Narration: tell how Edward I tried to conquer Scotland, and the story of William Wallace",
+            "Map work: Find Scotland, Scone, Dunbar, Stirling, Falkirk, and the Orkney Islands",
+            "Timeline: Add \"Stone of Scone taken to Westminster\" (1296) and \"Battle of Stirling Bridge\" (1297)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLVI (scan, p. 137)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n147/mode/1up"
+            }
+          ],
+          "pages": "pp. 137–140",
+          "questions": [
+            "Who was the Maid of Norway?",
+            "What was said about the Coronation Stone?",
+            "Who was William Wallace?"
+          ],
+          "answers": [
+            "The little queen of Scotland, who died on her way home from Norway",
+            "It was Jacob's pillow, and Scots would rule wherever it was",
+            "A Scottish patriot who led the fight to free Scotland, won at Stirling Bridge, and was executed in London"
+          ],
+          "notes": "Wallace's execution is mentioned. The Stone of Scone was returned to Scotland in 1996."
+        },
+        {
+          "title": "Chapter 47: The Insolent Favourite",
+          "steps": [
+            "Read Chapter XLVII, “The Insolent Favourite,” aloud together (pp. 140–143)",
+            "Narration: tell how Edward II's favorite Piers Gaveston made the barons angry",
+            "Map work: Find York, Warwick Castle, and Westminster",
+            "Timeline: Add \"Edward II becomes king\" (1307) and \"Gaveston executed\" (1312)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLVII (scan, p. 140)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n150/mode/1up"
+            }
+          ],
+          "pages": "pp. 140–143",
+          "questions": [
+            "What three promises did Edward II break?",
+            "Why did the barons hate Gaveston?",
+            "What did Parliament make the king promise before giving him money?"
+          ],
+          "answers": [
+            "To fight on in Scotland, to keep Gaveston away, and never to recall him (and he broke the oath again later)",
+            "He was insolent, greedy, and mocked them, and he turned the king against them",
+            "To call a Parliament at least once a year"
+          ]
+        },
+        {
+          "title": "Chapter 48: Bruce and the Spider",
+          "steps": [
+            "Read Chapter XLVIII, “Bruce and the Spider,” aloud together (pp. 143–147)",
+            "Narration: tell how Robert Bruce learned from the spider and won at Bannockburn",
+            "Map work: Find Stirling, Bannockburn, Linlithgow, Berwick, and Melrose Abbey",
+            "Timeline: Add \"Battle of Bannockburn\" (1314)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLVIII (scan, p. 143)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n153/mode/1up"
+            }
+          ],
+          "pages": "pp. 143–147",
+          "questions": [
+            "What lesson did Bruce learn from the spider?",
+            "How did the Scots take Linlithgow Castle?",
+            "Why did the English think a new army was coming at Bannockburn?"
+          ],
+          "answers": [
+            "To keep trying in spite of failures until he succeeded",
+            "Men hidden under a load of hay jumped out while the cart blocked the gates",
+            "The camp followers came over the hill with old armour and banners"
+          ],
+          "notes": "Try the spider lesson: pick something hard and keep a chart of tries. The spider story is a legend."
+        },
+        {
+          "title": "Chapter 49: Death of Edward II",
+          "steps": [
+            "Read Chapter XLIX, “Death of Edward II,” aloud together (pp. 147–150)",
+            "Narration: tell how Queen Isabella and Mortimer overthrew Edward II",
+            "Map work: Find Bristol, Kenilworth, and Berkeley Castle",
+            "Timeline: Add \"Edward II deposed\" (1327)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLIX (scan, p. 147)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n157/mode/1up"
+            }
+          ],
+          "pages": "pp. 147–150",
+          "questions": [
+            "How did Mortimer escape from the Tower?",
+            "Why did Isabella join the barons?",
+            "What did Edward say about the warm water?"
+          ],
+          "answers": [
+            "He drugged his guards, climbed a kitchen chimney, and let himself down with a rope ladder to a boat",
+            "She was angry about the king's favorites, the Despensers, and was ruled by Mortimer",
+            "That nature gave him warm water (his tears) when his jailers would not"
+          ],
+          "notes": "The executions of the Despensers and the king's murder are told briefly but grimly."
+        },
+        {
+          "title": "Chapter 50: The Murderers punished",
+          "steps": [
+            "Read Chapter L, “The Murderers punished,” aloud together (pp. 150–152)",
+            "Narration: tell how young Edward III dealt with the Scots and punished his father's murderers",
+            "Map work: Find Northampton, Nottingham Castle, and Hainault (in modern Belgium)",
+            "Timeline: Add \"Treaty of Northampton: Scotland independent\" (1328) and \"Edward III takes power\" (1330)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter L (scan, p. 150)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n160/mode/1up"
+            }
+          ],
+          "pages": "pp. 150–152",
+          "questions": [
+            "How did the Scots travel so light?",
+            "How did Edward's men get into Nottingham Castle?",
+            "What happened to Mortimer and Isabella?"
+          ],
+          "answers": [
+            "Each carried oatmeal and an iron plate for baking cakes, and they boiled meat in the ox's own hide",
+            "Through a secret underground passage",
+            "Mortimer was seized and put to death; Isabella was kept at Castle Rising for the rest of her life"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: The Hundred Years' War (Chapters 51–61)",
+      "lessons": [
+        {
+          "title": "Chapter 51: The Battle of Crécy",
+          "steps": [
+            "Read Chapter LI, “The Battle of Crécy,” aloud together (pp. 152–156)",
+            "Narration: tell why Edward III began the Hundred Years' War and how the Black Prince won his spurs at Crecy",
+            "Map work: Find the Somme River and Crecy in northern France",
+            "Timeline: Add \"Hundred Years' War begins\" (about 1337–1338) and \"Battle of Crecy\" (1346)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LI (scan, p. 152)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n162/mode/1up"
+            }
+          ],
+          "pages": "pp. 152–156",
+          "questions": [
+            "Name Edward's three reasons for fighting France.",
+            "Why did the king refuse to send help to his son?",
+            "Where does the Prince of Wales's motto \"Ich dien\" come from?"
+          ],
+          "answers": [
+            "The French helped the Scots, raided his province of Guienne, and he claimed the French crown",
+            "He wanted the prince to win his spurs like a man",
+            "From the blind King of Bohemia, who died fighting at Crecy"
+          ],
+          "notes": "Try making a simple longbow-and-arrow drawing and learn why the English longbowmen mattered so much."
+        },
+        {
+          "title": "Chapter 52: The Siege of Calais",
+          "steps": [
+            "Read Chapter LII, “The Siege of Calais,” aloud together (pp. 156–159)",
+            "Narration: tell about the siege of Calais and how Queen Philippa saved the six burghers",
+            "Map work: Find Calais and Dover; notice how close they are across the Channel",
+            "Timeline: Add \"Siege of Calais\" (1346–1347) and \"The Black Death\" (1348–1350)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LII (scan, p. 156)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n166/mode/1up"
+            }
+          ],
+          "pages": "pp. 156–159",
+          "questions": [
+            "How did the people of Calais survive the long siege?",
+            "What did the six burghers offer to do?",
+            "What three things does Guerber say are needed for good health?"
+          ],
+          "answers": [
+            "They sent out many people and ate cats, dogs, rats, and even boiled boots",
+            "Give themselves up to be killed, barefoot with ropes around their necks, to save the town",
+            "Pure air, pure water, and great cleanliness"
+          ],
+          "notes": "Some people sent out of Calais starved between the lines. Look at a picture of Rodin's statue \"The Burghers of Calais.\""
+        },
+        {
+          "title": "Chapter 53: The Age of Chivalry",
+          "steps": [
+            "Read Chapter LIII, “The Age of Chivalry,” aloud together (pp. 159–162)",
+            "Narration: tell how a boy became a knight, and how the Order of the Garter began",
+            "Map work: Find Windsor Castle on the Thames, home of the Order of the Garter",
+            "Timeline: Add \"Order of the Garter founded\" (about 1348)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LIII (scan, p. 159)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n169/mode/1up"
+            }
+          ],
+          "pages": "pp. 159–162",
+          "questions": [
+            "What does \"Honi soit qui mal y pense\" mean?",
+            "What were the three stages in becoming a knight?",
+            "What did a knight vow to do?"
+          ],
+          "answers": [
+            "Shamed be he who evil thinks",
+            "Page (age 7 to 14), squire (14 to about 20), then knight",
+            "To protect the weak, the fatherless, and the oppressed, to honor all women, and to right wrongs"
+          ],
+          "notes": "Talk about which knightly qualities make a true gentleman or lady today. Make your own coat of arms."
+        },
+        {
+          "title": "Chapter 54: The Battle of Poitiers",
+          "steps": [
+            "Read Chapter LIV, “The Battle of Poitiers,” aloud together (pp. 162–166)",
+            "Narration: tell about the battle of Poitiers and the last years of the Black Prince and Edward III",
+            "Map work: Find Bordeaux, Poitiers, and Limoges in France, and Canterbury",
+            "Timeline: Add \"Battle of Poitiers\" (1356) and \"Edward III dies\" (1377)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LIV (scan, p. 162)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n172/mode/1up"
+            }
+          ],
+          "pages": "pp. 162–166",
+          "questions": [
+            "How did the Black Prince treat the captured French king?",
+            "How did the war change the language of England?",
+            "Who were called the \"Morning Stars\" of English prose and poetry?"
+          ],
+          "answers": [
+            "With great courtesy, even serving him at table and riding beside him into London on a pony",
+            "The nobles stopped speaking French and English became the language of all",
+            "Wyclif for prose and Chaucer for poetry"
+          ],
+          "notes": "The sack of Limoges shows how illness and anger changed the prince. If you can, read a children's version of one of Chaucer's Canterbury Tales."
+        },
+        {
+          "title": "Chapter 55: The Peasants' Revolt",
+          "steps": [
+            "Read Chapter LV, “The Peasants' Revolt,” aloud together (pp. 166–168)",
+            "Narration: tell how the poll tax led Wat Tyler and the peasants to march on London",
+            "Map work: Find Kent, Essex, and London",
+            "Timeline: Add \"Peasants' Revolt\" (1381)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LV (scan, p. 166)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n176/mode/1up"
+            }
+          ],
+          "pages": "pp. 166–168",
+          "questions": [
+            "What was the new tax, and why was it unfair?",
+            "What started Wat Tyler's revolt?",
+            "What did the peasants want the king to do?"
+          ],
+          "answers": [
+            "Every person over fifteen paid a shilling, which was nothing to the rich but too much for the poor",
+            "He killed a tax collector who mistreated his daughter",
+            "Remove the tax and free them from working for their lords without wages"
+          ]
+        },
+        {
+          "title": "Chapter 56: Richard's Presence of Mind",
+          "steps": [
+            "Read Chapter LVI, “Richard's Presence of Mind,” aloud together (pp. 168–171)",
+            "Narration: tell how young King Richard II faced the rebels, and about John Wyclif",
+            "Map work: Find Smithfield in London, Oxford, and Lutterworth",
+            "Timeline: Add \"Wyclif's English Bible\" (1380s)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LVI (scan, p. 168)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n178/mode/1up"
+            }
+          ],
+          "pages": "pp. 168–171",
+          "questions": [
+            "What did Richard do when Wat Tyler was struck down?",
+            "Did Richard's promises to the peasants come true?",
+            "Why is Wyclif called the \"Morning Star of the Reformation\"?"
+          ],
+          "answers": [
+            "He rode forward and said he himself would be their leader, and led them away",
+            "Mostly no; Parliament set them aside, though the poll tax ended",
+            "He translated the Bible into English and his teachings came before the Protestant Reformation"
+          ],
+          "notes": "Guerber writes as a Protestant about Wyclif and the Catholic Church. You may want to explain your own family's view."
+        },
+        {
+          "title": "Chapter 57: A Tiny Queen",
+          "steps": [
+            "Read Chapter LVII, “A Tiny Queen,” aloud together (pp. 171–174)",
+            "Narration: tell about Richard's little queen Isabella and how Richard lost his crown",
+            "Map work: Find Otterburn near the Scottish border, Flint Castle in Wales, and Pontefract in Yorkshire",
+            "Timeline: Add \"Battle of Otterburn\" (1388) and \"Richard II deposed\" (1399)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LVII (scan, p. 171)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n181/mode/1up"
+            }
+          ],
+          "pages": "pp. 171–174",
+          "questions": [
+            "What did Richard say when told his bride was too young?",
+            "What did eight-year-old Isabella answer the ambassador?",
+            "How did Henry of Bolingbroke become king?"
+          ],
+          "answers": [
+            "That her age was a fault every day would remedy",
+            "That if it pleased God and her father she would be glad to be queen, for she would be a great lady",
+            "He came back from exile while Richard was in Ireland, gathered an army, and made Richard give up the crown"
+          ]
+        },
+        {
+          "title": "Chapter 58: Henry's Troubles",
+          "steps": [
+            "Read Chapter LVIII, “Henry's Troubles,” aloud together (pp. 174–176)",
+            "Narration: tell about the troubles of Henry IV: Glendower, Hotspur, and the captive prince James",
+            "Map work: Find Shrewsbury, Mount Snowdon, Homildon Hill, and York",
+            "Timeline: Add \"Henry IV, first Lancaster king\" (1399) and \"Battle of Shrewsbury\" (1403)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LVIII (scan, p. 174)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n184/mode/1up"
+            }
+          ],
+          "pages": "pp. 174–176",
+          "questions": [
+            "Why did Parliament have to choose Henry as king?",
+            "Why did the Percys rebel?",
+            "What happened to Prince James of Scotland?"
+          ],
+          "answers": [
+            "He could not inherit the crown because the young Earl of March was the true heir",
+            "Henry would not let them ransom their Scottish prisoners",
+            "He was captured on his way to France, educated at Windsor, and became a great king and poet"
+          ],
+          "notes": "Lollards were burned in this reign; the book mentions it briefly."
+        },
+        {
+          "title": "Chapter 59: Madcap Harry",
+          "steps": [
+            "Read Chapter LIX, “Madcap Harry,” aloud together (pp. 176–179)",
+            "Narration: tell about wild Prince Hal and Judge Gascoigne, and the story of Dick Whittington",
+            "Map work: Find Westminster Abbey (the Jerusalem Chamber), Bow Church in London, and Newcastle",
+            "Timeline: Add \"Henry IV dies\" (1413)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LIX (scan, p. 176)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n186/mode/1up"
+            }
+          ],
+          "pages": "pp. 176–179",
+          "questions": [
+            "What did Prince Hal do when the judge sentenced his friends?",
+            "What did Henry IV say when he heard the prince had gone to prison?",
+            "What did the Bow bells seem to say to Whittington?"
+          ],
+          "answers": [
+            "He struck the judge, was sent to prison, and then apologized",
+            "Happy is the king with a judge who does his duty and a son who submits to the law",
+            "Turn again, Whittington, thrice Lord Mayor of London"
+          ],
+          "notes": "Whittington was a real Lord Mayor; the cat is a legend. Shakespeare's Henry IV plays tell Prince Hal's story."
+        },
+        {
+          "title": "Chapter 60: A Glorious Reign",
+          "steps": [
+            "Read Chapter LX, “A Glorious Reign,” aloud together (pp. 179–183)",
+            "Narration: tell how Henry V changed when he became king and won at Agincourt",
+            "Map work: Find Harfleur, Agincourt, Rouen, Troyes, and Paris",
+            "Timeline: Add \"Battle of Agincourt\" (1415) and \"Treaty of Troyes\" (1420)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LX (scan, p. 179)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n189/mode/1up"
+            }
+          ],
+          "pages": "pp. 179–183",
+          "questions": [
+            "What did Henry V do the night his father died?",
+            "Why did the mud help the English at Agincourt?",
+            "What did the Treaty of Troyes promise?"
+          ],
+          "answers": [
+            "He spent it in prayer and resolved to change his life",
+            "The heavy French cavalry sank in the mud while the light English bowmen could move",
+            "Henry would marry the French princess Catherine and become king of France after her father"
+          ],
+          "notes": "Guerber praises Henry but also counts the cost: debt and about 100,000 deaths. Discuss whether a war can be glorious and unjust at once."
+        },
+        {
+          "title": "Chapter 61: The Maid of Orleans",
+          "steps": [
+            "Read Chapter LXI, “The Maid of Orleans,” aloud together (pp. 183–187)",
+            "Narration: tell the story of Joan of Arc, the Maid of Orleans",
+            "Map work: Find Orleans, Bourges, Rheims, Compiegne, and Rouen",
+            "Timeline: Add \"Joan of Arc relieves Orleans\" (1429), \"Joan burned at Rouen\" (1431), and \"Hundred Years' War ends\" (1453)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXI (scan, p. 183)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n193/mode/1up"
+            }
+          ],
+          "pages": "pp. 183–187",
+          "questions": [
+            "Why did the English call Charles the \"King of Bourges\"?",
+            "What did Joan promise to do?",
+            "What did Charles VII say about the Duke of Bedford's tomb?"
+          ],
+          "answers": [
+            "They said he ruled only the small area around that town",
+            "Drive the English from Orleans and take Charles to Rheims to be crowned",
+            "Let him rest in peace, for if he woke he would make the bravest tremble"
+          ],
+          "notes": "Joan's death at the stake is told briefly. She was declared a saint in 1920. Guerber speaks of her visions as something she \"fancied\"; families may see them differently."
+        }
+      ]
+    },
+    {
+      "title": "Unit 7: The Wars of the Roses and the Early Tudors (Chapters 62–76)",
+      "lessons": [
+        {
+          "title": "Chapter 62: The Beginning of the War of the Roses",
+          "steps": [
+            "Read Chapter LXII, “The Beginning of the War of the Roses,” aloud together (pp. 187–189)",
+            "Narration: tell how weak Henry VI's reign led to Jack Cade's rebellion and the War of the Roses",
+            "Map work: Find Anjou in France, Sevenoaks in Kent, and London Bridge",
+            "Timeline: Add \"Jack Cade's rebellion\" (1450) and \"War of the Roses begins\" (1455)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXII (scan, p. 187)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n197/mode/1up"
+            }
+          ],
+          "pages": "pp. 187–189",
+          "questions": [
+            "Why was Gloucester angry about the king's marriage?",
+            "What did Jack Cade do with the London Stone?",
+            "What badges did the two parties wear?"
+          ],
+          "answers": [
+            "The cardinal gave up two French provinces and took Margaret without a dowry",
+            "He struck it and cried that he was master of London",
+            "Lancaster wore a red rose and York a white rose"
+          ],
+          "notes": "Draw a simple family tree from Edward III showing why York and Lancaster both claimed the crown."
+        },
+        {
+          "title": "Chapter 63: The Queen and the Brigand",
+          "steps": [
+            "Read Chapter LXIII, “The Queen and the Brigand,” aloud together (pp. 189–193)",
+            "Narration: tell the battles of the War of the Roses and how Queen Margaret escaped the robbers",
+            "Map work: Find St. Albans, Northampton, Wakefield, Towton, and Hexham",
+            "Timeline: Add \"Edward IV proclaimed king\" (1461)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXIII (scan, p. 189)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n199/mode/1up"
+            }
+          ],
+          "pages": "pp. 189–193",
+          "questions": [
+            "Why was Warwick called so powerful?",
+            "Why did London refuse to let Margaret in?",
+            "What did Margaret say to the robber?"
+          ],
+          "answers": [
+            "He was among the richest men in England, fed 30,000 people a day, and could raise an army whenever he liked",
+            "Her followers had plundered all along the road",
+            "Protect the son of your king"
+          ],
+          "notes": "Battles in this war were very cruel, and the chapter mentions the Duke of York's head being shown on a wall."
+        },
+        {
+          "title": "Chapter 64: The Triumph of the Yorks",
+          "steps": [
+            "Read Chapter LXIV, “The Triumph of the Yorks,” aloud together (pp. 193–196)",
+            "Narration: tell how Warwick the Kingmaker changed sides, and how Caxton brought printing to England",
+            "Map work: Find Barnet, Tewkesbury, and Westminster (where Caxton set up his press)",
+            "Timeline: Add \"Battles of Barnet and Tewkesbury\" (1471) and \"Caxton prints in England\" (1476)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXIV (scan, p. 193)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n203/mode/1up"
+            }
+          ],
+          "pages": "pp. 193–196",
+          "questions": [
+            "Why did Warwick turn against Edward IV?",
+            "Why was Warwick called the Kingmaker?",
+            "What was one of the first books Caxton printed?"
+          ],
+          "answers": [
+            "Edward secretly married Elizabeth Woodville, whose relatives were given the best places",
+            "He put Edward on the throne, then brought Henry VI back",
+            "The Game and Playe of the Chesse"
+          ],
+          "notes": "Make a simple print with a carved potato or a rubber stamp to see how printing with type works."
+        },
+        {
+          "title": "Chapter 65: The Princes in the Tower",
+          "steps": [
+            "Read Chapter LXV, “The Princes in the Tower,” aloud together (pp. 196–200)",
+            "Narration: tell how Richard of Gloucester took the crown and what happened to the two princes",
+            "Map work: Find the Tower of London and Pontefract Castle",
+            "Timeline: Add \"Edward V and his brother in the Tower; Richard III takes the crown\" (1483)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXV (scan, p. 196)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n206/mode/1up"
+            }
+          ],
+          "pages": "pp. 196–200",
+          "questions": [
+            "How did Richard get rid of Lord Hastings?",
+            "How did Richard get both princes into the Tower?",
+            "What was found under a Tower staircase two hundred years later?"
+          ],
+          "answers": [
+            "He falsely accused him of witchcraft and had him beheaded at once",
+            "He kept Edward there before his coronation and persuaded the queen to send the younger boy to join him",
+            "The bones of two children, believed to be the princes"
+          ],
+          "notes": "This is a sad chapter about the murder of children. Historians still argue about what happened to the princes. Preview it for sensitive children."
+        },
+        {
+          "title": "Chapter 66: Richard's Punishment",
+          "steps": [
+            "Read Chapter LXVI, “Richard's Punishment,” aloud together (pp. 200–202)",
+            "Narration: tell how Henry Tudor defeated Richard III at Bosworth",
+            "Map work: Find Brittany, Bosworth Field, and Leicester",
+            "Timeline: Add \"Battle of Bosworth: end of the War of the Roses\" (1485)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXVI (scan, p. 200)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n210/mode/1up"
+            }
+          ],
+          "pages": "pp. 200–202",
+          "questions": [
+            "How did Henry Tudor plan to unite York and Lancaster?",
+            "What happened to Richard's crown at Bosworth?",
+            "What two things does Guerber say ended at Bosworth?"
+          ],
+          "answers": [
+            "By marrying Princess Elizabeth, Edward IV's daughter",
+            "It rolled under a hawthorn bush and was used to crown Henry on the field",
+            "The War of the Roses and feudalism"
+          ],
+          "notes": "Richard III's body was found under a parking lot in Leicester in 2012, a fun news story to look up."
+        },
+        {
+          "title": "Chapter 67: Two Pretenders",
+          "steps": [
+            "Read Chapter LXVII, “Two Pretenders,” aloud together (pp. 202–205)",
+            "Narration: tell about the two pretenders, Lambert Simnel and Perkin Warbeck",
+            "Map work: Find Ireland, Stoke, and the Trent River; find Burgundy",
+            "Timeline: Add \"Henry VII, first Tudor king\" (1485) and \"Battle of Stoke\" (1487)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXVII (scan, p. 202)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n212/mode/1up"
+            }
+          ],
+          "pages": "pp. 202–205",
+          "questions": [
+            "How did Henry prove Simnel was not the Earl of Warwick?",
+            "What did Henry do with Simnel?",
+            "Who did Perkin Warbeck pretend to be?"
+          ],
+          "answers": [
+            "He brought the real earl out of the Tower and showed him to the people",
+            "Made him a servant in the royal kitchen",
+            "Richard, Duke of York, the younger of the princes in the Tower"
+          ]
+        },
+        {
+          "title": "Chapter 68: A Grasping King",
+          "steps": [
+            "Read Chapter LXVIII, “A Grasping King,” aloud together (pp. 205–207)",
+            "Narration: tell how Henry VII gathered money, and how Henry VIII began his reign",
+            "Map work: Find Newfoundland, which Cabot reached; find Flodden in northern England",
+            "Timeline: Add \"Cabot reaches North America\" (1497), \"Henry VIII becomes king\" (1509), and \"Battle of Flodden\" (1513)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXVIII (scan, p. 205)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n215/mode/1up"
+            }
+          ],
+          "pages": "pp. 205–207",
+          "questions": [
+            "What was the Star Chamber?",
+            "Why did Henry VII send out John Cabot?",
+            "Why was the fight at Guinegate called the Battle of the Spurs?"
+          ],
+          "answers": [
+            "A special court at Westminster in a room painted with gold stars, where judges could be bribed",
+            "To find new trade and wealth, after Columbus crossed the Atlantic",
+            "The French used their spurs to flee more than their swords to fight"
+          ]
+        },
+        {
+          "title": "Chapter 69: The Field of the Cloth of Gold",
+          "steps": [
+            "Read Chapter LXIX, “The Field of the Cloth of Gold,” aloud together (pp. 207–211)",
+            "Narration: tell about Cardinal Wolsey and the Field of the Cloth of Gold",
+            "Map work: Find Calais; then find Spain, Holland, and Germany, which Charles V ruled",
+            "Timeline: Add \"Field of the Cloth of Gold\" (1520)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXIX (scan, p. 207)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n217/mode/1up"
+            }
+          ],
+          "pages": "pp. 207–211",
+          "questions": [
+            "How did Wolsey rise from a butcher's son?",
+            "Why was the meeting called the Field of the Cloth of Gold?",
+            "How did Francis surprise Henry one morning?"
+          ],
+          "answers": [
+            "He worked hard, became a priest and tutor, and pleased the king until he was chancellor and cardinal",
+            "The camp of thousands of silk tents and jewels glittered so brightly",
+            "He rode in alone, woke Henry, and put his own gold chain around Henry's neck"
+          ]
+        },
+        {
+          "title": "Chapter 70: The New Opinions",
+          "steps": [
+            "Read Chapter LXX, “The New Opinions,” aloud together (pp. 211–214)",
+            "Narration: tell about Martin Luther, \"Defender of the Faith,\" and the beginning of Henry's divorce",
+            "Map work: Find Germany (Wittenberg) and Rome",
+            "Timeline: Add \"Luther's Ninety-five Theses\" (1517) and \"Henry named Defender of the Faith\" (1521)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXX (scan, p. 211)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n221/mode/1up"
+            }
+          ],
+          "pages": "pp. 211–214",
+          "questions": [
+            "What title did the pope give Henry, and why?",
+            "Why did Henry want a divorce?",
+            "Why couldn't the pope decide?"
+          ],
+          "answers": [
+            "Defender of the Faith, for writing against Luther",
+            "He wanted a son and wished to marry Anne Boleyn",
+            "He feared Henry would join the reformers, but Catherine's nephew, Emperor Charles, controlled Italy"
+          ],
+          "notes": "Guerber writes from a Protestant point of view. Talk about the Reformation in a way that fits your family's beliefs."
+        },
+        {
+          "title": "Chapter 71: Death of Wolsey",
+          "steps": [
+            "Read Chapter LXXI, “Death of Wolsey,” aloud together (pp. 214–217)",
+            "Narration: tell how Wolsey fell, how Henry broke with Rome, and how Thomas More died",
+            "Map work: Find York, Leicester Abbey, and Hampton Court",
+            "Timeline: Add \"Act of Supremacy: Henry head of the Church of England\" (1534) and \"Thomas More executed\" (1535)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXI (scan, p. 214)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n224/mode/1up"
+            }
+          ],
+          "pages": "pp. 214–217",
+          "questions": [
+            "What were Wolsey's last words?",
+            "What was the oath of supremacy?",
+            "What is Utopia?"
+          ],
+          "answers": [
+            "Had I served my God as diligently as I served my king, he would not have left me in my gray hairs",
+            "A promise that the king, not the pope, was head of the church in England",
+            "Thomas More's story of an ideal country, \"Nowhere\""
+          ],
+          "notes": "Thomas More was later declared a saint. Talk about standing by your conscience."
+        },
+        {
+          "title": "Chapter 72: Henry's Wives",
+          "steps": [
+            "Read Chapter LXXII, “Henry's Wives,” aloud together (pp. 217–220)",
+            "Narration: tell about Henry VIII's six wives",
+            "Map work: Find Cleves in Germany and the Tower of London",
+            "Timeline: Add \"Anne Boleyn executed\" (1536) and \"Prince Edward born\" (1537)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXII (scan, p. 217)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n227/mode/1up"
+            }
+          ],
+          "pages": "pp. 217–220",
+          "questions": [
+            "Name Henry's six wives in order.",
+            "Why did Henry close the monasteries?",
+            "How did Henry's view of the English Bible change?"
+          ],
+          "answers": [
+            "Catherine of Aragon, Anne Boleyn, Jane Seymour, Anne of Cleves, Catherine Howard, Catherine Parr",
+            "He said the monks were rich and lazy, and he wanted their wealth",
+            "First he put one in every church, then took them away when people formed their own opinions"
+          ],
+          "notes": "Learn the rhyme \"Divorced, beheaded, died; divorced, beheaded, survived.\" Two queens were executed; the book does not dwell on it."
+        },
+        {
+          "title": "Chapter 73: The King and the Painter",
+          "steps": [
+            "Read Chapter LXXIII, “The King and the Painter,” aloud together (pp. 220–222)",
+            "Narration: tell about the end of Henry VIII's reign and his respect for Holbein",
+            "Map work: Find Solway Moss and Boulogne",
+            "Timeline: Add \"Henry VIII dies\" (1547)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXIII (scan, p. 220)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n230/mode/1up"
+            }
+          ],
+          "pages": "pp. 220–222",
+          "questions": [
+            "How did Catherine Parr escape being tried for heresy?",
+            "What did Henry say about Holbein and the lords?",
+            "What wicked new trade began in Henry's reign?"
+          ],
+          "answers": [
+            "She told the king she loved to hear him argue because he was so clever",
+            "He could make seven lords from seven ploughmen, but not one Holbein from seven lords",
+            "The slave trade"
+          ],
+          "notes": "Look at Holbein's famous portrait of Henry VIII and describe what it tells you about him."
+        },
+        {
+          "title": "Chapter 74: A Boy King",
+          "steps": [
+            "Read Chapter LXXIV, “A Boy King,” aloud together (pp. 222–226)",
+            "Narration: tell about the boy king Edward VI and the Protestant changes of his reign",
+            "Map work: Find Edinburgh and Pinkie, near it",
+            "Timeline: Add \"Edward VI becomes king, age nine\" (1547) and \"Book of Common Prayer\" (1549)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXIV (scan, p. 222)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n232/mode/1up"
+            }
+          ],
+          "pages": "pp. 222–226",
+          "questions": [
+            "What was special about how Edward listened to sermons?",
+            "What did Cranmer create?",
+            "What did the Scottish prisoner say about the planned marriage?"
+          ],
+          "answers": [
+            "Latimer preached from a pulpit set under a tree in the garden",
+            "The English Book of Common Prayer",
+            "He did not dislike the match but hated the manner of the wooing"
+          ]
+        },
+        {
+          "title": "Chapter 75: The Story of Lady Jane Grey",
+          "steps": [
+            "Read Chapter LXXV, “The Story of Lady Jane Grey,” aloud together (pp. 226–230)",
+            "Narration: tell the sad story of Lady Jane Grey, the nine days' queen",
+            "Map work: Find the Tower of London; find Spain, home of Philip, Mary's husband",
+            "Timeline: Add \"Lady Jane Grey queen for nine days\" (1553) and \"Mary I becomes queen\" (1553)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXV (scan, p. 226)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n236/mode/1up"
+            }
+          ],
+          "pages": "pp. 226–230",
+          "questions": [
+            "Why did Northumberland want Jane Grey as queen?",
+            "How did Jane feel about being queen?",
+            "Why did people oppose Mary's marriage to Philip?"
+          ],
+          "answers": [
+            "She was married to his son, so the crown would go to his family",
+            "She did not want it and was glad to give it up and return to her books",
+            "They had heard how cruelly Philip treated Protestants in his lands"
+          ],
+          "notes": "Jane's execution at sixteen is told gently but plainly."
+        },
+        {
+          "title": "Chapter 76: The Death of Cranmer",
+          "steps": [
+            "Read Chapter LXXVI, “The Death of Cranmer,” aloud together (pp. 230–233)",
+            "Narration: tell how Latimer, Ridley, and Cranmer died, and how England lost Calais",
+            "Map work: Find Oxford, St. Quentin, and Calais",
+            "Timeline: Add \"Latimer and Ridley burned\" (1555), \"Cranmer burned\" (1556), and \"Calais lost\" (1558)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXVI (scan, p. 230)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n240/mode/1up"
+            }
+          ],
+          "pages": "pp. 230–233",
+          "questions": [
+            "What did Latimer say to Ridley?",
+            "What did Cranmer do with his right hand, and why?",
+            "What did Mary say about Calais?"
+          ],
+          "answers": [
+            "Be of good cheer; we shall light such a candle in England as shall never be put out",
+            "Held it in the fire first, because it had signed a lie",
+            "That Calais would be found written on her heart when she died"
+          ],
+          "notes": "This chapter describes burnings at the stake. Guerber notes that both Catholics and Protestants persecuted each other in this age. Read it yourself first."
+        }
+      ]
+    },
+    {
+      "title": "Unit 8: Elizabeth and the First Stuarts (Chapters 77–88)",
+      "lessons": [
+        {
+          "title": "Chapter 77: A Clever Queen",
+          "steps": [
+            "Read Chapter LXXVII, “A Clever Queen,” aloud together (pp. 233–235)",
+            "Narration: tell how Elizabeth became queen and settled the Church of England",
+            "Map work: Find Hatfield House north of London",
+            "Timeline: Add \"Elizabeth I becomes queen\" (1558)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXVII (scan, p. 233)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n243/mode/1up"
+            }
+          ],
+          "pages": "pp. 233–235",
+          "questions": [
+            "Who were the \"four prisoners bound in Latin\"?",
+            "What were Elizabeth's good qualities and her three failings?",
+            "How did Elizabeth make England stronger?"
+          ],
+          "answers": [
+            "Matthew, Mark, Luke, and John, the Gospels",
+            "She was clever, well educated, generous, and forgiving, but vain, untruthful, and quick-tempered",
+            "She encouraged trade and manufacturing, drilled the army, and built up the navy"
+          ]
+        },
+        {
+          "title": "Chapter 78: Elizabeth's Lovers",
+          "steps": [
+            "Read Chapter LXXVIII, “Elizabeth's Lovers,” aloud together (pp. 235–238)",
+            "Narration: tell about Elizabeth's court and suitors, and how Mary Stuart claimed England's crown",
+            "Map work: Find France and Scotland; mark where Mary Stuart lived as a girl",
+            "Timeline: Add \"John Knox brings the Reformation to Scotland\" (1560)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXVIII (scan, p. 235)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n245/mode/1up"
+            }
+          ],
+          "pages": "pp. 235–238",
+          "questions": [
+            "Why did Elizabeth delay answering Philip of Spain?",
+            "Why is Elizabeth called the Virgin Queen?",
+            "Why didn't the Scots help Mary Stuart's French army?"
+          ],
+          "answers": [
+            "She feared war before her army and navy were ready",
+            "She never married",
+            "Knox had made most of them Protestants, and they feared Mary would restore the Catholic religion"
+          ],
+          "notes": "Guerber repeats an old rumor about Amy Robsart's death; it was never proved."
+        },
+        {
+          "title": "Chapter 79: Mary, Queen of Scots",
+          "steps": [
+            "Read Chapter LXXIX, “Mary, Queen of Scots,” aloud together (pp. 238–241)",
+            "Narration: tell about Mary, Queen of Scots, her marriages, and the murders of Rizzio and Darnley",
+            "Map work: Find Edinburgh, Holyrood Palace, and Dunbar Castle",
+            "Timeline: Add \"Mary, Queen of Scots, returns to Scotland\" (1561) and \"Darnley killed\" (1567)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXIX (scan, p. 238)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n248/mode/1up"
+            }
+          ],
+          "pages": "pp. 238–241",
+          "questions": [
+            "Why did the strict Scots disapprove of Mary?",
+            "What did Mary say about religion?",
+            "What happened to Darnley's cottage?"
+          ],
+          "answers": [
+            "She loved dancing, music, fine dress, and a gay French-style court, and she was Catholic",
+            "Her people might worship as they chose if they let her do the same",
+            "It was blown up with gunpowder"
+          ],
+          "notes": "This chapter includes two murders. Historians still disagree about whether Mary knew of the plot against Darnley."
+        },
+        {
+          "title": "Chapter 80: Captivity of Mary Stuart",
+          "steps": [
+            "Read Chapter LXXX, “Captivity of Mary Stuart,” aloud together (pp. 241–244)",
+            "Narration: tell about Mary Stuart's escape, long captivity in England, and death",
+            "Map work: Find Lochleven Castle, the Solway Firth, and Fotheringhay Castle",
+            "Timeline: Add \"Mary flees to England\" (1568) and \"Mary executed\" (1587)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXX (scan, p. 241)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n251/mode/1up"
+            }
+          ],
+          "pages": "pp. 241–244",
+          "questions": [
+            "How was Mary caught when she dressed as a washerwoman?",
+            "Why did Elizabeth keep Mary prisoner?",
+            "Why did Parliament want Mary put to death?"
+          ],
+          "answers": [
+            "Her hands were too white and delicate",
+            "She said she could not receive her until the charge about Darnley was settled, and she feared Mary's friends' plots",
+            "Plots kept forming to kill Elizabeth and make Mary queen, and they thought no one was safe while she lived"
+          ],
+          "notes": "Mary's execution is told with dignity. Talk about why both queens are still argued over."
+        },
+        {
+          "title": "Chapter 81: Wreck of the Spanish Armada",
+          "steps": [
+            "Read Chapter LXXXI, “Wreck of the Spanish Armada,” aloud together (pp. 244–246)",
+            "Narration: tell how England defeated the Spanish Armada",
+            "Map work: Find Cadiz, Dunkirk, Calais, the English Channel, and the coasts of Scotland and Ireland; trace the Armada's route around the British Isles",
+            "Timeline: Add \"Drake sails around the world\" (1577–1580) and \"Defeat of the Spanish Armada\" (1588)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXI (scan, p. 244)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n254/mode/1up"
+            }
+          ],
+          "pages": "pp. 244–246",
+          "questions": [
+            "Name two reasons Philip II hated England.",
+            "How did the English break up the Armada at Calais?",
+            "What words were on the medal England struck?"
+          ],
+          "answers": [
+            "Any two: they refused him a share in government; Elizabeth refused to marry him; she helped the Dutch Protestants; her captains seized his treasure ships",
+            "They sent burning fire ships among the anchored Spanish ships",
+            "Jehovah blew, and they were scattered"
+          ]
+        },
+        {
+          "title": "Chapter 82: The Elizabethan Age",
+          "steps": [
+            "Read Chapter LXXXII, “The Elizabethan Age,” aloud together (pp. 246–250)",
+            "Narration: tell about Raleigh, Sidney, Spenser, Shakespeare, and Elizabeth's progresses",
+            "Map work: Find Virginia in North America, Zutphen in Holland, Kenilworth Castle, and Stratford-upon-Avon",
+            "Timeline: Add \"Virginia named for Elizabeth\" (1584) and \"Shakespeare writing in London\" (about 1590–1613)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXII (scan, p. 246)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n256/mode/1up"
+            }
+          ],
+          "pages": "pp. 246–250",
+          "questions": [
+            "How did Raleigh win the queen's favor?",
+            "What did Philip Sidney say when he gave away his water?",
+            "How many gowns did Elizabeth leave?"
+          ],
+          "answers": [
+            "He spread his fine cloak over a muddy spot so she would not soil her shoes",
+            "Take it, friend; thy necessity is greater than mine",
+            "About three thousand"
+          ],
+          "notes": "Read a short, simple retelling of one Shakespeare play this week (Lamb's Tales from Shakespeare works well)."
+        },
+        {
+          "title": "Chapter 83: Death of Elizabeth",
+          "steps": [
+            "Read Chapter LXXXIII, “Death of Elizabeth,” aloud together (pp. 250–252)",
+            "Narration: tell the story of Essex and his ring, and how Elizabeth's reign ended",
+            "Map work: Find Ireland and Richmond Palace near London",
+            "Timeline: Add \"Essex executed\" (1601) and \"Elizabeth dies; end of the Tudors\" (1603)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXIII (scan, p. 250)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n260/mode/1up"
+            }
+          ],
+          "pages": "pp. 250–252",
+          "questions": [
+            "Why was Elizabeth angry when Essex burst in from Ireland?",
+            "What was the story of the ring?",
+            "What did the people call Elizabeth?"
+          ],
+          "answers": [
+            "He had disobeyed orders and came in all muddy, which she took as disrespect",
+            "She promised to save him if he sent it; the countess who was to carry it never did",
+            "Good Queen Bess"
+          ],
+          "notes": "The ring story is a legend, as Guerber says."
+        },
+        {
+          "title": "Chapter 84: A Scotch King",
+          "steps": [
+            "Read Chapter LXXXIV, “A Scotch King,” aloud together (pp. 252–254)",
+            "Narration: tell how James VI of Scotland became James I of England, and about the Pilgrims",
+            "Map work: Find Scotland and England (now joined under one king), Holland, and Plymouth in New England",
+            "Timeline: Add \"James I, first Stuart king of England\" (1603), \"King James Bible\" (1611), and \"Pilgrims land at Plymouth\" (1620)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXIV (scan, p. 252)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n262/mode/1up"
+            }
+          ],
+          "pages": "pp. 252–254",
+          "questions": [
+            "What did James I write about tobacco?",
+            "What great book was made in his reign?",
+            "Why did the Pilgrims leave Holland for America?"
+          ],
+          "answers": [
+            "A Counterblast to Tobacco, against smoking",
+            "The King James Bible",
+            "Their children were forgetting English and their homeland"
+          ],
+          "notes": "Connect this to American history: the Pilgrims and the Mayflower."
+        },
+        {
+          "title": "Chapter 85: The Gunpowder Plot",
+          "steps": [
+            "Read Chapter LXXXV, “The Gunpowder Plot,” aloud together (pp. 254–257)",
+            "Narration: tell the story of the Gunpowder Plot",
+            "Map work: Find the Houses of Parliament at Westminster on the Thames",
+            "Timeline: Add \"Gunpowder Plot\" (November 5, 1605)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXV (scan, p. 254)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n264/mode/1up"
+            }
+          ],
+          "pages": "pp. 254–257",
+          "questions": [
+            "How was the plot discovered?",
+            "How is it remembered?",
+            "What did the lord mayor say when James threatened to move his court?"
+          ],
+          "answers": [
+            "A plotter wrote a friend a warning letter, which was shown to the king, and the cellars were searched",
+            "With bonfires and a straw Guy Fawkes on November 5",
+            "Please leave the Thames behind you"
+          ],
+          "notes": "Learn the rhyme \"Remember, remember the fifth of November.\" The punishment of the plotters is mentioned briefly."
+        },
+        {
+          "title": "Chapter 86: Sir Walter Raleigh",
+          "steps": [
+            "Read Chapter LXXXVI, “Sir Walter Raleigh,” aloud together (pp. 257–260)",
+            "Narration: tell about Sir Walter Raleigh's last years, and the great men of James's reign",
+            "Map work: Find India (the East India Company), Spain, and the Orinoco River in South America, where Raleigh sought gold",
+            "Timeline: Add \"East India Company founded\" (1600) and \"Raleigh executed\" (1618)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXVI (scan, p. 257)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n267/mode/1up"
+            }
+          ],
+          "pages": "pp. 257–260",
+          "questions": [
+            "What did Prince Henry say about Raleigh in the Tower?",
+            "What did Raleigh say about the axe?",
+            "Name the four clever men of James's reign Guerber lists."
+          ],
+          "answers": [
+            "No king but my father would keep such a bird in such a cage",
+            "It was a sharp medicine but a cure for all evils",
+            "Francis Bacon, Ben Jonson, John Napier, and the painter Van Dyck"
+          ]
+        },
+        {
+          "title": "Chapter 87: King and Parliament",
+          "steps": [
+            "Read Chapter LXXXVII, “King and Parliament,” aloud together (pp. 260–263)",
+            "Narration: tell how Charles I quarreled with Parliament over money and ship money",
+            "Map work: Find La Rochelle in France and Buckinghamshire, John Hampden's county",
+            "Timeline: Add \"Petition of Right\" (1628) and \"Charles rules without Parliament\" (1629–1640)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXVII (scan, p. 260)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n270/mode/1up"
+            }
+          ],
+          "pages": "pp. 260–263",
+          "questions": [
+            "What did Charles believe about kings?",
+            "What was ship money, and why was it unfair?",
+            "Who refused to pay it?"
+          ],
+          "answers": [
+            "In the divine right of kings: that a king could do as he pleased",
+            "A navy tax once paid by coast towns; Charles made everyone pay it without Parliament's consent",
+            "John Hampden"
+          ]
+        },
+        {
+          "title": "Chapter 88: Cavaliers and Roundheads",
+          "steps": [
+            "Read Chapter LXXXVIII, “Cavaliers and Roundheads,” aloud together (pp. 263–266)",
+            "Narration: tell how the English Civil War began between Cavaliers and Roundheads",
+            "Map work: Find York, Nottingham, Edgehill, Marston Moor, and Naseby",
+            "Timeline: Add \"English Civil War begins\" (1642) and \"Battle of Naseby\" (1645)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXVIII (scan, p. 263)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n273/mode/1up"
+            }
+          ],
+          "pages": "pp. 263–266",
+          "questions": [
+            "What was the Covenant?",
+            "Why were the two sides called Cavaliers and Roundheads?",
+            "What happened when Charles marched into Parliament?"
+          ],
+          "answers": [
+            "A Scottish agreement to resist religious changes",
+            "The king's men had a gallant bearing like horsemen, and the Puritans cut their hair short",
+            "The five members he came to arrest had escaped, and the Speaker would not say where"
+          ],
+          "notes": "Make a two-column chart: who fought for the king and who for Parliament, and why."
+        }
+      ]
+    },
+    {
+      "title": "Unit 9: Civil War, Restoration, and Revolution (Chapters 89–99)",
+      "lessons": [
+        {
+          "title": "Chapter 89: “Remember”",
+          "steps": [
+            "Read Chapter LXXXIX, ““Remember”,” aloud together (pp. 266–269)",
+            "Narration: tell about the trial and death of Charles I",
+            "Map work: Find Hampton Court and Whitehall in London",
+            "Timeline: Add \"Charles I executed\" (1649)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXIX (scan, p. 266)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n276/mode/1up"
+            }
+          ],
+          "pages": "pp. 266–269",
+          "questions": [
+            "What did Charles say about Captain Joyce's \"warrant\"?",
+            "What did little Prince Henry promise his father?",
+            "Why did Charles wear two shirts?"
+          ],
+          "answers": [
+            "That it was written in fair, readable characters, meaning the soldiers",
+            "That he would be torn in pieces before letting them make him king",
+            "So he would not shiver and seem afraid"
+          ],
+          "notes": "The execution is told with sympathy for the king. Talk about how Parliament's side saw it differently."
+        },
+        {
+          "title": "Chapter 90: The Royal Oak",
+          "steps": [
+            "Read Chapter XC, “The Royal Oak,” aloud together (pp. 269–271)",
+            "Narration: tell how Charles II hid in the Royal Oak and escaped to France",
+            "Map work: Find Dunbar, Worcester, Boscobel, and Shoreham",
+            "Timeline: Add \"Battle of Worcester; Charles hides in the oak\" (1651)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XC (scan, p. 269)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n279/mode/1up"
+            }
+          ],
+          "pages": "pp. 269–271",
+          "questions": [
+            "What did farmer Penderell do for the king?",
+            "How did a cook nearly discover Charles?",
+            "How many people knew Charles's secret and did not betray him?"
+          ],
+          "answers": [
+            "Gave him clothes, cut his hair, and hid him all day in a bushy oak",
+            "Charles did not know how to turn roasting meat",
+            "More than forty, most of them poor"
+          ],
+          "notes": "Cromwell's war in Ireland is described as very cruel."
+        },
+        {
+          "title": "Chapter 91: The Commonwealth",
+          "steps": [
+            "Read Chapter XCI, “The Commonwealth,” aloud together (pp. 271–275)",
+            "Narration: tell how Cromwell ruled England as Lord Protector",
+            "Map work: Find Holland, Dunkirk, Jamaica, Tunis, and Tripoli",
+            "Timeline: Add \"Cromwell dissolves Parliament; becomes Lord Protector\" (1653) and \"Cromwell dies\" (1658)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XCI (scan, p. 271)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n281/mode/1up"
+            }
+          ],
+          "pages": "pp. 271–275",
+          "questions": [
+            "Why did Van Tromp tie a broom to his mast?",
+            "Why did Cromwell live in fear?",
+            "Name two good changes made under Cromwell."
+          ],
+          "answers": [
+            "To boast that he had swept the seas clean of the English",
+            "He feared being murdered, so he wore armour and changed his room each night",
+            "Any two: freedom of worship, Jews allowed back into England, the first newspapers, a better post"
+          ]
+        },
+        {
+          "title": "Chapter 92: The Restoration",
+          "steps": [
+            "Read Chapter XCII, “The Restoration,” aloud together (pp. 275–278)",
+            "Narration: tell about Milton and how Charles II was restored to the throne",
+            "Map work: Find Dover and Holland",
+            "Timeline: Add \"The Restoration: Charles II returns\" (1660) and \"Paradise Lost published\" (1667)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XCII (scan, p. 275)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n285/mode/1up"
+            }
+          ],
+          "pages": "pp. 275–278",
+          "questions": [
+            "Who was John Milton?",
+            "Who brought Charles back, and why?",
+            "Why was Charles called the Merry Monarch?"
+          ],
+          "answers": [
+            "Cromwell's secretary, a great Puritan poet who wrote Paradise Lost though blind",
+            "General Monk, because the country was in disorder without a strong ruler",
+            "He encouraged the amusements the Puritans had forbidden"
+          ]
+        },
+        {
+          "title": "Chapter 93: Plague and Fire",
+          "steps": [
+            "Read Chapter XCIII, “Plague and Fire,” aloud together (pp. 278–280)",
+            "Narration: tell about the Great Plague and the Great Fire of London",
+            "Map work: Find St. Paul's Cathedral in London; find Portugal, Tangier, and Bombay (Mumbai)",
+            "Timeline: Add \"Great Plague\" (1665) and \"Great Fire of London\" (1666)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XCIII (scan, p. 278)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n288/mode/1up"
+            }
+          ],
+          "pages": "pp. 278–280",
+          "questions": [
+            "What was painted on plague houses?",
+            "How did the fire help the city?",
+            "Who rebuilt St. Paul's?"
+          ],
+          "answers": [
+            "A cross and the words \"God have mercy upon us\"",
+            "It burned away the plague germs, and the city was rebuilt with wider streets",
+            "Sir Christopher Wren"
+          ],
+          "notes": "Modern historians think the plague killed about a quarter of London, not two thirds as the book says."
+        },
+        {
+          "title": "Chapter 94: The Merry Monarch",
+          "steps": [
+            "Read Chapter XCIV, “The Merry Monarch,” aloud together (pp. 280–283)",
+            "Narration: tell about the Cabal, Habeas Corpus, Whigs and Tories, and the character of Charles II",
+            "Map work: Find Dunkirk on the French coast, which Charles sold to France",
+            "Timeline: Add \"Habeas Corpus Act\" (1679) and \"Charles II dies\" (1685)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XCIV (scan, p. 280)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n290/mode/1up"
+            }
+          ],
+          "pages": "pp. 280–283",
+          "questions": [
+            "What was the Cabal?",
+            "What does the Habeas Corpus Act do?",
+            "Who were the Whigs and the Tories?"
+          ],
+          "answers": [
+            "A committee of five ministers whose initials spelled CABAL",
+            "It lets a prisoner get a quick hearing before a judge to see if he is rightly held",
+            "Whigs were strong Protestants who did not want James to be king; Tories were the royal (and Catholic-leaning) party"
+          ],
+          "notes": "Habeas corpus is still part of American law. Look it up in the U.S. Constitution (Article I, Section 9)."
+        },
+        {
+          "title": "Chapter 95: James driven out of England",
+          "steps": [
+            "Read Chapter XCV, “James driven out of England,” aloud together (pp. 283–286)",
+            "Narration: tell how James II lost his throne in the Glorious Revolution",
+            "Map work: Find New York (named for James), Sedgemoor, Faversham, and Holland",
+            "Timeline: Add \"James II becomes king\" (1685) and \"William of Orange lands; James flees\" (1688)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XCV (scan, p. 283)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n293/mode/1up"
+            }
+          ],
+          "pages": "pp. 283–286",
+          "questions": [
+            "How did New Amsterdam get the name New York?",
+            "What were the Bloody Assizes?",
+            "Why did the Protestants invite William of Orange?"
+          ],
+          "answers": [
+            "It was given to James, Duke of York, who renamed it",
+            "Judge Jeffreys's cruel trials after Monmouth's rebellion, condemning innocent and guilty alike",
+            "James had a son who would be raised Catholic and inherit the crown"
+          ]
+        },
+        {
+          "title": "Chapter 96: A Terrible Massacre",
+          "steps": [
+            "Read Chapter XCVI, “A Terrible Massacre,” aloud together (pp. 286–288)",
+            "Narration: tell how William and Mary came to the throne, and about the massacre of Glencoe",
+            "Map work: Find the Scottish Highlands and the valley of Glencoe; find Spitalfields in London",
+            "Timeline: Add \"William and Mary crowned; Bill of Rights\" (1689) and \"Massacre of Glencoe\" (1692)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XCVI (scan, p. 286)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n296/mode/1up"
+            }
+          ],
+          "pages": "pp. 286–288",
+          "questions": [
+            "Why was the revolution of 1688 called \"glorious\"?",
+            "Who were the Jacobites, and where did their name come from?",
+            "What happened at Glencoe?"
+          ],
+          "answers": [
+            "It was bloodless, and afterward England was ruled by its own laws",
+            "Supporters of James; Jacobus is Latin for James",
+            "The Campbells stayed as guests with the MacDonalds, then murdered them"
+          ]
+        },
+        {
+          "title": "Chapter 97: William's Wars",
+          "steps": [
+            "Read Chapter XCVII, “William's Wars,” aloud together (pp. 288–291)",
+            "Narration: tell about the siege of Londonderry, the Battle of the Boyne, and William's wars",
+            "Map work: Find Londonderry (Derry) and the river Boyne in Ireland; find Ryswick in Holland",
+            "Timeline: Add \"Siege of Londonderry\" (1689) and \"Battle of the Boyne\" (1690)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XCVII (scan, p. 288)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n298/mode/1up"
+            }
+          ],
+          "pages": "pp. 288–291",
+          "questions": [
+            "How did Londonderry hold out?",
+            "What did the Irish captive say about the kings?",
+            "What did the Irish lady answer James?"
+          ],
+          "answers": [
+            "They suffered terrible hunger, eating cats, rats, and leather, until a ship broke through with food",
+            "Exchange kings with us, and we will fight you again",
+            "That he had outrun all her countrymen"
+          ],
+          "notes": "The Boyne is still remembered with strong feelings in Northern Ireland today."
+        },
+        {
+          "title": "Chapter 98: The Duke of Marlborough",
+          "steps": [
+            "Read Chapter XCVIII, “The Duke of Marlborough,” aloud together (pp. 291–294)",
+            "Narration: tell about Queen Anne and the Duke of Marlborough's victories",
+            "Map work: Find Blenheim (in Bavaria), Ramillies, Oudenaarde, and Malplaquet; then find Blenheim Palace near Oxford",
+            "Timeline: Add \"Queen Anne becomes queen\" (1702) and \"Battle of Blenheim\" (1704)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XCVIII (scan, p. 291)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n301/mode/1up"
+            }
+          ],
+          "pages": "pp. 291–294",
+          "questions": [
+            "What two institutions did William III found?",
+            "Why wouldn't Marlborough tell Prince Eugene his plan at the council?",
+            "What was Marlborough's great fault?"
+          ],
+          "answers": [
+            "Greenwich Hospital for seamen and the Bank of England",
+            "A spy for the enemy was in the room",
+            "He loved money so much that he would do mean things for it, and he was not always faithful"
+          ]
+        },
+        {
+          "title": "Chapter 99: The Taking of Gibraltar",
+          "steps": [
+            "Read Chapter XCIX, “The Taking of Gibraltar,” aloud together (pp. 294–296)",
+            "Narration: tell how Britain took Gibraltar, how England and Scotland united, and about the Age of Queen Anne",
+            "Map work: Find Gibraltar, Utrecht, Newfoundland, Acadia (Nova Scotia), Hudson Bay, and Hanover in Germany",
+            "Timeline: Add \"Gibraltar taken\" (1704), \"Act of Union: one Parliament for Great Britain\" (1707), and \"George I becomes king\" (1714)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XCIX (scan, p. 294)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n304/mode/1up"
+            }
+          ],
+          "pages": "pp. 294–296",
+          "questions": [
+            "Why is Gibraltar so valuable?",
+            "What changed for Scotland in 1707?",
+            "How did George I talk with his prime minister?"
+          ],
+          "answers": [
+            "It is a strong fortress on a rock at the entrance to the Mediterranean",
+            "England and Scotland got one Parliament together",
+            "Through an interpreter or in Latin, since George spoke little English"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 10: Empire, Revolution, and Napoleon (Chapters 100–107)",
+      "lessons": [
+        {
+          "title": "Chapter 100: The South Sea Bubble",
+          "steps": [
+            "Read Chapter C, “The South Sea Bubble,” aloud together (pp. 296–299)",
+            "Narration: tell about the Jacobite rising of 1715, the South Sea Bubble, and the War of Jenkins's Ear",
+            "Map work: Find Sheriffmuir in Scotland, Georgia and Florida, and Dettingen in Germany",
+            "Timeline: Add \"South Sea Bubble bursts\" (1720) and \"George II becomes king\" (1727)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter C (scan, p. 296)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n306/mode/1up"
+            }
+          ],
+          "pages": "pp. 296–299",
+          "questions": [
+            "How did the ministers gain more power under George I?",
+            "What was the South Sea Bubble?",
+            "How did the War of Jenkins's Ear get its name?"
+          ],
+          "answers": [
+            "The king stayed away in Hanover and missed their meetings, so they ran the government",
+            "A wild money scheme people rushed into, hoping to get rich without work, which collapsed",
+            "A Spanish captain tore off an English sailor's ear"
+          ],
+          "notes": "Talk about \"get rich quick\" schemes and why Walpole's warning was wise."
+        },
+        {
+          "title": "Chapter 101: Bonny Prince Charlie",
+          "steps": [
+            "Read Chapter CI, “Bonny Prince Charlie,” aloud together (pp. 299–303)",
+            "Narration: tell the adventures of Bonny Prince Charlie and Flora MacDonald",
+            "Map work: Find Prestonpans, Culloden, and the Isle of Skye; then find Quebec and Pittsburgh (Fort Duquesne) in North America",
+            "Timeline: Add \"Jacobite rising; Battle of Culloden\" (1745–1746) and \"Seven Years' War / French and Indian War\" (1756–1763)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CI (scan, p. 299)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n309/mode/1up"
+            }
+          ],
+          "pages": "pp. 299–303",
+          "questions": [
+            "How did Prince Charlie escape after Culloden?",
+            "What happened to the Highlanders afterward?",
+            "What is the Seven Years' War called in America?"
+          ],
+          "answers": [
+            "Dressed as Flora MacDonald's maid and got through to a ship",
+            "Many were killed by the Duke of Cumberland, called the Butcher",
+            "The French and Indian War"
+          ],
+          "notes": "Connect to American history: Pittsburgh is named after William Pitt."
+        },
+        {
+          "title": "Chapter 102: The Black Hole of Calcutta",
+          "steps": [
+            "Read Chapter CII, “The Black Hole of Calcutta,” aloud together (pp. 303–305)",
+            "Narration: tell about the Black Hole of Calcutta, Clive's victory at Plassey, and the calendar change",
+            "Map work: Find India, Bengal, Calcutta (Kolkata), Madras (Chennai), Bombay (Mumbai), and Plassey",
+            "Timeline: Add \"Battle of Plassey\" (1757) and \"Britain changes its calendar\" (1752)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CII (scan, p. 303)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n313/mode/1up"
+            }
+          ],
+          "pages": "pp. 303–305",
+          "questions": [
+            "Why did so many prisoners die in the Black Hole?",
+            "How did Clive win with a small army?",
+            "Why were eleven days dropped from the calendar in 1752?"
+          ],
+          "answers": [
+            "The tiny room had almost no air in the June heat",
+            "He drilled his English and Indian soldiers well and beat a much larger army",
+            "The old calendar's year was slightly too long, so dates had drifted eleven days"
+          ],
+          "notes": "The book tells the British side. Modern historians think fewer prisoners were in the Black Hole than this account says, and Indians remember British rule very differently. Talk about how the same events look from both sides."
+        },
+        {
+          "title": "Chapter 103: Loss of the Thirteen Colonies",
+          "steps": [
+            "Read Chapter CIII, “Loss of the Thirteen Colonies,” aloud together (pp. 305–309)",
+            "Narration: tell about George III and how Britain lost the thirteen American colonies",
+            "Map work: Find the thirteen colonies, Lexington, the Mississippi River, and Florida",
+            "Timeline: Add \"George III becomes king\" (1760), \"Declaration of Independence\" (1776), and \"Cornwallis surrenders\" (1781)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CIII (scan, p. 305)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n315/mode/1up"
+            }
+          ],
+          "pages": "pp. 305–309",
+          "questions": [
+            "Why was George III called Farmer George?",
+            "Why did the colonists resist the taxes?",
+            "What did George III tell John Adams?"
+          ],
+          "answers": [
+            "He was gentle, plain, and unassuming",
+            "They were not represented in Parliament and wanted the same freedom as people in England",
+            "He was the last to agree to American independence, but would be the last to break it now that it was granted"
+          ],
+          "notes": "Compare this chapter with what your American history book says about the Revolution."
+        },
+        {
+          "title": "Chapter 104: The Battle of the Nile",
+          "steps": [
+            "Read Chapter CIV, “The Battle of the Nile,” aloud together (pp. 309–312)",
+            "Narration: tell how the French Revolution led to war, and how Nelson beat Napoleon's fleet at the Nile",
+            "Map work: Find Paris, Toulon, Egypt, the Nile, Aboukir Bay, and Acre",
+            "Timeline: Add \"French Revolution\" (1789), \"Battle of the Nile\" (1798), and \"Ireland united with Great Britain\" (1801)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CIV (scan, p. 309)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n319/mode/1up"
+            }
+          ],
+          "pages": "pp. 309–312",
+          "questions": [
+            "What was the Reign of Terror?",
+            "Why did Napoleon go to Egypt?",
+            "Who was young Casabianca?"
+          ],
+          "answers": [
+            "A time when the French government imprisoned and beheaded many nobles and others",
+            "To strike at British power in India",
+            "A French officer's son who stayed at his post on a burning ship because his father told him to"
+          ],
+          "notes": "Read Felicia Hemans's poem \"Casabianca\" (\"The boy stood on the burning deck\")."
+        },
+        {
+          "title": "Chapter 105: Nelson's Last Signal",
+          "steps": [
+            "Read Chapter CV, “Nelson's Last Signal,” aloud together (pp. 312–314)",
+            "Narration: tell how Nelson won at Trafalgar and saved Britain from invasion",
+            "Map work: Find Boulogne, Cadiz, Cape Trafalgar, and Trafalgar Square in London",
+            "Timeline: Add \"Battle of Trafalgar; Nelson killed\" (1805)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CV (scan, p. 312)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n322/mode/1up"
+            }
+          ],
+          "pages": "pp. 312–314",
+          "questions": [
+            "What did Napoleon need to invade England?",
+            "What was Nelson's famous signal?",
+            "How did Nelson show care for his wounded sailors?"
+          ],
+          "answers": [
+            "Control of the English Channel for six hours",
+            "England expects every man to do his duty",
+            "He had surgeons warm their instruments in hot water before using them"
+          ]
+        },
+        {
+          "title": "Chapter 106: The Battle of Waterloo",
+          "steps": [
+            "Read Chapter CVI, “The Battle of Waterloo,” aloud together (pp. 314–319)",
+            "Narration: tell about the Peninsular War, Napoleon's fall, and the Battle of Waterloo",
+            "Map work: Find Spain and Portugal, Copenhagen, Leipzig, Elba, Waterloo (in Belgium), and St. Helena",
+            "Timeline: Add \"War of 1812\" (1812–1815) and \"Battle of Waterloo\" (1815)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CVI (scan, p. 314)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n324/mode/1up"
+            }
+          ],
+          "pages": "pp. 314–319",
+          "questions": [
+            "Why was it called the Peninsular War?",
+            "Who defeated Napoleon at Waterloo?",
+            "Where was Napoleon sent at the end?"
+          ],
+          "answers": [
+            "The main battles were in the peninsula of Spain and Portugal",
+            "Wellington's British and Blucher's Prussians",
+            "The lonely island of St. Helena in the Atlantic"
+          ]
+        },
+        {
+          "title": "Chapter 107: The First Gentleman in Europe",
+          "steps": [
+            "Read Chapter CVII, “The First Gentleman in Europe,” aloud together (pp. 319–320)",
+            "Narration: tell about George IV and the beginning of the age of reform",
+            "Map work: Find Ireland, Greece, Navarino, and Missolonghi",
+            "Timeline: Add \"George IV becomes king\" (1820) and \"Catholic Emancipation\" (1829)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CVII (scan, p. 319)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n329/mode/1up"
+            }
+          ],
+          "pages": "pp. 319–320",
+          "questions": [
+            "What were the Corn Laws, and why did the poor hate them?",
+            "Why does Guerber say George IV was a gentleman only on the outside?",
+            "What did the Catholic Emancipation Act do?"
+          ],
+          "answers": [
+            "Laws that kept out foreign grain, so the poor could not get enough to eat",
+            "He was elegant but selfish and never tried to do what was right",
+            "Let Roman Catholics sit in Parliament and hold office"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 11: Queen Victoria (Chapters 108–111)",
+      "lessons": [
+        {
+          "title": "Chapter 108: The Childhood of Queen Victoria",
+          "steps": [
+            "Read Chapter CVIII, “The Childhood of Queen Victoria,” aloud together (pp. 320–323)",
+            "Narration: tell about William IV's reforms and the childhood of Queen Victoria",
+            "Map work: Find Kensington Palace in London and Hanover in Germany",
+            "Timeline: Add \"First railway\" (1830), \"Slavery abolished in the colonies\" (1833), and \"Victoria becomes queen\" (1837)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CVIII (scan, p. 320)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n330/mode/1up"
+            }
+          ],
+          "pages": "pp. 320–323",
+          "questions": [
+            "What did Victoria do with the doll money?",
+            "How did Victoria learn she would be queen?",
+            "What did she promise?"
+          ],
+          "answers": [
+            "Gave it to a starving woman instead",
+            "By tracing a family tree of the kings and seeing no one came after her uncle but herself",
+            "I will be good"
+          ],
+          "notes": "Have your child draw their own family tree. (Railways actually began in England in 1825; 1830 is when the first passenger line between two cities opened.)"
+        },
+        {
+          "title": "Chapter 109: The Queen's Marriage",
+          "steps": [
+            "Read Chapter CIX, “The Queen's Marriage,” aloud together (pp. 323–327)",
+            "Narration: tell about Victoria's coronation, her marriage to Prince Albert, and how Britain's government works",
+            "Map work: Find Westminster Abbey, the site of the Crystal Palace in London, and Saxe-Coburg-Gotha in Germany",
+            "Timeline: Add \"Victoria crowned\" (1838), \"Victoria marries Albert\" (1840), and \"Great Exhibition in the Crystal Palace\" (1851)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CIX (scan, p. 323)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n333/mode/1up"
+            }
+          ],
+          "pages": "pp. 323–327",
+          "questions": [
+            "How did Victoria show kindness at her coronation?",
+            "Why did Victoria have to propose to Albert?",
+            "When does a British prime minister leave office?"
+          ],
+          "answers": [
+            "She reached out to help a very old peer who stumbled and came down the steps to him",
+            "She was the queen, so it was not proper for him to propose",
+            "When most of the House of Commons no longer supports him"
+          ],
+          "notes": "Compare a constitutional monarchy with the American system of a president and Congress."
+        },
+        {
+          "title": "Chapter 110: Some Wars in Victoria's Reign",
+          "steps": [
+            "Read Chapter CX, “Some Wars in Victoria's Reign,” aloud together (pp. 327–334)",
+            "Narration: tell about the Chartists and the wars of Victoria's reign, from China to India to the Crimea",
+            "Map work: Find Afghanistan, Hong Kong, the Punjab, Burma, Delhi, Cawnpore, Lucknow, and the Crimea on the Black Sea",
+            "Timeline: Add \"Opium War; Hong Kong taken\" (1839–1842), \"Charge of the Light Brigade\" (1854), and \"Indian Rebellion\" (1857)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CX (scan, p. 327)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n337/mode/1up"
+            }
+          ],
+          "pages": "pp. 327–334",
+          "questions": [
+            "What did the Chartists do with their charter?",
+            "Why does Guerber say the first war with China was not to Britain's credit?",
+            "Who was Florence Nightingale?"
+          ],
+          "answers": [
+            "Rolled it into Parliament in a tub",
+            "Britain forced China to give up Hong Kong so it could sell opium to the Chinese",
+            "An English nurse who cared for sick and dying soldiers in the Crimean War and improved hospitals"
+          ],
+          "notes": "The chapter tells the 1857 rebellion only from the British side and describes massacres. Indians call it the First War of Independence; talk about why. Read Tennyson's \"The Charge of the Light Brigade\" together."
+        },
+        {
+          "title": "Chapter 111: The Jubilee",
+          "steps": [
+            "Read Chapter CXI, “The Jubilee,” aloud together (pp. 334–339)",
+            "Narration: tell about Victoria as a mother, the death of Prince Albert, and her Jubilees",
+            "Map work: On a world map, color the lands of the British Empire in 1897 (Canada, India, Australia, much of Africa, and more)",
+            "Timeline: Add \"Prince Albert dies\" (1861), \"Victoria Empress of India\" (1877), and \"Diamond Jubilee\" (1897)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter CXI (scan, p. 334)",
+              "url": "https://archive.org/details/storyofenglish00guerrich/page/n344/mode/1up"
+            }
+          ],
+          "pages": "pp. 334–339",
+          "questions": [
+            "What lesson did Victoria teach her daughter about the handkerchief?",
+            "How did Prince Albert help keep peace with America in 1861?",
+            "What did Victoria study when she was nearly sixty?"
+          ],
+          "answers": [
+            "That it is vulgar to try to attract attention, so she had to get out and pick it up herself",
+            "He suggested a kindly message during a dispute in the American Civil War",
+            "Hindustani, to talk with her Indian servants and visitors"
+          ],
+          "notes": "The book ends while Victoria is still alive (she died in 1901). Talk about what has changed since: the Empire became the Commonwealth, and Victoria's great-great-granddaughter Elizabeth II reigned for 70 years. Finish by reviewing your whole timeline."
+        }
+      ]
+    }
+  ]
+}

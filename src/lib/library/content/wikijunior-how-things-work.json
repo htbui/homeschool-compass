@@ -1,0 +1,902 @@
+{
+  "key": "wikijunior-how-things-work",
+  "seller": "Wikijunior (Wikibooks contributors)",
+  "title": "Wikijunior How Things Work",
+  "sourceTitle": "Wikijunior How Things Work",
+  "author": "Wikibooks contributors",
+  "year": 2006,
+  "sourceUrl": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work",
+  "license": {
+    "kind": "cc_by_sa",
+    "version": "4.0"
+  },
+  "licenseEvidence": "Wikibooks:Copyrights (en.wikibooks.org/wiki/Wikibooks:Copyrights, checked 2026-11-20): 'Most of Wikibooks' text is dual licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (\"CC BY-SA 4.0\") and the GNU Free Documentation License (GFDL)' and content 'can be copied, modified, and redistributed if and only if the copied version is made available on the same terms to others and acknowledgment of the authors of the work used is included'. Wikimedia Foundation Terms of Use §7 (checked 2026-11-14 for wikijunior-bugs): the licenses 'do allow commercial uses'; reusers attribute by hyperlink or URL and mark changes. No clause bars AI use, derivatives, commercial use, or linking. Pages read through the MediaWiki API with a descriptive User-Agent (book first created 2006-07-01). 'Wikibooks' is a Wikimedia trademark, so no logos are used and no endorsement is implied. Only page titles, links, and Freerange's own steps and questions; no text or images reproduced (Commons images carry their own licenses). Skipped as lessons: Nuclear Bomb (not suitable), AI, Data Center, GUI, Binary Numbers, Transistor, Hard Drive and DVD (too thin, too advanced or too dated for this level), Porcelain, Jet Water Pump and Fluorescent Lamp (short stubs; fluorescent lamps are covered on the Light Bulb page), Timeline, Glossary, Authors, Contributing and Stub Template.",
+  "attribution": "Wikijunior How Things Work is adapted from “Wikijunior How Things Work” (https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work) by Wikibooks contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Each lesson links to the page it uses; the full list of authors is in each page's history. Changes: pages grouped into daily lessons, with new steps, activities, questions and notes, by Freerange. This adapted lesson plan is also released under CC BY-SA 4.0 (ShareAlike). Not endorsed by or affiliated with the Wikimedia Foundation or the Wikibooks community.",
+  "subjects": [
+    "science"
+  ],
+  "gradeMin": 3,
+  "gradeMax": 7,
+  "philosophies": [
+    "unit_study",
+    "unschooling",
+    "traditional"
+  ],
+  "lessonsPerWeek": 3,
+  "minutesPerLesson": 40,
+  "parentInvolvement": "high",
+  "familyStyle": true,
+  "cover": "⚙️",
+  "color": "#B8860B",
+  "description": "Take the mystery out of everyday machines with this kid-friendly book by Wikijunior volunteers. Start with the six simple machines, then open up the toilet tank, the toaster and the fridge, follow electricity into light bulbs, lasers and solar panels, find out how speakers, cameras, phones and computers work, and finish with engines, wings, rockets and telescopes. Each day you read one or two short pages together and then build or test something with household things: a ruler lever, a spool pulley, a siphon, a pinhole camera, a syringe hydraulic arm, a balloon rocket. The book is free to read on Wikibooks; it's a volunteer work in progress, so parent notes flag outdated technology and the few places where pages get the facts wrong.",
+  "includes": [
+    "32 lessons in 6 units, from levers and pulleys to rockets and telescopes",
+    "Link to the free Wikibooks page for every lesson",
+    "A hands-on build or experiment in every lesson, using household materials",
+    "A 'How Things Work' notebook and a final write-your-own-page project",
+    "Questions with answers for every lesson",
+    "Safety notes for electricity, heat, microwaves, lasers and the sun, plus parent notes correcting outdated or mistaken facts"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: The Six Simple Machines",
+      "lessons": [
+        {
+          "title": "Lesson 1: What Is a Machine?",
+          "steps": [
+            "Read the Introduction and The Six Simple Machines together",
+            "Start a 'How Things Work' notebook; write down three machines at home you'd like to understand",
+            "Machine hunt: walk around the house and find one example of each of the six simple machines (a ramp, a lever, a pulley, a screw, a wedge, a wheel and axle)"
+          ],
+          "links": [
+            {
+              "label": "Read: Introduction",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Introduction"
+            },
+            {
+              "label": "Read: The Six Simple Machines",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/The_Six_Simple_Machines"
+            }
+          ],
+          "questions": [
+            "Name the six simple machines.",
+            "What is the trade-off when a simple machine lets you use less force?",
+            "Which Greek thinker first studied simple machines?"
+          ],
+          "answers": [
+            "Inclined plane, lever, pulley, screw, wedge, and wheel and axle",
+            "You have to push or pull over a longer distance",
+            "Archimedes"
+          ]
+        },
+        {
+          "title": "Lesson 2: The Lever",
+          "steps": [
+            "Read the Lever page together",
+            "Make a lever with a ruler and a pencil as the fulcrum; lift a stack of coins with the fulcrum near the coins, then far from them, and compare how hard you press",
+            "Sort these into first-, second- and third-class levers: see-saw, wheelbarrow, baseball bat, scissors, bottle opener, broom"
+          ],
+          "links": [
+            {
+              "label": "Read: Lever",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Lever"
+            }
+          ],
+          "questions": [
+            "What is the pivot point of a lever called?",
+            "Is a wheelbarrow a first-, second- or third-class lever?",
+            "What did Archimedes say he could do with a lever and a place to stand?"
+          ],
+          "answers": [
+            "The fulcrum",
+            "Second-class (the load is between the fulcrum and the effort)",
+            "Move the Earth"
+          ]
+        },
+        {
+          "title": "Lesson 3: The Wheel and Axle",
+          "steps": [
+            "Read the Wheel page together",
+            "Friction test: drag a heavy book across the floor, then put it on four round pencils and push it; which is easier?",
+            "Build a simple cart from a shoebox, two straws, two skewers and bottle-cap wheels"
+          ],
+          "links": [
+            {
+              "label": "Read: Wheel",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Wheel"
+            }
+          ],
+          "questions": [
+            "Why do wheels make moving things easier?",
+            "Where was the oldest wheel found so far?",
+            "What did spoked wheels make possible?"
+          ],
+          "answers": [
+            "Rolling causes much less friction than sliding",
+            "In Mesopotamia (modern Iraq)",
+            "Lighter, faster vehicles such as chariots"
+          ]
+        },
+        {
+          "title": "Lesson 4: The Pulley",
+          "steps": [
+            "Read the Pulley page together",
+            "Make a pulley from a spool or an empty thread reel on a coat hanger; lift a small bucket of toys with one pulley, then rig two and compare",
+            "Measure how much rope you pull to lift the load 30 cm with one pulley and with two"
+          ],
+          "links": [
+            {
+              "label": "Read: Pulley",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Pulley"
+            }
+          ],
+          "questions": [
+            "What is a pulley?",
+            "With a two-pulley system, how far do you pull the rope to lift a load one metre?",
+            "Name one big machine that uses pulleys."
+          ],
+          "answers": [
+            "A wheel with a groove in its edge that holds a rope or cable",
+            "About two metres",
+            "A crane (also sailboats, elevators, flagpoles)"
+          ],
+          "notes": "The page says pulleys were used to build Stonehenge; there is no firm evidence for that, so treat it as a guess. Keep fingers, hair and loose clothes clear of moving ropes."
+        },
+        {
+          "title": "Lesson 5: The Inclined Plane",
+          "steps": [
+            "Read the Inclined Plane page together",
+            "Pull a toy car up a stack of books with a rubber band; then make a long gentle ramp with a board and pull it again. Which stretches the band more?",
+            "Find three ramps or slopes in your neighborhood (including stairs and roofs)"
+          ],
+          "links": [
+            {
+              "label": "Read: Inclined Plane",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Inclined_Plane"
+            }
+          ],
+          "questions": [
+            "What is an inclined plane?",
+            "Is it easier to push a load up a steep ramp or a long gentle one?",
+            "Which two other simple machines are based on the inclined plane?"
+          ],
+          "answers": [
+            "A sloping flat surface, like a ramp or slide",
+            "A long gentle one, but you have to push it farther",
+            "The wedge and the screw"
+          ]
+        },
+        {
+          "title": "Lesson 6: The Wedge",
+          "steps": [
+            "Read the Wedge page together",
+            "Cut an apple with a knife (with an adult), then try to cut it with the back of the knife; notice how the thin edge works",
+            "Wedge a door open with a rubber doorstop and explain why it holds"
+          ],
+          "links": [
+            {
+              "label": "Read: Wedge",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Wedge"
+            }
+          ],
+          "questions": [
+            "What shape is a wedge?",
+            "Name three wedges you use.",
+            "About how old are the earliest stone wedge tools?"
+          ],
+          "answers": [
+            "Triangular: thick at one end and thin at the edge",
+            "Any three of: knife, axe, scissors, nail, doorstop, plow, teeth",
+            "About 2.6 million years old"
+          ],
+          "notes": "Use knives only with an adult."
+        },
+        {
+          "title": "Lesson 7: The Screw",
+          "steps": [
+            "Read the Screw page together",
+            "Cut a paper right triangle and wrap it around a pencil: the slanted edge becomes a screw thread",
+            "Screw a screw into a block of soft wood or a potato with a screwdriver, counting turns",
+            "Look at an Archimedes screw picture or video and explain how it lifts water"
+          ],
+          "links": [
+            {
+              "label": "Read: Screw",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Screw"
+            }
+          ],
+          "questions": [
+            "What is a screw, really?",
+            "Why are screws better than nails for some jobs?",
+            "Who invented the cross-shaped screw head?"
+          ],
+          "answers": [
+            "An inclined plane wrapped around a cylinder",
+            "They hold more strongly and can be taken out and reused",
+            "Henry F. Phillips, in the 1930s"
+          ],
+          "notes": "The claim that Sennacherib's screw pumps watered the Hanging Gardens is one historian's theory; no one is sure the gardens existed."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Around the House",
+      "lessons": [
+        {
+          "title": "Lesson 8: The Flush Toilet",
+          "steps": [
+            "Read the Flush Toilet page together",
+            "With an adult, take the lid off your toilet tank and watch what happens when you flush: find the float, the fill valve and the flapper",
+            "Siphon experiment: use a bendy tube to siphon water from a high bowl into a low one",
+            "Measure how much water your toilet uses by reading the label inside the tank or seat hinge"
+          ],
+          "links": [
+            {
+              "label": "Read: Flush Toilet",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Flush_Toilet"
+            }
+          ],
+          "questions": [
+            "What powers a flush toilet?",
+            "What does the S-bend (trap) do?",
+            "Why were flush toilets so important for cities?"
+          ],
+          "answers": [
+            "Gravity",
+            "It holds water that stops bad smells coming up from the drain",
+            "They carry waste away, which stops many diseases from spreading"
+          ],
+          "notes": "The page says flush toilets were first used about 2,700 years ago; the Indus Valley cities of Harappa and Mohenjo-daro had them about 4,500 years ago. It describes a British siphon tank; most American toilets use a rubber flapper valve instead. Skip the 'upper decker' remark, which is a crude joke."
+        },
+        {
+          "title": "Lesson 9: The Toaster",
+          "steps": [
+            "Read the Toaster page together",
+            "Unplug the toaster and look down into the slots with a flashlight to find the heating wires",
+            "Toast two slices on different settings and compare colors; explain how the release mechanism decides when to pop",
+            "Make a 'never put a knife in a toaster' safety poster"
+          ],
+          "links": [
+            {
+              "label": "Read: Toaster",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Toaster"
+            }
+          ],
+          "questions": [
+            "What is the wire in a toaster's heating elements usually made of?",
+            "Why does nichrome wire get hot?",
+            "Why should you never poke a fork or knife into a toaster?"
+          ],
+          "answers": [
+            "Nichrome",
+            "It resists the flow of electricity, so the energy turns into heat",
+            "You could get an electric shock or burn yourself"
+          ],
+          "notes": "Always unplug a toaster before looking inside or shaking out crumbs."
+        },
+        {
+          "title": "Lesson 10: The Refrigerator, Part 1: The Cooling Cycle",
+          "steps": [
+            "Read the opening and the four parts of the refrigeration cycle (evaporator, compressor, condenser, expansion valve)",
+            "Rub a little hand sanitizer on your hand and feel it cool as it evaporates",
+            "Pump up a bike tire and feel the pump get warm",
+            "Draw the cycle as a loop with four labeled stations"
+          ],
+          "links": [
+            {
+              "label": "Read: Refrigerator",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Refrigerator"
+            }
+          ],
+          "questions": [
+            "Which part takes heat out of the inside of the fridge?",
+            "What happens to a gas when it is squeezed by the compressor?",
+            "Where does the heat from inside the fridge end up?"
+          ],
+          "answers": [
+            "The evaporator",
+            "It gets hotter",
+            "Outside it, released from the condenser coils (usually at the back or bottom)"
+          ]
+        },
+        {
+          "title": "Lesson 11: The Refrigerator, Part 2: Heat and Matter",
+          "steps": [
+            "Read the Heat Transfer, States of Matter and Refrigerant sections",
+            "Find examples of radiation (sun on your face), convection (warm air rising over a radiator) and conduction (a hot mug)",
+            "Feel behind or under your fridge (carefully) for the warm coils"
+          ],
+          "links": [
+            {
+              "label": "Read: Refrigerator",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Refrigerator"
+            }
+          ],
+          "questions": [
+            "Name the three ways heat moves.",
+            "Does an air conditioner add cold, or remove heat?",
+            "Why did people stop using refrigerants like R-12?"
+          ],
+          "answers": [
+            "Radiation, convection and conduction",
+            "It removes heat",
+            "They harmed the environment (the ozone layer) when released"
+          ],
+          "notes": "The page says R-134a is the most common refrigerant; newer fridges mostly use isobutane (R-600a) and car air conditioners have moved to R-1234yf, because R-134a also warms the climate. It also lists plasma as a fourth state of matter, which is right but rarely seen at home."
+        },
+        {
+          "title": "Lesson 12: The Vacuum Cleaner",
+          "steps": [
+            "Read the Vacuum Cleaner page together",
+            "Make a mini vacuum: a plastic bottle, a small battery fan, and a piece of tissue as the filter (or just suck confetti through a straw onto a tissue over a cup)",
+            "With an adult, open your vacuum's bag or bin and look at what it trapped"
+          ],
+          "links": [
+            {
+              "label": "Read: Vacuum Cleaner",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Vacuum_Cleaner"
+            }
+          ],
+          "questions": [
+            "What is the heart of a vacuum cleaner?",
+            "What does the bag or filter do?",
+            "Who patented a vacuum cleaner in 1901?"
+          ],
+          "answers": [
+            "The fan, which pulls air in",
+            "Lets air through but traps the dust",
+            "Hubert Cecil Booth"
+          ]
+        },
+        {
+          "title": "Lesson 13: The Microwave Oven",
+          "steps": [
+            "Read the Microwave Oven page together",
+            "Put a plate of mini marshmallows or a chocolate bar (no turntable) in the microwave for 15-20 seconds and look for melted spots: these are the hot spots",
+            "Talk about why we stir microwaved food"
+          ],
+          "links": [
+            {
+              "label": "Read: Microwave oven",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Microwave_oven"
+            }
+          ],
+          "questions": [
+            "What part makes the microwaves?",
+            "How did Percy Spencer discover microwave cooking?",
+            "Why should you not put metal in a microwave?"
+          ],
+          "answers": [
+            "The magnetron",
+            "A candy bar in his pocket melted while he worked near a magnetron",
+            "It can spark (arc) and damage the oven"
+          ],
+          "notes": "Adults should run the microwave. The page says microwaves seem to cook from the inside out; really they heat the outer few centimeters and the heat spreads inward. The claim about birth defects is not supported by evidence. Superheated water is a real risk: heat water in short bursts."
+        },
+        {
+          "title": "Lesson 14: Everyday Inventions: Pencil and Sewing Machine",
+          "steps": [
+            "Read the Pencil page (skip the 'How is it used?' section), then Sewing Machines",
+            "Shade a square with pencils of different hardness (HB, 2B) and look at the graphite with a magnifying glass",
+            "Hand-sew a few stitches on scrap fabric, then look at a sewing machine's two threads (top thread and bobbin) and talk about why it is faster"
+          ],
+          "links": [
+            {
+              "label": "Read: Pencil",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Pencil"
+            },
+            {
+              "label": "Read: Sewing Machines",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Sewing_Machines"
+            }
+          ],
+          "questions": [
+            "What is pencil 'lead' really made of?",
+            "Who got the first patent for a pencil with an eraser?",
+            "What are the two threads in a lock stitch?"
+          ],
+          "answers": [
+            "Graphite mixed with clay",
+            "Hymen Lipman, in 1858",
+            "The needle thread from the top and the bobbin thread from underneath"
+          ],
+          "notes": "The Pencil page's 'How is it used?' section is a silly aside; skip it. For a small cut, soap and water are fine; you don't need peroxide. The Sewing Machines page lumps two inventors together: Thomas Saint drew up a design in 1790; Elias Howe patented the lock stitch machine in 1846."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Electricity and Light",
+      "lessons": [
+        {
+          "title": "Lesson 15: Electricity",
+          "steps": [
+            "Read the Electricity page together",
+            "Static test: rub a balloon on your hair and pick up bits of paper, like amber did for the ancient Greeks",
+            "Build a circuit with a battery, two wires and a small bulb or LED; then add a paper clip as a switch",
+            "Test what conducts: foil, a coin, a pencil lead, plastic, wood"
+          ],
+          "links": [
+            {
+              "label": "Read: Electricity",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Electricity"
+            }
+          ],
+          "questions": [
+            "What does the word electricity come from?",
+            "What tiny particles carry negative charge?",
+            "Why are wall sockets much more dangerous than small batteries?"
+          ],
+          "answers": [
+            "Amber: the Greek word elektron, which came into English through Latin",
+            "Electrons",
+            "They have much higher voltage, enough to give a deadly shock"
+          ],
+          "notes": "Only use small batteries for experiments; never wall sockets. Wall sockets are about 120 volts in North America and 230 volts in Europe and the UK (the page says 'up to 200'). Gilbert named and studied electricity in 1600; people had noticed static electricity since ancient Greece."
+        },
+        {
+          "title": "Lesson 16: The Light Bulb",
+          "steps": [
+            "Read the incandescent light bulb section",
+            "Look at an old clear incandescent bulb (if you have one) with a magnifier to see the filament",
+            "Hold your hand near (not on) an incandescent bulb and an LED bulb that are both on; which wastes more energy as heat?",
+            "Make a timeline: Swan 1878, Edison 1879"
+          ],
+          "links": [
+            {
+              "label": "Read: Light Bulb",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Light_Bulb"
+            }
+          ],
+          "questions": [
+            "What is the filament of an incandescent bulb made of?",
+            "Why is there no oxygen inside the bulb?",
+            "Which two inventors made the first practical bulbs?"
+          ],
+          "answers": [
+            "Tungsten",
+            "Oxygen would make the hot filament burn up quickly",
+            "Joseph Swan and Thomas Edison"
+          ],
+          "notes": "Turn off and cool a bulb before touching it. Swan and Edison settled their patent fight in Britain by forming a joint company (Ediswan). Many countries, including the US since 2023, have phased out most incandescent bulbs in favor of LEDs."
+        },
+        {
+          "title": "Lesson 17: Other Lights: Fluorescent, LED, Halogen and Sodium",
+          "steps": [
+            "Read the Fluorescent, Other Types and LED sections",
+            "Go on a light hunt at home and in town: which kind of light is in each lamp, streetlight and sign?",
+            "Shine a flashlight through a CD or prism to see the colors in white light"
+          ],
+          "links": [
+            {
+              "label": "Read: Light Bulb (later sections)",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Light_Bulb"
+            }
+          ],
+          "questions": [
+            "What coats the inside of a fluorescent tube, and why?",
+            "Why must fluorescent bulbs be thrown away carefully?",
+            "What color is a low-pressure sodium streetlight?"
+          ],
+          "answers": [
+            "Phosphor, which turns invisible ultraviolet light into visible light",
+            "They contain mercury",
+            "Deep yellow"
+          ],
+          "notes": "The halogen section names fluorine or chlorine; halogen bulbs actually use iodine or bromine. Fluorescent bulbs don't usually 'blow up'; they can break, so handle them gently. The page says little about LEDs, which are now the most common bulbs."
+        },
+        {
+          "title": "Lesson 18: The Solar Panel",
+          "steps": [
+            "Read the Solar Panel page together",
+            "Run a small solar-powered toy or calculator in sun, shade and lamplight, and record what happens",
+            "Solar oven: line a pizza box with foil, cover it with plastic wrap and melt a s'more in the sun"
+          ],
+          "links": [
+            {
+              "label": "Read: Solar panel",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Solar_panel"
+            }
+          ],
+          "questions": [
+            "What are the two kinds of solar panel?",
+            "What does photovoltaic mean in simple words?",
+            "What is one problem with covering lots of land in solar panels?"
+          ],
+          "answers": [
+            "Photovoltaic (makes electricity) and solar thermal (makes heat)",
+            "Light making electricity",
+            "It could take land needed for growing food"
+          ],
+          "notes": "The page says no one knows who invented the solar cell; in fact Edmond Becquerel discovered the photovoltaic effect in France in 1839, Charles Fritts built a selenium cell in the US in 1883, and Bell Labs made the first practical silicon cell in 1954. The 2012 price is very out of date; panels are much cheaper now."
+        },
+        {
+          "title": "Lesson 19: The Laser",
+          "steps": [
+            "Read the Laser page together (the ruby laser section is optional)",
+            "Line up the class of 'soldiers': everyone marches in step (coherent light) versus everyone wandering (light bulb)",
+            "With an adult, shine a low-power laser pointer through a glass of water with a drop of milk to see the straight beam; never at anyone's face"
+          ],
+          "links": [
+            {
+              "label": "Read: Laser",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Laser"
+            }
+          ],
+          "questions": [
+            "What does LASER stand for?",
+            "Name the three special things about laser light.",
+            "Who built the first working laser, and when?"
+          ],
+          "answers": [
+            "Light Amplification by Stimulated Emission of Radiation",
+            "One color (monochromatic), in step (coherent), and a tight beam",
+            "Theodore Maiman, in 1960"
+          ],
+          "notes": "Never point a laser at eyes, pets, cars or aircraft; even a weak pointer can damage eyes, and pointing one at aircraft is illegal."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Sound, Pictures and Signals",
+      "lessons": [
+        {
+          "title": "Lesson 20: Speakers and Radio",
+          "steps": [
+            "Read Audio Speakers, then Radio Receiver",
+            "Put rice on a plastic-wrap drum next to a speaker playing bass music, and watch it jump",
+            "Make a paper-cup megaphone and compare how far your voice carries",
+            "Tune a radio and notice how each station sits at its own frequency"
+          ],
+          "links": [
+            {
+              "label": "Read: Audio Speakers",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Audio_Speakers"
+            },
+            {
+              "label": "Read: Radio receiver",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Radio_receiver"
+            }
+          ],
+          "questions": [
+            "What range of sound frequencies can people hear?",
+            "Which speaker plays low notes and which plays high notes?",
+            "What does a radio's antenna do?"
+          ],
+          "answers": [
+            "About 20 Hz to 20,000 Hz (20 kHz)",
+            "The woofer plays low notes; the tweeter plays high notes",
+            "Catches radio waves and turns them into electrical signals"
+          ],
+          "notes": "The Radio page says radio sends 'sound waves' through the air; it sends radio waves (a kind of light we can't see), which the radio turns back into sound. It also lists 'delta' rays; it means alpha rays. 'Radio' comes from the Latin radius, a ray."
+        },
+        {
+          "title": "Lesson 21: The Camera",
+          "steps": [
+            "Read the Camera page together",
+            "Make a pinhole camera from a shoebox or a tube with foil and tracing paper, and see the upside-down image of a bright window",
+            "Compare an old family film photo and a phone photo; zoom in on the phone photo to see pixels"
+          ],
+          "links": [
+            {
+              "label": "Read: Camera",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Camera"
+            }
+          ],
+          "questions": [
+            "What does 'camera' mean in Latin?",
+            "Who made the first camera obscura?",
+            "Why is the image in a pinhole camera upside down?"
+          ],
+          "answers": [
+            "Room or chamber",
+            "Ibn al-Haytham (Alhazen), around the year 1000",
+            "Light travels in straight lines, so rays from the top of the scene cross through the hole and land at the bottom"
+          ],
+          "notes": "The page says William Fox Talbot discovered sodium thiosulphate's use in 1819; it was John Herschel who did, and Talbot later used it. Never look at the sun through any camera or pinhole."
+        },
+        {
+          "title": "Lesson 22: Television and LCD Screens",
+          "steps": [
+            "Read the Television page, then LCD Display",
+            "Look at a TV or tablet screen with a magnifying glass to see the red, green and blue dots",
+            "Flipbook: draw 12 pictures in the corner of a notepad and flip them to make a moving picture, like a TV showing many still frames per second",
+            "Look through two pairs of polarized sunglasses and turn one to see the light go dark, like an LCD"
+          ],
+          "links": [
+            {
+              "label": "Read: Television",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Television"
+            },
+            {
+              "label": "Read: LCD Display",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/LCD_Display"
+            }
+          ],
+          "questions": [
+            "How does a TV make a picture seem to move?",
+            "Who first demonstrated electronic television signals?",
+            "What does LCD stand for?"
+          ],
+          "answers": [
+            "It shows many still pictures very quickly, one after another (25 or 30 a second)",
+            "Philo Farnsworth",
+            "Liquid Crystal Display"
+          ],
+          "notes": "Big cathode-ray-tube TVs are now rare; most screens are LCD or OLED. The page says 'phosphorus' coating; it's phosphor. The 'idiot box' comment is the writer's opinion; a good talk about screen time."
+        },
+        {
+          "title": "Lesson 23: The Mobile Phone",
+          "steps": [
+            "Read the Mobile Phone page together",
+            "Make a tin-can or paper-cup telephone and compare it with a cellphone",
+            "Draw a map of 'cells' as hexagons, each with a tower, and show how a call hands off as you drive",
+            "Talk about the 'Addiction' section and make a family plan for phone time"
+          ],
+          "links": [
+            {
+              "label": "Read: Mobile Phone",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Mobile_Phone"
+            }
+          ],
+          "questions": [
+            "Who made the first mobile phone call, and when?",
+            "Why is it called a cellphone?",
+            "Why is using a phone while driving dangerous?"
+          ],
+          "answers": [
+            "Martin Cooper of Motorola, in 1973",
+            "Each tower covers an area called a cell, and your phone talks to the tower in your cell",
+            "It distracts the driver, so accidents are more likely"
+          ],
+          "notes": "The page describes older phones (flip phones, batteries lasting days); today's smartphones are pocket computers. Its 'Addiction' section is simple but a useful start for a talk."
+        },
+        {
+          "title": "Lesson 24: Computers and the Internet",
+          "steps": [
+            "Read Computer, then Internet",
+            "Be the computer: one person is input (calls out numbers), one is the CPU (adds them), one is output (writes the answer)",
+            "Send a 'packet' message: cut a sentence into numbered word slips, hide them around the house, and have someone collect and reassemble them",
+            "Make a list of internet safety rules for your family"
+          ],
+          "links": [
+            {
+              "label": "Read: Computer",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Computer"
+            },
+            {
+              "label": "Read: Internet",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Internet"
+            }
+          ],
+          "questions": [
+            "What three steps does a computer repeat over and over?",
+            "What 'language' do all computers use?",
+            "How is a file sent across the internet?"
+          ],
+          "answers": [
+            "Take input, process it, give output",
+            "Binary: ones and zeros",
+            "It is broken into small packets that travel separately and are put back together"
+          ],
+          "notes": "The Internet page says Tim Berners-Lee invented the internet in 1989; he invented the World Wide Web. The internet grew from ARPANET (1969) and its TCP/IP rules (1983). The Internet page is a short stub."
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: On the Move",
+      "lessons": [
+        {
+          "title": "Lesson 25: The Car Engine",
+          "steps": [
+            "Read the opening through 'How does it work?' and 'How dangerous is it?'",
+            "Act out the four strokes, 'suck, squeeze, bang, blow', with a syringe as the piston",
+            "With an adult, open a car's hood when the engine is cold and find the engine, battery and oil dipstick"
+          ],
+          "links": [
+            {
+              "label": "Read: Car Engine",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Car_Engine"
+            }
+          ],
+          "questions": [
+            "Name the four strokes of a four-stroke engine.",
+            "Who built the first successful four-stroke engine?",
+            "Why must you wait before touching an engine?"
+          ],
+          "answers": [
+            "Intake (suck), compression (squeeze), power (bang), exhaust (blow)",
+            "Nicolaus Otto, in 1876",
+            "It stays very hot for a long time after it stops, and fans can start on their own"
+          ],
+          "notes": "The page doesn't cover electric cars, which use electric motors and batteries and are now common. The two-stroke and diesel sections are optional."
+        },
+        {
+          "title": "Lesson 26: Hydraulics and Elevators",
+          "steps": [
+            "Read Hydraulic System, then Elevator",
+            "Hydraulic arm: connect two syringes with tubing filled with water; push one plunger and watch the other move",
+            "Ride an elevator and look for the safety sensor on the door edge"
+          ],
+          "links": [
+            {
+              "label": "Read: Hydraulic System",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Hydraulic_System"
+            },
+            {
+              "label": "Read: Elevator",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Elevator"
+            }
+          ],
+          "questions": [
+            "How does a car's brake pedal use hydraulics?",
+            "What did Elisha Otis invent?",
+            "Why do elevators have counterweights?"
+          ],
+          "answers": [
+            "It pushes brake fluid through a tube, which presses the brake pads against the discs",
+            "A safety brake that stops an elevator from falling, making passenger elevators safe",
+            "To balance the weight of the car so the motor uses less energy"
+          ],
+          "notes": "The Hydraulics page says Joseph Bramah invented the toilet; he patented an improved flush toilet in 1778 and the hydraulic press in 1795. The Elevator page's story about 'Elevator' being a lost trademark mixes things up: it was Otis's 'Escalator' trademark that became an ordinary word. Taipei 101 is no longer home to the fastest elevator."
+        },
+        {
+          "title": "Lesson 27: Ice Skates",
+          "steps": [
+            "Read the Ice Skates page together",
+            "Slide an ice cube across a plate, then try it on a dry towel; talk about slipperiness",
+            "Compare pictures of figure, hockey and speed skates and list how the blades differ"
+          ],
+          "links": [
+            {
+              "label": "Read: Ice Skates",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Ice_Skates"
+            }
+          ],
+          "questions": [
+            "What were the oldest skates made of?",
+            "What makes ice slippery?",
+            "What are the jagged teeth on the front of a figure skate for?"
+          ],
+          "answers": [
+            "Horse leg bones tied on with leather straps",
+            "A very thin layer of water on its surface",
+            "Jumping (they're called toe picks)"
+          ],
+          "notes": "The page says the skater's weight melts the ice; scientists now think pressure melts very little. The slippery layer is mostly there naturally and is helped by friction heat from the moving blade."
+        },
+        {
+          "title": "Lesson 28: The Airplane Wing",
+          "steps": [
+            "Read the Airplane Wing page together",
+            "Hold a strip of paper under your lip and blow over it: watch it rise",
+            "Hold your flat hand out of a car window (with an adult, at low speed) and tilt it to feel lift",
+            "Fold paper airplanes with different wing shapes and test which flies farthest"
+          ],
+          "links": [
+            {
+              "label": "Read: Airplane Wing",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Airplane_Wing"
+            }
+          ],
+          "questions": [
+            "What force do wings make to hold a plane up?",
+            "What do flaps on a wing do?",
+            "Which brothers flew the first powered airplane in 1903?"
+          ],
+          "answers": [
+            "Lift",
+            "Add lift and drag so the plane can fly slowly for takeoff and landing",
+            "The Wright brothers"
+          ],
+          "notes": "The 'What does it do?' section uses the old 'equal transit time' idea (that air over the top must catch up with air underneath); that part is a myth. The 'tilted wing pushes air down' explanation is closer to the truth. The 559 China story is a legend about people tied to kites."
+        },
+        {
+          "title": "Lesson 29: The Rocket",
+          "steps": [
+            "Read the Rocket page together",
+            "Balloon rocket: thread a string through a straw, tape a blown-up balloon to the straw and let go",
+            "Explain Newton's third law with the balloon: gas pushes out the back, the rocket goes forward"
+          ],
+          "links": [
+            {
+              "label": "Read: Rocket",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Rocket"
+            }
+          ],
+          "questions": [
+            "Who invented the first rockets?",
+            "Who launched the first liquid-fuel rocket?",
+            "Which rocket carried astronauts to the Moon?"
+          ],
+          "answers": [
+            "The Chinese, during the Song Dynasty, with gunpowder",
+            "Robert Goddard",
+            "The Saturn V"
+          ],
+          "notes": "Parts of this page are out of date: the Space Shuttle retired in 2011, newer rockets like SpaceX's Starship are more powerful than the Saturn V, and reusable rockets now fly regularly. There is no 'Mars colony'. Most phone calls travel by cable and towers, not satellites. Launch model rockets only with an adult and follow the safety code."
+        },
+        {
+          "title": "Lesson 30: The Telescope",
+          "steps": [
+            "Read the Telescope page together",
+            "Hold two magnifying glasses (or reading-glasses lenses) in line and move them until a distant object looks bigger and upside down",
+            "Go outside at night and look at the Moon with binoculars; sketch what you see"
+          ],
+          "links": [
+            {
+              "label": "Read: Telescope",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Telescope"
+            }
+          ],
+          "questions": [
+            "Who tried to patent the telescope in 1608?",
+            "What is the difference between a refracting and a reflecting telescope?",
+            "What must you never look at through a telescope?"
+          ],
+          "answers": [
+            "Hans Lippershey",
+            "A refractor bends light with lenses; a reflector uses mirrors",
+            "The sun"
+          ],
+          "notes": "Never look at the sun through binoculars or a telescope, even for a moment; it can blind you. Cap the telescope when you're not using it so it can't focus sunlight and start a fire."
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: Time and Your Own Invention",
+      "lessons": [
+        {
+          "title": "Lesson 31: Time",
+          "steps": [
+            "Read the Time page together",
+            "Make a water clock: poke a small hole in a paper cup and time how long it takes to empty into a jar; mark the jar every minute",
+            "Make a sundial with a pencil in clay on a paper plate and mark the shadow every hour"
+          ],
+          "links": [
+            {
+              "label": "Read: Time",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Time"
+            }
+          ],
+          "questions": [
+            "Who were the first people known to use a calendar?",
+            "What is the most accurate kind of clock?",
+            "What happened to the clock that flew in a fast airplane?"
+          ],
+          "answers": [
+            "The Sumerians, around 2000 BC",
+            "An atomic clock",
+            "It ran a tiny bit slower than the clock on the ground"
+          ],
+          "notes": "This page mixes science with big open questions; ideas like 'before time there was nothing' and 'matter and antimatter bumping' are guesses, not settled science. The airplane-clock experiment was real (Hafele and Keating, 1971), though gravity affected the result as well as speed."
+        },
+        {
+          "title": "Lesson 32: Finish the Book: Write Your Own Page",
+          "steps": [
+            "Read the Metal Detector page: it's unfinished. List which of the book's usual questions it doesn't answer yet",
+            "Choose a machine not in the book (a bicycle, a zipper, a can opener, a washing machine) and research it at the library",
+            "Write your own page using the book's headings: Who invented it? How does it get power? How does it work? How dangerous is it? How has it changed the world?",
+            "Present your page to the family with a drawing or a model"
+          ],
+          "links": [
+            {
+              "label": "Read: Metal detector",
+              "url": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Metal_detector"
+            }
+          ],
+          "questions": [
+            "What did Alexander Graham Bell use a metal detector for in 1881?",
+            "How are metal detectors used to make places safer after wars?",
+            "Which questions does every page of this book try to answer?"
+          ],
+          "answers": [
+            "To try to find the bullet in President James Garfield",
+            "They find buried land mines so they can be removed",
+            "Who invented it, how it gets power, how it works, how dangerous it is, what it does, how it varies, and how it changed the world"
+          ],
+          "notes": "Wikibooks is written by volunteers, and older students can learn to add to it. If your child wants to contribute their page, do it together and follow the site's rules for young editors."
+        }
+      ]
+    }
+  ]
+}
