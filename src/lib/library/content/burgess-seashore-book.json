@@ -1,0 +1,1141 @@
+{
+ "key": "burgess-seashore-book",
+ "title": "The Burgess Seashore Book for Children",
+ "sourceTitle": "The Burgess Seashore Book for Children",
+ "author": "Thornton W. Burgess",
+ "seller": "Thornton W. Burgess",
+ "year": 1929,
+ "sourceUrl": "https://archive.org/details/burgessseashoreb0000thor",
+ "readUrl": "https://archive.org/details/burgessseashoreb0000thor",
+ "license": {
+  "kind": "public_domain"
+ },
+ "licenseEvidence": "Published 1929 by Little, Brown; the scan's copyright page (leaf n10) reads 'Copyright, 1929, By Thornton W. Burgess. All rights reserved.' A US work published in 1929 entered the public domain on January 1, 2025 (95-year term), so it is public domain in the USA. Not on Project Gutenberg (checked the PGLAF mirror's GUTINDEX.ALL on 2026-11-20). Lessons link to the Internet Archive scan burgessseashoreb0000thor of the 1929 edition (collection internetarchivebooks, scanned 2026); checked 2026-11-20: archive.org loan availability API reports is_readable true and is_login_required false (free to read, no borrowing), and the details page returns 200. The later 1931 printing (burgessseashoreb0000thor_k8m6) is lending-only and was not used. Only chapter titles are used; no text or illustrations (W. H. Southwick's photographs) are reproduced.",
+ "subjects": [
+  "science"
+ ],
+ "gradeMin": 1,
+ "gradeMax": 4,
+ "philosophies": [
+  "charlotte_mason",
+  "nature_forest"
+ ],
+ "lessonsPerWeek": 3,
+ "minutesPerLesson": 30,
+ "parentInvolvement": "high",
+ "familyStyle": true,
+ "cover": "🦀",
+ "color": "#2E86AB",
+ "description": "Thornton W. Burgess's classic 1929 read-aloud takes Danny Meadow Mouse, Reddy Fox and Jimmy Skunk to the Atlantic shore, where Graywing the Gull and Barker the Seal show them crabs, clams, sea stars, sea urchins, jellyfish, sea horses, squid, barnacles, seaweeds, worms and shorebirds. Each sitting is one chapter read aloud, a narration, and a short nature-study activity or seashore-notebook page about that chapter's real creatures, done at home or on a trip to the beach. Siblings can do it together, and the full illustrated book is free to read online.",
+ "includes": [
+  "40 lessons in 7 units, one per chapter",
+  "Link to the exact page where each chapter starts in the free scanned book (with its photographs)",
+  "A seashore-notebook page or hands-on activity for the real creatures in each chapter",
+  "Narration prompts and comprehension questions with answers",
+  "Parent notes on tide-pool and jellyfish safety, leaving wildlife in place, and where the 1929 science has changed"
+ ],
+ "units": [
+  {
+   "title": "Unit 1: Danny Comes to the Shore (Chapters 1–3)",
+   "lessons": [
+    {
+     "title": "Chapter 1: Danny Meadow Mouse Goes to the Seashore",
+     "steps": [
+      "Read Chapter I, \"Danny Meadow Mouse Goes to the Seashore,\" aloud together (pp. 3–9)",
+      "Narration: tell how Danny Meadow Mouse got from the Green Meadows to the seashore, and what surprised him first",
+      "Nature study: Taste-test (a tiny lick) a cup of fresh water and a cup with a spoonful of salt stirred in, then talk about why Danny made a face",
+      "Map work: On a map of the United States, trace the Atlantic coast from Maine to Florida; this is the shore the book describes"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter I (scan, p. 3)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n23/mode/1up"
+      }
+     ],
+     "pages": "pp. 3–9",
+     "questions": [
+      "How did Danny end up at the seashore?",
+      "Why couldn't Danny drink from the first puddle he found?",
+      "Who did Danny meet under the bathhouse?"
+     ],
+     "answers": [
+      "He fell asleep in a pile of cotton waste that the pilot tossed into an aeroplane, and was flown there",
+      "It was salt water",
+      "A seashore Jimmy Skunk, who looked different from the Jimmy Skunk he knew at home"
+     ],
+     "notes": "Burgess wrote this book about the Atlantic Coast. Start a seashore notebook today; each lesson adds a page for the creatures in that chapter."
+    },
+    {
+     "title": "Chapter 2: Getting Acquainted",
+     "steps": [
+      "Read Chapter II, \"Getting Acquainted,\" aloud together (pp. 10–16)",
+      "Narration: tell where Danny made his new home and what he found to eat at the edge of the marsh",
+      "Nature study: Learn the word 'tide' and draw two pictures of the marsh, one at high tide and one at low tide",
+      "Look up today's high and low tide times for any coastal town (NOAA tide predictions or a local tide table) and notice they come about twice a day"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter II (scan, p. 10)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n30/mode/1up"
+      }
+     ],
+     "pages": "pp. 10–16",
+     "questions": [
+      "What strange grass did Danny find on the sand dunes?",
+      "What happened to the marsh twice every day?",
+      "How did Peep the Least Sandpiper differ from Teeter the Spotted Sandpiper?"
+     ],
+     "answers": [
+      "Coarse, stiff beach grass with sharp edges, growing far apart",
+      "The tide came in and covered it, then went out again",
+      "Peep was a little smaller, not spotted, and had greenish legs instead of yellow ones"
+     ],
+     "notes": "The beach grass Danny found holds the dunes together. If you visit a beach, stay on marked paths across dunes."
+    },
+    {
+     "title": "Chapter 3: Danny Meets Tattler",
+     "steps": [
+      "Read Chapter III, \"Danny Meets Tattler,\" aloud together (pp. 17–23)",
+      "Narration: tell how Tattler the Yellowlegs acts as the watchman of the marsh",
+      "Nature study: Listen to a recording of a Greater Yellowlegs whistle (any bird-sound guide or app) and try to imitate it",
+      "Draw Tattler and Peep side by side to show how different their sizes, bills and legs are"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter III (scan, p. 17)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n37/mode/1up"
+      }
+     ],
+     "pages": "pp. 17–23",
+     "questions": [
+      "Why do the marsh folk all fly up when Tattler whistles?",
+      "What dry, star-shaped thing did Danny find under the bathhouse?",
+      "Why did Jimmy say they must wait before going to the beach?"
+     ],
+     "answers": [
+      "He gives an alarm whenever he sees danger, so his whistle warns everyone",
+      "A dead Starfish",
+      "The tide was not yet out and the moon had not risen"
+     ],
+     "notes": "The book calls Tattler a Sandpiper's cousin; today he is called the Greater Yellowlegs, a large shorebird that travels very far each spring and fall."
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Crabs and Clams (Chapters 4–7)",
+   "lessons": [
+    {
+     "title": "Chapter 4: A Meeting with Crabs",
+     "steps": [
+      "Read Chapter IV, \"A Meeting with Crabs,\" aloud together (pp. 24–31)",
+      "Narration: tell about each of the crabs Danny met on the moonlit beach",
+      "Nature study: Make a crab chart with four columns (Green Crab, Ghost Crab, Lady Crab, Blue Crab) and note one fact about each",
+      "Act it out: walk sideways like a crab and raise your 'eyes on stalks' with two fingers"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter IV (scan, p. 24)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n44/mode/1up"
+      }
+     ],
+     "pages": "pp. 24–31",
+     "questions": [
+      "How does a crab move?",
+      "Why is a soft-shelled crab soft?",
+      "Which crab has back legs shaped like paddles for swimming?"
+     ],
+     "answers": [
+      "Sideways",
+      "It has just crawled out of its old shell to grow, and the new shell has not hardened yet",
+      "The Lady Crab (and the Blue Crab too)"
+     ],
+     "notes": "Beach Fleas (Sand Hoppers) in this chapter are crustaceans, not insects. If you meet a crab, watch it but don't pick it up by the claws."
+    },
+    {
+     "title": "Chapter 5: A Crab Town and a Hermit",
+     "steps": [
+      "Read Chapter V, \"A Crab Town and a Hermit,\" aloud together (pp. 32–39)",
+      "Narration: tell how the Fiddler Crabs built their town and how Hermit the Hermit Crab protects himself",
+      "Nature study: Collect a few empty snail shells (or look at pictures) and arrange them from small to large, as a hermit crab's 'house-hunting' list",
+      "Draw a Fiddler Crab with one big claw and one small one"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter V (scan, p. 32)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n52/mode/1up"
+      }
+     ],
+     "pages": "pp. 32–39",
+     "questions": [
+      "How could Danny tell Mr. Fiddler from Mrs. Fiddler?",
+      "Why does the Hermit Crab live in a snail shell?",
+      "What did Hermit do when he outgrew his shell?"
+     ],
+     "answers": [
+      "Mr. Fiddler had one very big pinching claw; Mrs. Fiddler had two small ones",
+      "He has no hard shell of his own and needs protection for his soft body",
+      "He tried empty shells until he found a bigger one that fit, then moved in"
+     ],
+     "notes": "Leave empty shells you find on a beach that have a hermit crab inside. Some beaches don't allow shell collecting at all."
+    },
+    {
+     "title": "Chapter 6: Danny Gets an Eyeful",
+     "steps": [
+      "Read Chapter VI, \"Danny Gets an Eyeful,\" aloud together (pp. 40–46)",
+      "Narration: tell what squirted Danny in the eye, and how Graywing the Gull gets a clam out of its shell",
+      "Nature study: Squeeze a water-filled plastic dropper or bottle to see how a clam can squirt water from its siphon",
+      "Draw a soft-shell clam buried in the mud with its long 'neck' reaching up to a hole"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter VI (scan, p. 40)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n60/mode/1up"
+      }
+     ],
+     "pages": "pp. 40–46",
+     "questions": [
+      "What made the stream of water shoot up from the mud?",
+      "What other names does the Soft-shelled Clam have?",
+      "How did Graywing break open a clam?"
+     ],
+     "answers": [
+      "A clam buried in the mud",
+      "The Long Clam, and Nanninose or Maninose",
+      "He flew up high and dropped it on a rock"
+     ]
+    },
+    {
+     "title": "Chapter 7: Clams and More Clams",
+     "steps": [
+      "Read Chapter VII, \"Clams and More Clams,\" aloud together (pp. 47–54)",
+      "Narration: tell about the different clams Graywing knows, and how Jimmy Skunk got caught by one",
+      "Nature study: Make a clam page showing the Razor Clam, Swimming Clam, Sandbar Clam, Bloody Clam and Littleneck",
+      "Try it: push a pointed pencil into wet sand, then try with a flat stick, to see why the Razor Clam's pointed foot digs so well"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter VII (scan, p. 47)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n69/mode/1up"
+      }
+     ],
+     "pages": "pp. 47–54",
+     "questions": [
+      "How does the Razor Clam dig down so fast?",
+      "Why is one little clam called the Bloody Clam?",
+      "What finally made the clam let go of Jimmy's toe?"
+     ],
+     "answers": [
+      "It pushes its pointed 'foot' down, swells it with water, and pulls its shell down after it, over and over",
+      "Its gills and blood-like liquid are red",
+      "He put his foot in a tide pool, and once it was back in the water the clam opened"
+     ],
+     "notes": "A Littleneck grows into a Cherrystone and then a full-grown Quahog; they are all the same clam at different sizes."
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Seals, Lobsters, and More Crabs (Chapters 8–12)",
+   "lessons": [
+    {
+     "title": "Chapter 8: Reddy Meets Barker the Seal",
+     "steps": [
+      "Read Chapter VIII, \"Reddy Meets Barker the Seal,\" aloud together (pp. 55–61)",
+      "Narration: tell how Reddy Fox met Barker the Seal and what Barker told him about living in the sea",
+      "Nature study: Hold your breath for as long as is comfortable (no longer) and compare it with a harbor seal, which can stay under for many minutes",
+      "Draw Barker on his rock, labeling his front flippers"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter VIII (scan, p. 55)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n79/mode/1up"
+      }
+     ],
+     "pages": "pp. 55–61",
+     "questions": [
+      "Why did Reddy think a dog was barking at him?",
+      "Is Barker a fish? How does he breathe?",
+      "How does Barker get his food?"
+     ],
+     "answers": [
+      "Barker the Seal barks, and Reddy didn't know a seal was there",
+      "No; he is an animal with lungs and holds his breath when he dives",
+      "He catches live fish in the water, the way Reddy chases food on land"
+     ],
+     "notes": "If you see a seal resting on a beach, stay far away and keep dogs back; in the United States it is against the law to disturb them."
+    },
+    {
+     "title": "Chapter 9: Reddy Fox Meets Big Claw",
+     "steps": [
+      "Read Chapter IX, \"Reddy Fox Meets Big Claw,\" aloud together (pp. 62–69)",
+      "Narration: tell everything Reddy learned from Barker about Big Claw the Lobster",
+      "Nature study: Count the legs on a picture of a lobster (ten, counting the two big claws) and compare it with a crab",
+      "Make a 'new shell' model: wrap a small toy in foil, then carefully slip it out, to show how a lobster leaves its old shell"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter IX (scan, p. 62)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n86/mode/1up"
+      }
+     ],
+     "pages": "pp. 62–69",
+     "questions": [
+      "How can a lobster grow inside a hard shell?",
+      "What happens if a lobster loses a claw?",
+      "Which way does a lobster swim?"
+     ],
+     "answers": [
+      "It sheds the old shell, hides while the new one hardens, and grows in between",
+      "It grows a new one",
+      "Backward"
+     ],
+     "notes": "Barker says lobsters shed twice a year; young lobsters actually shed many times a year and big ones less often."
+    },
+    {
+     "title": "Chapter 10: A Lobster and a Crab That Cannot Pinch",
+     "steps": [
+      "Read Chapter X, \"A Lobster and a Crab That Cannot Pinch,\" aloud together (pp. 70–76)",
+      "Narration: tell about Spiny the Spiny Lobster and Hippa the Sand Bug",
+      "Nature study: Look at pictures of a spiny lobster and an American lobster side by side and list the differences",
+      "Draw Hippa the Sand Bug (mole crab) digging into wet sand as a wave goes back out"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter X (scan, p. 70)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n94/mode/1up"
+      }
+     ],
+     "pages": "pp. 70–76",
+     "questions": [
+      "How does Spiny protect himself if he has no big claws?",
+      "What does Spiny do when an enemy grabs his leg?",
+      "What kind of animal is Hippa the Sand Bug?"
+     ],
+     "answers": [
+      "With sharp spines on his shell, and by hiding in rocks",
+      "He lets the leg go and later grows a new one",
+      "A kind of crab (a mole crab), not a real bug"
+     ]
+    },
+    {
+     "title": "Chapter 11: Graywing Knows His Crabs",
+     "steps": [
+      "Read Chapter XI, \"Graywing Knows His Crabs,\" aloud together (pp. 77–83)",
+      "Narration: tell about the Box Crab, the Spider Crabs, the Rock Crab and the land crabs Graywing described",
+      "Nature study: Make a 'decorator crab': tape small bits of leaves and grass to a paper crab to show how Spider Crabs hide",
+      "Add each new crab to your crab chart from Lesson 4"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XI (scan, p. 77)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n101/mode/1up"
+      }
+     ],
+     "pages": "pp. 77–83",
+     "questions": [
+      "Why is the Box Crab called that?",
+      "How do Spider Crabs hide?",
+      "Why can Graywing see crabs on the sea bottom when Reddy can't?"
+     ],
+     "answers": [
+      "It folds in its legs and flat claws so it looks shut up in a box",
+      "They stick bits of seaweed, sponges and other living things on their backs",
+      "He looks straight down from the air into smooth water"
+     ],
+     "notes": "The tree-climbing land crab Graywing calls the Orchid Crab lives in the far South; land crabs really do live in burrows near the sea in warm places."
+    },
+    {
+     "title": "Chapter 12: A Queer Host and a Queerer Guest",
+     "steps": [
+      "Read Chapter XII, \"A Queer Host and a Queerer Guest,\" aloud together (pp. 84–91)",
+      "Narration: tell how Mrs. Oyster Crab lives, and how Mr. Oyster Crab is different",
+      "Nature study: Look at a real oyster shell (from a store or restaurant) or a photo and find its rough outside and smooth inside",
+      "Talk it over: Graywing says he would rather have 'less safety and more excitement.' Which would you choose, and why?"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XII (scan, p. 84)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n108/mode/1up"
+      }
+     ],
+     "pages": "pp. 84–91",
+     "questions": [
+      "Why did Reddy think the clump of oysters was a rock?",
+      "Where does Mrs. Oyster Crab live?",
+      "Why is she soft and weak-legged?"
+     ],
+     "answers": [
+      "They had grown together on a stone into a rough, rocky-looking lump",
+      "Inside a living oyster's shell, with the oyster",
+      "She has lived her whole life inside the oyster and never needs to walk or pinch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Starfish, Snails, and Prickly Urchins (Chapters 13–18)",
+   "lessons": [
+    {
+     "title": "Chapter 13: The Queer Fellow Who Could Open Oysters",
+     "steps": [
+      "Read Chapter XIII, \"The Queer Fellow Who Could Open Oysters,\" aloud together (pp. 92–98)",
+      "Narration: tell how the Starfish opened and ate the oyster",
+      "Nature study: Look at a picture of the underside of a sea star and find the rows of tube feet and the mouth in the center",
+      "Try it: Pull two halves of a closed plastic container apart steadily with suction cups or your fingertips to feel the slow, strong pull a sea star uses"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XIII (scan, p. 92)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n116/mode/1up"
+      }
+     ],
+     "pages": "pp. 92–98",
+     "questions": [
+      "What does a Starfish use to hold on and pull?",
+      "How does a Starfish eat an oyster?",
+      "What are the red spots at the tips of its arms?"
+     ],
+     "answers": [
+      "Hundreds of little tube feet with suckers on the underside of its arms",
+      "It pulls the shell open a little and pushes its own stomach out over the oyster",
+      "Spots that are sensitive to light, a little like eyes"
+     ],
+     "notes": "Scientists today call them 'sea stars' because they are not fish."
+    },
+    {
+     "title": "Chapter 14: When Seeming Loss Is Really Gain",
+     "steps": [
+      "Read Chapter XIV, \"When Seeming Loss Is Really Gain,\" aloud together (pp. 99–105)",
+      "Narration: tell how a starfish can lose an arm and still be fine, and name the other starfish Graywing described",
+      "Nature study: Draw a sea star growing back a missing arm, then add the Blood Starfish, Brittle Star and Basket Star to your notebook",
+      "Talk it over: Why did chopping up starfish make more of them instead of fewer?"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XIV (scan, p. 99)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n123/mode/1up"
+      }
+     ],
+     "pages": "pp. 99–105",
+     "questions": [
+      "What happens after a starfish loses an arm?",
+      "What is special about how the Blood Starfish cares for its eggs?",
+      "Why are Brittle Stars sometimes called Sea Spiders?"
+     ],
+     "answers": [
+      "It grows a new one",
+      "The mother holds the eggs around her mouth until they become tiny starfish",
+      "Their arms are long, thin and spidery"
+     ],
+     "notes": "Jimmy pulls an arm off a starfish in this chapter; we never do that to a living animal. The book says a torn-off arm becomes a new starfish; for most kinds that only happens if part of the center comes with it."
+    },
+    {
+     "title": "Chapter 15: The Innocent-Looking Drillers",
+     "steps": [
+      "Read Chapter XV, \"The Innocent-Looking Drillers,\" aloud together (pp. 106–112)",
+      "Narration: tell how the Oyster Drill makes its little round holes, and what Reddy and Jimmy learned about Whelks",
+      "Nature study: Collect or look up shells with a small, neat round hole near the hinge; that hole was made by a drilling snail",
+      "Draw a Channeled Whelk and a Knobbed Whelk and show how to tell them apart"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XV (scan, p. 106)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n130/mode/1up"
+      }
+     ],
+     "pages": "pp. 106–112",
+     "questions": [
+      "What made the tiny round holes in the empty clam shells?",
+      "What does the drill snail use to make the hole?",
+      "What did the string of yellowish discs turn out to be?"
+     ],
+     "answers": [
+      "A little snail called the Oyster Drill",
+      "Its tongue, covered with tiny sharp teeth",
+      "The egg cases of a Whelk"
+     ]
+    },
+    {
+     "title": "Chapter 16: Collars of Sand and Mermaids' Purses",
+     "steps": [
+      "Read Chapter XVI, \"Collars of Sand and Mermaids' Purses,\" aloud together (pp. 113–120)",
+      "Narration: tell what a sand collar and a mermaid's purse are",
+      "Nature study: Look at pictures of a moon-snail sand collar and a skate egg case and draw each one",
+      "If you're at a beach, search the wrack line (the line of washed-up seaweed) for a mermaid's purse"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XVI (scan, p. 113)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n141/mode/1up"
+      }
+     ],
+     "pages": "pp. 113–120",
+     "questions": [
+      "What is a sand collar?",
+      "What fish lays eggs in a leathery black case with long strings at each corner?",
+      "What is another name for a Skate's egg case?"
+     ],
+     "answers": [
+      "The egg case of a big round snail, made of eggs glued together with sand",
+      "The Skate",
+      "A Mermaid's Purse"
+     ],
+     "notes": "Burgess calls the snail the Sand Collar Snail; today it is called a moon snail. Leave a sand collar where you find it, since it may still hold eggs."
+    },
+    {
+     "title": "Chapter 17: Prickly Porkies of the Sea",
+     "steps": [
+      "Read Chapter XVII, \"Prickly Porkies of the Sea,\" aloud together (pp. 121–127)",
+      "Narration: tell how Reddy and Jimmy learned that the 'Prickly Porkies of the sea' are alive",
+      "Nature study: Compare a sea urchin, a sand dollar and a chestnut bur (or pictures of them) and list what they share",
+      "Draw a sand dollar and the five-petal star pattern on its top"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XVII (scan, p. 121)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n149/mode/1up"
+      }
+     ],
+     "pages": "pp. 121–127",
+     "questions": [
+      "What is the Green Sea Urchin's shell covered with?",
+      "How does a sea urchin walk?",
+      "What surprising animal is a Sand Dollar related to?"
+     ],
+     "answers": [
+      "Sharp spines",
+      "On its spines, like walking on many stilts (with tube feet helping)",
+      "It is a kind of sea urchin"
+     ],
+     "notes": "Don't touch urchins with bare hands; the Stinging Urchin of the South can leave painful, brittle spines in your skin. Live sand dollars are fuzzy and should go back in the water."
+    },
+    {
+     "title": "Chapter 18: Shells That Swim and Shells That Walk",
+     "steps": [
+      "Read Chapter XVIII, \"Shells That Swim and Shells That Walk,\" aloud together (pp. 128–135)",
+      "Narration: tell how Scallops swim and what is strange about the Horseshoe Crab",
+      "Nature study: Clap two halves of a scallop shell (or two paper plates) open and shut to see how a scallop jets through the water",
+      "Draw a Horseshoe Crab from the top and from underneath, counting its legs"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XVIII (scan, p. 128)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n156/mode/1up"
+      }
+     ],
+     "pages": "pp. 128–135",
+     "questions": [
+      "How does a scallop swim?",
+      "What does a scallop have along the edge of its mantle?",
+      "Is the Horseshoe Crab really a crab?"
+     ],
+     "answers": [
+      "It opens and shuts its two shells like wings",
+      "Rows of bright blue eyes",
+      "No; it is an old family more closely related to spiders and scorpions"
+     ],
+     "notes": "If you find a Horseshoe Crab stuck on its back, you can gently flip it by the edge of the shell, never by the tail."
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Fish Fathers and Tide-Pool Gardens (Chapters 19–25)",
+   "lessons": [
+    {
+     "title": "Chapter 19: The Curious Home of a Fish",
+     "steps": [
+      "Read Chapter XIX, \"The Curious Home of a Fish,\" aloud together (pp. 136–142)",
+      "Narration: tell where Graywing found the nest of a fish and who built it",
+      "Nature study: Draw the stickleback's round nest fastened to the grass stems, with its two doorways",
+      "Count and draw the spines on a stickleback's back"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XIX (scan, p. 136)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n166/mode/1up"
+      }
+     ],
+     "pages": "pp. 136–142",
+     "questions": [
+      "What did Reddy refuse to believe at first?",
+      "What was the fish nest made of?",
+      "How did the Stickleback get its name?"
+     ],
+     "answers": [
+      "That a fish could build a nest",
+      "Tiny bits of plants stuck together with a sticky stuff the fish makes",
+      "From the sharp spines on its back"
+     ]
+    },
+    {
+     "title": "Chapter 20: Pa Stickleback Does His Duty",
+     "steps": [
+      "Read Chapter XX, \"Pa Stickleback Does His Duty,\" aloud together (pp. 143–149)",
+      "Narration: tell how Pa Stickleback takes care of his eggs and babies",
+      "Nature study: Write or tell a short 'day in the life' of Pa Stickleback guarding his nest",
+      "Make a list of other animal fathers that care for their young (you'll meet another in Lesson 25)"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XX (scan, p. 143)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n173/mode/1up"
+      }
+     ],
+     "pages": "pp. 143–149",
+     "questions": [
+      "What did Pa Stickleback do after Mrs. Stickleback laid her eggs?",
+      "How did he keep the water in the nest fresh?",
+      "What did he do when the eggs hatched?"
+     ],
+     "answers": [
+      "He guarded the nest and drove everyone away, even her",
+      "He fanned a current through the nest with his fins",
+      "He broke down the nest and guarded the little fish until they could care for themselves"
+     ]
+    },
+    {
+     "title": "Chapter 21: The Queer Jelly",
+     "steps": [
+      "Read Chapter XXI, \"The Queer Jelly,\" aloud together (pp. 150–157)",
+      "Narration: tell about the jelly Reddy found on the beach and what happened to it",
+      "Nature study: Make a jellyfish from a clear plastic bag, water and string tentacles, and float it in a bowl",
+      "Leave a little gelatin in the sun next to one in the shade and compare later"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXI (scan, p. 150)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n180/mode/1up"
+      }
+     ],
+     "pages": "pp. 150–157",
+     "questions": [
+      "What happened to the jelly masses on the sand?",
+      "What stung Reddy when he reached into the pool?",
+      "Is a jellyfish a fish?"
+     ],
+     "answers": [
+      "They melted away in the hot sun, because a jellyfish is mostly water",
+      "The jellyfish's threads (tentacles)",
+      "No, but it is a living animal that swims"
+     ],
+     "notes": "Never touch a jellyfish, even one washed up and looking dead; many can still sting. Rinse a sting with seawater and get help if it is bad."
+    },
+    {
+     "title": "Chapter 22: Reddy Fox Sees a Queer Garden",
+     "steps": [
+      "Read Chapter XXII, \"Reddy Fox Sees a Queer Garden,\" aloud together (pp. 158–165)",
+      "Narration: tell about the 'garden' Reddy saw in the tide pool and the flowers that were not flowers",
+      "Nature study: Draw the tide-pool garden with a Brown, a White-Armed and a Crimson Sea Anemone",
+      "Show an anemone closing by slowly folding your fingers into a fist"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXII (scan, p. 158)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n188/mode/1up"
+      }
+     ],
+     "pages": "pp. 158–165",
+     "questions": [
+      "What are Sea Anemones: plants or animals?",
+      "What happened when a crab touched the anemone?",
+      "How do the Spider Crab and the anemone help each other?"
+     ],
+     "answers": [
+      "Animals",
+      "It pulled in its 'petals' and became a shapeless lump",
+      "The anemone hides and guards the crab with its stings, and gets a free ride to new food"
+     ],
+     "notes": "Tide pools are full of life; look with your eyes, touch only with one gentle finger if at all, and always put rocks back the way you found them."
+    },
+    {
+     "title": "Chapter 23: More Garden Folk",
+     "steps": [
+      "Read Chapter XXIII, \"More Garden Folk,\" aloud together (pp. 166–172)",
+      "Narration: tell about the Sea Plumes, the Sea Cucumber and the Sea Spider",
+      "Nature study: Draw the life story of a jellyfish in a circle: egg, tiny swimmer, plant-like hydroid, little jellyfish",
+      "Write one sentence about how the Sea Spider father carries the eggs"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXIII (scan, p. 166)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n196/mode/1up"
+      }
+     ],
+     "pages": "pp. 166–172",
+     "questions": [
+      "What are the 'little plants' Graywing showed Reddy?",
+      "Why did Reddy call one creature a cucumber?",
+      "Who carries the eggs in the Sea Spider family?"
+     ],
+     "answers": [
+      "Hydroids, little animals; many make baby jellyfish",
+      "It was shaped like a cucumber; it is called the Sea Cucumber",
+      "The father, on an extra pair of legs"
+     ]
+    },
+    {
+     "title": "Chapter 24: Graywing's Little Joke",
+     "steps": [
+      "Read Chapter XXIV, \"Graywing's Little Joke,\" aloud together (pp. 173–179)",
+      "Narration: tell how Graywing teased Reddy about a horse with no legs that lives in the sea",
+      "Nature study: Draw a sea horse holding on to seaweed with its tail",
+      "Riddle time: write your own riddle about a sea creature named after a land animal (sea cucumber, sea mouse, sea spider)"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXIV (scan, p. 173)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n203/mode/1up"
+      }
+     ],
+     "pages": "pp. 173–179",
+     "questions": [
+      "What did Graywing say the Sea Horse uses its tail for?",
+      "Why did Reddy refuse to believe Graywing?",
+      "Who came along with Reddy to see?"
+     ],
+     "answers": [
+      "To hang on to things",
+      "He thought every horse had four legs and could not live under water",
+      "Jimmy Skunk"
+     ]
+    },
+    {
+     "title": "Chapter 25: The Horse That Wasn't a Horse",
+     "steps": [
+      "Read Chapter XXV, \"The Horse That Wasn't a Horse,\" aloud together (pp. 180–186)",
+      "Narration: tell what the Sea Horse turned out to be and what surprised Reddy",
+      "Nature study: Measure 3 to 4 inches on a ruler to see how small this Sea Horse was",
+      "Add Pa Sea Horse to your list of good animal fathers"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXV (scan, p. 180)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n212/mode/1up"
+      }
+     ],
+     "pages": "pp. 180–186",
+     "questions": [
+      "Is a sea horse a fish?",
+      "How does a sea horse swim?",
+      "Who carries the eggs in the sea horse family?"
+     ],
+     "answers": [
+      "Yes",
+      "Upright, using the fin on its back",
+      "The father, in his pouch, until the babies come out"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: Barnacles, Squid, Mussels, and Seaweed (Chapters 26–32)",
+   "lessons": [
+    {
+     "title": "Chapter 26: Some Upside Down People",
+     "steps": [
+      "Read Chapter XXVI, \"Some Upside Down People,\" aloud together (pp. 187–194)",
+      "Narration: tell how Reddy skinned his nose and what he learned about Barnacles",
+      "Nature study: Wave your hands like a barnacle's feathery legs to sweep 'food' toward your mouth",
+      "Draw a barnacle standing on its head inside its shell"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXVI (scan, p. 187)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n221/mode/1up"
+      }
+     ],
+     "pages": "pp. 187–194",
+     "questions": [
+      "What did Reddy skin his nose on?",
+      "How does a barnacle get its food?",
+      "Why does Graywing call barnacles 'upside-down people'?"
+     ],
+     "answers": [
+      "Barnacles growing on the rocks",
+      "It kicks tiny bits of food into its mouth with its feathery legs",
+      "They are glued to the rock by their heads"
+     ],
+     "notes": "Barnacles are sharp! Wear water shoes on rocky shores and watch your step on wet, slippery rocks, as Reddy learned."
+    },
+    {
+     "title": "Chapter 27: The Queer Disappearance",
+     "steps": [
+      "Read Chapter XXVII, \"The Queer Disappearance,\" aloud together (pp. 195–201)",
+      "Narration: tell what happened when Reddy rolled a stone into the pool",
+      "Nature study: Drop a little food coloring into a jar of water to see how fast a cloud spreads",
+      "Draw the squid with its big eyes and ten arms"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXVII (scan, p. 195)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n229/mode/1up"
+      }
+     ],
+     "pages": "pp. 195–201",
+     "questions": [
+      "What happened to the water in the pool?",
+      "How does a squid swim?",
+      "How many arms does this sea creature have?"
+     ],
+     "answers": [
+      "It turned black as ink",
+      "Backward, by shooting water out through a tube called a siphon",
+      "Ten, two of them longer"
+     ]
+    },
+    {
+     "title": "Chapter 28: The Ink Maker",
+     "steps": [
+      "Read Chapter XXVIII, \"The Ink Maker,\" aloud together (pp. 202–208)",
+      "Narration: tell how the Squid caught its dinner and why it makes ink",
+      "Nature study: Look at a picture of a squid's arms and suckers, and of the 'pen' (its shell) inside its body",
+      "Talk it over: list ways animals in this book hide from enemies (color, ink, shells, seaweed)"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXVIII (scan, p. 202)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n238/mode/1up"
+      }
+     ],
+     "pages": "pp. 202–208",
+     "questions": [
+      "How did the squid catch the little fish?",
+      "Why does the squid make ink?",
+      "Which shellfish is the squid related to?"
+     ],
+     "answers": [
+      "With its arms covered in suckers",
+      "To hide in it when enemies come",
+      "The mollusks, like clams, scallops and oysters"
+     ]
+    },
+    {
+     "title": "Chapter 29: Queer Climbers and Their Relatives",
+     "steps": [
+      "Read Chapter XXIX, \"Queer Climbers and Their Relatives,\" aloud together (pp. 209–215)",
+      "Narration: tell how Mussels hang on to rocks and how they 'climb'",
+      "Nature study: Look at a mussel (from a store or a photo) and find its byssus threads, the 'beard'",
+      "Draw a cluster of mussels anchored on a rock"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXIX (scan, p. 209)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n247/mode/1up"
+      }
+     ],
+     "pages": "pp. 209–215",
+     "questions": [
+      "How did Reddy tell mussel shells from clam shells?",
+      "What holds a mussel to a rock?",
+      "How does a mussel move?"
+     ],
+     "answers": [
+      "They are thin, bluish inside, and joined at one end",
+      "Little yellow threads it makes (byssus threads)",
+      "It sends out new threads and pulls itself toward them, very slowly"
+     ],
+     "notes": "The Razor Shell of the South has sharp edges; wear shoes when wading."
+    },
+    {
+     "title": "Chapter 30: Reddy Learns Something About Snails",
+     "steps": [
+      "Read Chapter XXX, \"Reddy Learns Something About Snails,\" aloud together (pp. 216–222)",
+      "Narration: tell about the snails Reddy found on the rocks and the sand",
+      "Nature study: Sort snail shells (or pictures) by shape: smooth, ridged, twisted, worm-like",
+      "Draw a periwinkle and a Rock Snail (dog whelk) eating a barnacle"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXX (scan, p. 216)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n258/mode/1up"
+      }
+     ],
+     "pages": "pp. 216–222",
+     "questions": [
+      "What do the Rock Snails eat?",
+      "What do Periwinkles eat?",
+      "What made the twisted 'worm shell' Reddy found?"
+     ],
+     "answers": [
+      "Barnacles",
+      "Plants (vegetable matter)",
+      "A relative of the snails, not a worm"
+     ]
+    },
+    {
+     "title": "Chapter 31: Reddy Learns About Some Seaweeds",
+     "steps": [
+      "Read Chapter XXXI, \"Reddy Learns About Some Seaweeds,\" aloud together (pp. 223–229)",
+      "Narration: tell why a man was picking up seaweed and what kinds of seaweed Reddy found",
+      "Nature study: Find something in your kitchen that may contain seaweed (look for carrageenan or agar on labels)",
+      "Pop the air bladders on a piece of rockweed if you have one, or draw them"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXXI (scan, p. 223)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n265/mode/1up"
+      }
+     ],
+     "pages": "pp. 223–229",
+     "questions": [
+      "What was the man gathering, and what is it used for?",
+      "What are the little swellings on rockweed for?",
+      "What red seaweed do people chew?"
+     ],
+     "answers": [
+      "Irish Moss, used to make a pudding called blanc-mange",
+      "They are full of air and help the seaweed float",
+      "Dulse"
+     ],
+     "notes": "Never eat seaweed you find on a beach without an adult who knows it well."
+    },
+    {
+     "title": "Chapter 32: Reddy Finds Himself Mistaken",
+     "steps": [
+      "Read Chapter XXXII, \"Reddy Finds Himself Mistaken,\" aloud together (pp. 230–236)",
+      "Narration: tell why Reddy was wrong about the 'young lobster'",
+      "Nature study: Compare a shrimp and a lobster: list what is the same and what is different",
+      "Play hide-and-seek in the sand: bury a small toy in a tray of sand so only 'eyes' show"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXXII (scan, p. 230)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n272/mode/1up"
+      }
+     ],
+     "pages": "pp. 230–236",
+     "questions": [
+      "What did Reddy think the little creature was?",
+      "What was it really?",
+      "How does the Common Shrimp hide?"
+     ],
+     "answers": [
+      "A young lobster",
+      "A full-grown Common Shrimp",
+      "It changes color to match the bottom and buries itself in the sand"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 7: Worms, Fishing, and Birds of the Shore (Chapters 33–40)",
+   "lessons": [
+    {
+     "title": "Chapter 33: Reddy Finds Graywing in Trouble",
+     "steps": [
+      "Read Chapter XXXIII, \"Reddy Finds Graywing in Trouble,\" aloud together (pp. 237–244)",
+      "Narration: tell how Graywing got into trouble and who saved him",
+      "Nature study: Look at a picture of a surf clam shell and measure how big it can grow (about 7 inches)",
+      "Talk it over: what kind thing did the man do, and how could people help wild animals today (for example, by calling a wildlife rescue)?"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXXIII (scan, p. 237)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n283/mode/1up"
+      }
+     ],
+     "pages": "pp. 237–244",
+     "questions": [
+      "Why couldn't Graywing fly away?",
+      "Who helped him?",
+      "What kind of clam caught him?"
+     ],
+     "answers": [
+      "A big clam had shut on his bill and was too heavy to lift",
+      "A man who waded out and opened the clam with his knife",
+      "A Surf Clam (Sea Clam)"
+     ],
+     "notes": "If you find a hurt or trapped bird, don't handle it yourself; ask an adult to call a local wildlife rescue."
+    },
+    {
+     "title": "Chapter 34: Some Curious Worms",
+     "steps": [
+      "Read Chapter XXXIV, \"Some Curious Worms,\" aloud together (pp. 245–251)",
+      "Narration: tell about the Ribbon-Worm and the Clam Worm",
+      "Nature study: Measure a 6-foot length of string to see how long the Ribbon-Worm was",
+      "Draw a Clam Worm with its many paddle-like feet along both sides"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXXIV (scan, p. 245)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n293/mode/1up"
+      }
+     ],
+     "pages": "pp. 245–251",
+     "questions": [
+      "How long was the Ribbon-Worm?",
+      "What does 'iridescent' mean?",
+      "What are the Clam Worm's side 'feet' for?"
+     ],
+     "answers": [
+      "About six feet",
+      "Having colors that seem to change in the light",
+      "Swimming"
+     ]
+    },
+    {
+     "title": "Chapter 35: Reddy Finds Some More Worms",
+     "steps": [
+      "Read Chapter XXXV, \"Reddy Finds Some More Worms,\" aloud together (pp. 252–258)",
+      "Narration: tell about the Sea Mouse and the other worms Reddy and Jimmy found",
+      "Nature study: Make a worm page with the Sea Mouse, Shell Worm, Blood-Spot Worm, Fringed Worm and Red Thread Worm",
+      "Draw a Shell Worm's tube with its feathery gills waving out"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXXV (scan, p. 252)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n302/mode/1up"
+      }
+     ],
+     "pages": "pp. 252–258",
+     "questions": [
+      "Is the Sea Mouse a mouse?",
+      "Does the Shell Worm ever leave its tube?",
+      "How does the Shell Worm get food?"
+     ],
+     "answers": [
+      "No, it is a worm with a bristly, shining 'fur'",
+      "Never",
+      "It sweeps tiny bits of food into its mouth with its feathery gills"
+     ]
+    },
+    {
+     "title": "Chapter 36: A Worm That Isn't a Worm",
+     "steps": [
+      "Read Chapter XXXVI, \"A Worm That Isn't a Worm,\" aloud together (pp. 259–264)",
+      "Narration: tell what made the holes in the old shipwreck and why it is not really a worm",
+      "Nature study: Look at a photo of wood bored by shipworms and draw the tunnels",
+      "Talk it over: why would sailors long ago worry about shipworms?"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXXVI (scan, p. 259)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n309/mode/1up"
+      }
+     ],
+     "pages": "pp. 259–264",
+     "questions": [
+      "What made the holes in the old ship's ribs?",
+      "What animal is the Ship-Worm related to?",
+      "Why can't the Ship-Worm leave its tunnel?"
+     ],
+     "answers": [
+      "Ship-Worms (Teredo)",
+      "Clams",
+      "It grows bigger inside than the small hole it went in by"
+     ],
+     "notes": "Graywing says the Ship-Worm does not eat wood. Scientists have since learned that shipworms do digest wood, with help from bacteria, as well as food from the water."
+    },
+    {
+     "title": "Chapter 37: Reddy and Jimmy Go Fishing",
+     "steps": [
+      "Read Chapter XXXVII, \"Reddy and Jimmy Go Fishing,\" aloud together (pp. 265–271)",
+      "Narration: tell how Reddy and Jimmy went fishing with their paws",
+      "Nature study: Look up the sand lance (the 'Sand Eel') and find out which birds and whales eat it",
+      "Draw the school of little fish with the Terns diving above them"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXXVII (scan, p. 265)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n315/mode/1up"
+      }
+     ],
+     "pages": "pp. 265–271",
+     "questions": [
+      "Who was driving the little fish toward the shore?",
+      "Where did the Sand Eels hide when the tide went out?",
+      "Are Sand Eels really eels?"
+     ],
+     "answers": [
+      "Big fish chasing them, with the Terns diving from above",
+      "They burrowed down into the wet sand",
+      "No; they are also called Launce or Lant"
+     ]
+    },
+    {
+     "title": "Chapter 38: Some Feathered Beach Folk",
+     "steps": [
+      "Read Chapter XXXVIII, \"Some Feathered Beach Folk,\" aloud together (pp. 272–278)",
+      "Narration: tell about the shorebirds Reddy watched and how to tell them apart",
+      "Nature study: Make a shorebird ID card for the Semipalmated Sandpiper, Black-bellied Plover, Semipalmated Plover and Piping Plover",
+      "Stand on one leg for a minute, like the resting sandpipers"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXXVIII (scan, p. 272)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n322/mode/1up"
+      }
+     ],
+     "pages": "pp. 272–278",
+     "questions": [
+      "Why did some sandpipers seem to have only one leg?",
+      "How did Reddy tell the Piping Plover from the Semipalmated Plover?",
+      "Where does the Piping Plover lay its eggs?"
+     ],
+     "answers": [
+      "They were resting with one foot tucked up in their feathers",
+      "The Piping Plover has a pale, light-brown back; the Semipalmated is darker",
+      "In a little hollow in the sand on the beach"
+     ],
+     "notes": "The Piping Plover is still a threatened bird. Many beaches rope off its nesting areas in spring and summer; stay outside the ropes and keep dogs leashed."
+    },
+    {
+     "title": "Chapter 39: The Stake Driver",
+     "steps": [
+      "Read Chapter XXXIX, \"The Stake Driver,\" aloud together (pp. 279–286)",
+      "Narration: tell how Danny Meadow Mouse tracked down the 'stake driver'",
+      "Nature study: Listen to a recording of an American Bittern's call and decide whether it sounds more like a pump or a stake being driven",
+      "Stand as still as a stick with your nose pointed at the sky, the way a bittern hides"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XXXIX (scan, p. 279)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n329/mode/1up"
+      }
+     ],
+     "pages": "pp. 279–286",
+     "questions": [
+      "What did Danny think was making the noise at first?",
+      "Why didn't Danny see the bird at first?",
+      "Who was the 'stake driver'?"
+     ],
+     "answers": [
+      "A man driving stakes, and then an old pump",
+      "It stood still with its bill pointed up and looked like a brown stick",
+      "Pumper the Bittern"
+     ]
+    },
+    {
+     "title": "Chapter 40: Two Long-Legged Cousins",
+     "steps": [
+      "Read Chapter XL, \"Two Long-Legged Cousins,\" aloud together (pp. 287–294)",
+      "Narration: tell about Pumper the Bittern and Quawk the Night Heron, and say goodbye to the seashore",
+      "Nature study: Draw a bittern and a night heron side by side and label their colors",
+      "Finish your seashore notebook: make a cover and a table of contents, then share your favorite creature with someone",
+      "Look over the Appendix in the scan for the real names of the creatures you studied"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XL (scan, p. 287)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n337/mode/1up"
+      },
+      {
+       "label": "Appendix: scientific names and descriptions (scan)",
+       "url": "https://archive.org/details/burgessseashoreb0000thor/page/n345/mode/1up"
+      }
+     ],
+     "pages": "pp. 287–294",
+     "questions": [
+      "Why does Pumper make his strange noise?",
+      "Where do bitterns nest?",
+      "Why did Danny hide from Quawk?"
+     ],
+     "answers": [
+      "He is courting Mrs. Bittern",
+      "On the ground in the marsh",
+      "Night herons like to eat fat meadow mice"
+     ]
+    }
+   ]
+  }
+ ]
+}

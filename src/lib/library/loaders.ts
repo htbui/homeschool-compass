@@ -5,6 +5,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   'burgess-animal-book': () => import('./content/burgess-animal-book.json'),
   'burgess-bird-book': () => import('./content/burgess-bird-book.json'),
   'burgess-flower-book': () => import('./content/burgess-flower-book.json'),
+  'burgess-seashore-book': () => import('./content/burgess-seashore-book.json'),
   'childs-history-of-the-world': () => import('./content/childs-history-of-the-world.json'),
   'fairy-land-of-science': () => import('./content/fairy-land-of-science.json'),
   'fifty-famous-people': () => import('./content/fifty-famous-people.json'),
