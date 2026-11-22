@@ -11,7 +11,7 @@ Check a box when it ships, and add the commit next to it.
 - **P2:** soon.
 - **P3:** later or nice to have.
 
-_Last updated: 2026-11-11_
+_Last updated: 2026-11-21_
 
 ---
 
@@ -99,17 +99,7 @@ _New ideas land here, then get a priority._
       - **Sign-up:** both modes, set per listing. Either link to the organizer's own sign-up, or sign up (and pay, if it costs money) inside Freerange through the Marketplace checkout and payout system.
       - **Launch states, done thoroughly: Colorado, Texas, Florida and Arizona.** Benefits, public-school access, state passes, a seeded local map and outreach to organizers.
 - [ ] **Resources tab: the other 46 states plus DC, after launch.** Same depth as the launch states, rolled out in batches. Order by homeschool population and funding programs, e.g. North Carolina, Georgia, Ohio, Utah, Tennessee and Pennsylvania first. Until a state is done, show federal programs, the state law summary already in the app, and family- or organizer-added programs.
-- **Roles at sign-up, and easy switching between them.** At sign-up, people pick one or more roles: **parent/family**, **curriculum creator**, **event organizer**, or all of them. The choice can change later in Settings.
-  - **Each role gets its own home and tabs:**
-    - Family: Today, Compass, Marketplace and Community.
-    - Creator: Studio, sales and payouts.
-    - Organizer: programs, sign-ups, attendance and rosters.
-  - Someone with several roles **switches with one tap** (e.g. a role switcher in the header or profile menu, like switching accounts). The app remembers the last role used on each device.
-  - **One account and one identity,** with the right public face per role: the family profile stays private, while the creator storefront and organizer page are public. Verification carries across where it applies.
-  - **Onboarding fits the roles picked:** a family sets up kids and their state, a creator sets up a storefront, and an organizer sets up a program page. People who skip a role don't see its setup.
-  - **Kid mode stays separate:** switching roles never opens kid mode, and leaving kid mode still needs the parent PIN.
-  - **Today:** everyone is a family, and creator tools live in Studio. This makes creators and organizers first-class, and it's needed before organizers can list programs in the Resources tab.
-- **Verification at sign-up, by role (strictest for event organizers).** Build on what exists: email confirmation, moderator-verified families, creators' `verified` flag, and the `record_vendor_verification()` hook. Show badges that say exactly what was checked, e.g. "ID verified", "Background check on file", "Insured". Never a vague "trusted".
+- **Verification at sign-up, by role (strictest for event organizers).** _Partly done (see Done): the free parts are built, i.e. precise badges, the organizer Basic tier with moderated first listings, and credential uploads with moderator review and expiry. Still to do: the optional phone check (needs an SMS provider), "Identity verified" through a vendor with the account owner paying at checkout (stub at `record_organizer_vendor_verification()` and `startOrganizerIdCheck()`; needs your vendor account and a fee decision), "Organization verified", "Verified seller" from Stripe Connect, the ongoing-trust items (reviews, a report button on programs and organizer pages, re-review after reports), telling organizers about moderators' decisions in notifications, the privacy-policy text, and legal review of the draft code of conduct and child-safety policy (src/lib/organizer.ts)._ Build on what exists: email confirmation, moderator-verified families, creators' `verified` flag, and the `record_vendor_verification()` hook. Show badges that say exactly what was checked, e.g. "ID verified", "Background check on file", "Insured". Never a vague "trusted".
   - **Everyone:** confirmed email, plus an optional phone check. SMS costs money, so it waits for a provider.
   - **Families (for meetups):** moderator review today, with an ID check through a vendor later (already on the roadmap).
   - **Creators who sell:** Stripe Connect onboarding verifies identity and bank details for payouts, at no extra cost, so "Verified seller" comes from that.
@@ -126,6 +116,7 @@ _New ideas land here, then get a priority._
   - **Ongoing trust:** reviews from families who attended, a report button on every listing and organizer page, and automatic re-review after reports. Repeat no-shows or complaints pause listings.
   - **Privacy:** ID images stay with the vendor; Freerange stores only the result, the vendor's reference and the date. Explain in the privacy policy.
   - **Needs from you:** a vendor account and budget for ID checks (and background checks, if offered), plus legal review of the child-safety policy and code of conduct.
+- **Roles leftovers:** organizer sign-ups, rosters and attendance inside Freerange (placeholders today; programs already store "sign up in Freerange"), and creator payouts (P0, Stripe Connect; a placeholder tab today).
 - **Keeping information fresh: a regular review workflow.** Curated content goes stale: state laws and rules (`src/lib/standards.ts`, notice-of-intent details), the programs and benefits list, co-op and program listings, and Library sources and licenses.
   - **Every entry records** its source link, when it was last checked, who checked it, and a review interval (e.g. laws yearly and before each school year, benefit deadlines each season, local programs every few months).
   - **A scheduled job** (e.g. a weekly Supabase cron or GitHub Action):
@@ -193,3 +184,4 @@ _New ideas land here, then get a priority._
 - [x] Design review: 95 findings, 13 of them P1, with screenshots and a suggested order (https://claude.ai/artifact/8qLz8ns8mJDs2wsRaxBbDK)
 - [x] Design review fixes: all 95 findings across the shared components, Compass, Marketplace and Studio & Community. A few parts are left over (see the ideas inbox). Every fix has a labelled browser check at phone and desktop sizes, plus unit and server tests where there's logic (`6bf1f36`, `4cc4de9` and the merges before it)
 - [x] Test suite for every area: 533 unit, 191 server, and 16 browser suites at phone and desktop sizes; 92% statement coverage, mapped in docs/TESTING.md. It found and fixed 25 bugs, including kid mode reaching parent screens, connection-request hijacking, coupon overuse, and NC licenses read as CC BY (`91ef5c3`, `69eee3a`, and the Compass suite)
+- [x] Roles at sign-up and one-tap switching: family, creator and organizer (any mix) picked at sign-up and changed in Settings; each role has its own tabs and home; a header or sidebar switcher; the device remembers the last role; kid mode stays separate. Organizers get a profile (the Basic tier), programs with a weekly schedule, place or service area, cost, sign-up mode and a suggested subject split, moderated first listings, and a simple Programs browse in Community. Precise badges and credential uploads (private files, moderator review, automatic expiry). Data model for the Resources tab documented in `supabase/migrations/20261120000200_roles_programs.sql` (`e291c8a`, `4d30c93`, `29e57ac`, `e1f390d`, `b5ac9af`)
