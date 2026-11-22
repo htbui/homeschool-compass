@@ -143,10 +143,14 @@ describe('programs', () => {
     const row = ok(await org.from('programs').insert({ ...program(), status: 'published', approved_at: new Date().toISOString(), organizer_id: await uidOf(fam) }).select('id, status, approved_at, organizer_id, lister_kind').single()) as { id: string; status: string; approved_at: string | null; organizer_id: string; lister_kind: string };
     expect(row).toMatchObject({ status: 'draft', approved_at: null, organizer_id: orgId, lister_kind: 'organizer' });
     first = row.id;
-    // Families can't list programs yet (the column is there for later).
+    // Families add their own entries (Resources): always their own family's, private drafts.
     const famId = sql(`insert into public.families (name, created_by) values ('Fam ${run}', '${await uidOf(fam)}') returning id`).split('\n')[0];
     sql(`insert into public.family_members (family_id, user_id, role) values ('${famId}', '${await uidOf(fam)}', 'owner')`);
-    expect((await fam.from('programs').insert({ ...program(), lister_kind: 'family', family_id: famId })).error).toBeTruthy();
+    const own = ok(await fam.from('programs').insert({ ...program(), lister_kind: 'family', family_id: famId, status: 'published' }).select('id, status, family_id, organizer_id').single()) as { id: string; status: string; family_id: string; organizer_id: string | null };
+    expect(own).toMatchObject({ status: 'draft', family_id: famId, organizer_id: null });
+    expect(ok(await anon().from('programs').select('id').eq('id', own.id))).toEqual([]);
+    // A family entry can't pose as an organizer listing.
+    expect((await fam.from('programs').insert({ ...program(), lister_kind: 'organizer' })).error).toBeTruthy();
   });
 
   it('reject bad schedules, subject splits, sign-up links and costs', async () => {
