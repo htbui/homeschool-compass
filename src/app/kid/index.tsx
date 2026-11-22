@@ -5,6 +5,7 @@ import { Pressable, Text, View } from 'react-native';
 import { PinPad } from '@/components/PinPad';
 import { ageOn } from '@/lib/dates';
 import type { Child } from '@/lib/types';
+import { PARENT_LOCK } from '@/store/usePinLock';
 import { useStore } from '@/store/useStore';
 import { Button, Row, Screen, Sheet, space, T, useColors } from '@/ui';
 
@@ -47,11 +48,12 @@ export default function KidPicker() {
       </View>
 
       <Sheet visible={!!pinFor} onClose={() => setPinFor(null)} title={`Hi ${pinFor?.name ?? ''}!`}>
-        {pinFor ? <PinPad prompt="Enter your secret code" expected={pinFor.pin!} readAloud={ageOn(pinFor.birthdate) <= 6} onSuccess={() => { const k = pinFor; setPinFor(null); enter(k); }} /> : null}
+        {pinFor ? <PinPad prompt="Enter your secret code" expected={pinFor.pin!} lockKey={pinFor.id} kid readAloud={ageOn(pinFor.birthdate) <= 6} onSuccess={() => { const k = pinFor; setPinFor(null); enter(k); }} /> : null}
       </Sheet>
       <Sheet visible={parentGate} onClose={() => setParentGate(false)} title="Grown-ups only">
         <PinPad
           prompt="Parent PIN"
+          lockKey={PARENT_LOCK}
           expected={family?.parentPin ?? ''}
           onSuccess={() => {
             setParentGate(false);

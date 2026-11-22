@@ -8,12 +8,14 @@ import { StatePicker } from '@/components/StatePicker';
 import { SwitchRow } from '@/components/SwitchRow';
 import { ageOn, WEEKDAY_SHORT } from '@/lib/dates';
 import { kidsMayPrint, kidsMayStartEarly } from '@/lib/kidRules';
+import { countdown, lockRemaining } from '@/lib/pinLock';
 import { FAMILY_INTERESTS, FAMILY_VALUES, leanHeadline } from '@/lib/quiz';
 import type { Child, FamilyProfile, Weekday } from '@/lib/types';
 import { STATUS_LABEL, useAccount } from '@/store/useAccount';
 import { useDraft } from '@/store/onboardingDraft';
 import { enterStudio } from '@/services/studioMode';
 import { useStudio } from '@/store/useStudio';
+import { usePinLock } from '@/store/usePinLock';
 import { usePrinter } from '@/store/usePrinter';
 import { useStore } from '@/store/useStore';
 import { cloudEnabled } from '@/services/cloud';
@@ -44,6 +46,14 @@ export default function Settings() {
   const confirm = useConfirm();
   const account = useAccount();
   const printer = usePrinter();
+  const pinLocks = usePinLock((s) => s.locks);
+  const [now, setNow] = useState(() => Date.now());
+  const anyLocked = kids.some((k) => pinLocks[k.id]?.lockedUntil);
+  useEffect(() => {
+    if (!anyLocked) return;
+    const t = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(t);
+  }, [anyLocked]);
   const c = useColors();
   const studioName = useStudio((s) => s.profile?.name);
   const [moderator, setModerator] = useState(false);
@@ -144,6 +154,22 @@ export default function Settings() {
         </Section>
 
         <Section title="Kid mode" subtitle="What kids can do on their own.">
+          {kids
+            .filter((k) => pinLocks[k.id]?.rests)
+            .map((k) => {
+              const left = lockRemaining(pinLocks[k.id], now);
+              return (
+                <Card key={k.id} tint={c.dangerSoft}>
+                  <Row wrap style={{ justifyContent: 'space-between' }}>
+                    <View style={{ flex: 1, minWidth: 180 }}>
+                      <T v="heading">🔒 {k.name} typed the wrong secret code too many times</T>
+                      <T v="caption" muted>{left ? `Their code pad is taking a break for about ${countdown(left)} more on this device.` : 'The next wrong tries will mean a longer break.'} Unlock to start fresh.</T>
+                    </View>
+                    <Button size="sm" kind="secondary" title={`Unlock ${k.name}`} onPress={() => usePinLock.getState().reset(k.id)} />
+                  </Row>
+                </Card>
+              );
+            })}
           <Card>
             <SwitchRow
               label="Let kids start upcoming work early"
