@@ -348,6 +348,10 @@ values ('organizer-credentials', 'organizer-credentials', false, 10485760, array
 on conflict (id) do nothing;
 
 -- Organizers upload into their own folder; they and moderators can read; nobody overwrites.
+-- (Dropped first so the migration also applies over a database that already has them.)
+drop policy if exists "organizers upload credentials" on storage.objects;
+drop policy if exists "organizers and moderators read credentials" on storage.objects;
+drop policy if exists "organizers delete their credential files" on storage.objects;
 create policy "organizers upload credentials" on storage.objects
   for insert to authenticated with check (bucket_id = 'organizer-credentials' and (storage.foldername(name))[1] = auth.uid()::text and public.has_role(auth.uid(), 'organizer'));
 create policy "organizers and moderators read credentials" on storage.objects
@@ -913,3 +917,20 @@ as $$
 $$;
 revoke all on function public.my_organizer_status() from public, anon;
 grant execute on function public.my_organizer_status() to authenticated;
+
+-- ───────────────────────────── Explicit grants for helpers
+-- (Production turns off "automatically expose new tables and functions"; see
+-- 20261120000104_explicit_grants.sql.) Check constraints and policies run these
+-- as the requesting role, so they need EXECUTE; the vendor hook is for the
+-- service role's webhook only.
+revoke all on function public.valid_clock(text) from public;
+revoke all on function public.valid_iso_date(text) from public;
+revoke all on function public.valid_program_schedule(jsonb) from public;
+revoke all on function public.valid_subject_split(jsonb) from public;
+revoke all on function public.us_today() from public;
+revoke all on function public.organizer_policy_version() from public;
+revoke all on function public.program_review_threshold() from public;
+grant execute on function public.valid_clock(text), public.valid_iso_date(text), public.valid_program_schedule(jsonb), public.valid_subject_split(jsonb),
+  public.us_today(), public.organizer_policy_version(), public.program_review_threshold() to authenticated, service_role;
+grant execute on function public.record_organizer_vendor_verification(uuid, text, text, boolean) to service_role;
+grant select, insert, update, delete on public.account_roles, public.organizer_profiles, public.organizer_credentials, public.programs to service_role;

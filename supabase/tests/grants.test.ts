@@ -104,9 +104,10 @@ describe('explicit grants (auto-expose off)', () => {
   it('every policy has the privilege it needs, so the app’s direct access works', () => {
     const missing = rows(`select tablename, unnest(roles)::text, cmd from pg_policies where schemaname = 'public'`).flatMap(([t, role, cmd]) =>
       PRIV[cmd].filter((p) => {
-        // UPDATE may be limited to some columns (families: only the name).
-        const sql = p === 'UPDATE'
-          ? `select has_table_privilege('${role}', 'public.${t}', 'UPDATE') or has_any_column_privilege('${role}', 'public.${t}', 'UPDATE')`
+        // UPDATE may be limited to some columns (families: only the name), and so may SELECT
+        // (organizer_profiles: the public page's columns, never the phone or agreements).
+        const sql = p === 'UPDATE' || p === 'SELECT'
+          ? `select has_table_privilege('${role}', 'public.${t}', '${p}') or has_any_column_privilege('${role}', 'public.${t}', '${p}')`
           : `select has_table_privilege('${role}', 'public.${t}', '${p}')`;
         return q(sql) !== 't';
       }).map((p) => `${t} ${role} ${p}`),
@@ -115,7 +116,7 @@ describe('explicit grants (auto-expose off)', () => {
   });
 
   it('every table the app or edge functions read is reachable by the role that reads it', () => {
-    const unreachable = [...appTables].filter((t) => q(`select has_table_privilege('authenticated', 'public.${t}', 'SELECT')`) !== 't');
+    const unreachable = [...appTables].filter((t) => q(`select has_table_privilege('authenticated', 'public.${t}', 'SELECT') or has_any_column_privilege('authenticated', 'public.${t}', 'SELECT')`) !== 't');
     expect(unreachable).toEqual([]);
     const edge = [...edgeTables].filter((t) => q(`select has_table_privilege('service_role', 'public.${t}', 'SELECT')`) !== 't');
     expect(edge).toEqual([]);
@@ -161,5 +162,10 @@ describe('explicit grants (auto-expose off)', () => {
     expect(as(`select count(*) from public.my_conversations()`).split('\n').at(-1)).toBe('0');
     expect(() => as(`insert into public.purchases (family_id, listing_id, title, seller, price, funding_source, status) values ('${fid}', 'x', 't', 's', 0, 'out_of_pocket', 'free')`)).toThrow(/permission denied/);
     expect(() => as(`select * from public.coop_class_removals`)).toThrow(/permission denied/);
+    // Organizer pages: the public columns for anyone, never the phone.
+    expect(q(`set role anon; select count(*) >= 0 from (select display_name, place_name from public.organizer_profiles) x; select count(*) >= 0 from public.programs; select count(*) >= 0 from public.browse_programs(null);`)).toBe('t\nt\nt');
+    expect(() => q(`set role anon; select phone from public.organizer_profiles`)).toThrow(/permission denied/);
+    expect(() => as(`select phone from public.organizer_profiles`)).toThrow(/permission denied/);
+    expect(as(`select array_to_string(public.my_roles(), ',')`).split('\n').at(-1)).toBe('family');
   });
 });
