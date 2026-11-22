@@ -1,0 +1,832 @@
+{
+  "key": "noaa-tides-currents-estuaries",
+  "seller": "NOAA",
+  "title": "Tides, Currents & Estuaries: NOAA Ocean Service Tutorials",
+  "sourceTitle": "NOAA National Ocean Service Education tutorials: Tides and Water Levels, Currents, Estuaries, and Nonpoint Source Pollution",
+  "author": "NOAA National Ocean Service (Communications and Education Division)",
+  "year": 2026,
+  "sourceUrl": "https://oceanservice.noaa.gov/education/for-students.html",
+  "license": { "kind": "public_domain" },
+  "licenseEvidence": "US Government work (17 U.S.C. §105). National Ocean Service Website Disclaimers (https://oceanservice.noaa.gov/disclaimer.html, last updated 09/23/26; checked 2026-11-21): \"Information presented on this website is considered public information and may be distributed or copied, unless specifically noted otherwise. This website is maintained by NOAA’s National Ocean Service\"; \"The seals, initials, and agency identification can not be used without the written permission of the agency\" (this plan uses no NOAA seal or logo). robots.txt only disallows /cgi-bin/ and /aaweekly/; no AI or scraping ban found. NOAA Education FAQ (https://www.noaa.gov/office-education/outreach-communication/faq, last updated May 26, 2026; checked 2026-11-21): NOAA content \"is in the public domain and can be used without express permission\"; credit NOAA; do not \"Use NOAA content in a manner that implies an endorsement or affiliation with the U.S. Government\"; and \"If you make any edits, including using a generative AI program, make it clear that you edited it.\" The four tutorials used (Tides and Water Levels, Currents, Estuaries, Nonpoint Source Pollution) have no acknowledgements page naming outside authors; estuary pages say \"Author: NOAA\"; no © notice on their text. Some photos are third-party (e.g. the Bay of Fundy pair on the Tidal Currents 2 page is marked \"Photos © Scott Walking Adventures\"; others credit NERRS reserves or individuals); this plan only links to the pages and copies no images or text. Skipped: the Corals tutorial (acknowledgements list content development by a contractor, \"Lynker/CSS Team On Contract to NOAA\") and the Coastal Pollution tutorial on oil spills, marine debris and harmful algal blooms (content developed with a Lynker contractor), to keep to NOAA-staff work. The Geodesy and Nautical Charts tutorials were left for a possible later unit.",
+  "attribution": "Adapted from NOAA National Ocean Service Education tutorials (Tides and Water Levels, Currents, Estuaries, and Nonpoint Source Pollution), https://oceanservice.noaa.gov/education/for-students.html, U.S. Government works in the public domain. Source: NOAA National Ocean Service, https://oceanservice.noaa.gov. Freerange organized the tutorial pages into a home course and wrote all of its steps, activities, questions and answers, with AI assistance. These are new and adapted materials, not official NOAA material, and NOAA has not reviewed them. Follow each link for NOAA's original pages. Freerange is not affiliated with NOAA, and NOAA does not endorse Freerange or this lesson plan.",
+  "subjects": ["science", "geography"],
+  "gradeMin": 5,
+  "gradeMax": 9,
+  "philosophies": ["unit_study", "traditional", "nature_forest"],
+  "lessonsPerWeek": 2,
+  "minutesPerLesson": 45,
+  "parentInvolvement": "medium",
+  "familyStyle": false,
+  "cover": "🌊",
+  "color": "#1F6F8B",
+  "description": "Why does the sea rise and fall twice a day? What is a rip current, and how do you escape one? Where do rivers and oceans mix, and what lives there? This course follows four free online tutorials from NOAA's National Ocean Service: Tides and Water Levels, Currents, Estuaries, and Nonpoint Source Pollution. Each day your student reads one or two short NOAA pages, then does something with them: reads a real tide prediction for a nearby station, layers salt and fresh water in a jar, works out a ship's speed in knots, or walks the neighborhood to trace where rainwater goes. It suits grades 5 to 9, and every page is free on oceanservice.noaa.gov.",
+  "includes": [
+    "32 lessons in 4 units: tides, currents, estuaries, and runoff pollution",
+    "Link to the free NOAA tutorial page(s) for every lesson, plus NOAA's subject-review sheets",
+    "Kitchen-table experiments and models: tidal bulges, density layers, a salt-marsh sponge, drifting currents",
+    "Real NOAA tide and current data for stations near you",
+    "Short math tasks: lunar-day timing, knots and nautical miles, the sun-versus-moon tide force",
+    "Questions with answers for every lesson, and beach and water safety notes"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: Tides and Water Levels",
+      "lessons": [
+        {
+          "title": "Lesson 1: What Are Tides?",
+          "steps": [
+            "Read NOAA's page \"What are Tides?\" and watch the seaweed animation",
+            "Draw a long wave crossing the ocean and label crest (high tide), trough (low tide), and tidal range",
+            "Write the words flood current, ebb current, and slack water on cards, and act each one out by walking toward or away from a 'shore' line",
+            "Open NOAA Tides & Currents, find the tide station nearest you (or a coast you'd like to visit), and write down today's high and low tide times"
+          ],
+          "links": [
+            { "label": "Read: What are Tides?", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html" },
+            { "label": "NOAA Tides & Currents station map", "url": "https://tidesandcurrents.noaa.gov/map/index.html" }
+          ],
+          "questions": [
+            "What, basically, is a tide?",
+            "What is the tidal range?",
+            "What do we call the incoming and the outgoing tidal currents?",
+            "When are tidal currents weakest?"
+          ],
+          "answers": [
+            "A very long-period wave that moves through the ocean in response to the pull of the moon and sun",
+            "The difference in height between high tide and low tide",
+            "Flood current (incoming) and ebb current (outgoing)",
+            "At slack water, between the flood and the ebb"
+          ],
+          "notes": "Keep the tide times you wrote down; later lessons compare them over several days."
+        },
+        {
+          "title": "Lesson 2: What Causes Tides?",
+          "steps": [
+            "Read \"What Causes Tides?\"",
+            "In your own words, explain Newton's idea: more mass and less distance mean a stronger pull",
+            "Math: the sun is about 390 times farther from Earth than the moon. Use a calculator to find 390 × 390 × 390 and compare it with the 27 million times more mass",
+            "Write one sentence explaining why the moon, not the sun, is the main tide maker"
+          ],
+          "links": [
+            { "label": "Read: What Causes Tides?", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html" }
+          ],
+          "questions": [
+            "Who first explained that tides come from the gravity of the sun and moon, and when?",
+            "Tide-generating force changes with distance more sharply than gravity does. How?",
+            "About how strong is the sun's tide-generating force compared with the moon's?"
+          ],
+          "answers": [
+            "Sir Isaac Newton, in 1687",
+            "Gravity varies with the square of the distance, but tidal force varies with the cube of the distance",
+            "About half as strong"
+          ]
+        },
+        {
+          "title": "Lesson 3: Gravity, Inertia, and Two Bulges",
+          "steps": [
+            "Read \"Gravity, Inertia, and the Two Bulges\"",
+            "Model it: draw Earth as a circle on paper and the moon off to one side, then draw the two water bulges, one facing the moon and one on the far side",
+            "Label which force wins on each side: gravity on the near side, inertia on the far side",
+            "Spin a globe or ball slowly under your two bulges and count how many bulges one spot passes in one turn"
+          ],
+          "links": [
+            { "label": "Read: Gravity, Inertia, and the Two Bulges", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides03_gravity.html" }
+          ],
+          "questions": [
+            "Why is there a bulge of water on the side of Earth facing the moon?",
+            "What forms the bulge on the far side of Earth?",
+            "Why do the bulges stay lined up with the moon as Earth turns?"
+          ],
+          "answers": [
+            "The moon's gravity is strongest there because it is closest, so it pulls the water toward the moon",
+            "Inertia: the moon's pull is weaker there, so the water tends to keep going in a straight line, away from Earth",
+            "Because water is a fluid and can flow to stay under the moon's pull"
+          ]
+        },
+        {
+          "title": "Lesson 4: Changing Angles and the Lunar Day",
+          "steps": [
+            "Read \"Changing Angles and Changing Tides\" and \"The Lunar Day\"",
+            "Define declination in your notebook and mark the equinoxes and solstices on a calendar",
+            "Math: if high tide is at 6:00 a.m. today, add 24 hours 50 minutes to predict tomorrow's high tide, then the next day's. How far does it drift in a week?",
+            "Compare your prediction with the real tide times you wrote in Lesson 1 for the next few days"
+          ],
+          "links": [
+            { "label": "Read: Changing Angles and Changing Tides", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides04_angle.html" },
+            { "label": "Read: The Lunar Day", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides05_lunarday.html" }
+          ],
+          "questions": [
+            "How long is a lunar (tidal) day?",
+            "Why is a lunar day longer than a solar day?",
+            "How far apart are two high tides in most places?",
+            "What is the moon's declination?"
+          ],
+          "answers": [
+            "24 hours and 50 minutes",
+            "The moon moves around Earth in the same direction Earth spins, so Earth needs about 50 extra minutes to 'catch up' to it",
+            "About 12 hours and 25 minutes",
+            "The moon's angle above or below Earth's equator, which changes as it orbits"
+          ]
+        },
+        {
+          "title": "Lesson 5: Spring Tides, Neap Tides, Perigee and Apogee",
+          "steps": [
+            "Read \"Tidal Variations\"",
+            "Draw two diagrams: sun, moon, and Earth in a line (spring tide) and at a right angle (neap tide)",
+            "Look up this month's moon phases and mark the likely spring and neap tides on a calendar",
+            "On NOAA Tides & Currents, compare the tidal range at your station near a full or new moon with the range about a week later"
+          ],
+          "links": [
+            { "label": "Read: Tidal Variations", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html" },
+            { "label": "NOAA Tides & Currents", "url": "https://tidesandcurrents.noaa.gov/" }
+          ],
+          "questions": [
+            "When do spring tides happen, and what are they like?",
+            "What are neap tides?",
+            "How many sets of spring tides happen in a lunar month?",
+            "What happens to tides when the moon is at perigee?"
+          ],
+          "answers": [
+            "At new and full moon, when the sun, moon, and Earth line up; extra-high highs and very low lows",
+            "Moderate tides when the sun and moon are at right angles, so the solar tide partly cancels the lunar tide",
+            "Two (and two sets of neap tides)",
+            "The moon is closest to Earth, so tidal ranges are larger than average"
+          ],
+          "notes": "Spring tides have nothing to do with the season spring."
+        },
+        {
+          "title": "Lesson 6: Three Kinds of Tidal Cycles",
+          "steps": [
+            "Read \"Types and Causes of Tidal Cycles\"",
+            "Sketch the three tide curves: diurnal, semidiurnal, and mixed semidiurnal",
+            "On NOAA Tides & Currents, open one station on the Gulf of Mexico, one on the East Coast, and one on the West Coast, and decide which pattern each shows",
+            "Explain in two sentences why continents make tides more complicated"
+          ],
+          "links": [
+            { "label": "Read: Types and Causes of Tidal Cycles", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html" },
+            { "label": "NOAA Tides & Currents station map", "url": "https://tidesandcurrents.noaa.gov/map/index.html" }
+          ],
+          "questions": [
+            "What is a diurnal tide, and where is it common?",
+            "What is the difference between semidiurnal and mixed semidiurnal tides?",
+            "Which pattern is typical of the U.S. West Coast?",
+            "Why don't all places get two equal high tides a day?"
+          ],
+          "answers": [
+            "One high and one low tide each lunar day; common in the Gulf of Mexico",
+            "Semidiurnal: two highs and two lows of about the same height. Mixed: two highs and two lows of different heights",
+            "Mixed semidiurnal",
+            "The continents block the tidal bulges from moving freely around the globe, so each ocean basin develops its own pattern"
+          ]
+        },
+        {
+          "title": "Lesson 7: Shorelines, Bays, and Weather",
+          "steps": [
+            "Read \"What Affects Tides in Addition to the Sun and Moon?\"",
+            "Find the Bay of Fundy on a map and notice its funnel shape",
+            "Experiment: pour the same cup of water into a wide pan and into a narrow loaf pan, and compare how high it rises",
+            "List three things besides the sun and moon that can change the tide at a beach"
+          ],
+          "links": [
+            { "label": "Read: What Affects Tides in Addition to the Sun and Moon?", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides08_othereffects.html" }
+          ],
+          "questions": [
+            "Where are the highest tides in the world, and how high are they?",
+            "Why do small mid-ocean islands usually have small tides?",
+            "How can strong onshore winds change low tide?",
+            "What kind of weather system tends to bring higher-than-predicted tides?"
+          ],
+          "answers": [
+            "The Bay of Fundy in Nova Scotia, over 15 meters",
+            "They are far from wide continental margins that magnify tides; their tides are often 1 meter or less",
+            "They pile water onto the shore and can nearly wipe out low tide",
+            "Low-pressure systems (cloudy, rainy weather)"
+          ]
+        },
+        {
+          "title": "Lesson 8: Why and How We Measure Tides",
+          "steps": [
+            "Read \"The Importance of Monitoring the Tides\", \"The Old System\", and \"The New System\"",
+            "Make a two-column chart comparing old float-and-pen tide gauges with today's acoustic, satellite-linked stations",
+            "Retell the story of the cranes that had to fit under the Oakland Bay Bridge, and why the tide mattered",
+            "Finish NOAA's tides subject review as a self-check"
+          ],
+          "links": [
+            { "label": "Read: Monitoring the Tides", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides09_monitor.html" },
+            { "label": "Read: The Old System", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides10_oldmeasure.html" },
+            { "label": "Read: The New System", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides11_newmeasure.html" },
+            { "label": "Tides subject review", "url": "https://oceanservice.noaa.gov/education/tutorial_tides/lessons/tides_subrev.html" }
+          ],
+          "questions": [
+            "Name three groups of people who need to know the tides.",
+            "Where is the longest continuous sea-level record in the U.S., and when does it start?",
+            "What does a stilling well do?",
+            "How do modern stations measure the water level?"
+          ],
+          "answers": [
+            "Any three of: fishers, ship pilots and port operators, beachgoers and surfers, engineers building bridges and docks, scientists",
+            "The Presidio in San Francisco, starting June 30, 1854",
+            "It calms the water around the sensor so waves don't spoil the reading",
+            "They send a sound signal down a sounding tube and time its echo off the water surface, then send the data by satellite"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Ocean Currents",
+      "lessons": [
+        {
+          "title": "Lesson 9: Tidal Currents",
+          "steps": [
+            "Read \"Tidal Currents 1\" and \"Tidal Currents 2\"",
+            "Connect it to Unit 1: draw how flood and ebb currents match rising and falling tides",
+            "Make a vocabulary card for rectilinear (reversing) currents, spring and neap currents, and perigean and apogean currents",
+            "Explain why tidal currents are the only currents tied to the moon and sun"
+          ],
+          "links": [
+            { "label": "Read: Tidal Currents 1", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/02tidal1.html" },
+            { "label": "Read: Tidal Currents 2", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/02tidal2.html" }
+          ],
+          "questions": [
+            "What is a rectilinear or reversing current?",
+            "When are tidal currents strongest during the month?",
+            "What are perigean currents?"
+          ],
+          "answers": [
+            "A tidal current that floods in one direction and ebbs in the opposite direction, with slack water between",
+            "Near full and new moon (spring currents)",
+            "Stronger-than-average currents when the moon is closest to Earth"
+          ],
+          "notes": "The Bay of Fundy photos on the second page belong to a private company; view them there."
+        },
+        {
+          "title": "Lesson 10: Wind and Waves",
+          "steps": [
+            "Read \"Waves\"",
+            "Experiment: blow across a tray of water through a straw, softly then hard, for a short then a long time, and from close and far, and record the waves",
+            "Match your results to wind speed, wind duration, and fetch",
+            "Draw a wave reaching shallow water, getting steeper, and breaking"
+          ],
+          "links": [
+            { "label": "Read: Waves", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal1.html" }
+          ],
+          "questions": [
+            "What three things decide how big wind waves get?",
+            "What is fetch?",
+            "Why do waves break near shore?"
+          ],
+          "answers": [
+            "Wind speed, how long the wind blows (duration), and fetch",
+            "The distance over water that the wind blows in one direction",
+            "Friction with the shallowing sea floor makes the wave steeper until it becomes unstable"
+          ]
+        },
+        {
+          "title": "Lesson 11: Longshore Currents and Moving Sand",
+          "steps": [
+            "Read \"Longshore Currents\"",
+            "Model it: build a sloping 'beach' of damp sand in a long baking pan, add water, and make angled waves with a ruler. Watch which way the sand travels",
+            "Draw the angle of wave approach and the longshore current it creates",
+            "Discuss why groins and jetties are built on some beaches"
+          ],
+          "links": [
+            { "label": "Read: Longshore Currents", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal2.html" }
+          ],
+          "questions": [
+            "What is a longshore current?",
+            "What makes a longshore current faster?",
+            "What is longshore drift, and why does it matter?"
+          ],
+          "answers": [
+            "A current running parallel to the shoreline, made when waves reach the beach at an angle and release their energy",
+            "A steeper breaking angle, a steeper beach, or higher waves",
+            "The carrying of beach sand along and out to sea by the current; it can cause serious beach erosion"
+          ]
+        },
+        {
+          "title": "Lesson 12: Rip Currents and Beach Safety",
+          "steps": [
+            "Read \"Rip Currents\"",
+            "Draw a rip current: waves breaking on both sides and a narrow channel of water flowing straight out",
+            "Practice the escape plan out loud: don't panic, float, swim parallel to shore, then swim back at an angle",
+            "Make a beach-safety poster for your family"
+          ],
+          "links": [
+            { "label": "Read: Rip Currents", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal3.html" }
+          ],
+          "questions": [
+            "What is a rip current, and what is it often wrongly called?",
+            "How fast can a rip current move?",
+            "How wide are most rip currents?",
+            "What is the best way to escape one?"
+          ],
+          "answers": [
+            "A narrow current flowing away from shore; it is often wrongly called a rip tide",
+            "Usually 1 to 2 feet per second, but some have been measured at 8 feet per second, faster than an Olympic swimmer",
+            "Usually not more than about 80 feet (25 meters)",
+            "Stay calm and swim parallel to shore, or float and let it carry you until it weakens, then swim back"
+          ],
+          "notes": "This is the most important safety lesson in the course. Always swim at beaches with lifeguards, and never practice escaping a rip in real surf."
+        },
+        {
+          "title": "Lesson 13: Upwelling",
+          "steps": [
+            "Read \"Upwelling\"",
+            "Experiment: fill a clear dish with warm water, drop cold blue-colored water (an ice cube with food coloring) at one end, then blow across the surface from the other end and watch the cold water rise",
+            "On a world map, mark the west coasts of South America and Africa as upwelling zones",
+            "Explain the link between upwelling, fishing, and San Francisco's summer fog"
+          ],
+          "links": [
+            { "label": "Read: Upwelling", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal4.html" }
+          ],
+          "questions": [
+            "What is upwelling?",
+            "Why are upwelling areas good fishing grounds?",
+            "What is the opposite process called?",
+            "When does upwelling happen along the U.S. West Coast?"
+          ],
+          "answers": [
+            "When wind pushes surface water away and deeper water rises to replace it",
+            "The rising water is cold and full of nutrients, so lots of life grows there",
+            "Downwelling",
+            "In summer, when winds blow from north to south"
+          ]
+        },
+        {
+          "title": "Lesson 14: The Coriolis Effect and Global Winds",
+          "steps": [
+            "Read \"The Coriolis Effect\" and \"Surface Ocean Currents\"",
+            "Try it: spin a paper plate on a pencil while a helper draws a straight line from the center outward. Look at the curved line",
+            "On a world map, draw the trade winds, the doldrums, and the westerlies",
+            "Explain why sailing ships followed the trade winds"
+          ],
+          "links": [
+            { "label": "Read: The Coriolis Effect", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html" },
+            { "label": "Read: Surface Ocean Currents", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents2.html" }
+          ],
+          "questions": [
+            "Which way does the Coriolis effect turn moving air in the Northern Hemisphere?",
+            "Who is the Coriolis effect named after?",
+            "Where do the trade winds meet, and what is that calm area called?"
+          ],
+          "answers": [
+            "To the right (to the left in the Southern Hemisphere)",
+            "Gaspard Gustave de Coriolis, a French mathematician",
+            "Near the equator, between about 5° N and 5° S; the Intertropical Convergence Zone, or doldrums"
+          ]
+        },
+        {
+          "title": "Lesson 15: Gyres, the Gulf Stream, and the Ekman Spiral",
+          "steps": [
+            "Read \"Boundary Currents\" and \"The Ekman Spiral\"",
+            "On a world map, draw and name the five major gyres with arrows showing which way they turn",
+            "Trace the Gulf Stream from the Gulf of Mexico to Europe",
+            "Model the Ekman spiral with a stack of playing cards: push the top card and fan each card a bit more to the right"
+          ],
+          "links": [
+            { "label": "Read: Boundary Currents", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents3.html" },
+            { "label": "Read: The Ekman Spiral", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents4.html" }
+          ],
+          "questions": [
+            "What are gyres, and how many major ones are there?",
+            "Which way do gyres spin in the Northern Hemisphere?",
+            "How does the Gulf Stream affect climate?",
+            "About how deep does the Ekman spiral reach?"
+          ],
+          "answers": [
+            "Huge spirals of ocean-circling currents; five (North and South Atlantic, North and South Pacific, Indian Ocean)",
+            "Clockwise",
+            "It keeps Florida's east coast and western Europe warmer in winter",
+            "About 100 meters (330 feet)"
+          ]
+        },
+        {
+          "title": "Lesson 16: The Global Conveyor Belt",
+          "steps": [
+            "Read \"Thermohaline Circulation\", \"The Global Conveyor Belt\", and \"Effects of Climate Change\"",
+            "Experiment: in a clear container of room-temperature water, gently add very salty, cold, colored water at one end and watch it sink and spread along the bottom",
+            "Trace the conveyor belt's path on a world map with blue (deep, cold) and red (warm, surface) arrows",
+            "Discuss what could slow the conveyor and why scientists watch it"
+          ],
+          "links": [
+            { "label": "Read: Thermohaline Circulation", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html" },
+            { "label": "Read: The Global Conveyor Belt", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor2.html" },
+            { "label": "Read: Effects of Climate Change", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor3.html" }
+          ],
+          "questions": [
+            "What do 'thermo' and 'haline' stand for?",
+            "Why does polar water sink when sea ice forms?",
+            "How long might one parcel of water take to travel the whole conveyor belt?",
+            "How could melting ice and more rain in the North Atlantic affect it?"
+          ],
+          "answers": [
+            "Temperature and salinity",
+            "The salt is left behind when ice freezes, so the water nearby gets saltier, denser, and sinks",
+            "About 1,000 years",
+            "Fresh water on the surface could stop water from sinking and slow or even stop the conveyor belt"
+          ]
+        },
+        {
+          "title": "Lesson 17: Measuring Currents: Knots and Drifters",
+          "steps": [
+            "Read \"Age of Exploration\", \"What is a Knot?\", \"Shallow Water Drifter\", and \"Deep Ocean Drifter\"",
+            "Outdoors: float a stick or leaf in a stream or gutter flow, time it over a measured distance, and divide distance by time to get speed",
+            "Math: convert 3 knots to miles per hour and kilometers per hour",
+            "Explain the difference between Lagrangian (drifting) and Eulerian (fixed) measurements"
+          ],
+          "links": [
+            { "label": "Read: Age of Exploration", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/06measure1.html" },
+            { "label": "Read: What is a Knot?", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/06measure2.html" },
+            { "label": "Read: Shallow Water Drifter", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/06measure3.html" },
+            { "label": "Read: Deep Ocean Drifter", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/06measure4.html" }
+          ],
+          "questions": [
+            "What is a knot?",
+            "Where does the word 'knot' come from?",
+            "What is 3 knots in miles per hour?",
+            "What does a profiling float do?"
+          ],
+          "answers": [
+            "One nautical mile per hour (about 1.15 miles per hour)",
+            "Sailors counted the knots on a rope that paid out behind the ship from a floating 'common log' over a set time",
+            "About 3.45 miles per hour",
+            "It sinks to a set 'parking depth', drifts with the current, then rises, measuring the water, and sends its data by satellite"
+          ],
+          "notes": "Measure only gentle, shallow water with an adult present."
+        },
+        {
+          "title": "Lesson 18: Sound, Radar, and Why Currents Matter",
+          "steps": [
+            "Read \"Current Profiler\", \"Shore-based Current Meters\", and \"How Currents Affect Our Lives\"",
+            "Demonstrate the Doppler effect: listen to a passing car or siren, or swing a phone playing a steady tone on a string",
+            "List the people who rely on current data, from ship pilots to search-and-rescue teams",
+            "Finish NOAA's currents subject review as a self-check"
+          ],
+          "links": [
+            { "label": "Read: Current Profiler", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/06measure5.html" },
+            { "label": "Read: Shore-based Current Meters", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/06measure6.html" },
+            { "label": "Read: How Currents Affect Our Lives", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/07affect.html" },
+            { "label": "Currents subject review (PDF)", "url": "https://oceanservice.noaa.gov/education/tutorial_currents/lessons/sub_review.pdf" }
+          ],
+          "questions": [
+            "What does ADCP stand for, and what principle does it use?",
+            "How do shore-based radar stations map currents?",
+            "How do search-and-rescue teams use current data?"
+          ],
+          "answers": [
+            "Acoustic Doppler Current Profiler; the Doppler shift of sound bouncing off particles moving with the water",
+            "High-frequency radar signals bounce off the sea surface; the Doppler shift shows whether currents move toward or away from shore, and two or more antennas map a whole area",
+            "They use real-time and predicted currents to estimate where the water has carried a missing person or object"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Estuaries, Where Rivers Meet the Sea",
+      "lessons": [
+        {
+          "title": "Lesson 19: What Is an Estuary?",
+          "steps": [
+            "Read \"What is an Estuary?\"",
+            "Experiment: make three cups of water, plain, slightly salty, and very salty, and taste a drop of each (fresh, brackish, ocean)",
+            "Find an estuary near you or on a map (a bay, sound, or river mouth)",
+            "Write a one-sentence definition of an estuary in your own words"
+          ],
+          "links": [
+            { "label": "Read: What is an Estuary?", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est01_whatis.html" }
+          ],
+          "questions": [
+            "What is brackish water?",
+            "What is the average salinity of the open ocean?",
+            "Can an estuary be fresh water? Give an example."
+          ],
+          "answers": [
+            "A mix of fresh water from the land and salty seawater, from about 0.5 to 35 parts per thousand",
+            "About 35 parts per thousand",
+            "Yes; freshwater estuaries form where rivers mix with the Great Lakes"
+          ]
+        },
+        {
+          "title": "Lesson 20: Why Estuaries Matter",
+          "steps": [
+            "Read \"Economy and Environment\" and \"Ecosystem Services\"",
+            "Demonstration: pour muddy water through a sponge or a pan of moss and soil and compare it with water poured over a bare plate. Which one comes out cleaner and slower?",
+            "List five ways people use estuaries",
+            "Explain how a salt marsh acts like a filter and a sponge during storms"
+          ],
+          "links": [
+            { "label": "Read: Economy and Environment", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est02_economy.html" },
+            { "label": "Read: Ecosystem Services", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est03_ecosystem.html" }
+          ],
+          "questions": [
+            "About what share of the U.S. commercial fish catch depends on estuary habitat?",
+            "What is a watershed?",
+            "Why can estuaries be both very fertile and very polluted?"
+          ],
+          "answers": [
+            "More than 75 percent",
+            "All the land that drains into a particular body of water",
+            "Water draining from the watershed brings nutrients and also the pollutants used on the land"
+          ]
+        },
+        {
+          "title": "Lesson 21: How Estuaries Form",
+          "steps": [
+            "Read \"Classifying Estuaries: By Geology\"",
+            "Draw a quick sketch of each type: drowned river valley, bar-built, tectonic, and fjord",
+            "Find one example of each on a map: Chesapeake Bay, Pamlico Sound, San Francisco Bay, and Glacier Bay",
+            "Explain why most estuaries are young in geologic time"
+          ],
+          "links": [
+            { "label": "Read: Classifying Estuaries by Geology", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est04_geology.html" }
+          ],
+          "questions": [
+            "What are the four geologic types of estuaries?",
+            "How did Chesapeake Bay form?",
+            "What kind of estuary is San Francisco Bay?",
+            "About how old are most estuaries?"
+          ],
+          "answers": [
+            "Drowned river valley (coastal plain), bar-built, tectonic, and fjord",
+            "Rising seas at the end of the last ice age flooded a river valley",
+            "Tectonic",
+            "Less than 10,000 years old"
+          ]
+        },
+        {
+          "title": "Lesson 22: When Fresh Water Meets Salt Water",
+          "steps": [
+            "Read \"Classifying Estuaries: By Water Circulation\"",
+            "Experiment: color very salty water blue and fresh water yellow. Slowly pour the fresh water over the back of a spoon onto the salt water in a clear glass and watch the salt wedge form",
+            "Stir gently to model a well-mixed estuary and compare",
+            "Draw and label salt-wedge, slightly stratified, and vertically mixed estuaries"
+          ],
+          "links": [
+            { "label": "Read: Classifying Estuaries by Water Circulation", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est05_circulation.html" }
+          ],
+          "questions": [
+            "Why does river water float on top of seawater?",
+            "What are isohalines?",
+            "Name a salt-wedge estuary.",
+            "What drives the water in a freshwater (Great Lakes) estuary instead of tides?"
+          ],
+          "answers": [
+            "Fresh water is less salty and so less dense",
+            "Lines or areas connecting points of equal salinity",
+            "The Columbia River, the Hudson River, or the Mississippi River",
+            "Storms and seiches (sloshing of lake water)"
+          ]
+        },
+        {
+          "title": "Lesson 23: Salt Marshes and Mangrove Forests",
+          "steps": [
+            "Read \"Estuarine Habitats\"",
+            "Draw a cross-section of a salt marsh from the water's edge to the uplands: low marsh, high marsh, pannes, and pools",
+            "Draw a mangrove shoreline with red, black, and white mangroves in their zones",
+            "If you live near the coast, visit a marsh boardwalk or nature center and sketch what you see"
+          ],
+          "links": [
+            { "label": "Read: Estuarine Habitats", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est06_habitats.html" }
+          ],
+          "questions": [
+            "Why do salt marshes smell like rotten eggs?",
+            "Which grass rules the low marsh?",
+            "Where do mangrove forests grow?",
+            "Which mangrove grows closest to the sea in Florida?"
+          ],
+          "answers": [
+            "The waterlogged peat is low in oxygen, which favors bacteria that make the smell",
+            "Smooth cordgrass (Spartina alterniflora)",
+            "In tropical and subtropical areas where the sea never gets colder than about 16 °C",
+            "The red mangrove"
+          ],
+          "notes": "On a marsh visit, stay on boardwalks and watch the tide; mud flats can trap feet."
+        },
+        {
+          "title": "Lesson 24: Living with Changing Salt",
+          "steps": [
+            "Read \"Adaptations to Life in the Estuary\"",
+            "Make vocabulary cards for euryhaline and stenohaline",
+            "Draw the blue crab's life cycle as a loop between estuary and ocean",
+            "Pick one estuary plant or animal and explain its trick for handling changing salt"
+          ],
+          "links": [
+            { "label": "Read: Adaptations to Life in the Estuary", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est07_adaptations.html" }
+          ],
+          "questions": [
+            "What is the difference between euryhaline and stenohaline organisms?",
+            "How do some mangroves get rid of salt?",
+            "What are mangrove propagules?",
+            "What do oysters do when low-salinity water reaches them at low tide?"
+          ],
+          "answers": [
+            "Euryhaline ones tolerate a wide range of salinity; stenohaline ones tolerate only small changes",
+            "Some filter it out at their roots; others push it out through glands on their leaves",
+            "Seedlings that sprout and grow roots while still on the parent tree, then drop and float until they can root",
+            "They close their shells, stop feeding, and switch to breathing without oxygen until the tide returns"
+          ]
+        },
+        {
+          "title": "Lesson 25: Storms, Ice, and People",
+          "steps": [
+            "Read \"Natural Disturbances to Estuaries\" and \"Human Disturbances to Estuaries\"",
+            "Make a two-column list: natural disturbances and human disturbances",
+            "Draw a food chain that shows biomagnification, from algae to an osprey",
+            "Discuss how ships' ballast water can carry invasive species across the world"
+          ],
+          "links": [
+            { "label": "Read: Natural Disturbances to Estuaries", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est08_natdisturb.html" },
+            { "label": "Read: Human Disturbances to Estuaries", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est09_humandis.html" }
+          ],
+          "questions": [
+            "Name two natural disturbances to estuaries.",
+            "What is the greatest human threat to estuaries?",
+            "What is eutrophication?",
+            "Which estuary may be the most invaded in the world?"
+          ],
+          "answers": [
+            "Any two of: storms and waves, hurricanes, winter ice, rafts of dead plant wrack",
+            "Draining, filling, damming, or dredging them",
+            "Pollution by too many nutrients, which causes algal blooms that use up the water's oxygen",
+            "San Francisco Bay (over 230 non-native species)"
+          ]
+        },
+        {
+          "title": "Lesson 26: Watching Over Estuaries",
+          "steps": [
+            "Read \"Monitoring Estuaries\" and \"The Future\"",
+            "Experiment: put a thermometer in a cup of ice water and a cup of warm water, and talk about which one can hold more dissolved oxygen",
+            "Find the National Estuarine Research Reserve nearest you on a map",
+            "Finish NOAA's estuaries subject review as a self-check"
+          ],
+          "links": [
+            { "label": "Read: Monitoring Estuaries", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est10_monitor.html" },
+            { "label": "Read: The Future", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/est11_future.html" },
+            { "label": "Estuaries subject review (PDF)", "url": "https://oceanservice.noaa.gov/education/tutorial_estuaries/lessons/estuary_subrev.pdf" }
+          ],
+          "questions": [
+            "What six water conditions does the reserves' monitoring program measure?",
+            "What happens to dissolved oxygen as water warms?",
+            "When did Congress create the National Estuarine Research Reserve System?"
+          ],
+          "answers": [
+            "Temperature, depth, salinity, dissolved oxygen, turbidity, and pH",
+            "It goes down; warm water holds less oxygen",
+            "1972"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Runoff and Nonpoint Source Pollution",
+      "lessons": [
+        {
+          "title": "Lesson 27: A Short History of Pollution, and Point Sources",
+          "steps": [
+            "Read \"A Brief History of Pollution\" and \"Point Source\"",
+            "Make a timeline from the Middle Ages to modern times with three or four events from the page",
+            "Define point source pollution and give two examples",
+            "Explain what happens in a combined sewer overflow during heavy rain"
+          ],
+          "links": [
+            { "label": "Read: A Brief History of Pollution", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/02history.html" },
+            { "label": "Read: Point Source", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/03pointsource.html" }
+          ],
+          "questions": [
+            "Which U.S. city built the first major sewage system, and when?",
+            "What is point source pollution?",
+            "What is a combined sewer overflow?"
+          ],
+          "answers": [
+            "Chicago, in the mid-1850s",
+            "Pollution from one identifiable source, such as a pipe, ditch, ship, or smokestack",
+            "When heavy rain overwhelms a sewer that carries both stormwater and sewage, so untreated waste spills straight into a waterbody"
+          ]
+        },
+        {
+          "title": "Lesson 28: Where Does the Rain Go?",
+          "steps": [
+            "Read \"Nonpoint Source\" and \"Urban and Suburban Areas\"",
+            "Runoff walk: with an adult, walk your street and find the storm drains. Map the paved surfaces, lawns, and the direction water would flow",
+            "Pour a cup of water on pavement and another on grass and compare what happens",
+            "Find out which creek, river, or bay your storm drains empty into"
+          ],
+          "links": [
+            { "label": "Read: Nonpoint Source", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/04nonpointsource.html" },
+            { "label": "Read: Urban and Suburban Areas", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/05areas.html" }
+          ],
+          "questions": [
+            "What is nonpoint source pollution?",
+            "What does impervious mean?",
+            "Is water going into most storm drains treated?"
+          ],
+          "answers": [
+            "Pollution that comes from many scattered places, mostly carried by runoff, so it can't be traced to one spot",
+            "Water can't soak through it, so it runs off",
+            "No; in many places it flows untreated into nearby waters"
+          ],
+          "notes": "Stay on sidewalks and away from traffic and fast-moving water around drains."
+        },
+        {
+          "title": "Lesson 29: Farms, Air, Forests, Mines, and Marinas",
+          "steps": [
+            "Read \"Agricultural Operations\", \"Atmospheric Inputs\", \"Forestry and Mining Operations\", and \"Marinas and Boating Activities\"",
+            "Make a chart: source, pollutant it adds, and one way to reduce it",
+            "Explain how pollution from a smokestack can end up in a lake far away",
+            "Choose the source you think matters most where you live and explain why"
+          ],
+          "links": [
+            { "label": "Read: Agricultural Operations", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/06operations.html" },
+            { "label": "Read: Atmospheric Inputs", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/07input.html" },
+            { "label": "Read: Forestry and Mining Operations", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/08forestry.html" },
+            { "label": "Read: Marinas and Boating Activities", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/09activities.html" }
+          ],
+          "questions": [
+            "Why does plowing raise the risk of runoff pollution?",
+            "What are wet and dry deposition?",
+            "How does acid rain harm fish?",
+            "Name one way marinas add pollution."
+          ],
+          "answers": [
+            "It exposes and loosens soil, so rain carries soil, fertilizer, and pesticides away",
+            "Air pollutants that settle onto surfaces (dry) or wash out in rain or snow (wet)",
+            "It releases aluminum from soils into lakes and streams, which is toxic and stresses fish",
+            "Any one of: spilled fuel, boat paints, solvents and cleaners, or poorly kept pump-out stations"
+          ]
+        },
+        {
+          "title": "Lesson 30: Too Many Nutrients, Too Much Mud",
+          "steps": [
+            "Read \"Nutrients\" and \"Suspended Sediments\"",
+            "Experiment: put pond or aquarium water in two jars in a sunny window; add a pinch of plant fertilizer to one. Check for green algae over two weeks",
+            "Shake a jar of soil and water, then shine a flashlight through it, and explain why muddy water harms underwater plants",
+            "Draw the chain from extra fertilizer to a fish kill"
+          ],
+          "links": [
+            { "label": "Read: Nutrients", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/010nutrients.html" },
+            { "label": "Read: Suspended Sediments", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/011sediments.html" }
+          ],
+          "questions": [
+            "Which two nutrients cause the most trouble in runoff?",
+            "What is hypoxia?",
+            "Why does suspended sediment harm submerged aquatic vegetation?"
+          ],
+          "answers": [
+            "Nitrogen and phosphorus",
+            "Very low oxygen in the water",
+            "It blocks the sunlight the plants need to live"
+          ],
+          "notes": "Don't drink or taste the jar water; wash hands after handling fertilizer."
+        },
+        {
+          "title": "Lesson 31: Chemicals, Germs, and Trash",
+          "steps": [
+            "Read \"Pesticides and Toxic Chemicals\" and \"Bacteria, Viruses, and Trash\"",
+            "Look at the cleaning and garden products at home (with a parent) and read their warning labels for water",
+            "Do a ten-minute litter pick-up with gloves, sort what you find, and count the plastics",
+            "Explain how pet waste on a sidewalk can close a beach"
+          ],
+          "links": [
+            { "label": "Read: Pesticides and Toxic Chemicals", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/012chemicals.html" },
+            { "label": "Read: Bacteria, Viruses, and Trash", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/013bacteria.html" }
+          ],
+          "questions": [
+            "What is spray drift?",
+            "What is bioaccumulation?",
+            "How can runoff make shellfish unsafe to eat?"
+          ],
+          "answers": [
+            "When wind blows pesticide spray into a nearby waterbody",
+            "When a substance builds up in an animal's tissues over time",
+            "Runoff carries bacteria and viruses (for example from manure, pet waste, or leaky septic systems) into the water, and shellfish take them in"
+          ],
+          "notes": "Wear gloves for litter pick-up and leave sharp objects and needles for an adult."
+        },
+        {
+          "title": "Lesson 32: Solutions: Research, Control, and What You Can Do",
+          "steps": [
+            "Read \"Research, Monitoring, and Assessment\", \"Controlling Nonpoint Source Pollution\", and \"What You Can Do\"",
+            "Pick one action from NOAA's list (planting, proper disposal, less fertilizer, picking up after pets) and do it this week",
+            "Make a family pledge card with three runoff-reducing habits",
+            "Finish NOAA's pollution subject review as a self-check and look back over all four units"
+          ],
+          "links": [
+            { "label": "Read: Research, Monitoring, and Assessment", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/014research.html" },
+            { "label": "Read: Controlling Nonpoint Source Pollution", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/015controlling.html" },
+            { "label": "Read: What You Can Do", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/016youcando.html" },
+            { "label": "Pollution subject review (PDF)", "url": "https://oceanservice.noaa.gov/education/tutorial_pollution/media/pollution_subrev.pdf" }
+          ],
+          "questions": [
+            "How do scientists use computer models for pollution?",
+            "What is a buffer strip?",
+            "What is one of the easiest things people can do to reduce runoff?"
+          ],
+          "answers": [
+            "To predict how a river, lake, or coastal water will change under different conditions, and where problems like eutrophication may happen",
+            "A strip of grass or plants between pavement or fields and the water that soaks up soil and pollutants",
+            "Plant trees, grass, and shrubs in bare areas"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -25,6 +25,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   'mcguffey-third-reader': () => import('./content/mcguffey-third-reader.json'),
   'mvp-secondary-math-1': () => import('./content/mvp-secondary-math-1.json'),
   'noaa-ocean-explorers': () => import('./content/noaa-ocean-explorers.json'),
+  'noaa-tides-currents-estuaries': () => import('./content/noaa-tides-currents-estuaries.json'),
   'noaa-weather-and-climate': () => import('./content/noaa-weather-and-climate.json'),
   'nps-american-revolution': () => import('./content/nps-american-revolution.json'),
   'nps-civil-war': () => import('./content/nps-civil-war.json'),
