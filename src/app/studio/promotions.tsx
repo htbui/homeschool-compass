@@ -4,7 +4,7 @@ import { View } from 'react-native';
 
 import { AccountNote } from '@/components/AccountNote';
 import { money, Price, SaleNote } from '@/components/market/PriceTag';
-import { addDays, formatDate, formatUsDate, todayKey } from '@/lib/dates';
+import { addDays, formatDate, formatUsDate, todayKey, localDateKey } from '@/lib/dates';
 import type { Listing } from '@/lib/market';
 import { parseCount } from '@/lib/parse';
 import { bundleIssues, bundleSummary, couponIssues, couponLabel, currentPrice, normalizeCode, onSale, saleIssues, SALE_MAX, SALE_MIN, type Bundle, type Coupon } from '@/lib/pricing';
@@ -147,7 +147,7 @@ export default function Promotions() {
 function SaleSheet({ listing, onClose }: { listing: Listing; onClose: () => void }) {
   const c = useColors();
   const [pct, setPct] = useState(listing.salePercent ? String(listing.salePercent) : '20');
-  const [ends, setEnds] = useState<string | undefined>(listing.saleEndsAt?.slice(0, 10) ?? addDays(todayKey(), 7));
+  const [ends, setEnds] = useState<string | undefined>((listing.saleEndsAt ? localDateKey(listing.saleEndsAt) : undefined) ?? addDays(todayKey(), 7));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const n = parseCount(pct);

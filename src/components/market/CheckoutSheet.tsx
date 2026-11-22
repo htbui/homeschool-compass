@@ -5,7 +5,7 @@ import { View } from 'react-native';
 
 import { needsAccount } from '@/components/AccountNote';
 import { ShareCode } from '@/components/ShareCode';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import { formatGiftCode, GIFT_NOTE_MAX, isEmail, type SentGift } from '@/lib/gifts';
 import type { Purchase } from '@/lib/market';
 import { bundleSummary, type Quote } from '@/lib/pricing';
@@ -175,7 +175,7 @@ function CheckoutForm({ item: given, asGift, onClose, onPurchased }: { item: Che
         <Stack gap={2}>
           {(q.kind === 'bundle' ? (bundleSeparately ?? q.listPrice) : q.listPrice) > q.price ? (
             <T v="caption" muted>
-              {q.kind === 'bundle' ? `Bundle price ${money(q.price)} instead of ${money(bundleSeparately ?? q.listPrice)} separately today` : `On sale: ${q.salePercent}% off${q.saleEndsAt ? ` until ${formatDate(q.saleEndsAt.slice(0, 10), { month: 'short', day: 'numeric' })}` : ''}`}
+              {q.kind === 'bundle' ? `Bundle price ${money(q.price)} instead of ${money(bundleSeparately ?? q.listPrice)} separately today` : `On sale: ${q.salePercent}% off${q.saleEndsAt ? ` until ${formatDate(localDateKey(q.saleEndsAt), { month: 'short', day: 'numeric' })}` : ''}`}
             </T>
           ) : null}
           {q.couponCode ? <T v="caption" color={c.successInk}>✓ Coupon {q.couponCode}: −{money(q.discount)}</T> : null}

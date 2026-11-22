@@ -135,6 +135,18 @@ describe('compliance radar', () => {
     expect(labels({ noi: noi({ signedAt: `${today}T10:00:00Z`, checklist: { certified: true } }) })[0]).toBe(`✓ NOI signed ${when} & mailed`);
   });
 
+  it('shows the local day an NOI was signed, even in the evening when UTC is a day ahead', () => {
+    const tz = process.env.TZ;
+    process.env.TZ = 'America/Denver';
+    try {
+      // 7:30 pm in Denver on the 21st is the 22nd in UTC.
+      const label = labels({ noi: noi({ signedAt: '2026-11-22T02:30:00.000Z' }) })[0];
+      expect(label).toBe(`✓ NOI signed ${formatDate('2026-11-21', { weekday: 'short', month: 'short', day: 'numeric' })}`);
+    } finally {
+      process.env.TZ = tz;
+    }
+  });
+
   it('counts hours for the child who has the fewest, within this school year only', () => {
     const logs = [log({ childId: 'a', minutes: 700 * 60 }), log({ childId: 'b', minutes: 100 * 60 }), log({ childId: 'b', minutes: 999 * 60, date: addDays(yearStart, -1) })];
     const status = complianceStatus(input({ logs }), today);

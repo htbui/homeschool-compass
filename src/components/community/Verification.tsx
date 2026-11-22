@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import { myVerification, requestVerification, type MyVerification } from '@/services/verification';
 import { Button, Card, Field, Row, Sheet, T, useColors } from '@/ui';
 
@@ -59,7 +59,7 @@ export function VerificationCard({ state: [v, setV] }: { state: ReturnType<typeo
     <Card>
       <T v="heading">🛡️ Get a Verified badge</T>
       {v.status === 'pending' ? (
-        <T>Thanks! The Freerange team got your request{v.requestedAt ? ` on ${formatDate(v.requestedAt.slice(0, 10), { month: 'short', day: 'numeric' })}` : ''} and will reach out using your contact details.</T>
+        <T>Thanks! The Freerange team got your request{v.requestedAt ? ` on ${formatDate(localDateKey(v.requestedAt), { month: 'short', day: 'numeric' })}` : ''} and will reach out using your contact details.</T>
       ) : (
         <>
           <T muted>

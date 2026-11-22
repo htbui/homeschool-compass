@@ -13,7 +13,7 @@ import { useCompliance } from '@/hooks/useCompliance';
 import { usePrint } from '@/hooks/usePrint';
 import { nextPlannedDay } from '@/lib/agenda';
 import { readableOn } from '@/lib/contrast';
-import { addDays, diffDays, formatClock, formatDate, fromMinutes, isDateKey, relativeDayLabel, todayKey } from '@/lib/dates';
+import { addDays, diffDays, formatClock, formatDate, fromMinutes, isDateKey, relativeDayLabel, todayKey, localDateKey } from '@/lib/dates';
 import { bumpTargets, findParentConflicts, suggestWhileWaiting } from '@/lib/schedule';
 import { TIER_INFO } from '@/lib/states';
 import { hasAnswerKey } from '@/lib/worksheet';
@@ -128,7 +128,7 @@ export default function FlightDeck() {
   const printable = tasks.filter((t) => t.status !== 'skipped');
 
   // A brand-new family's first two weeks: the next few things worth doing.
-  const newFamily = !family.firstWeekDismissed && diffDays(family.createdAt.slice(0, 10), todayKey()) <= 14 && children.length > 0;
+  const newFamily = !family.firstWeekDismissed && diffDays(localDateKey(family.createdAt), todayKey()) <= 14 && children.length > 0;
   const firstSchoolDay = isToday && tasks.length ? date : nextPlannedDay(addDays(todayKey(), -1), blocks, allTasks);
 
   // The oldest open help request, pinned above everything.

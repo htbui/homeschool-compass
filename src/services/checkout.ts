@@ -15,6 +15,7 @@ import { useStudio } from '@/store/useStudio';
 import { friendlyError, supabase } from './cloud';
 import { toSentGift, type GiftRow } from './giftApi';
 import { refreshPurchases, toPurchase, type PurchaseRow } from './marketApi';
+import { localDateKey } from '@/lib/dates';
 
 export type CheckoutResult =
   | { status: 'done'; purchase?: Purchase; purchases: Purchase[]; gift?: SentGift }
@@ -206,7 +207,7 @@ export function recordCheckout(r: Extract<CheckoutResult, { status: 'done' }>): 
     if (!live()) store.upsertLocalGift(r.gift);
     // A paid gift is the giver's expense (never ESA funds).
     if (r.gift.price > 0)
-      store.upsertExpense({ id: uid('x'), date: r.gift.createdAt.slice(0, 10), vendor: r.gift.seller, description: `Gift: ${r.gift.title} (for ${r.gift.recipientLabel})`, amount: r.gift.price, category: 'curriculum', fundingSource: 'out_of_pocket', approvedVendor: false });
+      store.upsertExpense({ id: uid('x'), date: localDateKey(r.gift.createdAt), vendor: r.gift.seller, description: `Gift: ${r.gift.title} (for ${r.gift.recipientLabel})`, amount: r.gift.price, category: 'curriculum', fundingSource: 'out_of_pocket', approvedVendor: false });
   }
 }
 
