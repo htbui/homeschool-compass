@@ -7,6 +7,12 @@ import { stateList } from '@/lib/creators';
 import { badgeQueue, decideBadge, type BadgeQueueItem } from '@/services/creatorApi';
 import { isModerator, moderate, moderationQueue, type QueueItem, type ReportReason } from '@/services/marketApi';
 import { decideVerification, verificationQueue, type VerificationRequest } from '@/services/verification';
+import { OrganizerBadges } from '@/components/OrganizerBadges';
+import { CREDENTIAL_INFO } from '@/lib/organizer';
+import { costLabel, programAges, programPlace, scheduleLabel, SIGNUP_LABEL } from '@/lib/programs';
+import { credentialFileUrl, credentialQueue, decideCredential, decideProgram, programQueue, type CredentialQueueItem, type ProgramQueueItem } from '@/services/organizerApi';
+import * as WebBrowser from 'expo-web-browser';
+import { Platform } from 'react-native';
 import { useAccount } from '@/store/useAccount';
 import { Button, Card, Empty, Field, Pill, Row, Screen, Section, Segmented, Stack, T, useColors } from '@/ui';
 
@@ -30,7 +36,9 @@ export default function Moderation() {
   const [items, setItems] = useState<QueueItem[] | null>(null);
   const [apps, setApps] = useState<BadgeQueueItem[] | null>(null);
   const [requests, setRequests] = useState<VerificationRequest[] | null>(null);
-  const [tab, setTab] = useState<'reports' | 'badges' | 'families'>('reports');
+  const [programs, setPrograms] = useState<ProgramQueueItem[] | null>(null);
+  const [creds, setCreds] = useState<CredentialQueueItem[] | null>(null);
+  const [tab, setTab] = useState<'reports' | 'badges' | 'families' | 'programs' | 'credentials'>('reports');
   const [error, setError] = useState('');
 
   const [tick, setTick] = useState(0);
@@ -44,11 +52,13 @@ export default function Moderation() {
       if (!alive) return;
       setAllowed(ok);
       if (!ok) return;
-      const [queue, badges, families] = await Promise.all([moderationQueue(), badgeQueue(), verificationQueue()]);
+      const [queue, badges, families, progs, credentials] = await Promise.all([moderationQueue(), badgeQueue(), verificationQueue(), programQueue(), credentialQueue()]);
       if (!alive) return;
       setItems(queue);
       setApps(badges);
       setRequests(families);
+      setPrograms(progs);
+      setCreds(credentials);
       setError('');
     })().catch((e) => alive && setError(e instanceof Error ? e.message : String(e)));
     return () => {
@@ -75,12 +85,15 @@ export default function Moderation() {
     <Screen edges={[]}>
       <T v="display">Moderation</T>
       <Segmented
+        scroll
         value={tab}
         onChange={setTab}
         options={[
           { value: 'reports', label: `🚩 Reports${items?.length ? ` (${items.length})` : ''}` },
           { value: 'badges', label: `✓ Badge applications${apps?.length ? ` (${apps.length})` : ''}` },
           { value: 'families', label: `🛡️ Family verification${requests?.length ? ` (${requests.length})` : ''}` },
+          { value: 'programs', label: `📣 Programs${programs?.length ? ` (${programs.length})` : ''}` },
+          { value: 'credentials', label: `📄 Credentials${creds?.length ? ` (${creds.length})` : ''}` },
         ]}
       />
       {error ? <T color={c.danger}>{error}</T> : null}
@@ -94,6 +107,34 @@ export default function Moderation() {
             <Stack>
               {apps.map((a) => (
                 <BadgeCard key={a.id} app={a} onDone={load} />
+              ))}
+            </Stack>
+          )}
+        </Section>
+      ) : tab === 'programs' ? (
+        <Section title={programs ? `Programs to review (${programs.length})` : 'Programs to review'} subtitle="An organizer's first listings, and edits to them, wait here. Check that it's a real program in a public place and that the sign-up link matches the organizer." action={<Button size="sm" kind="secondary" title="Refresh" onPress={load} />}>
+          {programs === null ? (
+            <T muted>Loading…</T>
+          ) : programs.length === 0 ? (
+            <Empty icon="✅" title="No programs waiting" body="New listings show up here." />
+          ) : (
+            <Stack>
+              {programs.map((p) => (
+                <ProgramCard key={p.id} program={p} onDone={load} />
+              ))}
+            </Stack>
+          )}
+        </Section>
+      ) : tab === 'credentials' ? (
+        <Section title={creds ? `Credentials to check (${creds.length})` : 'Credentials to check'} subtitle="Open each document, check the name matches the organizer and the dates match what they entered. Approved ones show as badges until they expire." action={<Button size="sm" kind="secondary" title="Refresh" onPress={load} />}>
+          {creds === null ? (
+            <T muted>Loading…</T>
+          ) : creds.length === 0 ? (
+            <Empty icon="✅" title="No credentials waiting" body="New uploads show up here." />
+          ) : (
+            <Stack>
+              {creds.map((cr) => (
+                <CredentialCard key={cr.id} item={cr} onDone={load} />
               ))}
             </Stack>
           )}
@@ -272,6 +313,99 @@ function QueueCard({ item, onDone }: { item: QueueItem; onDone: () => void }) {
       <Row wrap style={{ justifyContent: 'flex-end' }}>
         <Button size="sm" kind="ghost" title={hidden ? 'Dismiss and show it again' : 'Dismiss'} loading={busy === 'dismiss'} onPress={() => act('dismiss')} />
         {hidden ? <Button size="sm" kind="secondary" title="Keep hidden" loading={busy === 'hide'} onPress={() => act('hide')} /> : <Button size="sm" kind="danger" title={HIDE_LABEL[item.kind]} loading={busy === 'hide'} onPress={() => act('hide')} />}
+      </Row>
+    </Card>
+  );
+}
+
+function ProgramCard({ program: p, onDone }: { program: ProgramQueueItem; onDone: () => void }) {
+  const c = useColors();
+  const [note, setNote] = useState('');
+  const [busy, setBusy] = useState('');
+  const [error, setError] = useState('');
+  const act = async (decision: 'approve' | 'decline' | 'remove') => {
+    setBusy(decision);
+    setError('');
+    try {
+      await decideProgram(p.id, decision, note);
+      onDone();
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setBusy('');
+    }
+  };
+  return (
+    <Card>
+      <Row wrap gap={6}>
+        <Pill text="📣 Program" />
+        <Pill text={p.approvedCount ? `${p.approvedCount} approved before` : 'First listing'} />
+      </Row>
+      <T v="heading">{p.title}</T>
+      <T v="caption" muted>by {p.organizerName} · {p.organizerEmail} · {p.organizerPhone}</T>
+      <OrganizerBadges badges={p.organizerBadges} />
+      <T v="caption">{programAges(p.ageMin, p.ageMax)} · {scheduleLabel(p.schedule)}</T>
+      <T v="caption">{programPlace(p)} · {costLabel(p)} · {SIGNUP_LABEL[p.signupMode]}{p.signupUrl ? `: ${p.signupUrl}` : ''}</T>
+      {p.description ? <T v="caption">“{p.description}”</T> : null}
+      <Field label="Note to the organizer (kept with the decision)" value={note} onChangeText={setNote} placeholder="Add the ages you serve" />
+      {error ? <T v="caption" color={c.danger}>{error}</T> : null}
+      <Row wrap style={{ justifyContent: 'flex-end' }}>
+        <Button size="sm" kind="quietDanger" title="Take down" loading={busy === 'remove'} onPress={() => act('remove')} />
+        <Button size="sm" kind="ghost" title="Decline" loading={busy === 'decline'} onPress={() => act('decline')} />
+        <Button size="sm" title="Approve and list" loading={busy === 'approve'} onPress={() => act('approve')} />
+      </Row>
+    </Card>
+  );
+}
+
+function CredentialCard({ item: cr, onDone }: { item: CredentialQueueItem; onDone: () => void }) {
+  const c = useColors();
+  const [note, setNote] = useState('');
+  const [busy, setBusy] = useState('');
+  const [error, setError] = useState('');
+  const day = (d: string) => formatDate(d, { month: 'short', day: 'numeric', year: 'numeric' });
+  const act = async (decision: 'approve' | 'decline') => {
+    setBusy(decision);
+    setError('');
+    try {
+      await decideCredential(cr.id, decision, note);
+      onDone();
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+    } finally {
+      setBusy('');
+    }
+  };
+  const view = async () => {
+    // Open the tab inside the click so pop-up blockers allow it, then point it at the private file.
+    const tab = Platform.OS === 'web' ? window.open('', '_blank') : null;
+    try {
+      const url = await credentialFileUrl(cr.filePath);
+      if (Platform.OS === 'web') {
+        if (tab) tab.location.href = url;
+      } else await WebBrowser.openBrowserAsync(url);
+    } catch (e) {
+      tab?.close();
+      setError(e instanceof Error ? e.message : String(e));
+    }
+  };
+  return (
+    <Card>
+      <Row wrap gap={6}>
+        <Pill text={`📄 ${CREDENTIAL_INFO[cr.kind].label}`} />
+      </Row>
+      <T v="heading">{cr.displayName}</T>
+      <T v="caption" muted>{cr.email} · {cr.phone} · sent {day(cr.createdAt.slice(0, 10))}</T>
+      <OrganizerBadges badges={cr.badges} />
+      <T v="caption">Issued by {cr.issuer}{cr.issuedOn ? ` on ${day(cr.issuedOn)}` : ''} · expires {day(cr.expiresOn)}</T>
+      <Row>
+        <Button size="sm" kind="secondary" title={`Open the document${cr.fileName ? ` (${cr.fileName})` : ''}`} onPress={view} />
+      </Row>
+      <Field label="Note to the organizer (kept with the decision)" value={note} onChangeText={setNote} placeholder="Name on the certificate doesn't match" />
+      {error ? <T v="caption" color={c.danger}>{error}</T> : null}
+      <Row wrap style={{ justifyContent: 'flex-end' }}>
+        <Button size="sm" kind="ghost" title="Not approved" loading={busy === 'decline'} onPress={() => act('decline')} />
+        <Button size="sm" title="Approve badge" loading={busy === 'approve'} onPress={() => act('approve')} />
       </Row>
     </Card>
   );

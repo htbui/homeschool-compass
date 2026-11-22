@@ -35,6 +35,11 @@ export default function CommunityHub() {
         <NotificationBell />
       </Row>
       <T muted>Local families, co-ops, and field trips. Exact addresses are never shared — only distance bands.</T>
+      {/* Until the Resources tab arrives, organizers' programs are browsed from here. */}
+      <Card onPress={() => router.push('/programs')} label="Programs near you" style={{ marginTop: space.md }}>
+        <T v="heading">📣 Programs near you ›</T>
+        <T v="caption" muted>Classes, clubs and camps from local organizers, with what Freerange checked about each.</T>
+      </Card>
       {live ? <LiveCommunity /> : <PreviewCommunity />}
     </Screen>
   );
