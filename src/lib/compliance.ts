@@ -1,4 +1,4 @@
-import { formatDate, schoolDatesBetween, todayKey } from './dates';
+import { formatDate, schoolDatesBetween, todayKey, localDateKey } from './dates';
 import { summarizeHours } from './hours';
 import { missingSubjects, requiredSubjects, subjectCoverage } from './standards';
 import { getStateLaw } from './states';
@@ -76,7 +76,7 @@ export function complianceStatus({ family, tasks, logs, children, evidence, noi,
   const push = (i: Omit<RadarItem, 'ok'>) => items.push({ ...i, ok: i.status === 'done' || i.status === 'on_track' || i.status === 'info' });
 
   if (law?.noticeRequired) {
-    if (noi.signedAt) push({ status: 'done', label: `NOI signed ${formatDate(noi.signedAt.slice(0, 10), SHORT_DATE)}${noi.checklist.certified ? ' & mailed' : ''}`, route: '/records/noi', urgency: 90 });
+    if (noi.signedAt) push({ status: 'done', label: `NOI signed ${formatDate(localDateKey(noi.signedAt), SHORT_DATE)}${noi.checklist.certified ? ' & mailed' : ''}`, route: '/records/noi', urgency: 90 });
     else push({ status: 'todo', label: 'File your Notice of Intent', detail: law.noticeNote ? `Due: ${law.noticeNote}` : undefined, action: { label: 'Start letter', route: '/records/noi' }, route: '/records/noi', urgency: 0 });
   } else if (law) {
     push({ status: 'info', label: `${law.name}: no notice required`, urgency: 99 });

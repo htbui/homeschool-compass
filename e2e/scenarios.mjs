@@ -205,8 +205,8 @@ async function run() {
   // ───────────────────────────── Today / Flight Deck
   scenario('Flight Deck: empty day');
   const weekday = await page.evaluate(() => new Date().getDay());
-  // Find a day with nothing scheduled (the next Saturday).
-  for (let i = 0; i < (6 - weekday + 7) % 7; i++) await click('›', { exact: true });
+  // Find a day with nothing scheduled (the next Saturday, a week ahead when today is Saturday).
+  for (let i = 0; i < ((6 - weekday + 7) % 7 || 7); i++) await click('›', { exact: true });
   await expect('Nothing scheduled on Saturday');
   await expect('Your next school day is', 'an empty day points to the next school day');
   await expect('Help queue', 'help queue visible on empty days');

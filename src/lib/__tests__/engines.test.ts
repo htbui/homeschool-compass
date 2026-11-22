@@ -70,6 +70,13 @@ describe('state law directory', () => {
     expect(getStateLaw('pa')?.tier).toBe('high');
     expect(getStateLaw('TX')?.noticeRequired).toBe(false);
   });
+  it('follows the 2026 law check (docs/state-law-check.md)', () => {
+    expect(getStateLaw('TX')?.activitiesAccess).toBe('statewide'); // TEC 33.0832, SB 401 (2025): opt-out, not opt-in
+    expect(getStateLaw('NH')).toMatchObject({ tier: 'none', noticeRequired: false, testingRequired: false, portfolioRequired: false }); // RSA 193-A (2026)
+    expect(getStateLaw('WY')).toMatchObject({ tier: 'none', noticeRequired: false }); // W.S. 21-4-102: no annual curriculum filing
+    expect(getStateLaw('LA')?.funding.map((f) => f.name)).not.toContain('LA GATOR Scholarship'); // bars home study students
+    expect(getStateLaw('FL')?.funding.map((f) => f.name)).toContain('Personalized Education Program (PEP) scholarship');
+  });
 });
 
 describe('parent availability balancing', () => {

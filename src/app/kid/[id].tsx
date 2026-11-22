@@ -7,7 +7,7 @@ import { KidPrintButton } from '@/components/KidPrint';
 import { PinPad } from '@/components/PinPad';
 import { helpSentText, MISSION_STATUS_TEXT, missionLabel, missionStatus } from '@/lib/kidRules';
 import { timerBadge } from '@/lib/timer';
-import { addDays, ageOn, formatClock, formatDate, isDateKey, relativeDayLabel, stepDay, toMinutes, todayKey, weekdayOf } from '@/lib/dates';
+import { addDays, ageOn, formatClock, formatDate, isDateKey, relativeDayLabel, stepDay, toMinutes, todayKey, weekdayOf, localDateKey } from '@/lib/dates';
 import { suggestWhileWaiting } from '@/lib/schedule';
 import { useStore } from '@/store/useStore';
 import { speak } from '@/services/speech';
@@ -60,7 +60,7 @@ export default function DailyAdventure() {
   // Navigable days: school days (or any day this child has work) from when the
   // family started, up to three weeks ahead within the school year.
   const kidDates = allTasks.filter((t) => t.childId === id && t.status !== 'skipped').map((t) => t.date);
-  const earliest = [family?.createdAt.slice(0, 10) ?? today, ...kidDates].sort()[0];
+  const earliest = [(family ? localDateKey(family.createdAt) : today), ...kidDates].sort()[0];
   const horizon = addDays(today, 21);
   const latest = family && family.schoolYearEnd >= today && family.schoolYearEnd < horizon ? family.schoolYearEnd : horizon;
   const kidDateSet = new Set(kidDates);

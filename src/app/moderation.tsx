@@ -2,7 +2,7 @@ import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 
 import { goBackOr } from '@/components/HeaderBack';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import { stateList } from '@/lib/creators';
 import { badgeQueue, decideBadge, type BadgeQueueItem } from '@/services/creatorApi';
 import { isModerator, moderate, moderationQueue, type QueueItem, type ReportReason } from '@/services/marketApi';
@@ -203,7 +203,7 @@ function BadgeCard({ app: a, onDone }: { app: BadgeQueueItem; onDone: () => void
         {a.esaStates.length ? <Pill text={`ESA now: ${a.esaStates.join(', ')}`} /> : null}
       </Row>
       <T v="heading">{a.creatorName}</T>
-      <T v="caption" muted>{a.listingCount} active listing{a.listingCount === 1 ? '' : 's'} · applied {formatDate(a.createdAt.slice(0, 10), { month: 'short', day: 'numeric' })}{a.creatorWebsite ? ` · profile site ${a.creatorWebsite}` : ''}</T>
+      <T v="caption" muted>{a.listingCount} active listing{a.listingCount === 1 ? '' : 's'} · applied {formatDate(localDateKey(a.createdAt), { month: 'short', day: 'numeric' })}{a.creatorWebsite ? ` · profile site ${a.creatorWebsite}` : ''}</T>
       {a.creatorBio ? <T v="caption">“{a.creatorBio}”</T> : null}
       <Stack gap={4}>
         {fact(a.badge === 'esa' ? 'Business name (W-9)' : 'Who they are', a.legalName)}
@@ -395,7 +395,7 @@ function CredentialCard({ item: cr, onDone }: { item: CredentialQueueItem; onDon
         <Pill text={`📄 ${CREDENTIAL_INFO[cr.kind].label}`} />
       </Row>
       <T v="heading">{cr.displayName}</T>
-      <T v="caption" muted>{cr.email} · {cr.phone} · sent {day(cr.createdAt.slice(0, 10))}</T>
+      <T v="caption" muted>{cr.email} · {cr.phone} · sent {day(localDateKey(cr.createdAt))}</T>
       <OrganizerBadges badges={cr.badges} />
       <T v="caption">Issued by {cr.issuer}{cr.issuedOn ? ` on ${day(cr.issuedOn)}` : ''} · expires {day(cr.expiresOn)}</T>
       <Row>

@@ -1,0 +1,309 @@
+[
+  {
+    "id": "tx-education-freedom-accounts",
+    "title": "Texas Education Freedom Accounts (TEFA)",
+    "kind": "funding",
+    "summary": "Texas's new education savings account, run by the Comptroller. Homeschooled children can get up to $2,000 a year to spend on approved learning costs through an online marketplace. Your child stays a homeschooler while using it.",
+    "whoQualifies": "Texas children who are U.S. citizens, U.S. nationals or lawfully admitted, and who are eligible to attend a Texas public school or public pre-K. A parent must prove Texas residency. When applications outnumber funded seats, a priority-tier lottery decides who gets an award.",
+    "homeschoolFit": "eligible",
+    "amount": "Up to $2,000 per year for homeschooled students (state law caps homeschool awards at $2,000, even for children with disabilities). Unused money rolls over while the child stays in the program.",
+    "deadlines": [
+      { "label": "2026–27 application window (closed)", "opens": "2026-02-04", "closes": "2026-03-31", "note": "Originally set to close March 17, 2026; a federal court order extended it to March 31, 2026. The Comptroller says there is no late application." },
+      { "label": "2026–27 awardees: confirm homeschool, private school or opt out", "date": "2026-07-15" },
+      { "label": "2027–28 application window", "recurring": "annual", "note": "Not yet announced. Expected in early 2027, based on the 2026 cycle (Feb 4 – Mar 31, 2026). Join the program's interest list for dates. Current participants in good standing do not reapply; they only confirm they want to continue." }
+    ],
+    "nextStep": { "action": "Join the interest list for the 2027–28 application period", "url": "https://educationfreedom.texas.gov/interest-list/" },
+    "sources": [
+      "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/SB00002F.pdf",
+      "https://educationfreedom.texas.gov/",
+      "https://educationfreedom.texas.gov/families/",
+      "https://comptroller.texas.gov/about/media-center/news/20260317-texas-education-freedom-account-application-deadline-extended-through-march-31-1773784632313",
+      "https://comptroller.texas.gov/about/media-center/news/20260422-first-round-of-texas-education-freedom-accounts-awards-announced-1776776603367",
+      "https://comptroller.texas.gov/about/media-center/news/20251006-texas-comptroller-announces-texas-education-freedom-accounts-as-program-name-for-school-choice-program-selects-implementation-partner-1759758132101",
+      "https://educationfreedom.texas.gov/newsupdates/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P3M",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "Law: Texas Education Code ch. 29, subch. J (secs. 29.351–29.374), added by SB 2 (89th Leg., 2025). The homeschool cap is in sec. 29.361(b-1). The first year was heavily oversubscribed: more than 274,000 applications and roughly 100,000 students funded. Year-1 priority went to children with disabilities in households at or below 500% of the federal poverty level, then lower-income tiers by lottery, with a waitlist. Homeschool students got their full award on July 1, 2026. Approved expenses include curriculum and textbooks, tutoring, online courses, tests, educational therapies, transportation to approved providers, and computer hardware (capped at 10% of a year's funds). Money cannot pay a family member. The certified educational assistance organization is Odyssey, which runs the parent portal and marketplace. State law (sec. 29.368) bars program rules that limit a participant's choice of curriculum or methods. The required norm-referenced test applies to participating private schools; we found no homeschool testing requirement, so re-check the program rules. Spending for the 2025–27 biennium is capped at $1 billion, so the number of 2027–28 seats depends on the 2027 Legislature. Re-check dates when the Comptroller announces the 2027–28 window. The Families page still says the window closed March 17, but the home page and the Comptroller's March 17 release give March 31."
+  },
+  {
+    "id": "tx-legal-status-private-school",
+    "title": "Homeschools are private schools in Texas (no filing)",
+    "kind": "legal",
+    "summary": "In Texas, a homeschool counts as a private school. There is nothing to file and no state approval or testing. You must teach in good faith from a written or visual curriculum that covers reading, spelling, grammar, math and good citizenship.",
+    "whoQualifies": "Any Texas family teaching their child at home in a bona fide (real, not sham) way.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": { "action": "Read TEA's home schooling guidance", "url": "https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling" },
+    "sources": [
+      "https://tcss.legis.texas.gov/resources/ED/htm/ED.25.htm",
+      "https://tcss.legis.texas.gov/resources/ED/htm/ED.33.htm",
+      "https://tea.texas.gov/administrator-addressed-taa/taa-letters/home-schools",
+      "https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling",
+      "https://thsc.org/?p=423"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "Compulsory attendance (TEC 25.085(b)) covers children who are at least 6 until their 19th birthday. A younger child who has been enrolled in first grade is also covered, and enrolling in public pre-K or kindergarten triggers attendance (25.085(c)). Private schools, including homeschools, are exempt if they teach good citizenship (TEC 25.086(a)(1)). The five subjects and the 'books, workbooks, other written materials' (including on-screen) wording come from the Leeper trial court judgment, which the Texas Supreme Court upheld in Texas Educ. Agency v. Leeper, 893 S.W.2d 432 (Tex. 1994). TEC 33.0832(b) restates that a home school is a private school. TEA says it has no regulatory authority over home schools. We could not load the opinion itself, so quotes come from TEA and a secondary source."
+  },
+  {
+    "id": "tx-withdraw-from-public-school",
+    "title": "Withdrawing from public school to homeschool",
+    "kind": "legal",
+    "summary": "To leave public school, send the school a signed, dated letter saying you are homeschooling and the start date. TEA tells schools to withdraw the student once they get written notice. You don't have to meet in person or show your curriculum.",
+    "whoQualifies": "Families with a child currently enrolled in a Texas public or charter school.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": { "action": "Read TEA's letter to districts about home schools", "url": "https://tea.texas.gov/administrator-addressed-taa/taa-letters/home-schools" },
+    "sources": [
+      "https://tea.texas.gov/administrator-addressed-taa/taa-letters/home-schools",
+      "https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "TEA's letter is dated July 11, 2019. A district that thinks a child is being homeschooled may ask for a one-time written letter of assurance that the curriculum covers reading, spelling, grammar, math and good citizenship. The letter is not required every year. If the child returns to public school, districts place them as they would a transfer from an unaccredited private school, using a review of work or tests such as released STAAR or credit-by-exam."
+  },
+  {
+    "id": "tx-uil-participation",
+    "title": "UIL sports and activities for homeschoolers",
+    "kind": "access",
+    "summary": "Since 2025–26, Texas public schools must let homeschoolers join UIL activities (sports, band, academic contests) unless the school board voted to opt out. If your zoned school opted out, your child can join the closest school that didn't.",
+    "whoQualifies": "Homeschooled students who meet UIL eligibility rules and live in the district. In the first six weeks of the year, the child must score average or above on a nationally norm-referenced test (such as Iowa, Stanford or CAT). After that, parents send periodic written proof of passing grades.",
+    "homeschoolFit": "varies",
+    "amount": "Same fees as enrolled students",
+    "deadlines": [
+      { "label": "District opt-out or opt-in changes take effect next school year", "recurring": "annual", "note": "UIL says boards must make changes by August 1 of the year before they apply. For 2027–28, that is by August 1, 2027." }
+    ],
+    "nextStep": { "action": "Check UIL's homeschool FAQ and opt-out list, then contact your zoned school", "url": "https://www.uiltexas.org/policy/homeschool-faq" },
+    "sources": [
+      "https://tcss.legis.texas.gov/resources/ED/htm/ED.33.htm",
+      "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB00401F.htm",
+      "https://www.uiltexas.org/policy/homeschool-faq"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "Law: TEC 33.0832, as amended by SB 401 (89th Leg., 2025). The first version, HB 547 (87th Leg., 2021), was opt-in. Opt-outs cover all activities. A qualifying test score counts for that year and the next. A child who was enrolled in public school earlier in the same year can't join as a non-enrolled student for the rest of that year. Families must follow the same registration, physical, insurance and conduct rules as enrolled students. The law bars the state or district from regulating the homeschool beyond what UIL participation requires. Check each year's UIL list of districts that opted out."
+  },
+  {
+    "id": "tx-psat-ap-testing",
+    "title": "PSAT/NMSQT and AP exams at your local school",
+    "kind": "testing",
+    "summary": "Texas school districts must let homeschoolers who live in the district take the PSAT/NMSQT and AP exams the district offers. You pay the same fee as enrolled students. Districts must post the test dates and how homeschoolers register.",
+    "whoQualifies": "Homeschooled students who would be entitled to attend public school in that district.",
+    "homeschoolFit": "eligible",
+    "amount": "Same fee enrolled students pay",
+    "deadlines": [
+      { "label": "PSAT/NMSQT (fall) and AP exams (May)", "recurring": "annual", "note": "Dates are set by College Board and each district. Check your district's website well ahead, as registration closes early." }
+    ],
+    "nextStep": { "action": "Look up test dates and registration on your district's website", "url": "https://tea.texas.gov/administrator-addressed-taa/taa-letters/home-schools" },
+    "sources": [
+      "https://tcss.legis.texas.gov/resources/ED/htm/ED.29.htm",
+      "https://tea.texas.gov/administrator-addressed-taa/taa-letters/home-schools"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "Law: TEC 29.916(b)–(c)."
+  },
+  {
+    "id": "tx-staar-released-tests",
+    "title": "Free STAAR released tests for practice and placement",
+    "kind": "testing",
+    "summary": "Texas has no testing rule for homeschoolers. If you want a free check against Texas standards, TEA posts past STAAR tests with answer keys. Schools may use released STAAR tests to place a child who returns to public school.",
+    "whoQualifies": "Anyone. The materials are public.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": { "action": "Browse STAAR released tests", "url": "https://tea.texas.gov/data-reports/staar/staar-released-test-questions" },
+    "sources": [
+      "https://tea.texas.gov/data-reports/staar/staar-released-test-questions",
+      "https://texasassessment.gov/practice-tests.html",
+      "https://tea.texas.gov/administrator-addressed-taa/taa-letters/home-schools"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "Released tests from 2023 on are online only; PDFs exist for 2022 and earlier. We found no rule letting homeschoolers sit for the official STAAR at a public school. Assume it isn't available unless a district says otherwise. For UIL, and for any norm-referenced test you choose, families arrange private testing (Iowa, Stanford, CAT)."
+  },
+  {
+    "id": "tx-special-education",
+    "title": "Special education evaluations and services for homeschoolers",
+    "kind": "special_ed",
+    "summary": "Your local school district must evaluate a homeschooled child for special education if you ask, within 45 school days of your written consent. Homeschoolers count as private school students, so they get only limited 'equitable' services, not a full IEP. A full IEP comes with public school enrollment. You can also ask for an IEP to use for a TEFA application.",
+    "whoQualifies": "Homeschooled children with a suspected or known disability. To count as a private school for federal equitable services, a home school must use an adopted curriculum with scope and sequence and documented progress reviews.",
+    "homeschoolFit": "varies",
+    "amount": "Free evaluation; services vary",
+    "deadlines": [],
+    "nextStep": { "action": "Send a written evaluation request to your district's special education director", "url": "https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-tac-currently-effect/ch089aa.pdf" },
+    "sources": [
+      "https://tcss.legis.texas.gov/resources/ED/htm/ED.29.htm",
+      "https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-tac-currently-effect/ch089aa.pdf"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P6M",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "Laws and rules: TEC 29.004(a)(2) (evaluation timeline for private or home school students) and 19 TAC 89.1096 (adopted effective Oct 4, 2026). Under 34 CFR 300.137, privately placed children have no individual right to full services. The district where the private school is located may write an individualized services plan (ISP). Texas 'dual enrollment' (public plus private school for special ed services) now covers only ages 3–4, and only through the end of 2026–27. Older homeschoolers cannot use it. Rule 89.1096(f) requires the evaluation meeting to write a TEFA-purpose IEP if the parent asks. That matters because the TEFA disability amount goes to private school students. Homeschool awards stay capped at $2,000. Re-check after 2026–27 because the dual-enrollment rule sunsets."
+  },
+  {
+    "id": "tx-dual-credit",
+    "title": "Dual credit at Texas community colleges",
+    "kind": "dual_enrollment",
+    "summary": "Homeschooled high schoolers can take college courses for both high school and college credit. Texas law says public community colleges must use the same admission rules for homeschoolers as for public school students. Costs and testing rules are set by each college.",
+    "whoQualifies": "High school–age homeschoolers who meet the college's dual credit rules, usually including Texas Success Initiative (TSI) college-readiness scores. A student 16 or older in a school not formally organized as a high school counts as attending high school.",
+    "homeschoolFit": "eligible",
+    "amount": "Varies by college; some waive or reduce tuition",
+    "deadlines": [
+      { "label": "College application and TSI testing before each semester", "recurring": "annual", "note": "Each college sets its own deadlines, often months before fall and spring terms." }
+    ],
+    "nextStep": { "action": "Contact your local community college's dual credit office", "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.130.htm" },
+    "sources": [
+      "https://tcss.legis.texas.gov/resources/ED/htm/ED.130.htm"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "Law: TEC 130.008(e). Dual credit courses must be core curriculum, career and technical, or foreign language courses (130.008(a-1)). Some colleges want an agreement with the 'organization that operates the high school', which for a homeschool is the parent. Check each college's homeschool process. We didn't load THECB's TSI rules, so confirm TSI requirements and any exemptions for homeschoolers with the college. The state FAST tuition program is tied to public school students; we didn't verify whether homeschoolers qualify."
+  },
+  {
+    "id": "tx-college-admission",
+    "title": "Texas public colleges must accept homeschool diplomas",
+    "kind": "access",
+    "summary": "Texas treats finishing homeschool high school as equal to a public high school diploma. Public colleges must judge homeschool applicants by the same standards, including test scores. They can't require a GED or extra exams. The state does not issue diplomas to homeschoolers; parents issue their own.",
+    "whoQualifies": "Homeschool graduates applying to Texas public colleges and universities.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": { "action": "Read TEA's guidance on homeschool diplomas and college admission", "url": "https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling" },
+    "sources": [
+      "https://tcss.legis.texas.gov/resources/ED/htm/ED.51.htm",
+      "https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "Law: TEC 51.9241. Admission to particular programs and automatic top-10% admission work differently for students without a class rank. Check the specific university."
+  },
+  {
+    "id": "tx-public-school-classes",
+    "title": "Taking a class at your local public school",
+    "kind": "access",
+    "summary": "No Texas law gives homeschoolers a right to take individual classes at a public school. Some districts allow part-time enrollment, others don't. Ask your district. A child who enrolls, even part-time, becomes a public school student for those classes.",
+    "whoQualifies": "Homeschoolers who live in a district that chooses to allow part-time enrollment.",
+    "homeschoolFit": "varies",
+    "amount": "Free where offered",
+    "deadlines": [],
+    "nextStep": { "action": "Ask your district's enrollment office whether it allows part-time homeschool students", "url": "https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling" },
+    "sources": [
+      "https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling",
+      "https://capitol.texas.gov/tlodocs/79R/billtext/html/HB00386I.htm"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "low",
+    "notes": "We searched TEC chapter 25 and found no part-time enrollment section; current sec. 25.006 is about military families. Past bills to create a part-time right, such as HB 386 (79th Leg., 2005), did not become law as far as we found. Have the team confirm whether any 2025 bill created a part-time right, and check TEA attendance accounting rules for partial-day students. UIL participation is a separate right (see tx-uil-participation)."
+  },
+  {
+    "id": "tx-virtual-school-network",
+    "title": "Texas Virtual School Network (TXVSN) online schools",
+    "kind": "program",
+    "summary": "TXVSN runs free, full-time online public schools for grades 3–12 and a catalog of online courses. A child in a TXVSN online school is a public school student, not a homeschooler. Full-time eligibility is limited.",
+    "whoQualifies": "Students who meet TXVSN eligibility rules, which often require Texas public school enrollment in the prior year. Military dependents and children in substitute care have exceptions. Some campuses add their own rules.",
+    "homeschoolFit": "changes_status",
+    "amount": "Free (full-time online schools)",
+    "deadlines": [
+      { "label": "Online school enrollment", "recurring": "annual", "note": "Each online school sets its own enrollment window, usually spring and summer before the school year." }
+    ],
+    "nextStep": { "action": "Review TXVSN online school eligibility", "url": "https://tea.texas.gov/curriculum-and-instruction/learning-support-and-programs/texas-virtual-school-network/texas-virtual-school-network-online-schools-program" },
+    "sources": [
+      "https://tea.texas.gov/academics/learning-support-and-programs/texas-virtual-school-network",
+      "https://tea.texas.gov/curriculum-and-instruction/learning-support-and-programs/texas-virtual-school-network/texas-virtual-school-network-online-schools-program"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "TEA says full-time eligibility follows TEC 30A.002 as it read before SB 569 (89th Leg., 2025). We couldn't load chapter 30A or confirm what SB 569 changed for 2026–27. We found no source on whether homeschoolers can buy single catalog courses; that is usually done through a public school."
+  },
+  {
+    "id": "tx-state-parks-entry",
+    "title": "Texas State Parks: kids 12 and under free, plus the annual pass",
+    "kind": "pass",
+    "summary": "Children 12 and under get into Texas state parks free. Adult day fees vary by park. The Texas State Parks Pass ($70 a year) gives free entry to about 88 parks for the pass holder and everyone in their car.",
+    "whoQualifies": "Anyone. Free child entry applies to ages 12 and under.",
+    "homeschoolFit": "eligible",
+    "amount": "Kids 12 and under free; State Parks Pass $70 per year (second household card $25)",
+    "deadlines": [],
+    "nextStep": { "action": "Buy a State Parks Pass or check park fees", "url": "https://tpwd.texas.gov/parkpass" },
+    "sources": [
+      "https://tpwd.texas.gov/parkpass",
+      "https://tpwd.texas.gov/state-parks/park-information/passes/sppass-faq",
+      "https://tpwd.texas.gov/state-parks/tyler/fees-facilities/entrance-fees",
+      "https://tpwd.texas.gov/calendar/events/texas-state-parks-day",
+      "https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-59-3"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "The 12-and-under rule appears on individual park fee pages and TPWD event pages, not in one statewide rule we found (31 TAC 59.3 doesn't mention age). The pass also gives half-price second nights on some camping and 10% off park store items. The Youth Group Annual Pass ($100) is only for nonprofit youth groups serving ages 13–17. A homeschool co-op that is a nonprofit youth organization might qualify; confirm with TPWD. Many parks lend free Junior Ranger explorer packs."
+  },
+  {
+    "id": "tx-library-explorer-packs",
+    "title": "Library Explorer Adventure Packs (free state park entry)",
+    "kind": "pass",
+    "summary": "Some Texas libraries lend nature backpacks that include free entry to certain nearby state parks for up to two adults and the kids with them. Which libraries and parks take part varies by region.",
+    "whoQualifies": "Library card holders at participating libraries.",
+    "homeschoolFit": "varies",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": { "action": "See participating libraries and parks", "url": "https://www.texaschildreninnature.org/explore-the-outdoors/library-explorer-adventure-pack-leap" },
+    "sources": [
+      "https://www.texaschildreninnature.org/explore-the-outdoors/library-explorer-adventure-pack-leap",
+      "https://kwlibguides.lonestar.edu/LEAPpacks"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P6M",
+    "confidence": "medium",
+    "notes": "This is a Texas Children in Nature Network program; TPWD provides the park waivers. Examples: Lone Star College libraries (Brazos Bend, Stephen F. Austin and Galveston Island) and Rio Grande Valley libraries. We could not confirm a statewide 'Check Out Texas State Parks' library pass, so don't advertise one. Check your local library."
+  },
+  {
+    "id": "tx-no-state-income-tax",
+    "title": "No state income tax, so no state homeschool tax credit",
+    "kind": "tax",
+    "summary": "Texas has no personal income tax; the state constitution bans one. That means there is no state tax credit or deduction for homeschool costs. Federal tax benefits still apply, and TEFA money is not taxable income under state law.",
+    "whoQualifies": "All Texas residents.",
+    "homeschoolFit": "eligible",
+    "amount": "N/A",
+    "deadlines": [],
+    "nextStep": { "action": "Read the constitutional ban on a state income tax", "url": "https://tcss.legis.texas.gov/resources/CN/htm/CN.8.htm" },
+    "sources": [
+      "https://tcss.legis.texas.gov/resources/CN/htm/CN.8.htm",
+      "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/SB00002F.pdf"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "Texas Constitution art. 8, sec. 24-a, added Nov. 5, 2019. SB 2 (TEC 29.361) says TEFA transfers are not taxable income to the participant; federal tax treatment should be confirmed separately."
+  }
+]

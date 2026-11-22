@@ -5,7 +5,7 @@ import { View } from 'react-native';
 import { AccountNote } from '@/components/AccountNote';
 import { RoleSwitcher } from '@/components/RoleSwitcher';
 import { money } from '@/components/market/ListingCard';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import { licenseLabel } from '@/lib/license';
 import { lessonTotal, ORIGIN_LABEL, privateForGood, type CurriculumPackage } from '@/lib/package';
 import { EsaBadge, VerifiedBadge } from '@/components/market/SellerBadges';
@@ -17,7 +17,7 @@ import { useStudio } from '@/store/useStudio';
 import { Button, Card, Empty, Pill, Row, Screen, Section, space, Stack, Stat, T, useColors } from '@/ui';
 
 const dollars = (n: number) => `$${n.toFixed(n % 1 ? 2 : 0)}`;
-const edited = (p: CurriculumPackage) => formatDate(p.updatedAt.slice(0, 10), { month: 'short', day: 'numeric' });
+const edited = (p: CurriculumPackage) => formatDate(localDateKey(p.updatedAt), { month: 'short', day: 'numeric' });
 const openPackage = (p: CurriculumPackage) => router.push({ pathname: '/studio/[id]', params: { id: p.id } });
 
 /** Studio home: the creator's curricula, sales, and the switch back to the family planner. */

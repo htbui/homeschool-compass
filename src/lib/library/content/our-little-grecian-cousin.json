@@ -1,0 +1,380 @@
+{
+  "key": "our-little-grecian-cousin",
+  "seller": "Mary F. Nixon-Roulet",
+  "title": "Our Little Grecian Cousin",
+  "sourceTitle": "Our Little Grecian Cousin",
+  "author": "Mary F. Nixon-Roulet",
+  "year": 1908,
+  "sourceUrl": "https://www.gutenberg.org/ebooks/46508",
+  "readUrl": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "Project Gutenberg eBook #46508, \"Our Little Grecian Cousin\". The scanned title-page verso reads \"Copyright, 1908, By L. C. Page & Company (INCORPORATED)\" (L. C. Page & Company, Boston), so the book was published before 1930 and is in the public domain in the USA. www.gutenberg.org returned HTTP 503 from our machine on 2026-11-20, so readUrl and every lesson link point to the same Project Gutenberg HTML file on PGLAF's official mirror (https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm), checked 2026-11-20 (HTTP 200, and every #Page_ anchor used exists in the file). sourceUrl stays the canonical gutenberg.org ebook page. No text is reproduced; Freerange wrote the summaries, steps, questions and answers. No Project Gutenberg trademark or license text is used. First Impression, July 1908.",
+  "subjects": [
+    "geography",
+    "reading",
+    "history"
+  ],
+  "gradeMin": 2,
+  "gradeMax": 5,
+  "philosophies": [
+    "charlotte_mason",
+    "unit_study",
+    "classical"
+  ],
+  "lessonsPerWeek": 2,
+  "minutesPerLesson": 30,
+  "parentInvolvement": "high",
+  "familyStyle": true,
+  "cover": "\ud83c\udffa",
+  "color": "#1F5FA8",
+  "description": "Mary F. Nixon-Roulet's 1908 \"Little Cousin\" read-aloud tells of Zoe, an orphan girl minding babies in a shepherd's cottage in Thessaly, who finds an ancient painted cup, has tea with a \"brigand,\" sails to Athens to see the king and the Marathon champion, and celebrates a joyful Easter by the sea. Along the way the grown-ups tell the stories of Thermopylae, Perseus, and Jason. Each sitting you read one chapter aloud, your child narrates it, finds the places on a map, and compares Greece in 1908 with Greece today. Parent notes flag the book's anti-Turkish feeling and other dated views. The full text is free online.",
+  "includes": [
+    "12 lessons in 3 units, one chapter per lesson (two long chapters are split in two)",
+    "Link to the page where each chapter starts in the free full text",
+    "Narration, map work, and a then-and-now comparison every lesson",
+    "Greek myths and history inside the story: Thermopylae, Perseus, Jason, Marathon, the War of Independence",
+    "Hands-on extras: a red-figure vase drawing, wedding crowns, hand washing, red Easter eggs",
+    "Comprehension questions with answers",
+    "Parent notes on anti-Turkish prejudice, folk superstition, and dated views of girls"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: A Village in Thessaly (Chapters 1\u20134)",
+      "lessons": [
+        {
+          "title": "Chapter 1: Zoe",
+          "steps": [
+            "Read Chapter I, \"Zoe,\" aloud together",
+            "Narration: tell who Zoe is, why she lives with her uncle, and what she does all day",
+            "Map work: find Greece, Thessaly, Mount Olympus, the port of Volos, and Argolis in the south where Zoe was born",
+            "Then and now: Zoe's father went to America to find work, as hundreds of thousands of Greeks did around 1900; ask if anyone in your family came from another country"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 1)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_1"
+            }
+          ],
+          "pages": "pp. 1\u201311",
+          "questions": [
+            "Why did Zoe live with her aunt and uncle?",
+            "How was the grain threshed?",
+            "What did Queen Olga do that upset some people?"
+          ],
+          "answers": [
+            "Her father had gone to America and her mother had died",
+            "Oxen were driven back and forth over a stone threshing floor to beat the grain out of the straw",
+            "She had the Bible printed in everyday Greek so soldiers could read it"
+          ],
+          "notes": "Published 1908. The book is full of village charms and customs (the red ribbon \"Marti,\" the feast for the Three Fates); present them as folk customs of the time."
+        },
+        {
+          "title": "Chapter 2: Maria's Wedding",
+          "steps": [
+            "Read Chapter II, \"Maria's Wedding,\" aloud together",
+            "Narration: tell what a dowry is and describe the wedding ceremony",
+            "Art: make two simple flower crowns joined by a ribbon, like the wedding crowns (stefana) still used in Greek Orthodox weddings",
+            "Then and now: Greek law ended the dowry system in 1983"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 12)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_12"
+            }
+          ],
+          "pages": "pp. 12\u201321",
+          "questions": [
+            "What is a dowry?",
+            "Name two parts of the wedding ceremony.",
+            "What did the old woman say the lame Nereid did?"
+          ],
+          "answers": [
+            "Money and household goods a bride brings to her marriage, earned by her father and brothers",
+            "Any two of: lighted candles, rings exchanged by the best man, wreaths on the couple's heads, dancing three times around the altar, guests throwing candies",
+            "Pinched children who stayed out after dark"
+          ]
+        },
+        {
+          "title": "Chapter 3: The Antique Cup",
+          "steps": [
+            "Read Chapter III, \"The Antique Cup,\" aloud together",
+            "Narration: retell Zoe's story of Thermopylae, then tell how she found the cup",
+            "Map work: find the pass of Thermopylae near Thessaly",
+            "Art: draw a Greek vase in black and orange-red with a figure on it, like Zoe's cup",
+            "Timeline: add \"Battle of Thermopylae, 480 BC\""
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 22)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_22"
+            }
+          ],
+          "pages": "pp. 22\u201337",
+          "questions": [
+            "How did the Persians finally get past Leonidas and his men?",
+            "What did Zoe's cup look like?",
+            "What did Zoe do with the money from the cup?"
+          ],
+          "answers": [
+            "A traitor showed them a secret path over the mountains so they could attack from behind",
+            "Small and black with red figures around the rim, a woman on one side, and two handles",
+            "She gave it to her uncle so the whole family could share it"
+          ],
+          "notes": "Today ancient objects found in Greece belong to the Greek state, and keeping or selling them is against the law; a finder should report them. Herodotus's 300 Spartans were joined by several thousand other Greeks."
+        },
+        {
+          "title": "Chapter 4: The \"Agiasmo\"",
+          "steps": [
+            "Read Chapter IV, \"The Agiasmo,\" aloud together",
+            "Narration: tell how Maria's baby was christened and how Zoe became his godmother",
+            "Look at a picture of a blue \"mati\" (evil-eye) charm, still sold all over Greece",
+            "Compare: how are babies welcomed in your family or faith?"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 38)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_38"
+            }
+          ],
+          "pages": "pp. 38\u201346",
+          "questions": [
+            "What is the agiasmo?",
+            "How was the godmother chosen?",
+            "Name two charms used against the evil eye."
+          ],
+          "answers": [
+            "The blessing of the house with holy water, prayers, and incense",
+            "The women rushed for the baby's cap, and whoever got it became godmother",
+            "Any two of: blue beads, a bit of crooked coral, a dab of soot behind the ear"
+          ],
+          "notes": "The book mixes Orthodox Christian practice with folk superstition; you may want to say which is which for your family."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Heroes Old and New (Chapters 5\u20136)",
+      "lessons": [
+        {
+          "title": "Chapter 5, Part 1: Perseus and the Gorgon",
+          "steps": [
+            "Read Chapter V, \"A Visit to Marco,\" up to the end of the Perseus story (about pp. 47\u201356)",
+            "Narration: retell the story of Perseus in order",
+            "Map work: find the Vale of Tempe between Mount Olympus and Mount Ossa",
+            "Compare this telling with another version of Perseus (Hawthorne's or a picture book); what is different?"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V (p. 47)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_47"
+            }
+          ],
+          "pages": "pp. 47\u201356",
+          "questions": [
+            "What gifts helped Perseus?",
+            "Why did Perseus look in his shield instead of at Medusa?",
+            "Whom did Perseus rescue on his way home?"
+          ],
+          "answers": [
+            "A magic shield, a sword, winged sandals, and the cap (hat) of darkness",
+            "Anyone who looked straight at her face was turned to stone",
+            "Andromeda, chained to a rock for a sea monster"
+          ],
+          "notes": "In this telling Atlas asks to be turned to stone; most versions differ, which makes a good comparison."
+        },
+        {
+          "title": "Chapter 5, Part 2: Spiro and the Fight for Greek Freedom",
+          "steps": [
+            "Read the rest of Chapter V, from Marco's soldier story to the end (about pp. 56\u201366)",
+            "Narration: tell what Spiro did for his friend, and how Greece became free",
+            "Timeline: add the Fall of Constantinople (1453), the Greek War of Independence (1821), and the war of 1897",
+            "Talk about it: is it fair to hate a whole people for what their rulers did? (see the note)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V, part 2 (p. 56)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_56"
+            }
+          ],
+          "pages": "pp. 56\u201366",
+          "questions": [
+            "What did Spiro offer the Turkish general?",
+            "Which countries made the Ottoman Turks let Greece go free?",
+            "When did the Greek War of Independence begin?"
+          ],
+          "answers": [
+            "To be killed in place of his captured friend Yanne, who had a wife at home",
+            "France, Russia, and England",
+            "1821"
+          ],
+          "notes": "Marco ends by calling the Turks \"detestable\" and hoping they will be swept away. The book's grown-ups speak of Turks with hatred all through (a man even spits at the name in Chapter 7); it reflects long, bitter wars, not the truth about a whole people. Today Greece and Turkey are neighbours and NATO allies. Spiro's beheading is mentioned briefly."
+        },
+        {
+          "title": "Chapter 6: Tea with a Brigand",
+          "steps": [
+            "Read Chapter VI, \"Tea with a Brigand,\" aloud together",
+            "Narration: retell the stranger's story of Jason, then tell who the stranger turned out to be",
+            "Look at a picture of the fustanella, the white pleated kilt still worn by Greece's presidential guard (the Evzones)",
+            "Safety talk: Zoe walked home with a stranger and it turned out well. What would you do today?"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 67)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_67"
+            }
+          ],
+          "pages": "pp. 67\u201383",
+          "questions": [
+            "Who was Jason's teacher?",
+            "How did Jason win Hera's help?",
+            "Who was the \"brigand\" really?"
+          ],
+          "answers": [
+            "Cheiron (Chiron), the wise centaur who lived in a cave on Mount Pelion",
+            "He kept his promise and carried an old woman across a flooded river, and she turned out to be Hera",
+            "Zoe's uncle Andreas, her father's brother, who had come looking for her"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Athens and Argolis (Chapters 7\u201310)",
+      "lessons": [
+        {
+          "title": "Chapter 7, Part 1: Sailing to Athens",
+          "steps": [
+            "Read Chapter VII, \"Zoe Takes a Journey,\" up to the coffee house (about pp. 84\u201395)",
+            "Narration: tell what Zoe saw in Athens and whom she saw drive by",
+            "Map work: trace the voyage from Volos to Piraeus, the port of Athens, and find the Acropolis",
+            "Then and now: Greece has been a republic without a king since 1974"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII (p. 84)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_84"
+            }
+          ],
+          "pages": "pp. 84\u201395",
+          "questions": [
+            "Which king did Zoe see, and where was he from?",
+            "What gift did the king bring Greece?",
+            "Why did street cooks carry stoves from house to house?"
+          ],
+          "answers": [
+            "King George I, a son of the King of Denmark",
+            "The Ionian Islands, which Britain handed over",
+            "Many houses had no chimneys, so people did not like fires indoors"
+          ],
+          "notes": "Uncle Andreas spits when he mentions the Turks; see the note in Chapter 5, Part 2."
+        },
+        {
+          "title": "Chapter 7, Part 2: The Marathon Runner",
+          "steps": [
+            "Read the rest of Chapter VII, from the coffee house to the arrival in Argolis (about pp. 95\u2013106)",
+            "Narration: tell why the crowd cheered Spyridon Louis, and retell the legend of the runner from Marathon",
+            "PE: measure out a distance and time a run; the modern marathon is 26.2 miles (42.195 km)",
+            "Then and now: the Olympic Games returned to Athens in 2004"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII, part 2 (p. 95)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_95"
+            }
+          ],
+          "pages": "pp. 95\u2013106",
+          "questions": [
+            "Who was Spyridon Louis?",
+            "Why were the ancient Olympic Games stopped?",
+            "What did the coins on the dancers' necklaces show?"
+          ],
+          "answers": [
+            "The Greek runner who won the marathon at the first modern Olympics in Athens in 1896",
+            "Emperor Theodosius thought them too pagan",
+            "They were the girls' dowries, showing how much each would bring to a marriage"
+          ]
+        },
+        {
+          "title": "Chapter 8: By the Sea",
+          "steps": [
+            "Read Chapter VIII, \"By the Sea,\" aloud together",
+            "Narration: tell about washing day and the surprise on the beach",
+            "Life skills: wash a small cloth by hand, soaking, scrubbing, rinsing, and laying it in the sun, and compare with a washing machine",
+            "Talk about it: what did Petro ask about the story of Saint Philip's cow, and what do you think?"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 107)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_107"
+            }
+          ],
+          "pages": "pp. 107\u2013118",
+          "questions": [
+            "How did Aunt Angelik\u00e9 wash the clothes?",
+            "How often was washing day?",
+            "Who came ashore from the boat?"
+          ],
+          "answers": [
+            "At a mountain stream: she soaked them in lye water, boiled them, beat them on stones with a paddle, and spread them on the grass to dry",
+            "Once a month",
+            "Uncle Andreas and Marco"
+          ]
+        },
+        {
+          "title": "Chapter 9: Autumn Pleasures",
+          "steps": [
+            "Read Chapter IX, \"Autumn Pleasures,\" aloud together",
+            "Narration: tell about two of Petro's pranks and the currant picking",
+            "Science: look at dried currants (Zante currants) or raisins and talk about how fruit is dried",
+            "Talk about it: Aunt Angelik\u00e9 says girls should not read too many books (see the note)"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 119)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_119"
+            }
+          ],
+          "pages": "pp. 119\u2013131",
+          "questions": [
+            "Where does the word \"currant\" come from?",
+            "What did Zoe catch while fishing?",
+            "Why didn't the priest punish Petro for the bell?"
+          ],
+          "answers": [
+            "From the Greek city of Corinth",
+            "An octopus (a \"devil-fish\")",
+            "He told the truth and did not hide behind a girl"
+          ],
+          "notes": "Aunt Angelik\u00e9's view that girls should leave books to men was common in 1908; today women make up at least half of the students at Greek universities."
+        },
+        {
+          "title": "Chapter 10: A Happy Easter",
+          "steps": [
+            "Read Chapter X, \"A Happy Easter,\" aloud together",
+            "Narration: describe the midnight Easter service and the surprise at the end",
+            "Dye eggs red and play tsougrisma (tapping eggs together; the uncracked egg wins)",
+            "Make a final \"Greece\" page: a map with Thessaly, Athens, and Argolis, and one custom you learned in each"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 132)",
+              "url": "https://gutenberg.pglaf.org/4/6/5/0/46508/46508-h/46508-h.htm#Page_132"
+            }
+          ],
+          "pages": "pp. 132\u2013141",
+          "questions": [
+            "What do Greeks say when the Easter bells ring at midnight?",
+            "Why are Greek Easter eggs red, according to the legend in the book?",
+            "Where had Zoe's father been, and what did he do there?"
+          ],
+          "answers": [
+            "\"Christos Anesti!\" (\"Christ is risen!\")",
+            "A woman's eggs turned red as a sign that Christ had risen",
+            "In Chicago, in America, where he sold things from a cart and then ran a flower shop"
+          ],
+          "notes": "The egg legend and the last line (\"You are a Turk!\" as the worst insult) carry the same anti-Turkish feeling as earlier chapters."
+        }
+      ]
+    }
+  ]
+}

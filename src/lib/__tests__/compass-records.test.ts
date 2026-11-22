@@ -101,7 +101,7 @@ describe('compliance radar', () => {
   it('C-10: every item that needs something has a next step, and the NOI carries the state’s deadline', () => {
     const { items } = complianceStatus(input({}), today);
     for (const i of items.filter((x) => !x.ok)) expect(i.action?.label, i.label).toBeTruthy();
-    expect(items[0]).toMatchObject({ status: 'todo', detail: 'Due: Notice of intent 14 days before starting, then annually.', action: { label: 'Start letter', route: '/records/noi' } });
+    expect(items[0]).toMatchObject({ status: 'todo', detail: "Due: Notice of intent 14 days before starting, then annually, to any Colorado school district (each child's name, age, address and hours).", action: { label: 'Start letter', route: '/records/noi' } });
     expect(items.find((i) => i.label.startsWith('Plan this year'))).toMatchObject({ action: { kind: 'assessment' }, detail: expect.stringMatching(/Evaluation in grades/) });
   });
 
@@ -133,6 +133,18 @@ describe('compliance radar', () => {
     const when = formatDate(today, { weekday: 'short', month: 'short', day: 'numeric' });
     expect(labels({ noi: noi({ signedAt: `${today}T10:00:00Z` }) })[0]).toBe(`✓ NOI signed ${when}`);
     expect(labels({ noi: noi({ signedAt: `${today}T10:00:00Z`, checklist: { certified: true } }) })[0]).toBe(`✓ NOI signed ${when} & mailed`);
+  });
+
+  it('shows the local day an NOI was signed, even in the evening when UTC is a day ahead', () => {
+    const tz = process.env.TZ;
+    process.env.TZ = 'America/Denver';
+    try {
+      // 7:30 pm in Denver on the 21st is the 22nd in UTC.
+      const label = labels({ noi: noi({ signedAt: '2026-11-22T02:30:00.000Z' }) })[0];
+      expect(label).toBe(`✓ NOI signed ${formatDate('2026-11-21', { weekday: 'short', month: 'short', day: 'numeric' })}`);
+    } finally {
+      process.env.TZ = tz;
+    }
   });
 
   it('counts hours for the child who has the fewest, within this school year only', () => {

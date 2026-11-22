@@ -1,5 +1,5 @@
 import { doneFor } from './curriculum';
-import { ageOn, formatDate, todayKey } from './dates';
+import { ageOn, formatDate, todayKey, localDateKey } from './dates';
 import { summarizeHours, toHours } from './hours';
 import type { HoursSummary } from './hours';
 import { PHILOSOPHY_INFO } from './quiz';
@@ -34,7 +34,7 @@ export function noiHtml(family: FamilyProfile, law: StateLaw, children: Child[],
   const kids = children
     .map((c) => `<tr><td>${esc(c.name)}</td><td>${esc(formatDate(c.birthdate, { year: 'numeric', month: 'long', day: 'numeric' }))}</td><td>${ageOn(c.birthdate)}</td><td>${esc(c.grade)}</td></tr>`)
     .join('');
-  const signed = draft.signedAt ? formatDate(draft.signedAt.slice(0, 10), { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+  const signed = draft.signedAt ? formatDate(localDateKey(draft.signedAt), { year: 'numeric', month: 'long', day: 'numeric' }) : '';
   const reqs = law.requirements.map((r) => `<li>${esc(r)}</li>`).join('');
   return shell(
     `Notice of Intent to Homeschool – ${draft.schoolYear}`,
@@ -86,7 +86,7 @@ export function noiPreview(family: FamilyProfile, law: StateLaw, children: Child
     `Instruction will be provided by ${educator}.`,
     ...(law.requiredDays || law.requiredHours ? [`We will maintain records of instruction${law.requiredDays ? ` for at least ${law.requiredDays} days` : ''}${law.requiredHours ? `${law.requiredDays ? ' /' : ' totaling at least'} ${law.requiredHours} hours` : ''} as required.`] : []),
     'Sincerely,',
-    draft.signature.trim() ? `${draft.signature.trim()}${draft.signedAt ? ` · signed electronically ${formatDate(draft.signedAt.slice(0, 10), { year: 'numeric', month: 'long', day: 'numeric' })}` : ' · not signed yet'}` : `[${(missing.push('signature'), 'signature')} — still needed]`,
+    draft.signature.trim() ? `${draft.signature.trim()}${draft.signedAt ? ` · signed electronically ${formatDate(localDateKey(draft.signedAt), { year: 'numeric', month: 'long', day: 'numeric' })}` : ' · not signed yet'}` : `[${(missing.push('signature'), 'signature')} — still needed]`,
   ];
   return { lines, missing };
 }

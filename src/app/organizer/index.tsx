@@ -3,7 +3,7 @@ import { useCallback, useState } from 'react';
 
 import { OrganizerBadges } from '@/components/OrganizerBadges';
 import { RoleSwitcher } from '@/components/RoleSwitcher';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import { placeLine } from '@/lib/organizer';
 import { costLabel, programActions, programAges, scheduleLabel, STATUS_LABEL, submitMessage, type Program } from '@/lib/programs';
 import { confirmProgram, myPrograms, organizerStatus, pauseProgram, submitProgram, type OrganizerStatus } from '@/services/organizerApi';
@@ -103,7 +103,7 @@ export default function OrganizerHome() {
                   </Row>
                   <T v="caption" muted>{programAges(p.ageMin, p.ageMax)} · {scheduleLabel(p.schedule)} · {costLabel(p)}</T>
                   {p.reviewNote && (p.status === 'declined' || p.status === 'removed') ? <T v="caption" color={c.dangerInk}>Moderator’s note: {p.reviewNote}</T> : null}
-                  <T v="caption" muted>Last confirmed {formatDate(p.lastConfirmedAt.slice(0, 10), { month: 'short', day: 'numeric' })}</T>
+                  <T v="caption" muted>Last confirmed {formatDate(localDateKey(p.lastConfirmedAt), { month: 'short', day: 'numeric' })}</T>
                   <Row wrap style={{ justifyContent: 'flex-end' }}>
                     {actions.includes('edit') ? <Button size="sm" kind="ghost" title="Edit" onPress={() => router.push({ pathname: '/organizer/program/[id]', params: { id: p.id } })} /> : null}
                     {p.status === 'published' ? <Button size="sm" kind="ghost" title="Still happening" loading={b('confirm')} onPress={() => act(p, 'confirm')} /> : null}

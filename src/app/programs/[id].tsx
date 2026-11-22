@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { Platform } from 'react-native';
 
 import { OrganizerBadges } from '@/components/OrganizerBadges';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import { placeLine } from '@/lib/organizer';
 import { costLabel, programAges, programPlace, scheduleLabel, splitLabel, type PublicProgram } from '@/lib/programs';
 import { organizerPage, publicProgram, type OrganizerPage } from '@/services/organizerApi';
@@ -73,7 +73,7 @@ export default function ProgramDetail() {
           {org.website ? <T v="caption" muted>{org.website}</T> : null}
         </Section>
       ) : null}
-      <T v="caption" muted style={{ marginTop: space.lg }}>Organizer last confirmed these details {formatDate(p.lastConfirmedAt.slice(0, 10), { month: 'short', day: 'numeric', year: 'numeric' })}. Always meet in public, and stay with your kids until you know the program.</T>
+      <T v="caption" muted style={{ marginTop: space.lg }}>Organizer last confirmed these details {formatDate(localDateKey(p.lastConfirmedAt), { month: 'short', day: 'numeric', year: 'numeric' })}. Always meet in public, and stay with your kids until you know the program.</T>
     </Screen>
   );
 }

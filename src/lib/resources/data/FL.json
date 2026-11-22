@@ -1,0 +1,303 @@
+[
+  {
+    "id": "fl-home-education-notice",
+    "title": "Home education program: notice of intent, portfolio and termination",
+    "kind": "legal",
+    "summary": "To homeschool under Florida's home education law, send a signed written notice of intent to your county's district superintendent within 30 days of starting. Keep a portfolio (a dated activity log naming reading materials, plus work samples) for 2 years. When you stop, file a written termination notice within 30 days, with that year's annual evaluation.",
+    "whoQualifies": "Any Florida parent who directs their child's home education. No teaching certificate is needed. Florida requires attendance from age 6 (by February 1 of the school year) until 16.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [
+      { "label": "Notice of intent", "note": "Within 30 days of starting your home education program." },
+      { "label": "Notice of termination", "note": "Within 30 days of ending the program; include the annual evaluation." }
+    ],
+    "nextStep": { "action": "Send your notice of intent to your county school district's home education office", "url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
+      "https://www.flsenate.gov/Laws/Statutes/2025/1003.21",
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.01"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "The notice must list each child's full legal name, address and birthdate. The district must register the program right away. It may not ask for more information, assign a grade level, or put the child in a database unless the child joins a district program (1002.41(1)(b), (13)). The parent picks what goes in the portfolio. The district may ask to inspect it with 15 days' written notice. The statute lists no required subjects or hours, and home education is exempt from school-day rules (1002.41(3))."
+  },
+  {
+    "id": "fl-annual-evaluation",
+    "title": "Annual educational evaluation (five options)",
+    "kind": "testing",
+    "summary": "Each year you file an evaluation of your child's progress with the district. You choose one of five methods. A standardized test is only one of them.",
+    "whoQualifies": "Every student in a Florida home education program under F.S. 1002.41.",
+    "homeschoolFit": "eligible",
+    "amount": "Varies; the district's state assessment option is free, private evaluators charge a fee",
+    "deadlines": [
+      { "label": "File the annual evaluation", "recurring": "annual", "note": "Once a year. The statute sets no calendar date; most districts count from the date your notice was filed. Check your district. Also due with any termination notice." }
+    ],
+    "nextStep": { "action": "Pick an evaluation method and file the result with your district", "url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.41"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "The options are: (1) portfolio review and talk with a Florida-certified teacher you choose; (2) a nationally normed achievement test given by a certified teacher; (3) a state assessment given by a certified teacher where and how the district approves; (4) evaluation by a licensed psychologist (license under s. 490.003(7) or (8)); (5) another method you and the superintendent agree on. If progress is not adequate, the district gives written notice. You then have 1 year of remedial instruction before a re-evaluation (1002.41(2)). The 'anniversary of the notice' timing comes from district practice, not the statute; confirm with your district."
+  },
+  {
+    "id": "fl-pep-scholarship",
+    "title": "Personalized Education Program (PEP) scholarship (FTC-PEP)",
+    "kind": "funding",
+    "summary": "PEP is an education savings account for K-12 students not enrolled full time in a public or private school. Families of any income can apply. For 2026-27 the award is about $7,500 to $12,200, depending on county and grade. PEP is a separate legal status from home education: PEP students are not registered under the home education law.",
+    "whoQualifies": "Florida residents (some military exceptions) eligible for K-12, at least 5 by September 1 and under 21. All incomes, but priority goes to renewals, then families at or below 185% of the federal poverty level or in foster care, then 185-400%.",
+    "homeschoolFit": "changes_status",
+    "amount": "About $7,463 to $12,217 per year in 2026-27, set by county and grade (most counties about $7,500 to $9,000)",
+    "deadlines": [
+      { "label": "2027-28 new and renewal applications", "opens": "2027-02-01", "closes": "2027-04-30", "recurring": "annual", "note": "Expected, based on the 2026 cycle and F.S. 1002.395(6)(e). Step Up has not posted 2027-28 dates yet." },
+      { "label": "2027-28 accept/decline, student learning plan and prior-year test results", "date": "2027-05-31", "recurring": "annual", "note": "Expected, based on the 2026 cycle (May 31 is set in statute)." }
+    ],
+    "nextStep": { "action": "Sign up for 2027-28 application alerts from Step Up For Students", "url": "https://go.stepupforstudents.org/scholarship-interest-list-2027-28" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.395",
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.01",
+      "https://www.stepupforstudents.org/scholarships/personalized-education-program/",
+      "https://www.stepupforstudents.org/handbook-web/pep-family-handbook/",
+      "https://go.stepupforstudents.org/hubfs/Scholarship%20Info/FTC-FES-EO-PEP-Award-Amounts.pdf",
+      "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/",
+      "https://www.stepupforstudents.org/faq/",
+      "https://www.wlrn.org/education/2026-08-13/some-florida-homeschool-parents-are-denied-state-funding-but-why"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P3M",
+    "confidence": "medium",
+    "programYear": "2026–27",
+    "notes": "Status: a student in a home education program cannot get the scholarship (1002.395(4)(e)). Once PEP is funded, families must end home education with the district (Step Up handbook and FAQ). Under 1002.41(1)(c) a termination notice must include an annual evaluation, but Step Up says no evaluation is needed to apply; check how districts handle this. PEP students still get the same access as home ed students (1002.41(3)-(12)): sports, dual enrollment, Bright Futures (1002.01(2)). Duties: a student learning plan each year and a nationally norm-referenced test or state assessment before renewal. Laptops and computers are not eligible expenses. Account balance limit is $24,000. Money left unused for two fiscal years in a row goes back to the state. Capacity: the statutory cap was 20,000 in 2023-24, plus up to 40,000 each year (140,000 for 2026-27 by arithmetic). That cap is repealed July 1, 2027. Real capacity depends on tax-credit donations: news reports say over 100,000 families applied and some were denied. Step Up's login page reportedly said PEP was full for new 2026-27 students. Step Up's deadline FAQ also says some PEP students may apply for 2026-27 until April 15, 2027, with no funding guarantee. Re-check the 2027-28 dates, award amounts (set in the state budget) and capacity in February 2027. AAA Scholarship Foundation is a second scholarship-funding organization."
+  },
+  {
+    "id": "fl-fes-ua-scholarship",
+    "title": "Family Empowerment Scholarship for Students with Unique Abilities (FES-UA)",
+    "kind": "funding",
+    "summary": "An education savings account for students with a qualifying disability, averaging about $10,000 a year and more for high-need students. Home education students can use it. Funds can pay for curriculum, therapies, tutoring, testing and the home education evaluation fee.",
+    "whoQualifies": "Florida residents aged 3 (by December 31) to under 22, or through grade 12, with an IEP or a diagnosis of a listed disability from a licensed physician or psychologist.",
+    "homeschoolFit": "eligible",
+    "amount": "Averages about $10,000 per year; students with a Level IV or V matrix (score 254 or 255) average about $22,000 to $34,000",
+    "deadlines": [
+      { "label": "2027-28 renewal applications", "opens": "2027-02-01", "closes": "2027-04-30", "recurring": "annual", "note": "Expected, based on the 2026 cycle and F.S. 1002.394(11)(b)." },
+      { "label": "2027-28 new applications", "opens": "2027-02-01", "closes": "2027-11-15", "recurring": "annual", "note": "Expected, based on the 2026 cycle and F.S. 1002.394(11)(b). New students must accept by December 15. Apply early: renewals come first, then first-come, first-served." }
+    ],
+    "nextStep": { "action": "Check eligibility and sign up for alerts with Step Up For Students", "url": "https://www.stepupforstudents.org/scholarships/unique-abilities/" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.394",
+      "https://www.stepupforstudents.org/scholarships/unique-abilities/",
+      "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/",
+      "https://go.stepupforstudents.org/hubfs/Scholarship%20Info/FES-UA-Scholarship-Award-Amounts.pdf",
+      "https://www.stepupforstudents.org/faq/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P3M",
+    "confidence": "medium",
+    "programYear": "2026–27",
+    "notes": "Unlike PEP, the statute expressly allows FES-UA for students in a home education program under 1002.41 (1002.394(6)(d)). Home education tuition and annual evaluation fees are listed eligible uses (1002.394(4)(b)). A parent must either have the student take an assessment or file the 1002.41(1)(f) evaluation (1002.394(10)(b)3.c). Confirm in the FES-UA handbook whether home ed families keep filing their district notice and evaluation; we believe they do, but did not confirm it from Step Up. Capacity: 72,615 in 2024-25, growing each year by a formula, with several groups exempt from the cap. Account balance limit is $50,000. 2026-27 applications are closed. A student cannot apply for FES-UA and FTC/PEP at the same time. The average amounts come from Step Up's site; the county PDF was not parsed."
+  },
+  {
+    "id": "fl-fes-eo-ftc-private-school",
+    "title": "FES-EO and FTC private school scholarships (not for home education)",
+    "kind": "funding",
+    "summary": "These scholarships pay private school tuition, worth about the same as PEP ($7,463 to $12,217 in 2026-27, by county and grade). They require enrolling in an eligible private school, so a home-educated child would stop being a home education student.",
+    "whoQualifies": "Florida K-12 students of any income who enroll in an eligible private school. Lower-income families get priority.",
+    "homeschoolFit": "changes_status",
+    "amount": "About $7,463 to $12,217 per year in 2026-27, by county and grade",
+    "deadlines": [
+      { "label": "2027-28 new applications", "opens": "2027-02-01", "closes": "2027-11-15", "recurring": "annual", "note": "Expected, based on the 2026 cycle. Renewals expected February 1 to April 30, 2027." }
+    ],
+    "nextStep": { "action": "Read about the private school scholarship on Step Up For Students", "url": "https://www.stepupforstudents.org/scholarships/private-school/apply/" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.394",
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.395",
+      "https://go.stepupforstudents.org/hubfs/Scholarship%20Info/FTC-FES-EO-PEP-Award-Amounts.pdf",
+      "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P6M",
+    "confidence": "medium",
+    "programYear": "2026–27",
+    "notes": "Listed so families can tell the programs apart. 2026 law lets FES-UA students in hybrid private schools meet the contact rule with 2 in-person days a week plus a student learning plan, matching PEP's hybrid rule (Step Up legislative updates page). Check whether FES-EO allows part-time or hybrid private school enrollment for students who otherwise learn at home."
+  },
+  {
+    "id": "fl-dual-enrollment",
+    "title": "Free dual enrollment at Florida public colleges and universities",
+    "kind": "dual_enrollment",
+    "summary": "Home-educated high schoolers can take college courses for free. Tuition, registration and lab fees are waived, and assigned course materials are free. The student and parent sign a home education articulation agreement with the college.",
+    "whoQualifies": "Secondary students in a Florida home education program who meet the college's placement standards (college-level reading, writing and math skills). PEP students have the same access.",
+    "homeschoolFit": "eligible",
+    "amount": "Free (no tuition, registration or lab fees; assigned instructional materials free)",
+    "deadlines": [
+      { "label": "College registration deadlines", "note": "Each college sets its own application and registration dates. Start a semester or more ahead." }
+    ],
+    "nextStep": { "action": "Contact your local Florida college's dual enrollment office about a home education articulation agreement", "url": "https://www.flsenate.gov/Laws/Statutes/2026/1007.271" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1007.271",
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
+      "https://www.flvs.net/how-it-works/enrollment-options/flex"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "1007.271(13): proof of home education enrollment, a signed articulation agreement, and family-provided transportation unless the agreement says otherwise. Eligibility rules cannot be stricter than for other dual enrollment students. No high school GPA is needed if the student shows college-level skills on a placement test. The fee waiver is in 1007.271(16) and free materials in (17); confirm with the college that both apply to home ed students in practice. The statute gives no grade range for home ed students; colleges often set one."
+  },
+  {
+    "id": "fl-flvs-flex",
+    "title": "Florida Virtual School (FLVS Flex) free online courses",
+    "kind": "program",
+    "summary": "Registered home education students can take FLVS Flex online courses for free, K-12. Up to 6 courses per semester, with year-round enrollment. FLVS Flex keeps your child a homeschooler. FLVS Full Time is public school and does not.",
+    "whoQualifies": "Florida residents registered with their district as home education students (proof of residency required).",
+    "homeschoolFit": "eligible",
+    "amount": "Free to Florida residents (different rules for scholarship students)",
+    "deadlines": [
+      { "label": "Enrollment", "note": "Open year-round with flexible start dates." }
+    ],
+    "nextStep": { "action": "Sign up for FLVS Flex courses as a homeschool student", "url": "https://www.flvs.net/flex/homeschool" },
+    "sources": [
+      "https://www.flvs.net/how-it-works/enrollment-options/flex",
+      "https://www.flvs.net/flex/homeschool"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "FLVS says scholarship students (FES, FTC, PEP) face 'unique requirements'. PEP students register as the 'Private School' student type, and statute lists FLVS as a private-pay expense for scholarship students. Check whether PEP students must pay. FLVS is not the school of record and does not issue diplomas or sign dual enrollment forms."
+  },
+  {
+    "id": "fl-extracurricular-sports",
+    "title": "Public school sports and activities (FHSAA)",
+    "kind": "access",
+    "summary": "Home-educated students can play interscholastic sports and join extracurricular activities at a public school. Usually this is a school in their home district. They can be charged no more than enrolled students pay.",
+    "whoQualifies": "Students in a Florida home education program who show educational progress and meet the same behavior and performance standards as other students. PEP students get the same access by law.",
+    "homeschoolFit": "eligible",
+    "amount": "Same activity fees as enrolled students",
+    "deadlines": [
+      { "label": "Sport-season eligibility paperwork", "note": "Set by the school and FHSAA. Contact the athletic director well before tryouts." }
+    ],
+    "nextStep": { "action": "Contact the athletic director at the school where your child wants to play", "url": "https://www.flsenate.gov/Laws/Statutes/2026/1006.15" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1006.15",
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.41"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "The home education rule is in 1006.15(4)(c); (3)(c) is only the definition of extracurricular. Progress is shown by a method the parent and principal agree on: certified-teacher review, correspondence grades, college or career center grades, test scores above the 35th percentile, or another 1002.41 method. If no school in the district offers the activity, a student may use a private school by agreement or a school in an adjacent district (4)(f). Parents provide transportation (9)(e). Home education associations can also join FHSAA as member schools (6). FHSAA bylaws were not checked."
+  },
+  {
+    "id": "fl-district-testing-certifications",
+    "title": "Free state assessments, national tests and industry certifications through your district",
+    "kind": "testing",
+    "summary": "Districts must open their statewide assessments, national assessments and industry certification exams to home-educated students. They must tell families the dates, places and the deadline to sign up.",
+    "whoQualifies": "Students in a Florida home education program (and PEP students).",
+    "homeschoolFit": "eligible",
+    "amount": "Free when offered by the district (ask about any fees for national tests)",
+    "deadlines": [
+      { "label": "Deadline to declare intent to test", "recurring": "annual", "note": "Each district sets and announces its own deadline." }
+    ],
+    "nextStep": { "action": "Ask your district home education office for this year's testing schedule", "url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.41"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "1002.41(12). Taking the district's state assessment, given by a certified teacher, is also one of the five annual evaluation options (1002.41(1)(f)3). A statewide assessment under 1008.22 also meets PEP's yearly test rule. Districts vary on which national tests (e.g., PSAT) they open; the statute does not say whether those are free."
+  },
+  {
+    "id": "fl-special-education",
+    "title": "Special education: district ESE services and free evaluations (FDLRS)",
+    "kind": "special_ed",
+    "summary": "A home-educated child with a disability can enroll in a public school only to receive exceptional student education (ESE) services, such as speech therapy. The district may offer this; it is not required to. State diagnostic and resource centers (FDLRS) offer testing and evaluation to home education students.",
+    "whoQualifies": "Home education students with a disability who are eligible for ESE services.",
+    "homeschoolFit": "varies",
+    "amount": "Free when the district agrees to provide services",
+    "deadlines": [],
+    "nextStep": { "action": "Contact your district's ESE office to ask about an evaluation or services", "url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
+      "https://www.flsenate.gov/Laws/Statutes/2026/1006.03",
+      "https://cdn.fldoe.org/file/7690/PPPSS-PSG.pdf"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "1002.41(10) says the district 'may' provide ESE-related services to a home ed student who enrolls only for those services. It is optional, and the student is counted as part-time public. 1002.41(9) gives home ed students access to testing and evaluation at the 1006.03 resource centers. FLDOE's quick guide on parentally placed private school students says home education students are not eligible for IDEA equitable services, because Florida does not treat home education as a private school. We did not confirm whether a district must do a free child-find evaluation on request for a home ed child; check Rule 6A-6.0331 F.A.C. and with FLDOE's Bureau of Exceptional Education. A PEP student's district has no duty to provide FAPE (1002.395(7)(b)). FES-UA is the main state funding for therapies."
+  },
+  {
+    "id": "fl-career-technical-courses",
+    "title": "Part-time career and technical education at public schools",
+    "kind": "access",
+    "summary": "A district may let a home-educated student enroll in a public school just for career and technical courses or programs. Districts choose whether to offer this. Florida law does not give home ed students a general right to take other individual classes at public schools.",
+    "whoQualifies": "Home education students, if the district allows it.",
+    "homeschoolFit": "varies",
+    "amount": "Free when offered",
+    "deadlines": [],
+    "nextStep": { "action": "Ask your district home education office about career and technical course access", "url": "https://www.flsenate.gov/Laws/Statutes/2026/1002.41" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.41"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "1002.41(11) uses 'may'. The student is counted as a public school FTE student for those courses only, and stays registered as home education. Some districts also allow part-time enrollment in academic courses as local policy; we did not verify any specific district."
+  },
+  {
+    "id": "fl-bright-futures",
+    "title": "Bright Futures college scholarship for home-educated graduates",
+    "kind": "funding",
+    "summary": "Home-educated graduates can earn Florida's Bright Futures scholarship for a Florida college or university. They need to be home educated in grades 11 and 12, reach the required SAT, ACT or CLT score, and log volunteer or paid work hours.",
+    "whoQualifies": "Florida residents who complete a home education program under 1002.41 and were home educated during grades 11 and 12. Academic Scholars need 100 hours of volunteer or paid work. Medallion Scholars need 75 volunteer hours or 100 paid or combined hours.",
+    "homeschoolFit": "eligible",
+    "amount": "Covers a large share of tuition at Florida public colleges and universities (award set each year)",
+    "deadlines": [
+      { "label": "Apply (Florida Financial Aid Application)", "recurring": "annual", "note": "Statute says apply by high school graduation (midyear graduates by December 31). Check the current application window on the state's student financial aid site." }
+    ],
+    "nextStep": { "action": "Check the home education requirements in the Bright Futures law, then confirm scores with your district", "url": "https://www.flsenate.gov/Laws/Statutes/2026/1009.534" },
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2026/1009.531",
+      "https://www.flsenate.gov/Laws/Statutes/2026/1009.534",
+      "https://www.flsenate.gov/Laws/Statutes/2026/1009.535",
+      "https://www.flsenate.gov/Laws/Statutes/2026/1002.41",
+      "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-6A-20-028",
+      "https://www.wlrn.org/education/2026-09-28/to-earn-florida-bright-futures-students-will-need-to-capture-higher-test-scores-next-year"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "The diploma requirement is waived for home ed completers (1009.531(1)(b)). FDOE publishes the test scores each year. For 2026-27 graduates, secondary sources show Academic Scholars at SAT 1330 / ACT 29 and Medallion at SAT 1190 / ACT 24, with increases reported for later classes. We did not verify these on the state's site. For home ed students, FDOE approves the service-hour program (statute) and the district submits the hours (rule 6A-20.028). PEP students get Bright Futures access under 1002.01(2), but 1009.534/535 require a 'home education program according to s. 1002.41 during grades 11 and 12'. Check how OSFA treats PEP students in grades 11-12. We did not fetch the OSFA site. The nextStep URL is the statute because we did not load the OSFA page; swap in the official OSFA Bright Futures page once confirmed."
+  },
+  {
+    "id": "fl-state-parks-annual-pass",
+    "title": "Florida State Parks annual pass",
+    "kind": "pass",
+    "summary": "A family annual pass gives day-use entry to Florida's state parks for a year, which works well for nature and history field trips. The family pass covers up to eight people entering together.",
+    "whoQualifies": "Anyone. Military and veteran discounts are available.",
+    "homeschoolFit": "eligible",
+    "amount": "$60 individual or $120 family per year, plus tax",
+    "deadlines": [],
+    "nextStep": { "action": "Buy an annual pass from Florida State Parks", "url": "https://www.floridastateparks.org/learn/florida-state-parks-annual-pass" },
+    "sources": [
+      "https://www.floridastateparks.org/learn/florida-state-parks-annual-pass",
+      "https://www.floridastateparks.org/sites/default/files/media/file/FPSFeeSchedule.pdf"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "Prices are from the official site as shown in search results. The page blocked our direct fetch. Homosassa Springs and Weeki Wachee are exceptions to pass coverage (2021 program document). We found no state-run 4th-grade or homeschool-specific free park program. Many parks run ranger-led education programs; check each park."
+  }
+]
