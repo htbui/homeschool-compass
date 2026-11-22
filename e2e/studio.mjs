@@ -421,7 +421,8 @@ async function run() {
     }, NAME);
     await page.goto(`${BASE}/today`, { waitUntil: 'networkidle0' });
     await sleep(800);
-    for (let i = 0; i < 14 && !(await has(NAME)); i++) await clickLabel('Next day');
+    // An empty day (e.g. a weekend) previews the next school day's lessons, so keep going until the day itself has it.
+    for (let i = 0; i < 14 && (!(await has(NAME)) || (await has('Nothing scheduled'))); i++) await clickLabel('Next day');
     log(await has(NAME), `lesson on the parent's day (${lessonDate})`);
     await expect('Answer key', 'day has an answer key to print');
     await page.evaluate((name) => [...document.querySelectorAll('[tabindex]')].reverse().find((e) => e.offsetParent && e.innerText.includes(name) && e.innerText.length < 200)?.click(), NAME);
