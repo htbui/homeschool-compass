@@ -19,7 +19,7 @@ import { readForUpload } from './media';
  * time, and three-way merges when two devices edited at once.
  */
 
-export const SYNC_KEYS = ['family', 'children', 'blocks', 'tasks', 'help', 'moods', 'evidence', 'hoursLogs', 'curricula', 'expenses', 'esaAnnualAward', 'noi', 'purchases'] as const;
+export const SYNC_KEYS = ['family', 'children', 'blocks', 'tasks', 'help', 'moods', 'evidence', 'hoursLogs', 'curricula', 'expenses', 'esaAnnualAward', 'noi', 'purchases', 'resourceReminders', 'familyPrograms', 'planPrograms'] as const;
 type SyncKey = (typeof SYNC_KEYS)[number];
 export type Workspace = Pick<Store, SyncKey>;
 

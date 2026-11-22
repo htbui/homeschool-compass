@@ -1,4 +1,4 @@
-import { fromMinutes, nextDayIn, toMinutes, weekdayOf } from './dates';
+import { addDays, diffDays, fromMinutes, nextDayIn, toMinutes, weekdayOf } from './dates';
 import { uid } from './id';
 import type { DateKey, ID, RhythmBlock, Task, Weekday } from './types';
 
@@ -152,13 +152,31 @@ export function autoStagger(tasks: Task[], dayEnd = '17:00'): { tasks: Task[]; m
   return { tasks: result, moves };
 }
 
+/**
+ * Does a block happen on this date: its weekday, inside its first and last day (programs
+ * that run for a season), and on the right week when it meets every N weeks (counted from
+ * the week of `startsOn`; weeks start on Sunday, like public.program_meets_on()).
+ */
+export function blockRunsOn(b: Pick<RhythmBlock, 'days' | 'startsOn' | 'endsOn' | 'everyWeeks'>, date: DateKey): boolean {
+  const day = weekdayOf(date);
+  if (!b.days.includes(day)) return false;
+  if (b.startsOn && date < b.startsOn) return false;
+  if (b.endsOn && date > b.endsOn) return false;
+  const every = b.everyWeeks && b.everyWeeks > 1 ? Math.floor(b.everyWeeks) : 1;
+  if (every > 1 && b.startsOn) {
+    const weekOf = (d: DateKey) => addDays(d, -weekdayOf(d));
+    const weeks = Math.round(diffDays(weekOf(b.startsOn), weekOf(date)) / 7);
+    if (weeks % every !== 0) return false;
+  }
+  return true;
+}
+
 /** Materialize a weekly rhythm into concrete tasks for one date. Idempotent via `existing`. */
 export function tasksForDate(blocks: RhythmBlock[], date: DateKey, existing: Task[]): Task[] {
-  const day = weekdayOf(date);
   const have = new Set(existing.filter((t) => t.blockId).map((t) => `${t.blockId}|${t.childId}|${t.bumpedFrom ?? t.date}`));
   const out: Task[] = [];
   for (const b of blocks) {
-    if (!b.days.includes(day)) continue;
+    if (!blockRunsOn(b, date)) continue;
     const groupKey = b.mode === 'group' ? `${b.id}|${date}` : undefined;
     for (const childId of b.childIds) {
       if (have.has(`${b.id}|${childId}|${date}`)) continue;
@@ -177,6 +195,7 @@ export function tasksForDate(blocks: RhythmBlock[], date: DateKey, existing: Tas
         steps: b.steps.map((label) => ({ id: uid('s'), label, done: false })),
         status: 'todo',
         curriculumId: b.curriculumId,
+        ...(b.programRef ? { programRef: b.programRef, travelMin: b.travelMin, split: b.split } : {}),
       });
     }
   }

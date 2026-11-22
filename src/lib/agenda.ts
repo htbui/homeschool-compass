@@ -1,4 +1,5 @@
-import { addDays, formatClock, fromMinutes, toMinutes, weekdayOf } from './dates';
+import { addDays, formatClock, fromMinutes, toMinutes } from './dates';
+import { blockRunsOn } from './schedule';
 import type { DateKey, RhythmBlock, Task } from './types';
 
 /**
@@ -55,14 +56,14 @@ export function nextPlannedDay(from: DateKey, blocks: RhythmBlock[], tasks: Task
   const taskDays = new Set(tasks.filter((t) => t.status !== 'skipped').map((t) => t.date));
   for (let i = 1; i <= maxLookahead; i++) {
     const d = addDays(from, i);
-    if (taskDays.has(d) || blocks.some((b) => b.childIds.length && b.days.includes(weekdayOf(d)))) return d;
+    if (taskDays.has(d) || blocks.some((b) => b.childIds.length && blockRunsOn(b, d))) return d;
   }
   return undefined;
 }
 
 /** True when the rhythm (or a bumped / one-off task) puts work on this day. */
 export function isPlannedDay(date: DateKey, blocks: RhythmBlock[], tasks: Task[]): boolean {
-  return tasks.some((t) => t.date === date && t.status !== 'skipped') || blocks.some((b) => b.childIds.length && b.days.includes(weekdayOf(date)));
+  return tasks.some((t) => t.date === date && t.status !== 'skipped') || blocks.some((b) => b.childIds.length && blockRunsOn(b, date));
 }
 
 /** The span a timeline covers: whole half hours around the tasks, never past midnight. */

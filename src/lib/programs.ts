@@ -6,7 +6,7 @@
  */
 import { formatClock, formatDate, isDateKey } from './dates';
 import { SUBJECTS } from './subjects';
-import type { ClockTime, DateKey, Subject, Weekday } from './types';
+import type { ClockTime, DateKey, Subject, SubjectShare, Weekday } from './types';
 
 export type ProgramSchedule =
   | { kind: 'weekly'; days: Weekday[]; start: ClockTime; end: ClockTime; startsOn: DateKey; endsOn?: DateKey; every?: 1 | 2 | 3 | 4; notes?: string }
@@ -14,14 +14,12 @@ export type ProgramSchedule =
   | { kind: 'flexible'; notes: string };
 
 export type CostUnit = 'free' | 'per_session' | 'per_week' | 'per_month' | 'per_term' | 'total';
-export type SignupMode = 'external_link' | 'in_app';
+/** 'none': no sign-up (family-made entries often have none). */
+export type SignupMode = 'external_link' | 'in_app' | 'none';
 export type ProgramStatus = 'draft' | 'pending_review' | 'published' | 'paused' | 'declined' | 'removed';
 export type LocationKind = 'public_place' | 'service_area';
 
-export interface SubjectShare {
-  subject: Subject;
-  percent: number;
-}
+export type { SubjectShare };
 
 export interface ProgramDraft {
   title: string;
@@ -56,11 +54,17 @@ export interface Program extends ProgramDraft {
 /** A program as families browse it, with the organizer's public name and badges. */
 export interface PublicProgram extends ProgramDraft {
   id: string;
+  /** An organizer's listing, or a family's shared entry (no family name or id is ever sent). */
+  listerKind: 'organizer' | 'family';
   lastConfirmedAt: string;
   organizerId: string;
   organizerName: string;
-  organizerKind: 'person' | 'organization';
+  organizerKind: 'person' | 'organization' | 'family';
   organizerBadges: string[];
+  /** Miles from the family's ZIP (server-side, from ZIP centroids or the ZIP-prefix fallback). */
+  miles?: number;
+  /** No confirmation for PROGRAM_STALE_DAYS: hidden from browse, flagged on its page. */
+  stale?: boolean;
 }
 
 export const COST_UNIT_LABEL: Record<CostUnit, string> = {
@@ -84,6 +88,7 @@ export const STATUS_LABEL: Record<ProgramStatus, string> = {
 export const SIGNUP_LABEL: Record<SignupMode, string> = {
   external_link: 'Link to my sign-up page',
   in_app: 'Sign up in Freerange',
+  none: 'No sign-up',
 };
 
 const DAY_PLURAL = ['Sundays', 'Mondays', 'Tuesdays', 'Wednesdays', 'Thursdays', 'Fridays', 'Saturdays'];
@@ -262,14 +267,18 @@ export function programFromRow(r: ProgramRow): Program {
 }
 
 export function publicFromRow(r: ProgramRow): PublicProgram {
+  const miles = r.miles === null || r.miles === undefined ? undefined : Number(r.miles);
   return {
     ...draftFromRow(r),
     id: String(r.id),
+    listerKind: r.lister_kind === 'family' ? 'family' : 'organizer',
     lastConfirmedAt: str(r.last_confirmed_at),
-    organizerId: String(r.organizer_id),
+    organizerId: r.organizer_id ? String(r.organizer_id) : '',
     organizerName: str(r.organizer_name),
-    organizerKind: r.organizer_kind === 'organization' ? 'organization' : 'person',
+    organizerKind: r.organizer_kind === 'organization' ? 'organization' : r.organizer_kind === 'family' ? 'family' : 'person',
     organizerBadges: Array.isArray(r.organizer_badges) ? (r.organizer_badges as string[]) : [],
+    miles: miles !== undefined && Number.isFinite(miles) ? miles : undefined,
+    stale: r.stale === true ? true : undefined,
   };
 }
 
@@ -293,6 +302,6 @@ export function programActions(status: ProgramStatus): ('submit' | 'resume' | 'p
 /** Shown after submitting, by the status the server chose. */
 export function submitMessage(status: string): string {
   return status === 'published'
-    ? 'Listed: families can find it in Community → Programs now.'
+    ? 'Listed: families can find it in Resources → Find & join now.'
     : 'Sent to Freerange moderators. Your first listings are checked by a person; it goes live once it’s approved.';
 }

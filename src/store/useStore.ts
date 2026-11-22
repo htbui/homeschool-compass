@@ -3,7 +3,7 @@ import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 
 import { doneFor, setDoneFor, setVersionPick, withLessons } from '@/lib/curriculum';
-import { fromMinutes, schoolYearLabel, todayKey, localDateKey } from '@/lib/dates';
+import { addDays as addDaysKey, fromMinutes, schoolYearLabel, todayKey, localDateKey } from '@/lib/dates';
 import type { SentGift } from '@/lib/gifts';
 import { uid } from '@/lib/id';
 import { applyPlanUpdate } from '@/lib/planUpdate';
@@ -31,6 +31,10 @@ import type {
 import { purchaseExpenseId } from '@/lib/types';
 import { planFromListing, type Listing, type PackageContent, type PlanOptions, type Purchase, type Review } from '@/lib/market';
 import type { VersionPick } from '@/lib/package';
+import { confirmSession, mergeOrganizerAttendance, type AttendanceRow } from '@/lib/resources/attendance';
+import { liveReminders, type ResourceReminder } from '@/lib/resources/curated';
+import type { PlannedProgram } from '@/lib/resources/plan';
+import type { FamilyProgram, PlanProgram } from '@/lib/resources/programsView';
 
 import { seedCommunity } from './seed';
 
@@ -64,6 +68,14 @@ interface Data {
   marketNoticeHiddenAt?: string;
   /** Creators whose storefronts this family follows (mirrors the account's when signed in). */
   followedCreators: ID[];
+  /** Resources: saved entries ("curated:<id>", "program:<id>", "mine:<id>"); the account's bookmarks when signed in. */
+  savedResources: string[];
+  /** Resources: "Remind me" before application windows and deadlines. */
+  resourceReminders: ResourceReminder[];
+  /** Resources: programs the family added itself (private unless shared). */
+  familyPrograms: FamilyProgram[];
+  /** Resources: programs in the plan (their blocks and sessions point here). */
+  planPrograms: PlanProgram[];
   mode: AppMode;
 }
 
@@ -77,6 +89,8 @@ interface Actions {
   removeBlock: (id: ID) => void;
 
   ensureTasks: (date: DateKey) => void;
+  /** Program sessions (only) for recent days, so the parent can confirm ones nobody opened the app for. */
+  ensureProgramSessions: (from: DateKey, to: DateKey) => void;
   addTask: (t: Omit<Task, 'id' | 'status' | 'steps'> & { steps?: string[] }) => void;
   updateTask: (id: ID, patch: Partial<Task>) => void;
   removeTask: (id: ID) => void;
@@ -142,6 +156,24 @@ interface Actions {
   toggleHelpful: (reviewId: ID) => void;
   setFollowing: (creatorId: ID, on: boolean) => void;
 
+  /** Save or unsave a resource (returns whether it's saved now). */
+  toggleSaved: (ref: string) => boolean;
+  setSaved: (refs: string[]) => void;
+  setReminder: (r: ResourceReminder) => void;
+  removeReminder: (resourceId: string) => void;
+  upsertFamilyProgram: (p: FamilyProgram) => void;
+  removeFamilyProgram: (id: ID) => void;
+  /** Add a program to the plan: its block or one-off sessions, the link, and the expense. */
+  addProgramToPlan: (p: PlannedProgram) => void;
+  /** Change the kids' split or travel time; upcoming sessions follow. */
+  updatePlanProgram: (id: ID, patch: Partial<Pick<PlanProgram, 'split' | 'travelMin' | 'lastConfirmedAt' | 'stillAskedAt' | 'signupId'>>) => void;
+  /** Take a program out of the plan (confirmed hours stay in the records). */
+  removePlanProgram: (id: ID) => void;
+  /** The family says a kid went to (or missed) a program session. */
+  confirmAttendance: (taskId: ID, attended: boolean) => void;
+  /** Organizer-confirmed attendance from the server becomes hours (idempotent). */
+  applyOrganizerAttendance: (rows: AttendanceRow[]) => boolean;
+
   setMode: (m: AppMode) => void;
   importData: (json: string) => void;
   exportData: () => string;
@@ -180,10 +212,14 @@ const initialData = (): Data => ({
   helpfulVotes: [],
   localGifts: [],
   followedCreators: [],
+  savedResources: [],
+  resourceReminders: [],
+  familyPrograms: [],
+  planPrograms: [],
   mode: { kind: 'parent' },
 });
 
-const LIST_KEYS = ['children', 'blocks', 'tasks', 'help', 'moods', 'evidence', 'hoursLogs', 'curricula', 'expenses', 'coops', 'events', 'purchases', 'myListings', 'myReviews', 'helpfulVotes', 'localGifts', 'followedCreators'] as const;
+const LIST_KEYS = ['children', 'blocks', 'tasks', 'help', 'moods', 'evidence', 'hoursLogs', 'curricula', 'expenses', 'coops', 'events', 'purchases', 'myListings', 'myReviews', 'helpfulVotes', 'localGifts', 'followedCreators', 'savedResources', 'resourceReminders', 'familyPrograms', 'planPrograms'] as const;
 
 /** A backup's data: lists where the app expects lists, objects where it expects objects (a bad file would break every screen). */
 function isBackupData(d: unknown): d is Partial<Data> {
@@ -243,6 +279,14 @@ export const useStore = create<Store>()(
         // Lesson-by-lesson curricula: show the lesson that's actually next.
         const next = withLessons(all, s.curricula, date);
         if (next !== s.tasks) set({ tasks: next });
+      },
+      ensureProgramSessions: (from, to) => {
+        const s = get();
+        const programBlocks = s.blocks.filter((b) => b.programRef);
+        if (!programBlocks.length) return;
+        const fresh: Task[] = [];
+        for (let d = from; d <= to; d = addDaysKey(d, 1)) fresh.push(...tasksForDate(programBlocks, d, s.tasks.filter((t) => t.date === d || t.bumpedFrom === d)));
+        if (fresh.length) set({ tasks: [...s.tasks, ...fresh] });
       },
       addTask: ({ steps = [], ...t }) =>
         set((s) => ({ tasks: [...s.tasks, { ...t, id: uid('t'), status: 'todo', steps: steps.map((label) => ({ id: uid('s'), label, done: false })) }] })),
@@ -424,6 +468,58 @@ export const useStore = create<Store>()(
       removeMyReview: (id) => set((s) => ({ myReviews: s.myReviews.filter((x) => x.id !== id) })),
       toggleHelpful: (reviewId) => set((s) => ({ helpfulVotes: s.helpfulVotes.includes(reviewId) ? s.helpfulVotes.filter((x) => x !== reviewId) : [...s.helpfulVotes, reviewId] })),
       setFollowing: (creatorId, on) => set((s) => ({ followedCreators: [...(s.followedCreators ?? []).filter((x) => x !== creatorId), ...(on ? [creatorId] : [])] })),
+
+      toggleSaved: (ref) => {
+        const on = !get().savedResources.includes(ref);
+        set((s) => ({ savedResources: on ? [...s.savedResources, ref] : s.savedResources.filter((x) => x !== ref) }));
+        return on;
+      },
+      setSaved: (refs) => set({ savedResources: [...new Set(refs)] }),
+      setReminder: (r) => set((s) => ({ resourceReminders: [...liveReminders(s.resourceReminders, todayKey()).filter((x) => x.resourceId !== r.resourceId), r] })),
+      removeReminder: (resourceId) => set((s) => ({ resourceReminders: s.resourceReminders.filter((x) => x.resourceId !== resourceId) })),
+      upsertFamilyProgram: (p) => set((s) => ({ familyPrograms: [p, ...s.familyPrograms.filter((x) => x.id !== p.id)] })),
+      removeFamilyProgram: (id) => set((s) => ({ familyPrograms: s.familyPrograms.filter((x) => x.id !== id), savedResources: s.savedResources.filter((r) => r !== `mine:${id}`) })),
+      addProgramToPlan: ({ plan, block, tasks, expense }) =>
+        set((s) => ({
+          planPrograms: [...s.planPrograms.filter((p) => p.id !== plan.id), plan],
+          blocks: block ? [...s.blocks.filter((b) => b.id !== block.id), block] : s.blocks,
+          tasks: tasks.length ? [...s.tasks.filter((t) => !tasks.some((x) => x.id === t.id)), ...tasks] : s.tasks,
+          expenses: expense && !s.expenses.some((e) => e.id === expense.id) ? [expense, ...s.expenses] : s.expenses,
+        })),
+      updatePlanProgram: (id, patch) =>
+        set((s) => {
+          const plan = s.planPrograms.find((p) => p.id === id);
+          if (!plan) return {};
+          const next = { ...plan, ...patch };
+          const today = todayKey();
+          const follows = 'split' in patch || 'travelMin' in patch;
+          const fields = { split: next.split.length ? next.split : undefined, travelMin: next.travelMin || undefined };
+          return {
+            planPrograms: s.planPrograms.map((p) => (p.id === id ? next : p)),
+            blocks: follows ? s.blocks.map((b) => (b.programRef === id ? { ...b, ...fields } : b)) : s.blocks,
+            // Sessions not confirmed yet pick up the new split (confirmed ones keep the hours they logged).
+            tasks: follows ? s.tasks.map((t) => (t.programRef === id && !t.attendance && t.date >= addDaysKey(today, -14) ? { ...t, ...fields } : t)) : s.tasks,
+          };
+        }),
+      removePlanProgram: (id) =>
+        set((s) => ({
+          planPrograms: s.planPrograms.filter((p) => p.id !== id),
+          blocks: s.blocks.filter((b) => b.programRef !== id),
+          tasks: s.tasks.filter((t) => !(t.programRef === id && !t.attendance && t.date >= todayKey())),
+        })),
+      confirmAttendance: (taskId, attended) =>
+        set((s) => {
+          const { tasks, logs } = confirmSession(s.tasks, s.hoursLogs, taskId, attended);
+          return tasks === s.tasks ? {} : { tasks, hoursLogs: logs };
+        }),
+      applyOrganizerAttendance: (rows) => {
+        const s = get();
+        const bySignup = new Map(s.planPrograms.filter((p) => p.signupId).map((p) => [p.signupId!, p.id]));
+        const byProgram = new Map(s.planPrograms.filter((p) => p.source === 'listing').map((p) => [p.programId, p.id]));
+        const r = mergeOrganizerAttendance(rows, s.tasks, s.hoursLogs, (row) => bySignup.get(row.signupId) ?? byProgram.get(row.programId), s.children.map((c) => c.id));
+        if (r.changed) set({ tasks: r.tasks, hoursLogs: r.logs });
+        return r.changed;
+      },
 
       setMode: (mode) => set({ mode }),
       exportData: () => {
