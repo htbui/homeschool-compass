@@ -3,7 +3,7 @@
  * a gift, a refresh), when there's no history to go back to.
  */
 export interface BackTarget {
-  href: '/market' | '/community' | '/studio' | '/studio/classes' | '/organizer' | '/programs' | '/compliance' | '/messages' | '/settings' | '/today' | '/';
+  href: '/market' | '/community' | '/resources' | '/studio' | '/studio/classes' | '/organizer' | '/programs' | '/compliance' | '/messages' | '/settings' | '/today' | '/';
   label: string;
 }
 
@@ -13,8 +13,8 @@ const RULES: [RegExp, BackTarget][] = [
   [/^\/studio\/class\/[^/]+/, { href: '/studio/classes', label: 'Co-op classes' }],
   [/^\/studio\/.+/, { href: '/studio', label: 'Studio' }],
   [/^\/organizer\/.+/, { href: '/organizer', label: 'Programs' }],
-  [/^\/programs\/.+/, { href: '/programs', label: 'Programs' }],
-  [/^\/programs\/?$/, { href: '/community', label: 'Community' }],
+  [/^\/programs\/.+/, { href: '/resources', label: 'Resources' }],
+  [/^\/programs\/?$/, { href: '/resources', label: 'Resources' }],
   [/^\/records(\/|$)/, { href: '/compliance', label: 'Compass' }],
   [/^\/messages\/.+/, { href: '/messages', label: 'Messages' }],
   [/^\/messages\/?$/, { href: '/community', label: 'Community' }],

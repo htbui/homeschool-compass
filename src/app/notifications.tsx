@@ -23,6 +23,10 @@ function open(link: NoticeLink) {
       return router.navigate({ pathname: '/learn', params: { review: link.curriculumId } });
     case 'market':
       return router.navigate({ pathname: '/market', params: { view: 'selling' } });
+    case 'resources':
+      return link.programId
+        ? router.push({ pathname: '/programs/[id]', params: { id: link.programId } })
+        : router.navigate({ pathname: '/resources', params: link.resourceId ? { part: 'benefits', id: link.resourceId } : {} });
   }
 }
 

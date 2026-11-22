@@ -79,11 +79,15 @@ describe('roles', () => {
     expect(roleOfPath('/studios')).toBeUndefined();
   });
 
-  it('back buttons in the new areas go up to their home, then Community', () => {
+  it('back buttons in the new areas go up to their home, then Resources', () => {
     expect(parentRoute('/organizer/program/abc')).toEqual({ href: '/organizer', label: 'Programs' });
     expect(parentRoute('/organizer/verification')).toEqual({ href: '/organizer', label: 'Programs' });
-    expect(parentRoute('/programs/123')).toEqual({ href: '/programs', label: 'Programs' });
-    expect(parentRoute('/programs')).toEqual({ href: '/community', label: 'Community' });
+    // Programs moved into Resources (Community tab): a program page goes back there.
+    expect(parentRoute('/programs/123')).toEqual({ href: '/resources', label: 'Resources' });
+    expect(parentRoute('/programs/mine/new')).toEqual({ href: '/resources', label: 'Resources' });
+    expect(parentRoute('/programs')).toEqual({ href: '/resources', label: 'Resources' });
+    expect(roleOfPath('/resources')).toBe('family');
+    expect(roleOfPath('/programs/abc')).toBe('family');
     expect(parentRoute('/studio/sales')).toEqual({ href: '/studio', label: 'Studio' });
   });
 

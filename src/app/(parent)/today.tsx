@@ -4,6 +4,7 @@ import { useShallow } from 'zustand/react/shallow';
 import { View, useWindowDimensions, type HostInstance, type ScrollViewInstance } from 'react-native';
 
 import { RadarTopItem } from '@/components/ComplianceRadar';
+import { AttendancePrompts } from '@/components/resources/AttendancePrompts';
 import { AgendaList, DayTimeline, NowNext } from '@/components/DayAgenda';
 import { NotificationBell } from '@/components/NotificationBell';
 import { RoleSwitcher } from '@/components/RoleSwitcher';
@@ -53,7 +54,7 @@ export default function FlightDeck() {
   const curricula = useStore((s) => s.curricula);
   const noiSigned = useStore((s) => !!s.noi.signedAt);
   const help = useStore(useShallow(selectOpenHelp));
-  const { ensureTasks, staggerDay, bumpDay, resolveHelp, updateFamily } = useStore.getState();
+  const { ensureTasks, ensureProgramSessions, staggerDay, bumpDay, resolveHelp, updateFamily } = useStore.getState();
   const compliance = useCompliance();
   const { print, printAnswers, busy: printing } = usePrint();
 
@@ -66,6 +67,10 @@ export default function FlightDeck() {
     ensureTasks(date);
     if (upcoming) ensureTasks(upcoming);
   }, [date, upcoming, blocks.length, ensureTasks]);
+  // Program sessions from the last week, so the attendance question comes up even for days the app wasn't opened.
+  useEffect(() => {
+    ensureProgramSessions(addDays(todayKey(), -7), todayKey());
+  }, [blocks.length, ensureProgramSessions]);
 
   useEffect(() => {
     if (!toast) return;
@@ -190,6 +195,8 @@ export default function FlightDeck() {
         <Stat label="Days this year" value={`${compliance.family.daysAttended}${law?.requiredDays ? `/${law.requiredDays}` : ''}`} onPress={() => router.push('/records/hours')} hint="Opens Hours & Attendance" />
         <Stat label="Help waiting" value={String(help.length)} color={help.length ? c.danger : undefined} onPress={() => reveal(queueRef.current, scrollRef.current)} hint="Shows the help queue" />
       </Row>
+
+      <AttendancePrompts />
 
       {newFamily && firstSchoolDay ? (
         <Card tint={c.primarySoft} style={{ marginTop: space.md }} label="Your first week">

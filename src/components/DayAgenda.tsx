@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Pressable, View } from 'react-native';
 
 import { agendaSlots, fitScale, nowAndNext, timelineSpan, timelineTicks } from '@/lib/agenda';
+import { sessionWhen } from '@/lib/resources/programsView';
 import { formatClock, toMinutes } from '@/lib/dates';
 import type { Child, Task } from '@/lib/types';
 import { MODE_META, modeColors, Row, space, T, useColors } from '@/ui';
@@ -56,7 +57,8 @@ export function AgendaList({ tasks, kids, onOpen, conflictIds = new Set() }: { t
                     {t.icon} {t.title}
                   </T>
                   <T v="caption" color={m.ink}>
-                    {k?.name} · {t.mode === 'parent' ? 'with you' : MODE_META[t.mode].short.toLowerCase()} · {t.durationMin} min
+                    {k?.name} · {t.programRef ? `📍 ${sessionWhen(t)}` : t.mode === 'parent' ? 'with you' : MODE_META[t.mode].short.toLowerCase()} · {t.durationMin} min
+                    {t.attendance ? ` · ${t.attendance.attended ? '✓ went' : 'missed'} (${t.attendance.source === 'organizer_confirmed' ? 'organizer confirmed' : 'family confirmed'})` : ''}
                   </T>
                 </View>
                 {STATUS_WORD[t.status] ? <T v="caption" color={t.status === 'done' ? c.successInk : c.textMuted}>{STATUS_WORD[t.status]}</T> : null}

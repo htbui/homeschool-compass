@@ -3,7 +3,7 @@ import { View } from 'react-native';
 
 import { useCompliance } from '@/hooks/useCompliance';
 import { formatDate, todayKey } from '@/lib/dates';
-import { hoursOfGoal, subjectHoursLabel } from '@/lib/hours';
+import { hoursBySource, hoursOfGoal, programHoursNote, SOURCE_LABEL, subjectHoursLabel } from '@/lib/hours';
 import { parseCount } from '@/lib/parse';
 import { SUBJECT_LIST, SUBJECTS, subjectLabel } from '@/lib/subjects';
 import type { Subject, Task } from '@/lib/types';
@@ -13,6 +13,7 @@ import { Actions, Button, Card, Chip, ConfirmButton, DateField, Field, Pill, Row
 export default function HoursScreen() {
   const kids = useStore((s) => s.children);
   const logs = useStore((s) => s.hoursLogs);
+  const family = useStore((s) => s.family);
   const tasks = useStore((s) => s.tasks);
   const { addHoursLog, removeHoursLog, updateTask } = useStore.getState();
   const [fixing, setFixing] = useState<Task | null>(null);
@@ -33,7 +34,7 @@ export default function HoursScreen() {
 
   return (
     <Screen edges={[]}>
-      <T muted>Completed tasks log automatically (timer minutes, or planned length). Add field trips, co-op classes, music lessons, and other off-app learning here.</T>
+      <T muted>Completed tasks log automatically (timer minutes, or planned length). Programs from Resources count once you or the organizer confirm a session. Add field trips, co-op classes, music lessons, and other off-app learning here.</T>
 
       <Section title="By subject">
         <Stack gap={space.sm}>
@@ -43,6 +44,9 @@ export default function HoursScreen() {
                 <T v="heading">{child.avatar} {child.name}</T>
                 <T v="label">{hoursOfGoal(summary.totalMin, law?.requiredHours)}</T>
               </Row>
+              {programHoursNote(hoursBySource(logs, { childId: child.id, from: family?.schoolYearStart })) ? (
+                <T v="caption" muted>{programHoursNote(hoursBySource(logs, { childId: child.id, from: family?.schoolYearStart }))}</T>
+              ) : null}
               <Row wrap gap={6}>
                 {(Object.entries(summary.bySubject) as [Subject, number][])
                   .sort((a, b) => b[1] - a[1])
@@ -86,15 +90,16 @@ export default function HoursScreen() {
         </Card>
       </Section>
 
-      <Section title="Manual logs">
+      <Section title="Logged time" subtitle="Typed in here, or a program session someone confirmed (the source is noted).">
         <Stack gap={6}>
           {logs.length === 0 ? <T muted>None yet.</T> : null}
           {logs.slice(0, 50).map((l) => (
             <Row key={l.id} style={{ justifyContent: 'space-between' }}>
               <T style={{ flex: 1 }}>
                 {kid(l.childId)?.avatar} {formatDate(l.date)} · {subjectLabel(l.subject)} · {l.minutes} min{l.note ? ` · ${l.note}` : ''}
+                {l.source && l.source !== 'manual' ? <T v="caption" muted>{` · ✓ ${SOURCE_LABEL[l.source]}`}</T> : null}
               </T>
-              <Button kind="ghost" size="sm" title="Remove" onPress={() => removeHoursLog(l.id)} />
+              {l.source === 'organizer_confirmed' ? null : <Button kind="ghost" size="sm" title="Remove" onPress={() => removeHoursLog(l.id)} />}
             </Row>
           ))}
         </Stack>

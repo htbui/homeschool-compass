@@ -6,7 +6,7 @@ import { StateRadarCard } from '@/components/StateRadarCard';
 import { useCompliance } from '@/hooks/useCompliance';
 import { formatDate, todayKey } from '@/lib/dates';
 import { evaluatorPacketHtml } from '@/lib/documents';
-import { toHours } from '@/lib/hours';
+import { hoursBySource, programHoursNote, toHours } from '@/lib/hours';
 import { missingSentence, standardLabel } from '@/lib/standards';
 import { SUBJECTS } from '@/lib/subjects';
 import { useStore } from '@/store/useStore';
@@ -90,6 +90,9 @@ export default function Compass() {
                 </Row>
                 {goal ? <Progress value={hrs / goal} /> : null}
                 <T v="caption" muted>Core {toHours(summary.coreMin)} h · Non-core {toHours(summary.nonCoreMin)} h · {summary.daysAttended} days</T>
+                {programHoursNote(hoursBySource(state.hoursLogs, { childId: child.id, from: state.family?.schoolYearStart })) ? (
+                  <T v="caption" muted>{programHoursNote(hoursBySource(state.hoursLogs, { childId: child.id, from: state.family?.schoolYearStart }))}</T>
+                ) : null}
               </Card>
             );
           })}
@@ -118,6 +121,10 @@ export default function Compass() {
       {law ? (
         <Section title="Your state">
           <StateRadarCard law={law} />
+          <Card onPress={() => router.navigate({ pathname: '/resources', params: { part: 'benefits' } })} label="Programs and benefits for your state">
+            <T v="heading">💰 Programs & benefits for {law.name} ›</T>
+            <T v="caption" muted>ESAs, tax credits, public-school classes, passes and deadlines, with “Remind me”. In Community → Resources.</T>
+          </Card>
         </Section>
       ) : null}
     </Screen>
