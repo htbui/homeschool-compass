@@ -29,6 +29,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   'noaa-weather-and-climate': () => import('./content/noaa-weather-and-climate.json'),
   'nps-american-revolution': () => import('./content/nps-american-revolution.json'),
   'nps-civil-war': () => import('./content/nps-civil-war.json'),
+  'nps-westward-expansion': () => import('./content/nps-westward-expansion.json'),
   'our-island-story': () => import('./content/our-island-story.json'),
   'our-little-brazilian-cousin': () => import('./content/our-little-brazilian-cousin.json'),
   'our-little-dutch-cousin': () => import('./content/our-little-dutch-cousin.json'),
