@@ -1,0 +1,416 @@
+{
+  "key": "our-little-swiss-cousin",
+  "seller": "Mary Hazelton Wade",
+  "title": "Our Little Swiss Cousin",
+  "sourceTitle": "Our Little Swiss Cousin",
+  "author": "Mary Hazelton Wade",
+  "year": 1903,
+  "sourceUrl": "https://www.gutenberg.org/ebooks/43639",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "Project Gutenberg eBook #43639. Title-page verso in the transcription reads \"Copyright, 1903 By L. C. Page & Company (INCORPORATED)\" and \"Published, July, 1903\", so the book was published in the USA in 1903 and is in the public domain there (published before 1930). Mary Hazelton Wade's book carries no other license or restriction. www.gutenberg.org returned HTTP 503 (Retry-After) from our machine on 2026-11-20, so readUrl and every lesson link point to the same HTML file on gutenberg.pglaf.org, the Project Gutenberg Literary Archive Foundation's official mirror (checked 2026-11-20: every link returns 200 and every #Page_N anchor exists in the file; the mirror's robots.txt is absent, 404). No Project Gutenberg trademark or logo is used, and no text is reproduced: lessons use chapter titles, page numbers, and Freerange's own steps, questions, and answers.",
+  "attribution": "“Our Little Swiss Cousin” by Mary Hazelton Wade (L. C. Page & Company, 1903), in the public domain in the USA. Free full text: https://www.gutenberg.org/ebooks/43639 (mirror: https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm). Lesson plan organized by Freerange, with original steps, questions, and answers; not affiliated with or endorsed by Project Gutenberg.",
+  "subjects": [
+    "geography",
+    "history",
+    "reading"
+  ],
+  "gradeMin": 2,
+  "gradeMax": 5,
+  "philosophies": [
+    "charlotte_mason",
+    "unit_study"
+  ],
+  "lessonsPerWeek": 3,
+  "minutesPerLesson": 25,
+  "parentInvolvement": "high",
+  "familyStyle": true,
+  "cover": "🏔️",
+  "color": "#C0392B",
+  "description": "Mary Hazelton Wade's 1903 read-aloud follows Carl, a village boy near Lake Lucerne, through one Swiss year: the end-of-school festival, a summer making cheese on the mountain pasture, stories of William Tell, a glacier crossing, St. Nicholas night, and a spring pilgrimage to Einsiedeln and Zurich. Each day you read a short section aloud, your child narrates it, finds the places on a map of Switzerland, and talks about what has changed since 1903. It suits siblings together in grades 2–5, and the full text is free online.",
+  "includes": [
+    "13 lessons in 5 units, each one short read-aloud of about 5 to 13 pages",
+    "Link to the exact page where each reading starts in the free Project Gutenberg text",
+    "Narration, map work, and a then-and-now comparison for every lesson",
+    "Comprehension questions with answers",
+    "Parent notes on dated views, legends told as fact, and things that have changed since the book was written"
+  ],
+  "readUrl": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm",
+  "units": [
+    {
+      "title": "Unit 1: Home and Holiday (Chapter I)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Carl's Home and the Great Stove",
+          "steps": [
+            "Read Chapter I, \"Carl's Holiday,\" from the start to Carl going up to bed aloud together (pp. 9–18)",
+            "Narration: describe Carl's home, his family's supper, and the big porcelain stove",
+            "Map work: Find Switzerland, Lake Lucerne, and the city of Lucerne; notice that Switzerland has no coastline",
+            "Then and now: Carl ate black rye bread and cheese nearly every meal and meat only on Sundays. How is that like or unlike your family's meals?"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter I (from p. 9)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_9"
+            }
+          ],
+          "pages": "pp. 9–18",
+          "questions": [
+            "Why did Carl's father come home from Lucerne?",
+            "How did people get to the room upstairs in Carl's house?",
+            "Why didn't Carl get burned lying on top of the stove?"
+          ],
+          "answers": [
+            "Lifting heavy trunks at the hotel had made his back lame, and the village wanted him to take the cows to the mountain pasture",
+            "They climbed on top of the stove and went through a hole in the ceiling",
+            "The fire was built in a furnace in the hall; the stove only held the heat"
+          ]
+        },
+        {
+          "title": "Lesson 2: The School Festival and Pestalozzi",
+          "steps": [
+            "Read Chapter I, from the early-morning start to the end of the chapter aloud together (pp. 18–26)",
+            "Narration: tell about the festival day at Lucerne and what Pestalozzi did for children",
+            "Map work: Trace the route from Carl's village to the lake shore and by steamer across to Lucerne",
+            "Then and now: Swiss children still march in school and town festivals; look up the Swiss flag and compare it with the book's description"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter I (from p. 18)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_18"
+            }
+          ],
+          "pages": "pp. 18–26",
+          "questions": [
+            "What is on the flag of Switzerland?",
+            "Who was Pestalozzi, and how did he want children to learn?",
+            "What game did the children play that is like Blind Man's Buff?"
+          ],
+          "answers": [
+            "A white cross on a red ground",
+            "A Swiss teacher who cared for poor children; he wanted them to learn from real objects, living things, and their own eyes and hands, not just books and whipping",
+            "Blind Cow"
+          ],
+          "notes": "Pestalozzi (1746–1827) was a real educator. Older children might like to compare his idea of learning from real things with Charlotte Mason's or Montessori's."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Summer on the Mountain (Chapters II–III)",
+      "lessons": [
+        {
+          "title": "Lesson 3: Up to the Alpine Pasture",
+          "steps": [
+            "Read Chapter II, \"The Mountain Pasture,\" to the end of the cheese-making aloud together (pp. 27–34)",
+            "Narration: tell how the village took the cows up the mountain and how cheese is made",
+            "Map work: Find the Alps on a relief map; notice how the trees change from beech and chestnut to evergreens to open pasture as you climb",
+            "Then and now: Swiss farmers still move herds to summer pastures (the Alpaufzug) and back down in autumn (the Alpabzug). Look up a photo of cows decorated for the return"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter II (from p. 27)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_27"
+            }
+          ],
+          "pages": "pp. 27–34",
+          "questions": [
+            "Why were rocks lying on the roof of the chalet?",
+            "How was the cheese shared out among the village families in the autumn?",
+            "What flowers grew in the mountain meadows?"
+          ],
+          "answers": [
+            "To keep the roof from blowing off in winter storms",
+            "By the number of cows each family had sent to the pasture",
+            "Alpine roses, harebells, violets, and pansies"
+          ]
+        },
+        {
+          "title": "Lesson 4: Visitors from America",
+          "steps": [
+            "Read Chapter II, from the American visitors to the end of the chapter aloud together (pp. 34–42)",
+            "Narration: tell about Ruth's visit and what she and Carl learned from each other",
+            "Map work: Find Geneva (French-speaking), Lucerne (German-speaking), and the Italian-speaking south (Ticino) on a language map of Switzerland",
+            "Then and now: Switzerland has four national languages today: German, French, Italian, and Romansh. How many can your child find greetings for?"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter II (from p. 34)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_34"
+            }
+          ],
+          "pages": "pp. 34–42",
+          "questions": [
+            "Why did villages of wood-carvers each make only one kind of carving?",
+            "How were Swiss watches made in the villages near Geneva?",
+            "What did Carl give Ruth's family as they left?"
+          ],
+          "answers": [
+            "Making the same thing over and over let them work very quickly and earn more",
+            "Different men each made one part, and the parts were sent to a city factory to be put together",
+            "A bunch of Alpine roses"
+          ],
+          "notes": "Carl's line that his is \"the freest and best\" country is a good chance to talk about loving your own country while respecting others."
+        },
+        {
+          "title": "Lesson 5: The Schoolmaster's Visit",
+          "steps": [
+            "Read Chapter III, \"The Schoolmaster's Visit\" aloud together (pp. 43–50)",
+            "Narration: tell about the monks and dogs of the St. Bernard Pass and what the boys learned about chamois",
+            "Map work: Find the Great St. Bernard Pass between Switzerland and Italy",
+            "Then and now: St. Bernard dogs no longer do mountain rescue; helicopters and avalanche dogs of other breeds do that work now, and the dogs live at a foundation in Martigny"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter III (from p. 43)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_43"
+            }
+          ],
+          "pages": "pp. 43–50",
+          "questions": [
+            "What did the monks of St. Bernard and their dogs do?",
+            "What helps a chamois climb where people cannot?",
+            "What does a chamois herd do while it feeds?"
+          ],
+          "answers": [
+            "They rescued travellers lost in snowstorms on the mountain pass",
+            "An extra \"false hoof\" behind each hoof, a light body, and slim legs",
+            "One chamois stands guard and gives the alarm at any sound"
+          ],
+          "notes": "This chapter uses the old word \"cretin\" for a person with an intellectual disability. Explain that it is now an insult and was linked to a lack of iodine in the diet, which iodized salt has solved."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Heroes and Haymakers (Chapters IV–V)",
+      "lessons": [
+        {
+          "title": "Lesson 6: William Tell and Arnold von Winkelried",
+          "steps": [
+            "Read Chapter IV, \"The Brave Archer\" aloud together (pp. 51–62)",
+            "Narration: retell the story of William Tell and the apple, then the story of Arnold von Winkelried",
+            "Map work: Find Altdorf, the Rütli meadow, and Lake Lucerne, where the Tell story takes place",
+            "Then and now: Switzerland celebrates its founding on August 1 (Swiss National Day), remembering the oath of the three cantons in 1291"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IV (from p. 51)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_51"
+            }
+          ],
+          "pages": "pp. 51–62",
+          "questions": [
+            "Why was William Tell arrested?",
+            "Why did Tell carry a second arrow?",
+            "What did Arnold von Winkelried cry as he ran at the Austrian spears?"
+          ],
+          "answers": [
+            "He would not bow to Gessler's hat on the pole in Altdorf",
+            "To shoot Gessler if the first arrow had hurt his son",
+            "\"Make way for Liberty!\""
+          ],
+          "notes": "Historians think William Tell is a legend, as the schoolmaster admits. The Winkelried story is also told as legend. Both stories include killing; preview them for sensitive listeners."
+        },
+        {
+          "title": "Lesson 7: The Haymakers and the Party",
+          "steps": [
+            "Read Chapter V, \"The Haymakers\" aloud together (pp. 63–75)",
+            "Narration: tell how the mountain haymakers gathered wild hay and how they brought it down in winter",
+            "Map work: Find Mount Pilatus near Lucerne",
+            "Then and now: Wild-hay mowing on steep slopes (Wildheuen) still happens in a few Swiss valleys. What tools would make it safer today?"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V (from p. 63)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_63"
+            }
+          ],
+          "pages": "pp. 63–75",
+          "questions": [
+            "Why did the mowers wear iron spikes on their shoes?",
+            "How was the hay brought down the mountain?",
+            "What does it mean when Pilatus \"wears his hood\"?"
+          ],
+          "answers": [
+            "To keep from slipping on cliffs and steep slopes",
+            "In winter they slid it down the snowy slopes on sledges",
+            "A cloud covers the top, a sign of fine weather"
+          ],
+          "notes": "The tale of Pilate's body in the mountain lake is a folk legend. The chapter also mentions a rifle as a reward; you may want to talk about safety."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Autumn and Winter (Chapters VI–VIII)",
+      "lessons": [
+        {
+          "title": "Lesson 8: Uncle Fritz and the Matterhorn",
+          "steps": [
+            "Read Chapter VI, \"The Marmot,\" through Uncle Fritz's climbing stories aloud together (pp. 76–84)",
+            "Narration: tell how mountain guides climbed the Matterhorn and what happened to Whymper's party",
+            "Map work: Find Zermatt and the Matterhorn on the border with Italy",
+            "Then and now: The Matterhorn was first climbed in 1865; today thousands climb it each year with modern ropes and gear, and a cable car reaches a nearby peak"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VI (from p. 76)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_76"
+            }
+          ],
+          "pages": "pp. 76–84",
+          "questions": [
+            "What tools did the climbers carry?",
+            "Why did Fritz's heart beat fast at the top?",
+            "What happened on the way down after the first climb of the Matterhorn?"
+          ],
+          "answers": [
+            "A long rope tied around each climber, spiked shoes, iron-tipped staffs, and hatchets for cutting steps in ice",
+            "The air was so thin",
+            "A climber slipped, the rope broke, and four men fell to their deaths"
+          ],
+          "notes": "The Whymper story includes the deaths of four climbers. Carl's mother's answer about other kinds of bravery is worth discussing."
+        },
+        {
+          "title": "Lesson 9: The Marmot",
+          "steps": [
+            "Read Chapter VI, from Carl's cough to the end of the chapter aloud together (pp. 84–91)",
+            "Narration: tell how marmots live and spend the winter",
+            "Map work: Look at a map of Alpine habitats and find where marmots live, near the snow line",
+            "Then and now: Marmot fat was an old folk cure; today whooping cough is prevented with a vaccine. Talk about how medicine has changed"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VI (from p. 84)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_84"
+            }
+          ],
+          "pages": "pp. 84–91",
+          "questions": [
+            "How does a marmot survive the long winter?",
+            "Why do some marmots have bare backs?",
+            "How do marmots stay safe while they feed?"
+          ],
+          "answers": [
+            "It sleeps in its burrow for six to eight months, barely breathing, living on its stored fat",
+            "The hair rubs off on the low roof of the burrow",
+            "One stands guard and whistles an alarm"
+          ],
+          "notes": "Uncle Fritz describes hunting and killing marmots. A good nature-study follow-up is a short video of Alpine marmots whistling."
+        },
+        {
+          "title": "Lesson 10: Glacier and Avalanche",
+          "steps": [
+            "Read Chapter VII, \"Glacier and Avalanche\" aloud together (pp. 92–104)",
+            "Narration: tell how a glacier forms and moves, and what Marie told Carl about avalanches",
+            "Map work: Find the Aletsch Glacier, the largest in the Alps",
+            "Then and now: Swiss glaciers have shrunk a great deal since 1903 as the climate has warmed; compare an old and a new photo of the same glacier"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII (from p. 92)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_92"
+            }
+          ],
+          "pages": "pp. 92–104",
+          "questions": [
+            "How is a glacier made?",
+            "Why did Fritz hold on to Carl at the crevasse?",
+            "What can start an avalanche, according to Marie?"
+          ],
+          "answers": [
+            "Snow piles up high in the mountains all year, turns to ice under its own weight, and slowly slides downhill",
+            "He had promised Carl's mother to keep him safe, and a slip into the crevasse would be dangerous",
+            "Even the crack of a whip can start dry winter snow sliding"
+          ],
+          "notes": "Try a simple model: press snow or crushed ice into a pan and tilt it to show how a glacier creeps."
+        },
+        {
+          "title": "Lesson 11: Santa Claus Night",
+          "steps": [
+            "Read Chapter VIII, \"Santa Claus Night\" aloud together (pp. 105–109)",
+            "Narration: tell how Carl's village kept St. Nicholas Day",
+            "Map work: Mark where Carl lives and compare with where your family lives; how far apart are your two Decembers?",
+            "Then and now: Swiss families still celebrate Samichlaus on December 6, often with a helper called Schmutzli. How does your family celebrate in December?"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VIII (from p. 105)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_105"
+            }
+          ],
+          "pages": "pp. 105–109",
+          "questions": [
+            "When did Carl's village have its Christmas tree and presents?",
+            "What did Santa Claus's servant carry?",
+            "What present had Carl hoped for?"
+          ],
+          "answers": [
+            "On St. Nicholas (Saint Claus) Day, two weeks before Christmas",
+            "A broom",
+            "A rifle of his own"
+          ],
+          "notes": "Santa's dark-faced helper (the Swiss Schmutzli) is described as \"black as soot\"; today he is usually shown in a brown robe. Talk about how traditions change."
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Spring Pilgrimage (Chapter IX)",
+      "lessons": [
+        {
+          "title": "Lesson 12: The Abbey of Einsiedeln",
+          "steps": [
+            "Read Chapter IX, \"The Wonderful Abbey,\" to the visit inside the church aloud together (pp. 110–119)",
+            "Narration: retell the story of Meinrad and his ravens, and describe the pilgrimage",
+            "Map work: Find Einsiedeln, the Lake of Zurich, and Zurich",
+            "Then and now: Einsiedeln Abbey still welcomes pilgrims; the Way of St. James walking route passes through it"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IX (from p. 110)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_110"
+            }
+          ],
+          "pages": "pp. 110–119",
+          "questions": [
+            "Who was Meinrad?",
+            "How did the ravens help catch Meinrad's murderers?",
+            "Why were so many people walking to Einsiedeln?"
+          ],
+          "answers": [
+            "A holy man who lived as a hermit in the forest over a thousand years ago",
+            "They followed the robbers to an inn and cried at the windows until the men confessed",
+            "It was a pilgrimage at Easter; many hoped to be blessed or healed"
+          ],
+          "notes": "The angel story and healing hopes are told as Catholic legend; Carl believes them, and the author says others call them legends. Share your own family's view."
+        },
+        {
+          "title": "Lesson 13: Zurich and the Lake-Dwellers",
+          "steps": [
+            "Read Chapter IX, from the fountain to the end of the book aloud together (pp. 119–125)",
+            "Narration: tell what Carl saw in Zurich and what he knew about the lake-dwellers",
+            "Map work: Find Lake Zurich again and mark the places from the whole book on one map of Switzerland",
+            "Then and now: The prehistoric pile dwellings around the Alps are now a UNESCO World Heritage Site. Look up a picture of a rebuilt lake village"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IX (from p. 119)",
+              "url": "https://gutenberg.pglaf.org/4/3/6/3/43639/43639-h/43639-h.htm#Page_119"
+            }
+          ],
+          "pages": "pp. 119–125",
+          "questions": [
+            "What business kept so many people busy in Zurich?",
+            "How do we know people once lived in houses on the lakes?",
+            "What did the lake-dwellers eat and make?"
+          ],
+          "answers": [
+            "Spinning, weaving, and dyeing silk",
+            "Rows of old piles were found under the water, with tools and household things between them",
+            "Fish, deer, and bread from grain; they kept animals, spun flax, and wove cloth"
+          ],
+          "notes": "Finish with a narration of Carl's whole year, or draw a map of his journeys."
+        }
+      ]
+    }
+  ]
+}

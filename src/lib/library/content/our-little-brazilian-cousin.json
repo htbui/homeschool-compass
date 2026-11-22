@@ -1,0 +1,378 @@
+{
+  "key": "our-little-brazilian-cousin",
+  "seller": "Mary F. Nixon-Roulet",
+  "title": "Our Little Brazilian Cousin",
+  "sourceTitle": "Our Little Brazilian Cousin",
+  "author": "Mary F. Nixon-Roulet",
+  "year": 1907,
+  "sourceUrl": "https://www.gutenberg.org/ebooks/45750",
+  "readUrl": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "Project Gutenberg eBook #45750, \"Our Little Brazilian Cousin\". The scanned title-page verso reads \"Copyright, 1907, By L. C. Page & Company (INCORPORATED)\" (L. C. Page & Company, Boston), so the book was published before 1930 and is in the public domain in the USA. www.gutenberg.org returned HTTP 503 from our machine on 2026-11-20, so readUrl and every lesson link point to the same Project Gutenberg HTML file on PGLAF's official mirror (https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm), checked 2026-11-20 (HTTP 200, and every #Page_ anchor used exists in the file). sourceUrl stays the canonical gutenberg.org ebook page. No text is reproduced; Freerange wrote the summaries, steps, questions and answers. No Project Gutenberg trademark or license text is used. The digitized edition is the Sixth Impression, February 1922, which adds a short introduction; also published before 1930.",
+  "subjects": [
+    "geography",
+    "reading",
+    "history"
+  ],
+  "gradeMin": 2,
+  "gradeMax": 5,
+  "philosophies": [
+    "charlotte_mason",
+    "unit_study"
+  ],
+  "lessonsPerWeek": 2,
+  "minutesPerLesson": 30,
+  "parentInvolvement": "high",
+  "familyStyle": true,
+  "cover": "\ud83e\udd9c",
+  "color": "#2E8B57",
+  "description": "Mary F. Nixon-Roulet's 1907 \"Little Cousin\" read-aloud follows Affonzo and his sister Lola from their rubber plantation on the Amazon down the coast to Rio de Janeiro, a coffee plantation in S\u00e3o Paulo, and the Falls of Iguazu, with their North American cousin Maria along for the ride. Each sitting you read one chapter aloud, your child narrates it, traces the journey on a map, and compares Brazil in 1907 with Brazil today. Parent notes flag the book's racist language about Black and Indigenous Brazilians and fill in the history it leaves out. The full text is free online.",
+  "includes": [
+    "12 lessons in 3 units, one chapter per lesson",
+    "Link to the page where each chapter starts in the free full text",
+    "Narration, map work, and a then-and-now comparison every lesson",
+    "Nature and science extras: toucans and ocelots, rubber, Brazil nuts, coffee from tree to cup",
+    "Comprehension questions with answers",
+    "Parent notes on the book's racist passages, slavery, and Indigenous Brazil"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: The Amazon (Chapters 1\u20135)",
+      "lessons": [
+        {
+          "title": "Chapter 1: A Quiet Siesta",
+          "steps": [
+            "Read Chapter I, \"A Quiet Siesta,\" aloud together (see the note first)",
+            "Narration: tell how Affonzo's quiet afternoon turned into a crash",
+            "Map work: find Brazil, the Amazon River, and the city the book calls Para (today Bel\u00e9m), near the river's mouth",
+            "List the fruits growing in Affonzo's garden and star the ones you have tasted",
+            "Then and now: Bel\u00e9m is now a city of more than a million people"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 1)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_1"
+            }
+          ],
+          "pages": "pp. 1\u201310",
+          "questions": [
+            "What is a siesta, and why do people in hot places take one?",
+            "Why did Affonzo climb the banana tree?",
+            "What did Affonzo land on when the branch broke?"
+          ],
+          "answers": [
+            "A rest in the middle of the day, during the hottest hours",
+            "He was hungry and the bananas looked too good to wait for",
+            "His uncle Prudente's shoulders, and then both fell onto the American watermelon"
+          ],
+          "notes": "Published 1907. Early in this chapter the author describes Joachim, a Black man whose mother had been enslaved by the family, as being \"just like a faithful black dog.\" That is a racist comparison; skip the sentence or stop and talk about why it is wrong. Brazil was the last country in the Americas to end slavery, in 1888. The book also uses the old word \"negro\"; today we say Black or Afro-Brazilian."
+        },
+        {
+          "title": "Chapter 2: In the Forest",
+          "steps": [
+            "Read Chapter II, \"In the Forest,\" aloud together",
+            "Narration: tell about the hunt and the danger in the old stone ruin",
+            "Nature study: look up a toucan, an ocelot, and a jararaca; draw one in a rainforest journal",
+            "Then and now: ocelots and many forest animals are now protected, and the Amazon rainforest is the subject of worldwide efforts to save it"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 11)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_11"
+            }
+          ],
+          "pages": "pp. 11\u201319",
+          "questions": [
+            "How did the toucan get its name?",
+            "What crawled across Affonzo while he slept?",
+            "Who saved Affonzo's life?"
+          ],
+          "answers": [
+            "From its cry, which sounds like \"Toucano! Toucano!\"",
+            "A jararaca, a poisonous snake about six feet long",
+            "Joachim, who killed the snake with his blade"
+          ],
+          "notes": "The family hunts toucans, monkeys, and an ocelot for food and sport, and they eat the monkey; sensitive listeners may want warning. The book calls Joachim \"the black\" throughout; talk about how he is shown as a person only in relation to serving the family."
+        },
+        {
+          "title": "Chapter 3: A Tropical Storm",
+          "steps": [
+            "Read Chapter III, \"A Tropical Storm,\" aloud together",
+            "Narration: retell Vicente's legend of the Gilded Man",
+            "Science: crack a Brazil nut (or look at a picture of the pod) and talk about how the nuts grow",
+            "Map work: El Dorado really comes from the Muisca people near Lake Guatavita in Colombia; find it on a map of South America"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 20)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_20"
+            }
+          ],
+          "pages": "pp. 20\u201332",
+          "questions": [
+            "How do Brazil nuts grow?",
+            "What did the Gilded Man do each year?",
+            "Why was the last Gilded Man punished?"
+          ],
+          "answers": [
+            "In hard shells like coconuts at the top of very tall trees, about fifteen to twenty nuts in each",
+            "He covered himself in gum and gold dust and washed it off in the river as an offering for his village",
+            "He loved gold and secretly kept some of it, so the spirits let enemies destroy his village"
+          ],
+          "notes": "Vicente is a respected character, but the author still describes Indigenous people from an outsider's view, and the book's preface says some are \"not yet all civilized.\" Note that the many Indigenous nations of Brazil had their own ways of life long before the Portuguese came."
+        },
+        {
+          "title": "Chapter 4: Along the Amazon",
+          "steps": [
+            "Read Chapter IV, \"Along the Amazon,\" aloud together",
+            "Narration: explain, step by step, how Vicente turned tree sap into a ball of rubber",
+            "Science: stretch a rubber band and an eraser; both may come from rubber-tree latex",
+            "Map work: trace the Amazon from the Andes to the Atlantic and find Manaus (the book's Ma\u00f1aos)"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 33)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_33"
+            }
+          ],
+          "pages": "pp. 33\u201343",
+          "questions": [
+            "How is rubber sap collected?",
+            "How did Vicente turn the liquid into rubber?",
+            "How did the Amazon River get its name?"
+          ],
+          "answers": [
+            "A cut is made in the bark and a cup is fastened below it with damp clay to catch the creamy sap",
+            "He dipped a paddle in it and dried it over smoke, again and again, until it was thick",
+            "The explorer Orellana met a tribe whose women fought beside the men, like the Amazons of Greek legend"
+          ],
+          "notes": "The rubber boom made some families rich, but many rubber tappers, especially Indigenous workers, were badly mistreated. The book tells only the happy side. The uprising the father mentions is probably the Cabanagem revolt of 1835."
+        },
+        {
+          "title": "Chapter 5: A Visit to Grandmamma's",
+          "steps": [
+            "Read Chapter V, \"A Visit to Grandmamma's,\" aloud together",
+            "Narration: tell about the trip to Para and the party in grandmother's garden",
+            "Play \"Dona Sancha\" with siblings or friends, the way the book describes",
+            "Poetry: read the English version of Lola's song in the footnote; it is from \"Song of Exile\" by Gon\u00e7alves Dias, a poem every Brazilian child knows"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 44)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_44"
+            }
+          ],
+          "pages": "pp. 44\u201351",
+          "questions": [
+            "What does Lola's song say about Brazil?",
+            "How is \"Dona Sancha\" played?",
+            "What treats did the children eat at the fountain?"
+          ],
+          "answers": [
+            "That her country has palm trees where the sabi\u00e1 sings, more stars in the sky, more flowers, and more life and love",
+            "A blindfolded child stands in the middle while the others circle and sing; then everyone grabs a partner, and the one left over goes in the middle",
+            "Doces (preserves), cocada (coconut sweets), and sweet cakes"
+          ],
+          "notes": "The juggler Christovao is described as \"an old white-haired negro who had once been a slave.\""
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Down the Coast to Rio (Chapters 6\u20138)",
+      "lessons": [
+        {
+          "title": "Chapter 6: En Route to Rio",
+          "steps": [
+            "Read Chapter VI, \"En Route to Rio,\" aloud together",
+            "Narration: tell what the children saw at Pernambuco (Recife) and Bahia (Salvador)",
+            "Map work: trace the steamer's route down the coast from Bel\u00e9m to Recife, Salvador, and Rio de Janeiro",
+            "History: find Palmares in Alagoas, the free community built by people who escaped slavery, and learn about its leader Zumbi; November 20 is Black Consciousness Day in Brazil"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 52)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_52"
+            }
+          ],
+          "pages": "pp. 52\u201365",
+          "questions": [
+            "Why is Recife called the Venice of America?",
+            "Who held northeast Brazil until the Portuguese drove them out in 1654?",
+            "What is tapioca made from?"
+          ],
+          "answers": [
+            "It has many canals and waterways, like Venice",
+            "The Dutch",
+            "Manioc (cassava) root"
+          ],
+          "notes": "The father says the settlers \"could not get any one to work for them, so they brought black people from Africa.\" That hides the truth: the Portuguese enslaved Indigenous people and brought millions of enslaved Africans, more than to any other country, and abolition came only after long resistance by enslaved people and abolitionists."
+        },
+        {
+          "title": "Chapter 7: In the Capital",
+          "steps": [
+            "Read Chapter VII, \"In the Capital,\" aloud together",
+            "Narration: describe the harbour of Rio and the Botanical Garden",
+            "Look at a photo of Sugar Loaf Mountain and Guanabara Bay and compare it with the book's description",
+            "Then and now: Rio was Brazil's capital in 1907; the capital moved to the new city of Bras\u00edlia in 1960"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 66)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_66"
+            }
+          ],
+          "pages": "pp. 66\u201377",
+          "questions": [
+            "Why was the city named \"Rio\" (river)?",
+            "What did the statue of Dom Pedro I show him shouting?",
+            "How tall are the royal palms in the garden's avenue?"
+          ],
+          "answers": [
+            "The bay's entrance is so narrow that the discoverer thought it was a river",
+            "\"Independence or death\"",
+            "About a hundred feet tall"
+          ]
+        },
+        {
+          "title": "Chapter 8: A Gala Day in Rio",
+          "steps": [
+            "Read Chapter VIII, \"A Gala Day in Rio,\" aloud together",
+            "Narration: tell why Brazil had a president instead of an emperor, and about the trip up Corcovado",
+            "Timeline: add Brazil's independence (1822), the end of slavery (1888), and the republic (1889)",
+            "Then and now: the giant Christ the Redeemer statue now stands on top of Corcovado; it was finished in 1931, long after this book"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 78)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_78"
+            }
+          ],
+          "pages": "pp. 78\u201390",
+          "questions": [
+            "Why did Brazil become a republic, according to Uncle Hilario?",
+            "Where did Rio's drinking water come from?",
+            "What is a person from Rio called?"
+          ],
+          "answers": [
+            "Some Brazilians wanted a republic like the United States, and many feared the emperor's heir would be a poor ruler",
+            "From the Carioca stream, carried into the city by a stone aqueduct about four miles long",
+            "A Carioca"
+          ],
+          "notes": "Affonzo teases Maria about U.S. presidents being shot; it is a quick, sharp joke, and you may want to explain who the assassinated presidents were."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Coffee Country and the Great Falls (Chapters 9\u201312)",
+      "lessons": [
+        {
+          "title": "Chapter 9: The Coffee Plantation",
+          "steps": [
+            "Read Chapter IX, \"The Coffee Plantation,\" aloud together",
+            "Narration: tell what the children learned about S\u00e3o Paulo and how coffee grows",
+            "Science: look at a coffee bean, or a picture of the red coffee cherry, and find the two seeds inside",
+            "Then and now: Brazil is still the world's largest coffee grower; S\u00e3o Paulo is now one of the biggest cities on Earth"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 91)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_91"
+            }
+          ],
+          "pages": "pp. 91\u2013100",
+          "questions": [
+            "How long does a coffee tree take to bear fruit?",
+            "What colour is the ripe coffee fruit?",
+            "Who did the harvest work on the plantation?"
+          ],
+          "answers": [
+            "Three to five years",
+            "Bright red",
+            "Black Brazilian and Italian immigrant families, men, women, and children"
+          ],
+          "notes": "The uncle uses a racial slur (\"pickaninny\") once near the end of the chapter; skip it when reading aloud."
+        },
+        {
+          "title": "Chapter 10: A Treat in Prospect",
+          "steps": [
+            "Read Chapter X, \"A Treat in Prospect,\" aloud together",
+            "Narration: tell the journey of coffee from tree to ship",
+            "Make a flow chart: picked, pulped, dried in the sun, hulled, sorted, bagged, shipped",
+            "Map work: find Santos, S\u00e3o Paulo's port, and the point where Brazil, Argentina, and Paraguay meet"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 101)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_101"
+            }
+          ],
+          "pages": "pp. 101\u2013110",
+          "questions": [
+            "What happens to the coffee seeds after the pulp is removed?",
+            "From which port does the coffee sail?",
+            "Where are the Falls of Iguazu?"
+          ],
+          "answers": [
+            "They are spread on a sunny terrace and raked for several weeks until dry, then rolled to blow away the chaff, sorted, and bagged",
+            "Santos",
+            "Where the Iguazu and Paran\u00e1 rivers join, at the meeting of Brazil, Paraguay, and Argentina"
+          ]
+        },
+        {
+          "title": "Chapter 11: The Falls of Iguazu",
+          "steps": [
+            "Read Chapter XI, \"The Falls of Iguazu,\" aloud together",
+            "Narration: describe the falls, and tell how Maria got lost and found",
+            "Compare Iguazu and Niagara using the numbers in the book; look at photos of both",
+            "Safety talk: Maria stayed in one place when she was lost. Practise what your family would do if someone got lost on a hike"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 111)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_111"
+            }
+          ],
+          "pages": "pp. 111\u2013121",
+          "questions": [
+            "How did Uncle Juan say Iguazu and Niagara differ?",
+            "What did Maria do when she was lost?",
+            "Who led Maria back to camp?"
+          ],
+          "answers": [
+            "Niagara makes one high leap and is surrounded by parks and cities; Iguazu falls in broken stages but is much wider and wild",
+            "She sat still and waited instead of wandering farther away",
+            "Guacha, a young Indigenous girl with a pet cockatoo"
+          ],
+          "notes": "Iguazu is now protected in national parks in both Brazil and Argentina and is a UNESCO World Heritage Site. The mission ruins at San Ignacio are on the Argentine side."
+        },
+        {
+          "title": "Chapter 12: Guacha",
+          "steps": [
+            "Read Chapter XII, \"Guacha,\" aloud together",
+            "Narration: tell how the trip ended and what happened to Guacha",
+            "Talk about it: the book treats Guacha's going away with the family as a happy ending. How might Guacha have felt leaving her forest home and the people who cared for her?",
+            "Make a final \"Brazil\" page: a map with Bel\u00e9m, Rio, S\u00e3o Paulo, and Iguazu, and one thing you learned in each place"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 122)",
+              "url": "https://gutenberg.pglaf.org/4/5/7/5/45750/45750-h/45750-h.htm#Page_122"
+            }
+          ],
+          "pages": "pp. 122\u2013127",
+          "questions": [
+            "What does the name Guacha mean?",
+            "Why does Maria say Guacha is her only real \"Little Brazilian Cousin\"?"
+          ],
+          "answers": [
+            "A lamb without a mother; she was an orphan",
+            "It is a joke: the others are her actual cousins, so Guacha is the one who fits the book's title"
+          ],
+          "notes": "Today Brazil is home to more than 300 Indigenous peoples speaking over 270 languages. A modern picture book or video about an Amazon people is a good companion to this chapter."
+        }
+      ]
+    }
+  ]
+}

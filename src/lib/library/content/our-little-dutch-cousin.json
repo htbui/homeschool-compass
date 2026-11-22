@@ -1,0 +1,382 @@
+{
+  "key": "our-little-dutch-cousin",
+  "seller": "Blanche McManus",
+  "title": "Our Little Dutch Cousin",
+  "sourceTitle": "Our Little Dutch Cousin",
+  "author": "Blanche McManus",
+  "year": 1906,
+  "sourceUrl": "https://www.gutenberg.org/ebooks/42203",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "Project Gutenberg eBook #42203. Title-page verso in the transcription reads \"Copyright, 1906 By L. C. Page & Company (INCORPORATED)\", so the book was published in the USA in 1906 and is in the public domain there (published before 1930). Blanche McManus's book carries no other license or restriction. www.gutenberg.org returned HTTP 503 (Retry-After) from our machine on 2026-11-20, so readUrl and every lesson link point to the same HTML file on gutenberg.pglaf.org, the Project Gutenberg Literary Archive Foundation's official mirror (checked 2026-11-20: every link returns 200 and every #Page_N anchor exists in the file; the mirror's robots.txt is absent, 404). No Project Gutenberg trademark or logo is used, and no text is reproduced: lessons use chapter titles, page numbers, and Freerange's own steps, questions, and answers.",
+  "attribution": "“Our Little Dutch Cousin” by Blanche McManus (L. C. Page & Company, 1906), in the public domain in the USA. Free full text: https://www.gutenberg.org/ebooks/42203 (mirror: https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm). Lesson plan organized by Freerange, with original steps, questions, and answers; not affiliated with or endorsed by Project Gutenberg.",
+  "subjects": [
+    "geography",
+    "history",
+    "reading"
+  ],
+  "gradeMin": 2,
+  "gradeMax": 5,
+  "philosophies": [
+    "charlotte_mason",
+    "unit_study"
+  ],
+  "lessonsPerWeek": 3,
+  "minutesPerLesson": 25,
+  "parentInvolvement": "high",
+  "familyStyle": true,
+  "cover": "🌷",
+  "color": "#E67E22",
+  "description": "Blanche McManus's 1906 read-aloud visits the twins Pieter and Wilhelmina on their father's tulip farm near Haarlem, just as their American cousin Theodore arrives from New York. Together they see dikes and windmills, storks and dog carts, a Kermis fair in Rotterdam, the Pilgrims' church at Delfshaven, The Hague, Amsterdam's canals, and the cheese market at Alkmaar. Each day you read a short section aloud, your child narrates it, follows the trip on a map of the Netherlands, and compares 1906 with today. It suits siblings together in grades 2–5, and the full text is free online.",
+  "includes": [
+    "12 lessons in 4 units, each one short read-aloud of about 5 to 13 pages",
+    "Link to the exact page where each reading starts in the free Project Gutenberg text",
+    "Narration, map work, and a then-and-now comparison for every lesson",
+    "Comprehension questions with answers",
+    "Parent notes on dated views, legends told as fact, and things that have changed since the book was written"
+  ],
+  "readUrl": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm",
+  "units": [
+    {
+      "title": "Unit 1: Pieter and Wilhelmina (Chapters I–II)",
+      "lessons": [
+        {
+          "title": "Lesson 1: Wedding Sweets and a Dutch Home",
+          "steps": [
+            "Read Chapter I, \"Pieter and Wilhelmina,\" to the kitchen aloud together (pp. 1–11)",
+            "Narration: describe the twins' home: the show-beds, Delft tiles, brass, and the gate on a bridge",
+            "Map work: Find the Netherlands (Holland), the North Sea, and Haarlem",
+            "Then and now: Few Dutch families wear wooden shoes or keep show-beds today, but clogs are still made and sold. What do you keep for best in your home?"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter I (from p. 1)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_1"
+            }
+          ],
+          "pages": "pp. 1–11",
+          "questions": [
+            "What did the bride throw to the children?",
+            "Why did the twins leave their shoes on the steps?",
+            "What told the neighbours a new baby boy had been born?"
+          ],
+          "answers": [
+            "Candies called suikers",
+            "Dutch people never bring dirty shoes into the house",
+            "A red pincushion hung beside the front door"
+          ]
+        },
+        {
+          "title": "Lesson 2: Tulips and the Great Merchant",
+          "steps": [
+            "Read Chapter I, from the best china to the end of the chapter aloud together (pp. 11–22)",
+            "Narration: tell about the tulip gardens and the time all Holland went crazy over tulips",
+            "Map work: Find Haarlem and Leiden, where the main tulip fields are, and Amsterdam",
+            "Then and now: The Netherlands still grows most of the world's tulip bulbs; look up photos of the bulb fields in bloom"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter I (from p. 11)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_11"
+            }
+          ],
+          "pages": "pp. 11–22",
+          "questions": [
+            "What was special about the \"Joost\" tulip?",
+            "What happened in the tulip craze three hundred years before?",
+            "How was Mynheer Joost dressed, compared with the city merchant?"
+          ],
+          "answers": [
+            "It was nearly black with a tiny red tip, and only Mynheer Joost knew how to grow it",
+            "People sold houses and land to buy bulbs for huge prices, until the government stopped it and prices fell",
+            "In old country dress: baggy velvet knee trousers, silver buttons and buckle, a tall cap, and wooden shoes; the merchant wore a black suit and silk hat"
+          ],
+          "notes": "The tulip craze (\"tulip mania\") happened in the 1630s. Adults smoke cigars and drink brandied cherries in this book."
+        },
+        {
+          "title": "Lesson 3: The American Cousin",
+          "steps": [
+            "Read Chapter II, \"The American Cousin\" aloud together (pp. 23–33)",
+            "Narration: tell how the family got ready for Theodore and how he arrived",
+            "Map work: Trace Theodore's voyage from New York to Rotterdam across the Atlantic",
+            "Then and now: Dutch schoolchildren still learn English and often German or French. What other languages do you hear where you live?"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter II (from p. 23)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_23"
+            }
+          ],
+          "pages": "pp. 23–33",
+          "questions": [
+            "What languages did Dutch children learn at school?",
+            "Why was Theodore related to the Joost family?",
+            "How did Dutch children collect Easter eggs?"
+          ],
+          "answers": [
+            "English, French, and German",
+            "A great-great-grand-uncle of Mynheer Joost had settled on Manhattan long ago, and Theodore descends from him",
+            "They went from house to house with poles of evergreen and flowers, singing and begging for eggs"
+          ],
+          "notes": "New York began as the Dutch colony of New Amsterdam; Harlem and Brooklyn have Dutch names."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: The Land of Dikes and Windmills (Chapter III)",
+      "lessons": [
+        {
+          "title": "Lesson 4: Villas and Storks",
+          "steps": [
+            "Read Chapter III, \"The Land of Dikes and Windmills,\" to the ships in the meadow aloud together (pp. 34–42)",
+            "Narration: describe Mynheer Van der Veer's villa and garden, and why storks are welcome",
+            "Map work: Follow the walk from the bulb fields to Haarlem",
+            "Then and now: White storks almost vanished from the Netherlands in the 1980s and have come back thanks to protection and nest platforms"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter III (from p. 34)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_34"
+            }
+          ],
+          "pages": "pp. 34–42",
+          "questions": [
+            "What was on top of the villa's gable?",
+            "Why do Dutch people build platforms on chimneys?",
+            "What did the motto \"Buiten Zorg\" mean?"
+          ],
+          "answers": [
+            "A china cat with its back up",
+            "So storks will nest there, which is thought to bring good luck",
+            "Without a Care"
+          ]
+        },
+        {
+          "title": "Lesson 5: Dikes, Polders, and Windmills",
+          "steps": [
+            "Read Chapter III, from the ships in the meadow to the Leyden story aloud together (pp. 42–47)",
+            "Narration: explain how the Dutch made dry land from marsh and sea",
+            "Map work: Find the Zuyder Zee on an old map and the IJsselmeer and Flevoland on a modern one",
+            "Then and now: The plan to fill in the Zuyder Zee came true: the Afsluitdijk was finished in 1932 and new land became the province of Flevoland"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter III (from p. 42)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_42"
+            }
+          ],
+          "pages": "pp. 42–47",
+          "questions": [
+            "Why could Theodore see ships sailing over a meadow?",
+            "What is a polder?",
+            "What were many windmills used for?"
+          ],
+          "answers": [
+            "The canal was higher than the land around it",
+            "Low land reclaimed from water, lying between dikes",
+            "Pumping water off the land into the canals"
+          ],
+          "notes": "Hands-on: build a sand dike in a tray, add water to one side, and see where it leaks. Pumps now do the windmills' old job, though many mills are kept working."
+        },
+        {
+          "title": "Lesson 6: Cleaning Day, Dog Carts, and Haarlem",
+          "steps": [
+            "Read Chapter III, from the bucket of water to the end of the chapter aloud together (pp. 47–52)",
+            "Narration: tell what Theodore saw on Saturday cleaning day and in Haarlem",
+            "Map work: Find Haarlem's Grote Markt and its great church on a city map",
+            "Then and now: Dog carts were common in Holland then; the Netherlands banned them in 1962. Why might that be?"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter III (from p. 47)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_47"
+            }
+          ],
+          "pages": "pp. 47–52",
+          "questions": [
+            "What did the sign \"Water and Fire to Sell\" mean?",
+            "What pulled the vegetable and milk carts?",
+            "What stands in a Dutch town's great market-place?"
+          ],
+          "answers": [
+            "Poor people could buy boiling water and a hot piece of peat to cook their dinner cheaply",
+            "Dogs",
+            "The great church and the town hall"
+          ],
+          "notes": "The author's line about Dutch women always washing is a gentle stereotype; ask what really explains it (lots of water, damp climate, pride in a tidy home)."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Fair and Bicycle Trip (Chapters IV–V)",
+      "lessons": [
+        {
+          "title": "Lesson 7: The Kermis",
+          "steps": [
+            "Read Chapter IV, \"The Kermis\" aloud together (pp. 53–62)",
+            "Narration: tell about the fair: the costumes, the cakes, and the games",
+            "Map work: Find Rotterdam and the province of Zeeland (Zealand), where the girls with high sleeves came from",
+            "Then and now: Make poffertjes (little Dutch pancakes) together, or look up a modern Dutch fair (kermis)"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IV (from p. 53)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_53"
+            }
+          ],
+          "pages": "pp. 53–62",
+          "questions": [
+            "What are poffertjes?",
+            "How do you eat an ellekoek?",
+            "How did Theodore escape the dancing line?"
+          ],
+          "answers": [
+            "Little buckwheat pancakes served with butter and sugar",
+            "Two people each start at one end of the long ribbon of cake and eat toward the middle without using their hands",
+            "He vaulted over a short boy's shoulders"
+          ]
+        },
+        {
+          "title": "Lesson 8: Delfshaven and the Barge People",
+          "steps": [
+            "Read Chapter V, \"The Bicycle Ride,\" to leaving the barge aloud together (pp. 63–71)",
+            "Narration: tell about the Pilgrims' church at Delfshaven and the family who lived on a barge",
+            "Map work: Trace the bike ride from Rotterdam through Delfshaven toward Delft",
+            "Then and now: Cycling is still the main way many Dutch people get around; the country has more bicycles than people"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V (from p. 63)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_63"
+            }
+          ],
+          "pages": "pp. 63–71",
+          "questions": [
+            "What happened at Delfshaven long ago?",
+            "Who pulled the barge when there was no wind?",
+            "How did the barge family make their boat feel like a house on land?"
+          ],
+          "answers": [
+            "The Pilgrim Fathers set sail from there for America",
+            "The mother and children, pulling a rope",
+            "A box of tulips, a little garden gate, a shell path, a bird cage, and a china dog"
+          ],
+          "notes": "The father dozes while his wife and children tow; the children in the story say this is unfair. Today barges have engines."
+        },
+        {
+          "title": "Lesson 9: Delft, The Hague, and Leiden",
+          "steps": [
+            "Read Chapter V, from the bells of Delft to the end of the chapter aloud together (pp. 71–80)",
+            "Narration: tell what the cousins saw in Delft, The Hague, Scheveningen, and Leiden",
+            "Map work: Find Delft, The Hague (Den Haag), Scheveningen, and Leiden",
+            "Then and now: Queen Wilhelmina was the young queen in 1906; today the Netherlands has King Willem-Alexander, who lives at Huis ten Bosch"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V (from p. 71)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_71"
+            }
+          ],
+          "pages": "pp. 71–80",
+          "questions": [
+            "What was Delft famous for making?",
+            "How do dunes protect Holland?",
+            "What gift did Leiden choose as a reward for its brave defence against Spain?"
+          ],
+          "answers": [
+            "Blue and white Delftware pottery",
+            "Wind-blown sandbanks form a wall against the sea, held in place by planted grass and shrubs",
+            "A university"
+          ],
+          "notes": "The Pilgrims lived in Leiden for about twelve years before sailing; if you study Thanksgiving, this lesson connects nicely."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Amsterdam and the Cheese Country (Chapter VI)",
+      "lessons": [
+        {
+          "title": "Lesson 10: Amsterdam and the Warehouses",
+          "steps": [
+            "Read Chapter VI, \"Where the Cheeses Come from,\" to the steamboat aloud together (pp. 81–87)",
+            "Narration: tell what the cousins saw at the merchant's warehouse, his house, and the picture gallery",
+            "Map work: Find Amsterdam, then find Java and the islands of Indonesia on a world map",
+            "Then and now: The \"Dutch East Indies\" were colonies taken by force; Indonesia declared independence in 1945. Talk about where coffee and spices came from and who grew them"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VI (from p. 81)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_81"
+            }
+          ],
+          "pages": "pp. 81–87",
+          "questions": [
+            "What came to the warehouse from the East Indies?",
+            "What were the little mirrors outside the windows for?",
+            "Why could Amsterdam boys use the Exchange as a playground for a week?"
+          ],
+          "answers": [
+            "Coffee, sugar, and spices",
+            "To see who was at the front door and watch the street from inside",
+            "As a reward for boys who long ago discovered a Spanish plot against the city"
+          ],
+          "notes": "The book presents the colonies only as a source of riches. The great painters are Rembrandt, Vermeer, and others in what is now the Rijksmuseum; look at a painting together."
+        },
+        {
+          "title": "Lesson 11: Marken and the Windmills of the Zaan",
+          "steps": [
+            "Read Chapter VI, from the steamboat to the inn supper at Alkmaar aloud together (pp. 87–93)",
+            "Narration: describe the people from Marken and the windmills along the Zaan",
+            "Map work: Find Marken, Zaandam, the river Zaan, and Alkmaar",
+            "Then and now: Marken is now joined to the mainland by a dike road, and the Zaanse Schans keeps some of the old working windmills"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VI (from p. 87)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_87"
+            }
+          ],
+          "pages": "pp. 87–93",
+          "questions": [
+            "Why did every family on Marken keep a boat by the door?",
+            "Why were some windmills built on top of buildings?",
+            "What kind of cows gave the milk for Dutch cheese?"
+          ],
+          "answers": [
+            "The island was lower than the water around it, so they needed a way out if the wall broke",
+            "To turn machinery inside the building",
+            "Black and white Holstein cows"
+          ]
+        },
+        {
+          "title": "Lesson 12: The Cheese Market at Alkmaar",
+          "steps": [
+            "Read Chapter VI, from market morning to the end of the book aloud together (pp. 93–98)",
+            "Narration: tell how cheeses were tested, weighed, and loaded, and how Theodore said goodbye",
+            "Map work: Find Edam and Volendam; mark every place from the book on one map of the Netherlands",
+            "Then and now: Alkmaar still holds its cheese market on Friday mornings in spring and summer, with porters in white"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VI (from p. 93)",
+              "url": "https://gutenberg.pglaf.org/4/2/2/0/42203/42203-h/42203-h.htm#Page_93"
+            }
+          ],
+          "pages": "pp. 93–98",
+          "questions": [
+            "How did buyers test a cheese?",
+            "Why were the boys' hands red after tossing cheeses?",
+            "When do Dutch children celebrate St. Nicholas?"
+          ],
+          "answers": [
+            "They cut out a small plug, tasted it, and put it back",
+            "From the red colouring put on the outside to keep the cheeses",
+            "On December 6 (with St. Nicholas Eve on the 5th)"
+          ],
+          "notes": "Finish with a cheese tasting: Edam, Gouda, and a cheese from your own area."
+        }
+      ]
+    }
+  ]
+}
