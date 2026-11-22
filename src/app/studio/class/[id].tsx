@@ -5,16 +5,17 @@ import { View } from 'react-native';
 import { ShareCode } from '@/components/ShareCode';
 import { SwitchRow } from '@/components/SwitchRow';
 import { furthest, MAX_FAMILIES, rosterSummary, studentLabel, type ClassMember, type CoopClass } from '@/lib/coop';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import type { PackageContent } from '@/lib/market';
 import { lessonTotal } from '@/lib/package';
 import { parseCount } from '@/lib/parse';
 import { sameOutline } from '@/lib/planUpdate';
-import { classContent, classRoster, classSettings, endClass, newInviteCode, removeFamily, sendClassUpdate, teachingClasses } from '@/services/coopApi';
+import { classContent, classRoster, classSettings, endClass, newInviteCode, readmitFamily, removedFamilies, removeFamily, sendClassUpdate, teachingClasses } from '@/services/coopApi';
+import type { RemovedFamily } from '@/store/useStudio';
 import { useStudio } from '@/store/useStudio';
 import { Actions, Button, Card, Empty, Field, Progress, Row, Screen, Section, space, Stack, Stat, T, useColors, useConfirm } from '@/ui';
 
-const day = (iso: string) => formatDate(iso.slice(0, 10), { month: 'short', day: 'numeric' });
+const day = (iso: string) => formatDate(localDateKey(iso), { month: 'short', day: 'numeric' });
 
 /** One co-op class: invite code, sending updates, the roster, and settings. */
 export default function CoopClassScreen() {
@@ -22,6 +23,7 @@ export default function CoopClassScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const [cls, setCls] = useState<CoopClass | null | undefined>(undefined);
   const [roster, setRoster] = useState<ClassMember[]>([]);
+  const [removed, setRemoved] = useState<RemovedFamily[]>([]);
   const [content, setContent] = useState<PackageContent | undefined>();
   const pkg = useStudio((s) => s.packages.find((p) => p.id === cls?.packageId));
   const [note, setNote] = useState('');
@@ -34,10 +36,10 @@ export default function CoopClassScreen() {
 
   const fetchAll = useCallback(async () => {
     const found = (await teachingClasses()).find((x) => x.id === id) ?? null;
-    const [r, k] = found ? await Promise.all([classRoster(found), classContent(found.id)]) : [[], undefined];
-    return { found, r, k };
+    const [r, k, x] = found ? await Promise.all([classRoster(found), classContent(found.id), removedFamilies(found)]) : [[], undefined, []];
+    return { found, r, k, x };
   }, [id]);
-  const show = useCallback(({ found, r, k }: Awaited<ReturnType<typeof fetchAll>>) => {
+  const show = useCallback(({ found, r, k, x }: Awaited<ReturnType<typeof fetchAll>>) => {
     setCls(found);
     if (found) {
       setMax(String(found.maxFamilies));
@@ -45,6 +47,7 @@ export default function CoopClassScreen() {
     }
     setRoster(r);
     setContent(k);
+    setRemoved(x);
   }, []);
   const load = useCallback(() => fetchAll().then(show), [fetchAll, show]);
   useEffect(() => {
@@ -160,13 +163,32 @@ export default function CoopClassScreen() {
                     {m.onVersion && m.onVersion < cls.version ? `On version ${m.onVersion} (hasn’t taken version ${cls.version} yet)` : m.onVersion ? `On version ${m.onVersion}` : ''}
                     {furthest(m.progress) ? ` · updated ${day(m.updatedAt)}` : ''}
                   </T>
-                  <Button size="sm" kind="ghost" title="Remove" onPress={() => confirm.ask(`Remove ${m.label} from the class?`, () => run('remove', () => removeFamily(cls, m.familyId)), { confirm: 'Remove', body: 'They keep the plan they have, but stop getting your updates, and you stop seeing their progress.' })} />
+                  <Button size="sm" kind="ghost" title="Remove" onPress={() => confirm.ask(`Remove ${m.label} from the class?`, () => run('remove', () => removeFamily(cls, m.familyId)), { confirm: 'Remove', body: 'They keep the plan they have, but stop getting your updates, and you stop seeing their progress. They can’t rejoin, even with a new code, unless you let them back in.' })} />
                 </Row>
               </Card>
             ))}
           </Stack>
         )}
       </Section>
+
+      {removed.length ? (
+        <Section title="Removed families" subtitle="They can’t rejoin with any invite code until you let them back in.">
+          <Stack>
+            {removed.map((r) => (
+              <Card key={r.familyId}>
+                <Row wrap style={{ justifyContent: 'space-between' }}>
+                  <View style={{ flex: 1, minWidth: 160 }}>
+                    <T v="heading">{r.label}</T>
+                    <T v="caption" muted>removed {day(r.removedAt)}</T>
+                  </View>
+                  <Button size="sm" kind="secondary" title={`Let ${r.label} back in`} loading={busy === `readmit-${r.familyId}`} onPress={() => run(`readmit-${r.familyId}`, () => readmitFamily(cls, r.familyId))} />
+                </Row>
+                <T v="caption" muted>After that, they can join again with the current invite code.</T>
+              </Card>
+            ))}
+          </Stack>
+        </Section>
+      ) : null}
 
       <Section title="Settings">
         <Card>

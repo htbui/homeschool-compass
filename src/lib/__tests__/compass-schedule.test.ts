@@ -18,7 +18,7 @@ import {
   toMinutes,
   weekdayOf,
 } from '../dates';
-import { pacing } from '../pacing';
+import { paceSummary, pacing } from '../pacing';
 import {
   autoStagger,
   bumpTargets,
@@ -382,6 +382,47 @@ describe('pacing', () => {
   it('is done when every lesson is done, with no projected finish', () => {
     const p = pacing({ ...base, lessonsDone: 100 }, at(3));
     expect(p).toMatchObject({ state: 'done', remainingLessons: 0, projectedFinish: undefined });
+  });
+
+  it('past the target end date: keeps the usual pace and projects a new end, never everything in one day (regression)', () => {
+    // 100 lessons over 20 weeks = 5 a week. Over a week past the end (a Monday) with 30 left.
+    const late = addDays(base.targetEndDate, 10);
+    const p = pacing({ ...base, lessonsDone: 70 }, late);
+    expect(p.state).toBe('overdue');
+    expect(p).toMatchObject({ remainingLessons: 30, lessonsPerDay: 1, lessonsPerWeek: 5, remainingSchoolDays: 30 });
+    // 30 school days (6 weeks) from that Monday: the Friday of the 6th week.
+    expect(weekdayOf(late)).toBe(1);
+    expect(p.projectedFinish).toBe(addDays(late, 7 * 5 + 4));
+    const s = paceSummary(base, p);
+    expect(s.lead).toMatch(/^The end date \(.+\) has passed · about 5 lessons a week finishes /);
+    expect(s.details.join(' ')).toMatch(/30 lessons left/);
+    // Extending the end date to the projection makes the pace the usual one again.
+    const extended = pacing({ ...base, lessonsDone: 70, targetEndDate: p.projectedFinish! }, late);
+    expect(extended.state).not.toBe('overdue');
+    expect(extended.lessonsPerDay).toBe(1);
+  });
+
+  it('on the last day itself the rest is still due (not yet overdue), and the day after it is', () => {
+    const end = base.targetEndDate; // a Friday
+    expect(pacing({ ...base, lessonsDone: 98 }, end).state).not.toBe('overdue');
+    const after = pacing({ ...base, lessonsDone: 98 }, addDays(end, 3));
+    expect(after).toMatchObject({ state: 'overdue', lessonsPerDay: 1, remainingSchoolDays: 2, projectedFinish: addDays(end, 4) });
+  });
+
+  it('past the end with breaks or slow plans: skips break days, and a 1-a-week plan stays 1 a week', () => {
+    const late = addDays(base.targetEndDate, 3);
+    const breaks = new Set(schoolDatesBetween(late, addDays(late, 4), WEEKDAYS));
+    expect(pacing({ ...base, lessonsDone: 99 }, late, breaks).projectedFinish).toBe(addDays(late, 7));
+    const weekly: Curriculum = { ...base, totalLessons: 20, lessonsDone: 15 };
+    const p = pacing(weekly, late);
+    expect(p).toMatchObject({ state: 'overdue', lessonsPerWeek: 1, remainingSchoolDays: 25 });
+  });
+
+  it('past the end with no school days at all: no projected date, and says why', () => {
+    const p = pacing({ ...base, schoolDays: [], lessonsDone: 10 }, addDays(base.targetEndDate, 3));
+    expect(p.state).toBe('overdue');
+    expect(p.projectedFinish).toBeUndefined();
+    expect(paceSummary(base, p).details[0]).toMatch(/no school days/);
   });
 
   it('never divides by zero with no school days', () => {

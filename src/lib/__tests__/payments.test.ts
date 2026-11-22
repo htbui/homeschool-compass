@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { allowedReturn, DEFAULT_RETURN_ORIGINS } from '../../../supabase/functions/create-checkout/returnUrl';
-import { hmacHex, settlementFor, timingSafeEqual, TOLERANCE_SECONDS, verifyStripeSignature } from '../../../supabase/functions/stripe-webhook/stripe';
+import { handleStripeWebhook, hmacHex, settlementFor, timingSafeEqual, TOLERANCE_SECONDS, verifyStripeSignature, type SettleRpc } from '../../../supabase/functions/stripe-webhook/stripe';
 
 // The payment functions' pure helpers (the functions themselves run on Deno).
 
@@ -58,8 +58,16 @@ describe('Stripe events → order settlement', () => {
     expect(settlementFor(JSON.parse(event('checkout.session.expired', { id: 'cs_2', payment_status: 'unpaid' })))).toEqual({ session: 'cs_2', paid: false });
   });
 
+  it('settles delayed payments (bank debits) when they succeed or fail later', () => {
+    // The session completes unpaid first: nothing to settle yet, the order stays pending.
+    expect(settlementFor(JSON.parse(event('checkout.session.completed', { id: 'cs_4', payment_status: 'unpaid' })))).toBeNull();
+    expect(settlementFor(JSON.parse(event('checkout.session.async_payment_succeeded', { id: 'cs_4', payment_status: 'paid' })))).toEqual({ session: 'cs_4', paid: true, delayed: true });
+    expect(settlementFor(JSON.parse(event('checkout.session.async_payment_failed', { id: 'cs_4', payment_status: 'unpaid' })))).toEqual({ session: 'cs_4', paid: false, delayed: true });
+    expect(settlementFor(JSON.parse(event('checkout.session.async_payment_failed', { payment_status: 'unpaid' })))).toBeNull();
+  });
+
   it('ignores every other event and anything without a session id', () => {
-    for (const type of ['payment_intent.succeeded', 'charge.refunded', 'checkout.session.async_payment_failed', '']) expect(settlementFor(JSON.parse(event(type, { id: 'cs_3', payment_status: 'paid' }))), type).toBeNull();
+    for (const type of ['payment_intent.succeeded', 'charge.refunded', 'checkout.session.async_payment_pending', '']) expect(settlementFor(JSON.parse(event(type, { id: 'cs_3', payment_status: 'paid' }))), type).toBeNull();
     expect(settlementFor(JSON.parse(event('checkout.session.completed', { payment_status: 'paid' })))).toBeNull();
     expect(settlementFor(JSON.parse(event('checkout.session.completed', { id: 42, payment_status: 'paid' })))).toBeNull();
     expect(settlementFor({ type: 'checkout.session.expired' })).toBeNull();
@@ -89,5 +97,45 @@ describe('checkout return addresses', () => {
     expect(allowedReturn('http://localhost:8081/market')).toBe(true);
     expect(allowedReturn('exp://192.168.1.5:8081/--/market')).toBe(false);
     expect(allowedReturn('http://localhost:8081/x', ' , ')).toBe(false);
+  });
+});
+
+describe('the webhook handler', () => {
+  const calls: [string, unknown][] = [];
+  const rpc: SettleRpc = async (fn, args) => {
+    calls.push([fn, args]);
+    return { error: null };
+  };
+  const deliver = async (body: string, header?: string) => handleStripeWebhook(body, header ?? (await sign(body)), { secret: SECRET, rpc, nowSeconds: NOW });
+
+  it('routes each signed event to the right settlement', async () => {
+    calls.length = 0;
+    expect(await deliver(event('checkout.session.completed', { id: 'cs_a', payment_status: 'paid' }))).toEqual({ status: 200, body: { received: true } });
+    await deliver(event('checkout.session.completed', { id: 'cs_b', payment_status: 'unpaid' }));
+    await deliver(event('checkout.session.async_payment_succeeded', { id: 'cs_b', payment_status: 'paid' }));
+    await deliver(event('checkout.session.async_payment_failed', { id: 'cs_c', payment_status: 'unpaid' }));
+    await deliver(event('checkout.session.expired', { id: 'cs_d' }));
+    expect(calls).toEqual([
+      ['settle_order', { sid: 'cs_a', paid: true }],
+      ['settle_delayed_payment', { sid: 'cs_b', paid: true }],
+      ['settle_delayed_payment', { sid: 'cs_c', paid: false }],
+      ['settle_order', { sid: 'cs_d', paid: false }],
+    ]);
+  });
+
+  it('settles nothing without a valid signature or a configured secret', async () => {
+    calls.length = 0;
+    const body = event('checkout.session.async_payment_succeeded', { id: 'cs_x', payment_status: 'paid' });
+    expect((await deliver(body, 't=1,v1=deadbeef')).status).toBe(400);
+    expect((await deliver(body, await sign(body, NOW, 'whsec_other'))).status).toBe(400);
+    expect((await handleStripeWebhook(body, await sign(body), { secret: undefined, rpc, nowSeconds: NOW })).status).toBe(503);
+    expect((await deliver('not json')).status).toBe(400);
+    expect(calls).toEqual([]);
+  });
+
+  it('reports a database error so Stripe retries', async () => {
+    const body = event('checkout.session.async_payment_failed', { id: 'cs_e' });
+    const res = await handleStripeWebhook(body, await sign(body), { secret: SECRET, nowSeconds: NOW, rpc: async () => ({ error: { message: 'db down' } }) });
+    expect(res).toEqual({ status: 500, body: { error: 'db down' } });
   });
 });

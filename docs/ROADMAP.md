@@ -18,7 +18,7 @@ _Last updated: 2026-11-21_
 ## P0: Launch blockers (most need a decision or an account from you)
 
 - [ ] **Business email and DNS:** for now, Cloudflare Email Routing forwards admin@, support@, and hello@freerangehomeschooling.com to Gmail (free). Google Workspace waits until launch. Add SPF, DKIM, and DMARC records when sending from the domain.
-- [ ] **Hosted backend:** create the production Supabase project, then share its URL and publishable key. Add the production site addresses to the allowed redirect URLs, so password-reset links work. Apply the migrations and deploy the edge functions (`create-checkout`, `stripe-webhook`, `fetch-page`).
+- [ ] **Hosted backend:** create the production Supabase project, then share its URL and publishable key. Add the production site addresses to the allowed redirect URLs, so password-reset links work. Apply the migrations and deploy the edge functions (`create-checkout`, `stripe-webhook`, `fetch-page`). Every table, function and edge function gets explicit grants (`20261120000104_explicit_grants.sql`, checked by `supabase/tests/grants.test.ts` on a database with default privileges off), so turn **off** "Automatically expose new tables and functions" in the project's Data API settings. New tables must add their own grants. In Stripe, send the webhook `checkout.session.completed`, `checkout.session.expired`, `checkout.session.async_payment_succeeded` and `checkout.session.async_payment_failed`.
 - [ ] **Permanent test links:** host the web app with EAS Hosting (`eas deploy`), and share an Android build anyone can install plus iOS TestFlight. Needs an Expo login. For now there's a temporary Cloudflare link that only works while the dev machine is running.
 - [ ] **Phone builds:** log in to Expo (`! npx eas-cli@latest login`) and run the first EAS builds. iOS also needs an Apple Developer account.
 - [ ] **Payments:** add Stripe keys so buyers can pay for real. Today only demo payments work.
@@ -132,16 +132,6 @@ _New ideas land here, then get a priority._
   - Add right-click to report a message on the web (SC-19), and swipe to mark notifications read (SC-20).
   - On phones, copy invite codes with `expo-clipboard` (SC-13), which needs the next development build; on the web the Copy buttons already work.
   - Check the password-reset email link on a real phone (C-05); it's unit-tested only.
-- **From the Compass and Studio test suites:**
-  - Throttle repeated wrong kid and parent PINs; there's no limit today.
-  - A family removed from a co-op can rejoin with the old code until the teacher makes a new one.
-  - Spreadsheet import should read "30 min" as 30, and themes named "Easy", "Hard", or "Student" clash with column names.
-  - When a curriculum is past its target end date, the pace shows every remaining lesson due in one day.
-- **Marketplace (from the test suite):**
-  - Handle Stripe's `checkout.session.async_payment_succeeded` / `_failed` before turning on delayed payment methods (bank debits); today such an order would stay pending.
-  - A coupon typed in on an order that's already free (a free listing, or a bundle you already own most of) still uses up one of its uses.
-  - Reviews written before a purchase keep "not verified" until the family edits the review; re-derive the badge when the purchase lands.
-  - Purchases sync with the workspace and are also pulled from the server; check that a second device can't record a duplicate expense if it refreshes purchases before the workspace sync arrives.
 
 ---
 
@@ -184,4 +174,13 @@ _New ideas land here, then get a priority._
 - [x] Design review: 95 findings, 13 of them P1, with screenshots and a suggested order (https://claude.ai/artifact/8qLz8ns8mJDs2wsRaxBbDK)
 - [x] Design review fixes: all 95 findings across the shared components, Compass, Marketplace and Studio & Community. A few parts are left over (see the ideas inbox). Every fix has a labelled browser check at phone and desktop sizes, plus unit and server tests where there's logic (`6bf1f36`, `4cc4de9` and the merges before it)
 - [x] Test suite for every area: 533 unit, 191 server, and 16 browser suites at phone and desktop sizes; 92% statement coverage, mapped in docs/TESTING.md. It found and fixed 25 bugs, including kid mode reaching parent screens, connection-request hijacking, coupon overuse, and NC licenses read as CC BY (`91ef5c3`, `69eee3a`, and the Compass suite)
+- [x] Wrong kid and parent PINs are throttled: after 5 wrong tries the pad takes a break (30 s, doubling up to 15 min) with a countdown and kid-friendly words; it survives a reload, and a grown-up can unlock a kid in Settings (`f42a042`)
+- [x] A family the teacher removed from a co-op can't rejoin with any code (old or new) until the teacher lets them back in; families who left on their own still can (`eda79bb`)
+- [x] Spreadsheet import reads "30 min", "1 hr", "1h 30m", "45 minutes" and "1:30" as minutes, and "Theme:" columns named Easy, Hard or Student stay themes (exports use "Theme:") (`b8a8b6e`)
+- [x] A curriculum past its end date keeps its usual pace and shows "Behind schedule — extend the end date to …?" instead of every lesson due in one day (`a9b38e2`)
+- [x] A coupon typed on an order that's already free no longer uses up one of its uses (server-side, race-safe) (`3a6d6c1`)
+- [x] A review written before buying turns "verified purchase" when the purchase lands (trigger on purchases, plus the app's own copy) (`d27be85`)
+- [x] One expense per purchase across devices: the expense is keyed on the purchase id, so a second device refreshing purchases before the workspace sync can't add a duplicate (`58e212d`)
+- [x] Stripe's delayed payments (bank debits): `checkout.session.async_payment_succeeded` unlocks the order and `_failed` cancels it, returns the coupon use, and tells the buyer in the app (`1b24d3a`)
+- [x] Explicit grants for every table and helper function, checked on a database with default privileges off, so production can turn off "Automatically expose new tables and functions" (`2833211`)
 - [x] Roles at sign-up and one-tap switching: family, creator and organizer (any mix) picked at sign-up and changed in Settings; each role has its own tabs and home; a header or sidebar switcher; the device remembers the last role; kid mode stays separate. Organizers get a profile (the Basic tier), programs with a weekly schedule, place or service area, cost, sign-up mode and a suggested subject split, moderated first listings, and a simple Programs browse in Community. Precise badges and credential uploads (private files, moderator review, automatic expiry). Data model for the Resources tab documented in `supabase/migrations/20261120000200_roles_programs.sql` (`e291c8a`, `4d30c93`, `29e57ac`, `e1f390d`, `b5ac9af`)

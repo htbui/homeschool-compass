@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { decode, textOf } from '../html';
-import { parseOutline, parseTable, splitRows } from '../importers';
+import { parseMinutes, parseOutline, parseTable, splitRows } from '../importers';
 import { allLessons, newPackage, type PackageUnit } from '../package';
 import { csvCell, planCsv, planFileName, planHtml } from '../planExport';
 
@@ -191,6 +191,29 @@ describe('spreadsheet import', () => {
     expect(a.questions).toEqual(['Q1', 'Q2', 'Q3']);
     expect(a.answers).toEqual(['', '4']);
     expect(b.answers).toBeUndefined();
+  });
+
+  it('reads written durations in a Minutes cell ("30 min", "1 hr", "1h 30m")', () => {
+    const cells = ['30 min', '1 hr', '1h 30m', '45 minutes', '1 hour 15 min', '1.5 hours', '90 mins', '1:30', '2 hrs', 'about 20 min', '1h30m', '25'];
+    const { units } = parseTable(`Lesson,Minutes\n${cells.map((c, i) => `L${i},${c.includes(',') ? `"${c}"` : c}`).join('\n')}`);
+    expect(allLessons(units).map((l) => l.minutes)).toEqual([30, 60, 90, 45, 75, 90, 90, 90, 120, 20, 90, 25]);
+    expect(parseMinutes('30 min')).toBe(30);
+    // Still only sensible values: too long, zero, negative, or not a duration.
+    for (const bad of ['9 hours', '0 min', '-30 min', 'soon', '30 apples', '1:75', 'half an hour', '']) expect(parseMinutes(bad)).toBeUndefined();
+  });
+
+  it('keeps themes named like levels or the main lesson ("Easy", "Hard", "Student") as themes when marked "Theme:"', () => {
+    const csv = 'Lesson,Steps,Theme: Easy steps,Theme: Hard questions,Theme: Student steps,Theme:Lesson answers,Theme: Lesson questions\nOrbits,Read,Easy-theme step,Hard-theme Q,Student-theme step,A1,Q1';
+    const [l] = allLessons(parseTable(csv).units);
+    expect(l.steps).toEqual(['Read']);
+    expect(l.questions).toEqual([]);
+    expect(l.versions).toBeUndefined();
+    expect(l.themes).toEqual([
+      { theme: 'Easy', steps: ['Easy-theme step'], questions: [] },
+      { theme: 'Hard', steps: [], questions: ['Hard-theme Q'] },
+      { theme: 'Student', steps: ['Student-theme step'], questions: [] },
+      { theme: 'Lesson', steps: [], questions: ['Q1'], answers: ['A1'] },
+    ]);
   });
 
   it('maps level and theme columns to lesson versions', () => {

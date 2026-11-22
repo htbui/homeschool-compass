@@ -7,10 +7,12 @@ import {
   gradeRangeLabel,
   listingIssues,
   matchListing,
+  ownsListing,
   ratingSummary,
   reviewProgress,
   sortListings,
   sortReviews,
+  verifyMyReview,
   withReviews,
   type Listing,
   type Review,
@@ -174,6 +176,19 @@ describe('matching a family', () => {
 });
 
 describe('reviews', () => {
+  it('re-derive "verified purchase" on my own review when the purchase lands after it', () => {
+    const mine = R('r1', { listingId: 'l1' });
+    expect(verifyMyReview(mine, [])).toBe(mine);
+    // A checkout waiting for payment doesn't count; once paid (or free) it does.
+    expect(verifyMyReview(mine, [{ listingId: 'l1', status: 'pending' }]).verified).toBe(false);
+    expect(verifyMyReview(mine, [{ listingId: 'l1', status: 'paid' }]).verified).toBe(true);
+    expect(verifyMyReview(mine, [{ listingId: 'l1', status: 'free' }]).verified).toBe(true);
+    expect(verifyMyReview(mine, [{ listingId: 'other', status: 'paid' }]).verified).toBe(false);
+    // The server's copy wins when it already says verified (e.g. bought on another device).
+    expect(verifyMyReview(mine, [], { verified: true }).verified).toBe(true);
+    expect(ownsListing([{ listingId: 'l1', status: 'pending' }], 'l1')).toBe(false);
+  });
+
   it('summarize to nothing when there are none', () => {
     expect(ratingSummary([])).toEqual({ avg: 0, count: 0, histogram: { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 } });
     expect(withReviews(base, [])).toBe(base);
@@ -222,6 +237,19 @@ describe('pricing edge cases', () => {
     expect(couponDiscount({ kind: 'percent', amount: 33 }, 0.1)).toBe(0.03);
     expect(quote({ kind: 'listing', id: 'pond' }, ctx({ coupons: [coupon({ code: 'HUGE', kind: 'fixed', amount: 999 })], code: 'huge' }))).toMatchObject({ price: 20, discount: 20, total: 0 });
     expect(quote({ kind: 'listing', id: 'free' }, ctx({ coupons: [coupon({ code: 'TEN' })], code: 'TEN' }))).toMatchObject({ discount: 0, total: 0 });
+  });
+
+  it('a coupon on an order that’s already free isn’t applied, so it never uses one up (mirrors the server)', () => {
+    const free1 = quote({ kind: 'listing', id: 'free' }, ctx({ coupons: [coupon({ code: 'TEN', maxUses: 1 })], code: 'TEN' }));
+    expect(free1).toMatchObject({ couponId: undefined, couponCode: undefined, couponUnused: true, total: 0 });
+    // Even a used-up code doesn't block a free order.
+    expect(quote({ kind: 'listing', id: 'free' }, ctx({ coupons: [coupon({ code: 'DONE', maxUses: 1, uses: 1 })], code: 'DONE' }))).toMatchObject({ couponUnused: true, total: 0 });
+    // A bundle you already own the paid part of.
+    const q = quote({ kind: 'bundle', id: 'b' }, ctx({ bundles: [{ ...bundle, listingIds: ['pond', 'free'] }], owned: new Set(['pond']), coupons: [coupon({ code: 'TEN' })], code: 'TEN' }));
+    expect(q).toMatchObject({ price: 0, total: 0, couponId: undefined, couponUnused: true });
+    // A paid order still takes the coupon, and a code that makes it free still counts.
+    expect(quote({ kind: 'listing', id: 'pond' }, ctx({ coupons: [coupon({ code: 'TEN' })], code: 'TEN' }))).toMatchObject({ couponId: 'c-TEN', total: 18 });
+    expect(quote({ kind: 'listing', id: 'pond' }, ctx({ coupons: [coupon({ code: 'TEN' })], code: 'TEN' })).couponUnused).toBeUndefined();
   });
 
   it('refuse inactive, used-up, and expired coupons; a limit-less one never runs out', () => {

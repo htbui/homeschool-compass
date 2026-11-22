@@ -3,7 +3,8 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { doneFor } from '@/lib/curriculum';
 import { addDays, nextDayIn, todayKey, weekdayOf } from '@/lib/dates';
 import { findParentConflicts } from '@/lib/schedule';
-import type { Child, Curriculum, FamilyProfile, RhythmBlock, Task, Weekday } from '@/lib/types';
+import { mergeWorkspace } from '@/lib/sync';
+import { purchaseExpenseId, type Child, type Curriculum, type FamilyProfile, type RhythmBlock, type Task, type Weekday } from '@/lib/types';
 import { selectOpenHelp, useStore } from '@/store/useStore';
 
 // The store persists to AsyncStorage; an in-memory stand-in keeps these tests in plain Node
@@ -367,6 +368,36 @@ describe('records', () => {
     expect(S().expenses).toHaveLength(1);
     S().setEsaAward(7000);
     expect(S().esaAnnualAward).toBe(7000);
+  });
+
+  it('a purchase recorded twice (refresh, or another device) adds only one expense, keyed on the purchase', () => {
+    setup();
+    const p = { id: 'p9', listingId: 'l9', title: 'Birds', seller: 'Creator', price: 8, fundingSource: 'esa', esaEligible: true, purchasedAt: `${today}T10:00:00Z` } as never;
+    S().recordPurchase(p);
+    S().recordPurchase(p);
+    expect(S().expenses.filter((x) => x.purchaseId === 'p9')).toEqual([expect.objectContaining({ id: purchaseExpenseId('p9'), amount: 8 })]);
+    // Even if the purchase row went missing locally, its expense isn't added again.
+    useStore.setState({ purchases: [] });
+    S().recordPurchase(p);
+    expect(S().expenses.filter((x) => x.purchaseId === 'p9')).toHaveLength(1);
+  });
+
+  it('two devices that each recorded the same purchase before syncing end up with one expense (regression)', () => {
+    const p = { id: 'p10', listingId: 'l10', title: 'Pond', seller: 'Creator', price: 20, fundingSource: 'tax', esaEligible: false, purchasedAt: `${today}T10:00:00Z` } as never;
+    setup();
+    const base = { purchases: [], expenses: [] };
+    // Device A checks out; device B pulls the purchase from the server before A's workspace sync arrives.
+    S().recordPurchase(p);
+    const deviceA = { purchases: S().purchases, expenses: S().expenses };
+    setup();
+    S().recordPurchase(p);
+    const deviceB = { purchases: S().purchases, expenses: S().expenses };
+    const merged = mergeWorkspace(base, deviceB, deviceA);
+    expect(merged.expenses.filter((x) => x.purchaseId === 'p10')).toHaveLength(1);
+    expect(merged.purchases.filter((x) => x.id === 'p10')).toHaveLength(1);
+    // Older copies with another id for the same purchase are folded into one too.
+    const legacy = { ...deviceA.expenses[0], id: 'x-random' };
+    expect(mergeWorkspace(base, { ...deviceB, expenses: [...deviceB.expenses, legacy] }, deviceA).expenses).toHaveLength(1);
   });
 
   it('the NOI draft merges edits', () => {

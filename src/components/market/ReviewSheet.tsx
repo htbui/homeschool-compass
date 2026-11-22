@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 
 import { uid } from '@/lib/id';
-import { progressLabel, reviewProgress, type Listing, type Review } from '@/lib/market';
+import { ownsListing, progressLabel, reviewProgress, type Listing, type Review } from '@/lib/market';
 import { useStore } from '@/store/useStore';
 import { submitReview } from '@/services/marketApi';
 import { Actions, Button, Chip, Field, Row, Sheet, Stack, T, useColors } from '@/ui';
@@ -18,7 +18,7 @@ function ReviewForm({ listing, existing, onClose }: { listing: Listing; existing
   const c = useColors();
   const family = useStore((s) => s.family)!;
   const kids = useStore((s) => s.children);
-  const owned = useStore((s) => s.purchases.some((p) => p.listingId === listing.id));
+  const owned = useStore((s) => ownsListing(s.purchases, listing.id));
   const curricula = useStore((s) => s.curricula);
   // How far this family got, from their plan (the server works it out again when signed in).
   const progress = reviewProgress(curricula, listing.id);

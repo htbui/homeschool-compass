@@ -9,6 +9,7 @@ import { helpSentText, MISSION_STATUS_TEXT, missionLabel, missionStatus } from '
 import { timerBadge } from '@/lib/timer';
 import { addDays, ageOn, formatClock, formatDate, isDateKey, relativeDayLabel, stepDay, toMinutes, todayKey, weekdayOf, localDateKey } from '@/lib/dates';
 import { suggestWhileWaiting } from '@/lib/schedule';
+import { PARENT_LOCK } from '@/store/usePinLock';
 import { useStore } from '@/store/useStore';
 import { speak } from '@/services/speech';
 import { Button, Card, Progress, Row, Screen, Sheet, space, Stack, T, useColors } from '@/ui';
@@ -277,6 +278,7 @@ export default function DailyAdventure() {
       <Sheet visible={exitOpen} onClose={() => setExitOpen(false)} title="Grown-ups only">
         <PinPad
           prompt="Parent PIN"
+          lockKey={PARENT_LOCK}
           expected={family?.parentPin ?? ''}
           onSuccess={() => {
             setExitOpen(false);

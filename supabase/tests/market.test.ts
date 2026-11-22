@@ -10,6 +10,8 @@ import { readFileSync } from 'node:fs';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { beforeAll, describe, expect, it } from 'vitest';
 
+import { handleStripeWebhook, hmacHex } from '../functions/stripe-webhook/stripe';
+
 const URL = process.env.EXPO_PUBLIC_SUPABASE_URL ?? 'http://127.0.0.1:55421';
 const KEY = process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? '';
 const run = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
@@ -31,6 +33,14 @@ async function family(name: string): Promise<{ c: SupabaseClient; fid: string; u
 const ok = <T,>(r: { data: T; error: unknown }) => {
   if (r.error) throw r.error;
   return r.data;
+};
+/** Rows this client can see: none when the table isn't even granted to its role (signed out), or when RLS hides them. */
+const seen = <T,>(r: { data: T | null; error: { message: string } | null }): T | [] => {
+  if (r.error) {
+    if (/permission denied/.test(r.error.message)) return [];
+    throw r.error;
+  }
+  return r.data ?? [];
 };
 const errOf = (r: { error: { message?: string } | null }) => r.error?.message ?? '';
 /** SQL as the database owner: fixtures, and the service-role-only functions the payment webhooks call. */
@@ -215,11 +225,11 @@ describe('claiming free curricula', () => {
     expect(again.id).toBe(first.id);
     expect(ok(await c.c.from('purchases').select('id').eq('listing_id', notes))).toHaveLength(1);
     // Purchases are only ever written by the server, and stay private to the family.
-    expect(ok(await c.c.from('purchases').update({ price: 99, status: 'paid' }).eq('id', first.id).select())).toHaveLength(0);
+    expect(seen(await c.c.from('purchases').update({ price: 99, status: 'paid' }).eq('id', first.id).select())).toHaveLength(0);
     await c.c.from('purchases').delete().eq('id', first.id);
     expect(ok(await c.c.from('purchases').select('id').eq('id', first.id))).toHaveLength(1);
     expect(ok(await d.c.from('purchases').select('id').eq('id', first.id))).toHaveLength(0);
-    expect(ok(await anon.from('purchases').select('id'))).toHaveLength(0);
+    expect(seen(await anon.from('purchases').select('id'))).toHaveLength(0);
   });
 
   it('refuses paid listings, even ones a coupon would make free', async () => {
@@ -381,6 +391,51 @@ describe('coupons', () => {
   });
 });
 
+// ───────────────────────────── Coupons on orders that are already free
+
+describe('a coupon on an order that’s already free', () => {
+  const cpCode = (s: string) => `${s}${run}`.toUpperCase().slice(0, 24);
+  const uses = async (cp: string) => (ok(await creator.from('coupons').select('uses').eq('code', cp).single()) as { uses: number }).uses;
+
+  it('isn’t applied to a free listing and keeps all its uses', async () => {
+    const cp = cpCode('FREEONE');
+    ok(await creator.from('coupons').insert({ code: cp, kind: 'percent', amount: 50, max_uses: 1 }));
+    const f = await family('free1');
+    expect(ok(await quote(f.c, 'listing', notes, cp))).toMatchObject({ price: 0, total: 0, discount: 0, coupon_id: null, coupon_unused: true });
+    const { data, error } = await buy(f.c, { listingId: notes, coupon: cp });
+    expect(error).toBeNull();
+    expect(data.purchase).toMatchObject({ status: 'free', coupon_id: null });
+    expect(await uses(cp)).toBe(0);
+    // The only use is still there for a paid order.
+    expect(ok(await quote(f.c, 'listing', birds, cp))).toMatchObject({ total: 5, coupon_unused: false });
+    ok(await buy(f.c, { listingId: birds, coupon: cp }));
+    expect(await uses(cp)).toBe(1);
+  });
+
+  it('isn’t applied to a bundle whose remaining curricula cost nothing', async () => {
+    const cp = cpCode('FREEBUN');
+    ok(await creator.from('coupons').insert({ code: cp, kind: 'fixed', amount: 3, max_uses: 1 }));
+    const bundle = (ok(await creator.from('bundles').insert({ title: P('Notes and birds'), listing_ids: [notes, birds], price: 8 }).select().single()) as { id: string }).id;
+    const f = await family('free2');
+    ok(await buy(f.c, { listingId: birds }));
+    expect(ok(await quote(f.c, 'bundle', bundle, cp))).toMatchObject({ price: 0, total: 0, coupon_id: null, coupon_unused: true, owned: [birds] });
+    ok(await buy(f.c, { bundleId: bundle, coupon: cp }));
+    expect(await uses(cp)).toBe(0);
+    ok(await creator.from('bundles').delete().eq('id', bundle));
+  });
+
+  it('never takes a use even when free checkouts with the code overlap in the database', async () => {
+    const cp = cpCode('FREERACE');
+    ok(await creator.from('coupons').insert({ code: cp, kind: 'percent', amount: 10, max_uses: 1 }));
+    const fams = await Promise.all(['fr1', 'fr2', 'fr3'].map((n) => family(n)));
+    const call = (f: (typeof fams)[number]) => `select public.checkout_record(${lit(f.fid)}, ${lit(f.uid)}, 'listing', ${lit(notes)}, ${lit(cp)}, 'tax', 'paid', true, null)`;
+    const out = await Promise.all(fams.map((f) => sqlAsync(`begin; ${call(f)}; select pg_sleep(0.5); commit;`)));
+    for (const o of out) expect(o).not.toMatch(/ERROR/);
+    expect(await uses(cp)).toBe(0);
+    for (const f of fams) expect(ok(await f.c.from('purchases').select('status').eq('listing_id', notes))).toEqual([{ status: 'free' }]);
+  });
+});
+
 // ───────────────────────────── Bundles
 
 describe('bundles', () => {
@@ -511,6 +566,100 @@ describe('payment settlement', () => {
   });
 });
 
+// ───────────────────────────── Delayed payment methods (Stripe webhook, signed test events)
+
+describe('delayed payments through the webhook', () => {
+  // The real webhook handler (supabase/functions/stripe-webhook/stripe.ts), fed events signed
+  // with a test secret, settling through the database as the service role does.
+  const SECRET = 'whsec_test_delayed';
+  const signed = async (type: string, object: Record<string, unknown>) => {
+    const body = JSON.stringify({ id: `evt_${Math.random().toString(36).slice(2)}`, type, data: { object } });
+    const t = Math.floor(Date.now() / 1000);
+    return { body, sig: `t=${t},v1=${await hmacHex(SECRET, `${t}.${body}`)}` };
+  };
+  const rpc = async (fn: string, args: { sid: string; paid: boolean }) => {
+    try {
+      sql(`select public.${fn === 'settle_delayed_payment' ? 'settle_delayed_payment' : 'settle_order'}(${lit(args.sid)}, ${args.paid})`);
+      return { error: null };
+    } catch (e) {
+      return { error: { message: String(e) } };
+    }
+  };
+  const deliver = async (type: string, object: Record<string, unknown>, secret = SECRET) => {
+    const { body, sig } = await signed(type, object);
+    return handleStripeWebhook(body, sig, { secret, rpc });
+  };
+  const pending = (f: Awaited<ReturnType<typeof family>>, lid: string, sid: string, coupon: string | null = null, gift: Record<string, unknown> | null = null) => {
+    const o = JSON.parse(sql(`select public.checkout_record(${lit(f.fid)}, ${lit(f.uid)}, 'listing', ${lit(lid)}, ${coupon ? lit(coupon) : 'null'}, 'esa', 'pending', false, ${gift ? `${lit(JSON.stringify(gift))}::jsonb` : 'null'})`)) as { order_id: string; gift?: { id: string; code: string } };
+    sql(gift ? `update public.gifts set provider_session = ${lit(sid)} where id = ${lit(o.gift!.id)}` : `update public.purchases set provider_session = ${lit(sid)} where id = ${lit(o.order_id)}`);
+    return o;
+  };
+  const events = async (cl: SupabaseClient) => ok(await cl.from('order_events').select('kind, title, gift, order_id').order('created_at')) as { kind: string; title: string; gift: boolean; order_id: string }[];
+  const mine = async (cl: SupabaseClient, lid: string) => (ok(await cl.from('purchases').select('status').eq('listing_id', lid)) as { status: string }[]).map((r) => r.status);
+
+  it('a failed bank debit cancels the order, gives the coupon back, and tells the buyer once', async () => {
+    const f = await family('bank1');
+    const cp = `BANK${run}`.toUpperCase().slice(0, 24);
+    ok(await creator.from('coupons').insert({ code: cp, kind: 'percent', amount: 10, max_uses: 1 }));
+    const sid = `cs_${run}_bank1`;
+    const o = pending(f, birds, sid, cp);
+    // Checkout completes unpaid (the debit is still clearing): nothing changes.
+    expect(await deliver('checkout.session.completed', { id: sid, payment_status: 'unpaid' })).toEqual({ status: 200, body: { received: true } });
+    expect(await mine(f.c, birds)).toEqual(['pending']);
+    expect(await events(f.c)).toEqual([]);
+    expect((await deliver('checkout.session.async_payment_failed', { id: sid, payment_status: 'unpaid' })).status).toBe(200);
+    expect(await mine(f.c, birds)).toEqual(['cancelled']);
+    expect(ok(await creator.from('coupons').select('uses').eq('code', cp).single())).toEqual({ uses: 0 });
+    expect(await events(f.c)).toEqual([{ kind: 'payment_failed', title: 'Bird Math', gift: false, order_id: o.order_id }]);
+    // Stripe retries deliveries: a replay changes nothing and doesn't notify again; nor can a late success revive it.
+    await deliver('checkout.session.async_payment_failed', { id: sid, payment_status: 'unpaid' });
+    await deliver('checkout.session.async_payment_succeeded', { id: sid, payment_status: 'paid' });
+    expect(await mine(f.c, birds)).toEqual(['cancelled']);
+    expect(await events(f.c)).toHaveLength(1);
+    // Only the buyer's family sees it.
+    expect(await events(a.c)).toEqual([]);
+    expect(seen(await anon.from('order_events').select('id'))).toEqual([]);
+    expect((await f.c.from('order_events').insert({ family_id: f.fid, order_id: 'x', kind: 'payment_succeeded' })).error).toBeTruthy();
+  });
+
+  it('a bank debit that clears unlocks the curriculum and tells the buyer', async () => {
+    const f = await family('bank2');
+    const sid = `cs_${run}_bank2`;
+    pending(f, pricey, sid);
+    expect((await f.c.rpc('package_content', { lid: pricey })).error).toBeTruthy();
+    expect((await deliver('checkout.session.async_payment_succeeded', { id: sid, payment_status: 'paid' })).status).toBe(200);
+    expect(await mine(f.c, pricey)).toEqual(['paid']);
+    expect((ok(await f.c.rpc('package_content', { lid: pricey })) as { units: unknown[] }).units.length).toBeGreaterThan(0);
+    expect(await events(f.c)).toMatchObject([{ kind: 'payment_succeeded', title: 'Big Pond Year', gift: false }]);
+  });
+
+  it('a failed debit for a gift cancels it and tells the giver', async () => {
+    const sid = `cs_${run}_bank3`;
+    const before = (await events(a.c)).length;
+    const o = pending(a, pond, sid, null, { email: `friend-${run}@example.test`, note: 'For you' });
+    await deliver('checkout.session.async_payment_failed', { id: sid, payment_status: 'unpaid' });
+    expect(ok(await a.c.from('gifts').select('status').eq('id', o.gift!.id).single())).toEqual({ status: 'cancelled' });
+    expect(errOf(await b.c.rpc('claim_gift', { gift_code: o.gift!.code }))).toMatch(/isn't valid/);
+    const ev = await events(a.c);
+    expect(ev).toHaveLength(before + 1);
+    expect(ev.at(-1)).toMatchObject({ kind: 'payment_failed', title: 'Pond Life', gift: true, order_id: o.gift!.id });
+  });
+
+  it('settles nothing for unsigned, forged or wrongly signed events', async () => {
+    const f = await family('bank4');
+    const sid = `cs_${run}_bank4`;
+    pending(f, birds, sid);
+    const { body } = await signed('checkout.session.async_payment_succeeded', { id: sid, payment_status: 'paid' });
+    for (const sig of ['', 't=1,v1=deadbeef', `t=${Math.floor(Date.now() / 1000)},v1=${'0'.repeat(64)}`]) expect((await handleStripeWebhook(body, sig, { secret: SECRET, rpc })).status).toBe(400);
+    expect((await deliver('checkout.session.async_payment_succeeded', { id: sid, payment_status: 'paid' }, 'whsec_wrong')).status).toBe(400);
+    expect(await mine(f.c, birds)).toEqual(['pending']);
+    // The function itself is service-role only.
+    expect((await f.c.rpc('settle_delayed_payment', { sid, paid: true })).error).toBeTruthy();
+    expect((await anon.rpc('settle_delayed_payment', { sid, paid: true })).error).toBeTruthy();
+    sql(`select public.settle_order(${lit(sid)}, false)`);
+  });
+});
+
 // ───────────────────────────── Gifts
 
 describe('gifts', () => {
@@ -609,11 +758,32 @@ describe('reviews', () => {
     expect(ok(await anon.from('reviews').select('id').eq('id', rid))).toHaveLength(1);
     // One review per family per curriculum.
     expect((await review(c, pond)).error).toBeTruthy();
-    // After buying it, saving the review again derives the badge.
+    // Buying it afterwards turns the badge on by itself, without editing the review.
     ok(await buy(c.c, { listingId: pond }));
-    expect(ok(await c.c.from('reviews').update({ body: 'Even better now that we bought the plan.' }).eq('id', rid).select('verified').single())).toEqual({ verified: true });
+    expect(ok(await anon.from('reviews').select('verified').eq('id', rid).single())).toEqual({ verified: true });
+    // Saving the review again keeps it, and it still can't be switched off by hand.
+    expect(ok(await c.c.from('reviews').update({ body: 'Even better now that we bought the plan.', verified: false }).eq('id', rid).select('verified').single())).toEqual({ verified: true });
     const verified = ok(await review(a, pond)) as { verified: boolean };
     expect(verified.verified).toBe(true);
+  });
+
+  it('turn verified when a pending (delayed) payment settles or a gift is claimed, not before', async () => {
+    const f = await family('rev-late');
+    const r = ok(await review(f, birds)) as { id: string; verified: boolean };
+    expect(r.verified).toBe(false);
+    // A checkout still waiting for payment isn't a purchase yet.
+    const order = JSON.parse(sql(`select public.checkout_record(${lit(f.fid)}, ${lit(f.uid)}, 'listing', ${lit(birds)}, null, 'esa', 'pending', false, null)`)) as { order_id: string };
+    expect(ok(await anon.from('reviews').select('verified').eq('id', r.id).single())).toEqual({ verified: false });
+    sql(`select public.settle_order(null, true, ${lit(order.order_id)})`);
+    expect(ok(await anon.from('reviews').select('verified').eq('id', r.id).single())).toEqual({ verified: true });
+    // Another family's purchase never verifies this family's review, and a cancelled one doesn't either.
+    const g = await family('rev-other');
+    const r2 = ok(await review(g, pricey)) as { id: string };
+    ok(await buy(f.c, { listingId: pricey }));
+    expect(ok(await anon.from('reviews').select('verified').eq('id', r2.id).single())).toEqual({ verified: false });
+    const o2 = JSON.parse(sql(`select public.checkout_record(${lit(g.fid)}, ${lit(g.uid)}, 'listing', ${lit(pricey)}, null, 'esa', 'pending', false, null)`)) as { order_id: string };
+    sql(`select public.settle_order(null, false, ${lit(o2.order_id)})`);
+    expect(ok(await anon.from('reviews').select('verified').eq('id', r2.id).single())).toEqual({ verified: false });
   });
 
   it('show progress worked out from the family’s own plan, never typed in', async () => {

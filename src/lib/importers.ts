@@ -215,6 +215,30 @@ const HEADERS: Record<Column, RegExp> = {
 const VERSION_COL = /^(.+?)\s+(steps|questions|answers)$/i;
 const LEVEL_WORD: Record<string, LessonLevel> = { easier: 'easier', easy: 'easier', simpler: 'easier', harder: 'harder', hard: 'harder', challenge: 'harder' };
 type VersionField = 'steps' | 'questions' | 'answers';
+/** "Theme: Easy steps" is always a theme, even one named like a level ("Easy") or the main lesson ("Student"). */
+const THEME_PREFIX = /^theme\s*:\s*/i;
+
+/**
+ * A Minutes cell → minutes: "30", "30 min", "45 minutes", "1 hr", "1.5 hours",
+ * "1h 30m", "1 hour 15 min", "1:30". Anything else (or outside 1–480) → undefined.
+ */
+export function parseMinutes(cell?: string): number | undefined {
+  const v = (cell ?? '').trim().toLowerCase().replace(/,/g, '.');
+  if (!v) return undefined;
+  let total: number | undefined;
+  const clock = v.match(/^(\d{1,2}):([0-5]\d)$/);
+  if (clock) total = Number(clock[1]) * 60 + Number(clock[2]);
+  else if (/^\d+(\.\d+)?$/.test(v)) total = Number(v);
+  else {
+    const UNIT = /(\d+(?:\.\d+)?)\s*(hours?|hrs?|h|minutes?|mins?|m)(?![a-z])\.?/g;
+    const rest = v.replace(UNIT, '').replace(/\b(and|about|approx\.?|~)\b|[~\s]/g, '');
+    if (!rest) {
+      total = 0;
+      for (const m of v.matchAll(UNIT)) total += Number(m[1]) * (m[2].startsWith('h') ? 60 : 1);
+    }
+  }
+  return total !== undefined && Number.isFinite(total) && total > 0 && total <= 480 ? Math.round(total) : undefined;
+}
 
 /** Split CSV/TSV text into rows, honoring quoted cells. */
 export function splitRows(text: string): string[][] {
@@ -285,6 +309,11 @@ export function parseTable(text: string): ImportResult {
     else if (!key) {
       const v = h.trim().match(VERSION_COL);
       if (!v) return;
+      if (THEME_PREFIX.test(v[1])) {
+        const theme = v[1].replace(THEME_PREFIX, '').trim();
+        if (theme) versionCols.push({ theme, field: v[2].toLowerCase() as VersionField, i });
+        return;
+      }
       // "Lesson steps", "Student questions": the main lesson's, not a theme.
       if (/^(lesson|kids?|students?|main|daily|worksheet|review)$/i.test(v[1])) {
         const field = v[2].toLowerCase() as VersionField;
@@ -292,7 +321,7 @@ export function parseTable(text: string): ImportResult {
         return;
       }
       const level = LEVEL_WORD[v[1].toLowerCase()];
-      versionCols.push({ level, theme: level ? undefined : v[1].replace(/^theme:?\s*/i, '').trim(), field: v[2].toLowerCase() as VersionField, i });
+      versionCols.push({ level, theme: level ? undefined : v[1].replace(/^theme\s+/i, '').trim(), field: v[2].toLowerCase() as VersionField, i });
     }
   });
   const warnings: string[] = [];
@@ -322,10 +351,9 @@ export function parseTable(text: string): ImportResult {
       unit = newUnit(unitName);
       units.push(unit);
     }
-    const minutes = Number(get(r, 'minutes'));
     const lesson = newLesson(title, {
       pages: get(r, 'pages')?.replace(/^pp?\.?\s*/i, '').replace('-', '–') || undefined,
-      minutes: Number.isFinite(minutes) && minutes > 0 && minutes <= 480 ? Math.round(minutes) : undefined,
+      minutes: parseMinutes(get(r, 'minutes')),
       links: linkCell(raw(r, 'link')),
       steps: listCell(raw(r, 'steps')),
       questions: listCell(raw(r, 'questions')),

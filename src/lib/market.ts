@@ -158,6 +158,19 @@ export interface Purchase {
   giftFrom?: string;
 }
 
+/** This family owns the listing (a purchase still waiting for payment doesn't count). */
+export const ownsListing = (purchases: Pick<Purchase, 'listingId' | 'status'>[], listingId: ID) => purchases.some((p) => p.listingId === listingId && p.status !== 'pending');
+
+/**
+ * This family's own review with "verified purchase" re-derived from what it owns now,
+ * so a review written before buying gets the badge when the purchase lands (the
+ * server does the same with a trigger; `server` is its copy of the review, if any).
+ */
+export function verifyMyReview(r: Review, purchases: Pick<Purchase, 'listingId' | 'status'>[], server?: Pick<Review, 'verified'>): Review {
+  const verified = !!server?.verified || ownsListing(purchases, r.listingId);
+  return verified === r.verified ? r : { ...r, verified };
+}
+
 export const FORMAT_LABEL: Record<ListingFormat, string> = { print: '📦 Print', digital: '📄 Digital PDF', online: '💻 Online course', bundle: '🎁 Bundle' };
 export const INVOLVEMENT_LABEL: Record<Involvement, string> = { high: 'Parent-led', medium: 'Some parent time', low: 'Mostly independent' };
 /** Shown after the seller's name. */

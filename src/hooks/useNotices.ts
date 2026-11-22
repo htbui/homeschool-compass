@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 
 import { usePlanUpdates } from '@/components/PlanUpdate';
 import { todayKey } from '@/lib/dates';
-import { arrangeNotices, earlyStartNotices, eventNotices, helpNotices, messageNotices, moderationNotice, planNotices, type Notice } from '@/lib/notifications';
+import { arrangeNotices, earlyStartNotices, eventNotices, helpNotices, messageNotices, moderationNotice, orderNotice, planNotices, type Notice } from '@/lib/notifications';
 import { refreshConversations } from '@/services/inbox';
 import { markConversationRead, messagesLive } from '@/services/messagesApi';
 import { useAccount } from '@/store/useAccount';
@@ -24,6 +24,7 @@ export function useNotices() {
   const live = useAccount((s) => !!s.userId && !!s.familyId && !s.conflict);
   const conversations = useInbox((s) => s.conversations);
   const decisions = useInbox((s) => s.decisions);
+  const orders = useInbox((s) => s.orders);
   const going = useInbox((s) => s.going);
   const read = useNotifications((s) => s.read);
   const updates = usePlanUpdates();
@@ -39,9 +40,10 @@ export function useNotices() {
       ...planNotices(updates, curricula),
       ...messageNotices(conversations),
       ...decisions.map(moderationNotice),
+      ...orders.map(orderNotice),
     ];
     return arrangeNotices(all, read);
-  }, [help, kids, tasks, curricula, localEvents, live, conversations, decisions, going, read, updates]);
+  }, [help, kids, tasks, curricula, localEvents, live, conversations, decisions, orders, going, read, updates]);
 }
 
 /** Mark notifications read; reading a message notification also marks the conversation read. */

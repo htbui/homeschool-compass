@@ -13,7 +13,12 @@ export interface PacingStatus {
   /** Positive = ahead, negative = behind (in lessons). */
   delta: number;
   projectedFinish?: DateKey;
-  state: 'ahead' | 'on_track' | 'behind' | 'done' | 'not_started';
+  /**
+   * `overdue`: lessons are left but no school days are (the target end date has passed).
+   * The pace then stays at the plan's usual rate and `projectedFinish` is when that
+   * finishes, instead of every remaining lesson coming due in one day.
+   */
+  state: 'ahead' | 'on_track' | 'behind' | 'done' | 'not_started' | 'overdue';
 }
 
 /**
@@ -43,9 +48,28 @@ export function pacing(c: Curriculum, today: DateKey = todayKey(), breaks: Set<D
   }
 
   const delta = c.lessonsDone - expectedDone;
+  const notStarted = diffDays(today, c.startDate) > 0;
+  if (remainingLessons > 0 && !notStarted && remaining.length === 0) {
+    // Past the end date: keep the usual pace (or a lesson a day if the plan had no days).
+    const usual = basePerDay > 0 ? basePerDay : 1;
+    const needed = Math.ceil(remainingLessons / usual);
+    const horizon = schoolDatesBetween(today, addYears(today, 3), c.schoolDays, breaks);
+    const days = Math.min(needed, horizon.length);
+    return {
+      totalSchoolDays: all.length,
+      remainingSchoolDays: days,
+      remainingLessons,
+      lessonsPerDay: round1(usual),
+      lessonsPerWeek: round1(usual * daysPerWeek),
+      expectedDone,
+      delta,
+      projectedFinish: days ? horizon[days - 1] : undefined,
+      state: 'overdue',
+    };
+  }
   let state: PacingStatus['state'];
   if (remainingLessons === 0) state = 'done';
-  else if (diffDays(today, c.startDate) > 0) state = 'not_started';
+  else if (notStarted) state = 'not_started';
   else if (delta >= Math.max(1, basePerDay * 2)) state = 'ahead';
   else if (delta <= -Math.max(1, basePerDay * 3)) state = 'behind';
   else state = 'on_track';
@@ -83,6 +107,16 @@ export function rateWords(lessonsPerWeek: number): string {
  */
 export function paceSummary(c: Pick<Curriculum, 'targetEndDate' | 'startDate'>, p: PacingStatus): { lead: string; details: string[]; why: string } {
   if (p.state === 'done') return { lead: 'Finished 🎓', details: [], why: 'Details' };
+  if (p.state === 'overdue') {
+    const lead = `The end date (${shortDate(c.targetEndDate)}) has passed`;
+    const left = `${p.remainingLessons} lesson${p.remainingLessons === 1 ? '' : 's'} left`;
+    if (!p.projectedFinish) return { lead, details: [`${left}, and no school days to put them on. Check the school days, then extend the end date.`], why: 'Details' };
+    return {
+      lead: `${lead} · ${rateWords(p.lessonsPerWeek)} finishes ${shortDate(p.projectedFinish)}`,
+      details: [`${left}. They keep the usual pace (${p.lessonsPerWeek} a week) instead of all coming due at once.`],
+      why: 'Details',
+    };
+  }
   if (p.state === 'not_started') return { lead: `Starts ${shortDate(c.startDate)} · ${rateWords(p.lessonsPerWeek)}`, details: [`${p.remainingLessons} lessons over ${p.remainingSchoolDays} school days.`], why: 'Details' };
   const details = [`${p.remainingLessons} lesson${p.remainingLessons === 1 ? '' : 's'} left over ${p.remainingSchoolDays} school day${p.remainingSchoolDays === 1 ? '' : 's'}: ${p.lessonsPerWeek} a week (${p.lessonsPerDay} a day).`];
   if (p.delta < 0) details.push(`${-p.delta} lesson${p.delta === -1 ? '' : 's'} behind the original plan, so the rest are spread out a little more — no backlog to catch up on.`);

@@ -55,7 +55,7 @@ function localContext(code?: string) {
 
 type QuoteRow = {
   kind: Quote['kind']; id: string; title: string; seller: string; list_price: number; sale_percent: number | null; sale_ends_at: string | null; price: number;
-  coupon_id: string | null; coupon_code: string | null; discount: number; total: number; owned: string[];
+  coupon_id: string | null; coupon_code: string | null; discount: number; total: number; owned: string[]; coupon_unused?: boolean;
   items: { listing_id: string; title: string; seller: string; esa_eligible: boolean; list_price: number; price: number }[];
 };
 
@@ -71,6 +71,7 @@ const toQuote = (r: QuoteRow): Quote => ({
   couponId: r.coupon_id ?? undefined,
   couponCode: r.coupon_code ?? undefined,
   discount: Number(r.discount),
+  ...(r.coupon_unused ? { couponUnused: true } : {}),
   total: Number(r.total),
   owned: r.owned,
   items: r.items.map((i) => ({ listingId: i.listing_id, title: i.title, seller: i.seller, esaEligible: i.esa_eligible, listPrice: Number(i.list_price), price: Number(i.price) })),

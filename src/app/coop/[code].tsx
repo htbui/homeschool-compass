@@ -6,7 +6,7 @@ import { Cover } from '@/components/market/ListingCard';
 import { classToListing, normalizeClassCode, type CoopClass } from '@/lib/coop';
 import { INVOLVEMENT_LABEL, gradeRangeLabel, type PackageContent } from '@/lib/market';
 import { cloudEnabled } from '@/services/cloud';
-import { joinClass, previewClass } from '@/services/coopApi';
+import { joinClass, previewClass, REMOVED_MESSAGE } from '@/services/coopApi';
 import { useAccount } from '@/store/useAccount';
 import { useStore } from '@/store/useStore';
 import { Button, Card, Chip, Empty, Field, Row, Screen, space, Stack, T, useColors } from '@/ui';
@@ -20,7 +20,9 @@ export default function JoinCoopClass() {
   const mode = useStore((s) => s.mode);
   const userId = useAccount((s) => s.userId);
   const [cls, setCls] = useState<CoopClass | null | undefined>(undefined);
-  const already = useStore((s) => s.curricula.find((k) => !!k.coopClassId && k.coopClassId === cls?.id));
+  const inPlan = useStore((s) => s.curricula.some((k) => !!k.coopClassId && k.coopClassId === cls?.id));
+  // Only while the class still has this family (not after leaving or being removed).
+  const already = inPlan && cls?.joined !== false;
   const [label, setLabel] = useState(family?.familyName ?? '');
   const [share, setShare] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -79,6 +81,8 @@ export default function JoinCoopClass() {
           </Card>
           {already || joined ? null : !family ? (
             <T muted>Set up your family first, then open this link again.</T>
+          ) : cls.removed && !cls.joined ? (
+            <T muted>{REMOVED_MESSAGE}</T>
           ) : cls.status !== 'open' && !cls.joined ? (
             <T muted>This class isn’t taking new families right now.</T>
           ) : cls.families >= cls.maxFamilies && !cls.joined ? (
