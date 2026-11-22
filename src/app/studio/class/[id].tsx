@@ -5,7 +5,7 @@ import { View } from 'react-native';
 import { ShareCode } from '@/components/ShareCode';
 import { SwitchRow } from '@/components/SwitchRow';
 import { furthest, MAX_FAMILIES, rosterSummary, studentLabel, type ClassMember, type CoopClass } from '@/lib/coop';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import type { PackageContent } from '@/lib/market';
 import { lessonTotal } from '@/lib/package';
 import { parseCount } from '@/lib/parse';
@@ -15,7 +15,7 @@ import type { RemovedFamily } from '@/store/useStudio';
 import { useStudio } from '@/store/useStudio';
 import { Actions, Button, Card, Empty, Field, Progress, Row, Screen, Section, space, Stack, Stat, T, useColors, useConfirm } from '@/ui';
 
-const day = (iso: string) => formatDate(iso.slice(0, 10), { month: 'short', day: 'numeric' });
+const day = (iso: string) => formatDate(localDateKey(iso), { month: 'short', day: 'numeric' });
 
 /** One co-op class: invite code, sending updates, the roster, and settings. */
 export default function CoopClassScreen() {
