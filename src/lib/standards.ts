@@ -149,36 +149,39 @@ type Req = keyof typeof R;
  * Subjects a state's homeschool law lists (simplified, like the rest of
  * states.ts — always shown with its verify notice). States that only say
  * "equivalent instruction" or leave subjects to the parent aren't listed.
+ *
+ * Each line cites where the list comes from. Checked 2026-11-20; see
+ * docs/state-law-check.md for the details and open questions.
  */
 const REQUIRED: Partial<Record<string, Req[]>> = {
-  AZ: ['reading', 'spelling', 'math', 'social', 'science'],
-  CO: ['reading', 'writing', 'math', 'history', 'civics', 'literature', 'science'],
-  CT: ['reading', 'writing', 'spelling', 'geography', 'math', 'history', 'civics'],
-  DC: ['language', 'math', 'science', 'social', 'arts', 'health', 'pe'],
-  GA: ['reading', 'language', 'math', 'social', 'science'],
-  IL: ['language', 'math', 'science', 'social', 'arts', 'health'],
-  KY: ['reading', 'writing', 'spelling', 'history', 'math', 'civics'],
-  MA: ['reading', 'writing', 'spelling', 'geography', 'math', 'arts', 'history', 'civics', 'health', 'pe'],
-  MD: ['language', 'math', 'science', 'social', 'arts', 'health', 'pe'],
-  ME: ['language', 'math', 'science', 'social', 'pe', 'health', 'arts'],
-  MI: ['reading', 'spelling', 'math', 'science', 'history', 'civics', 'literature', 'writing'],
-  MN: ['reading', 'writing', 'literature', 'arts', 'math', 'science', 'social', 'health', 'pe'],
-  MO: ['reading', 'language', 'math', 'social', 'science'],
-  NH: ['science', 'math', 'language', 'civics', 'history', 'health', 'reading', 'writing', 'spelling', 'arts'],
-  NM: ['reading', 'language', 'math', 'social', 'science'],
-  NV: ['language', 'math', 'science', 'social'],
-  NY: ['math', 'reading', 'spelling', 'writing', 'geography', 'history', 'science', 'health', 'arts', 'pe'],
-  OK: ['reading', 'writing', 'math', 'science', 'civics', 'health', 'pe'],
-  PA: ['language', 'math', 'science', 'geography', 'history', 'civics', 'health', 'pe', 'arts'],
-  RI: ['reading', 'writing', 'geography', 'math', 'history', 'civics', 'health', 'pe'],
-  SC: ['reading', 'writing', 'math', 'science', 'social'],
-  SD: ['language', 'math'],
-  TX: ['reading', 'spelling', 'math', 'civics'],
-  UT: ['language', 'math', 'science', 'social', 'arts', 'health', 'pe'],
-  VT: ['reading', 'writing', 'math', 'civics', 'history', 'pe', 'health', 'literature', 'science', 'arts'],
-  WA: ['science', 'math', 'language', 'social', 'history', 'health', 'reading', 'writing', 'spelling', 'arts'],
-  WI: ['reading', 'language', 'math', 'social', 'science', 'health'],
-  WY: ['reading', 'writing', 'math', 'civics', 'history', 'literature', 'science'],
+  AZ: ['reading', 'spelling', 'math', 'social', 'science'], // A.R.S. 15-802(A) — says "grammar" (no spelling)
+  CO: ['reading', 'writing', 'math', 'history', 'civics', 'literature', 'science'], // C.R.S. 22-33-104.5(3)(d) — also "speaking" and the US Constitution (civics)
+  CT: ['reading', 'writing', 'spelling', 'geography', 'math', 'history', 'civics'], // C.G.S. 10-184 (moves to 10-184(b) on 2027-07-01, PA 26-37)
+  DC: ['language', 'math', 'science', 'social', 'arts', 'health', 'pe'], // 5-E DCMR 5204.1(b)
+  GA: ['reading', 'language', 'math', 'social', 'science'], // O.C.G.A. 20-2-690(c)(4)
+  IL: ['language', 'math', 'science', 'social', 'arts', 'health', 'pe'], // 105 ILCS 5/26-1 via 5/27-1 ("physical development and health")
+  KY: ['reading', 'writing', 'spelling', 'history', 'math', 'civics'], // KDE guidance (recommended); KRS 158.080 binds certified schools only
+  MA: ['reading', 'writing', 'spelling', 'geography', 'math', 'arts', 'history', 'civics', 'health', 'pe'], // M.G.L. c.71 §1, applied in plan approval under c.76 §1
+  MD: ['language', 'math', 'science', 'social', 'arts', 'health', 'pe'], // COMAR 13A.10.01.01C(1)(b) — portfolio option; umbrella programs exempt (.05)
+  ME: ['language', 'math', 'science', 'social', 'pe', 'health', 'arts'], // 20-A M.R.S. 5001-A(3)(A)(4)(a)(iv) — also library skills, Maine studies, computers
+  MI: ['reading', 'spelling', 'math', 'science', 'history', 'civics', 'literature', 'writing'], // MCL 380.1561(3)(f)
+  MN: ['reading', 'writing', 'literature', 'arts', 'math', 'science', 'social', 'health', 'pe'], // Minn. Stat. 120A.22 subd. 9
+  MO: ['reading', 'language', 'math', 'social', 'science'], // RSMo 167.012.2(2) — 600 core hours; not for pupils 16+
+  // NH: none since 2026-07-01 — RSA 193-A rewritten by 2026 ch. 297 (HB 1268); the 193-A:4 subject list is gone.
+  NM: ['reading', 'language', 'math', 'social', 'science'], // NMSA 22-1-2(G) (definition of "home school")
+  NV: ['language', 'math', 'science', 'social'], // NRS 388D.050(1) — not every subject every year
+  NY: ['math', 'reading', 'spelling', 'writing', 'language', 'geography', 'history', 'civics', 'science', 'health', 'arts', 'pe'], // 8 NYCRR 100.10(e)(2) — varies by grade band
+  OK: ['reading', 'writing', 'math', 'science', 'civics', 'health', 'pe'], // OSDE guidance; no statute sets homeschool subjects (Okla. Const. art. XIII §4)
+  PA: ['language', 'math', 'science', 'geography', 'history', 'civics', 'health', 'pe', 'arts'], // 24 P.S. 13-1327.1(c) — "English" includes reading, writing, spelling, literature
+  RI: ['reading', 'writing', 'geography', 'math', 'history', 'civics', 'health', 'pe'], // R.I.G.L. 16-19-2(3), 16-22-2, 16-22-4
+  SC: ['reading', 'writing', 'math', 'science', 'social', 'literature'], // S.C. Code 59-65-40(A)(3), -45, -47 — literature and composition in grades 7–12
+  SD: ['language', 'math'], // SDCL 13-27-3
+  TX: ['reading', 'spelling', 'math', 'civics'], // TEC 25.086(a)(1) ("good citizenship") + TEA v. Leeper, 893 S.W.2d 432 (Tex. 1994)
+  // UT: none — Utah Code 53G-6-204(2) (eff. 2025-05-07) leaves materials, method and evaluation to the parent.
+  VT: ['reading', 'writing', 'math', 'civics', 'history', 'pe', 'health', 'literature', 'science', 'arts'], // 16 V.S.A. 906(b)
+  WA: ['science', 'math', 'language', 'social', 'history', 'health', 'reading', 'writing', 'spelling', 'arts'], // RCW 28A.225.010(4) — also occupational education
+  WI: ['reading', 'language', 'math', 'social', 'science', 'health'], // Wis. Stat. 118.165(1)(d)
+  WY: ['reading', 'writing', 'math', 'civics', 'history', 'literature', 'science'], // W.S. 21-4-101(a)(vi), 21-4-102(b)
 };
 
 export function requiredSubjects(stateCode?: string): RequiredSubject[] {

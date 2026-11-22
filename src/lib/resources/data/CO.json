@@ -1,0 +1,355 @@
+[
+  {
+    "id": "co-notice-of-intent",
+    "title": "Notice of intent to homeschool",
+    "kind": "legal",
+    "summary": "To homeschool in Colorado, send a written notice to any Colorado public school district at least 14 days before you start, then again every year. List each child's name, age, home address and hours of attendance. Keep attendance, test or evaluation results and immunization records permanently.",
+    "whoQualifies": "Parents or guardians, or an adult relative the parent designates, running a home-based program. Notice is not required until the child is 6. The program itself is not required until age 7, and notice is not required after age 16.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [
+      { "label": "Send notice 14 days before starting your homeschool", "note": "No fixed calendar date. The 14 days count from the day you start." },
+      { "label": "Send a new notice each year you continue", "recurring": "annual", "note": "Many families send it before their school year starts. The law sets no calendar date." }
+    ],
+    "nextStep": { "action": "Use CDE's notice template and send it to your school district", "url": "https://ed.cde.state.co.us/choice/homeschool/homeschool-for-families" },
+    "sources": [
+      "https://ed.cde.state.co.us/fs/pages/3454",
+      "https://ed.cde.state.co.us/fs/resource-manager/view/f2073eae-8ee4-4e6c-9232-cdf50cff95bb",
+      "https://ed.cde.state.co.us/choice/homeschool/homeschool-for-families",
+      "https://ed.cde.state.co.us/fs/resource-manager/view/2c9c25ff-b6ef-4693-8423-1f2ed94ad11f",
+      "https://ed.cde.state.co.us/fs/pages/4171",
+      "https://colorado.public.law/statutes/crs_22-33-104.5"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "Law: C.R.S. 22-33-104.5(3)(e). CDE's FAQ says notice can go to any Colorado district. If you file outside your home district, CDE suggests also telling your home district so you don't face a truancy action. CDE does not collect notices. Since SB26-023, families need a current notice to join a public part-time homeschool program. The program needs 172 days a year, averaging 4 hours of instruction a day. Subjects: reading, writing and speaking, math, history, civics, literature, science and the U.S. Constitution. A district can ask for your records with 14 days' written notice, but only if it has probable cause to think you are not following the law. Colorado has no state homeschool diploma; parents can issue one."
+  },
+  {
+    "id": "co-evaluation-grades-3-5-7-9-11",
+    "title": "Required evaluation in grades 3, 5, 7, 9 and 11",
+    "kind": "testing",
+    "summary": "In grades 3, 5, 7, 9 and 11, your child takes a nationally standardized achievement test or is evaluated by a qualified person. You pay for it, and you send the results to the district that got your notice or to a Colorado independent or parochial school. Homeschoolers don't have to take the state CMAS test, but a district may let them take it if you ask.",
+    "whoQualifies": "All children in a Colorado home-based program in those grades. Qualified evaluators are licensed Colorado teachers, teachers at an independent or parochial school, licensed psychologists, or anyone with a graduate degree in education.",
+    "homeschoolFit": "eligible",
+    "amount": "Parent pays for the test or evaluation. The state CMAS, if a district allows it, is given at no charge.",
+    "deadlines": [
+      { "label": "Test or evaluate in grades 3, 5, 7, 9 and 11", "recurring": "annual", "note": "The law sets no calendar due date. Ask the district that got your notice whether it expects results by a certain date." }
+    ],
+    "nextStep": { "action": "Read CDE's homeschool FAQ on testing", "url": "https://ed.cde.state.co.us/fs/resource-manager/view/f2073eae-8ee4-4e6c-9232-cdf50cff95bb" },
+    "sources": [
+      "https://ed.cde.state.co.us/fs/pages/3454",
+      "https://ed.cde.state.co.us/fs/resource-manager/view/f2073eae-8ee4-4e6c-9232-cdf50cff95bb",
+      "https://colorado.public.law/statutes/crs_22-33-104.5"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "Law: C.R.S. 22-33-104.5(3)(f) and (5). If a test score is at or below the 13th percentile, the child gets a retest first. If the retest is also low, the district can require enrollment in a public, independent or parochial school until the next testing grade. The same applies if a qualified person finds the child isn't making enough progress. If you send results to a private school, you must tell the district which school. Scores don't count toward school ratings. CDE's FAQ cites 22-7-409 for optional CMAS testing. That cite looks garbled, so check the exact subsection before quoting it."
+  },
+  {
+    "id": "co-independent-school-option",
+    "title": "Independent or private school instead of a homeschool notice (\"umbrella schools\")",
+    "kind": "legal",
+    "summary": "Instead of filing a homeschool notice, a family can enroll their child in a Colorado independent or parochial school, including one that supports learning at home. Colorado law does not recognize \"umbrella schools.\" A child whose compulsory attendance is met through a private school is not a homeschooler, so they can't join public part-time homeschool programs.",
+    "whoQualifies": "Families who enroll in a Colorado independent or parochial school that provides the child's instruction.",
+    "homeschoolFit": "changes_status",
+    "amount": "Set by the private school",
+    "deadlines": [],
+    "nextStep": { "action": "Read CDE's part-time program FAQ section on umbrella schools", "url": "https://ed.cde.state.co.us/fs/resource-manager/view/968be5fb-0da9-435a-a640-3ce02fa10d19" },
+    "sources": [
+      "https://ed.cde.state.co.us/fs/resource-manager/view/968be5fb-0da9-435a-a640-3ce02fa10d19",
+      "https://leg.colorado.gov/laws/session-laws/SB26-023/181/download",
+      "https://colorado.public.law/statutes/crs_22-33-104"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "programYear": "2026–27",
+    "notes": "The private school route is in C.R.S. 22-33-104(2)(b). SB26-023 added 22-33-104.3(3)(b), which bars students who meet attendance through an independent or parochial school from public part-time homeschool programs, and 22-54-103(10)(j). CDE says a child in an \"umbrella school\" that only provides records or transcripts, but not instruction, can still be a homeschooler if the family files a notice. We did not confirm what a private school must do to count as one in Colorado. Check that before advising families."
+  },
+  {
+    "id": "co-part-time-public-programs",
+    "title": "Public part-time programs for homeschool students (enrichment programs)",
+    "kind": "access",
+    "summary": "Districts, charter schools and BOCES can offer free part-time classes for homeschoolers, often one day a week. The state funds one part-time program per student. Since 2026 you must give the program a copy of your current notice of intent, and programs can't pay for private purchases like ski passes, club sports or curriculum of your choice.",
+    "whoQualifies": "Children with a current Colorado homeschool notice. Not open to children enrolled full-time in a private school.",
+    "homeschoolFit": "changes_status",
+    "amount": "Free to families",
+    "deadlines": [
+      { "label": "State Board rules for 2027–28 out-of-district programs due", "date": "2026-12-31", "note": "Deadline for the state, not families. Programs that run outside their home district need certification for 2027–28 and later, so some may change or close." },
+      { "label": "Temporary 2026–27 approval rules end", "date": "2027-07-01", "note": "The temporary 2026–27 provisions in 22-33-104.3(6) are repealed on this date." }
+    ],
+    "nextStep": { "action": "Ask your local district or charter school what part-time homeschool programs it offers", "url": "https://ed.cde.state.co.us/choice/homeschool/part-time-programs-for-families" },
+    "sources": [
+      "https://leg.colorado.gov/laws/session-laws/SB26-023/181/download",
+      "https://ed.cde.state.co.us/fs/resource-manager/view/968be5fb-0da9-435a-a640-3ce02fa10d19",
+      "https://ed.cde.state.co.us/choice/homeschool/part-time-programs-for-families",
+      "https://ed.cde.state.co.us/choice/homeschool/2026-27-application-review",
+      "https://leg.colorado.gov/bills/SB26-023",
+      "https://www.chalkbeat.org/colorado/2026/05/19/lawmakers-make-homeschool-enrichment-changes-but-not-to-funding-rate/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P3M",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "SB26-023 (signed 2026-05-28) added C.R.S. 22-33-104.3. Under 22-33-104.5(6)(a), the child stays a home-based student for compulsory attendance but is counted as a part-time public school student for funding. That is why we marked this changes_status; the team may prefer 'eligible'. For 2026–27, CDE reviewed 54 out-of-district programs and approved 12 fully and 2 partly. 37 were denied because ERBOCES dissolved. Many families' programs may have closed. Re-check after the State Board adopts rules by 2026-12-31."
+  },
+  {
+    "id": "co-extracurricular-activities",
+    "title": "Public school sports and activities",
+    "kind": "access",
+    "summary": "Colorado homeschoolers can join public school extracurricular and interscholastic activities, including CHSAA sports, on an equal basis. Students take part through the district that got their notice. If that school doesn't offer the activity, they can go to another school in the district, a neighboring district, or the nearest school that has it. Schools can't require class enrollment, except for activities tied to a course, like band.",
+    "whoQualifies": "Children in a home-based program that follows the law, who meet the school's eligibility, conduct and practice rules. CHSAA requires registration with the district of participation at least 14 days beforehand.",
+    "homeschoolFit": "eligible",
+    "amount": "Same activity fees as enrolled students. The fee can't exceed 150% of what enrolled students pay.",
+    "deadlines": [
+      { "label": "Have your notice on file with the district of participation", "note": "CHSAA Bylaw 1710 requires registration at least 14 days before the student is counted as a homeschooler for eligibility." }
+    ],
+    "nextStep": { "action": "Contact the district that got your notice to ask about its activity placement policy", "url": "https://colorado.public.law/statutes/crs_22-32-116.5" },
+    "sources": [
+      "https://ed.cde.state.co.us/fs/pages/3454",
+      "https://colorado.public.law/statutes/crs_22-32-116.5",
+      "https://static.chsaanow.com/custompages/!!-FullBylawBook_Website_RevisedOct15_2021_WorkingCopy.pdf",
+      "https://hslda.org/post/public-school-access-for-homeschoolers-in-colorado"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "programYear": "2026–27",
+    "notes": "Law: C.R.S. 22-33-104.5(6) and 22-32-116.5. Districts may reserve some roster spots for enrolled students: up to twice the starting positions in team sports, or half the team in individual sports (22-32-116.5(5.5)). CHSAA Bylaw 5250 has each multi-high-school district file a placement policy, so the family may not get to choose the school. The CHSAA text we checked is the 2021–22 bylaw book. Check the current CHSAA Constitution & Bylaws on chsaanow.com. A student who is expelled can't regain eligibility by switching to homeschool."
+  },
+  {
+    "id": "co-special-education",
+    "title": "Special education: Child Find evaluations",
+    "kind": "special_ed",
+    "summary": "Public schools must find and evaluate children who may have a disability, including homeschoolers, at no cost. Colorado does not treat homeschools as private schools, so homeschooled children are generally not entitled to the special education services districts offer private school students. Some districts may still offer services, especially if the child enrolls part-time.",
+    "whoQualifies": "Children ages 3–21 suspected of having a disability. School-age homeschoolers not enrolled in a school go through the special education Administrative Unit where they live.",
+    "homeschoolFit": "varies",
+    "amount": "Free evaluation",
+    "deadlines": [],
+    "nextStep": { "action": "Contact the special education director of your Administrative Unit (district or BOCES) to request a Child Find evaluation", "url": "https://www.cde.state.co.us/cdesped/childidguidelines" },
+    "sources": [
+      "https://spl.cde.state.co.us/artemis/edserials/ed144018internet/ed144018v1n5internet.pdf",
+      "https://www.cde.state.co.us/cdesped/childidguidelines",
+      "https://ed.cde.state.co.us/fs/pages/3454"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "programYear": "2026–27",
+    "notes": "C.R.S. 22-33-104.5(2)(a) says a home-based program is not a private school. CDE's Special Review newsletter (Sept 2005) and a state appeal decision concluded homeschooled children aren't owed IDEA services, but that Child Find still applies (ECEA Rule 4.01). The guidance is old and we found no newer CDE statement. Confirm with CDE's Exceptional Student Services Unit. It is also unclear whether part-time enrollment in a public school gives a right to services. CDE's FAQ tells families to ask their district."
+  },
+  {
+    "id": "co-concurrent-enrollment-ascent",
+    "title": "Concurrent Enrollment and ASCENT (free college classes in high school)",
+    "kind": "dual_enrollment",
+    "summary": "Colorado's Concurrent Enrollment program pays college tuition for high school students. ASCENT adds a fifth year of college classes. To use them, a homeschooler must be enrolled in, or getting some regular services from, a public district, BOCES or charter school that takes part. Homeschoolers qualify only for part-time funding.",
+    "whoQualifies": "Students in grade 9 or higher, under 21, enrolled in a participating district, BOCES or charter school. Homeschoolers must have some public school enrollment.",
+    "homeschoolFit": "changes_status",
+    "amount": "No tuition cost to the student for covered courses",
+    "deadlines": [],
+    "nextStep": { "action": "Ask your district or charter school whether part-time enrolled homeschoolers can take Concurrent Enrollment", "url": "https://www.cde.state.co.us/node/66318" },
+    "sources": [
+      "https://colorado.public.law/statutes/crs_22-35-103",
+      "https://www.cde.state.co.us/node/66318",
+      "https://www.cde.state.co.us/node/51739"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "programYear": "2026–27",
+    "notes": "C.R.S. 22-35-103 defines a 'qualified student' as one enrolled in grade 9 or higher in a local education provider. CDE's ASCENT FAQ (updated 2023-08-28) and its student/parent page (updated 2025-07-23) say homeschoolers need some public enrollment. Each district sets its own rules. Families can always pay tuition themselves at a college; that is outside this program. Check whether the SB26-023 part-time program limits affect Concurrent Enrollment for homeschoolers."
+  },
+  {
+    "id": "co-no-state-funding",
+    "title": "No state money for homeschooling (no ESA, voucher or tax credit)",
+    "kind": "funding",
+    "summary": "Colorado does not give homeschool families money. It has no education savings account, voucher or homeschool tax credit. CDE's homeschool FAQ says no funding is available, and the 2026 school finance act bars public part-time programs from paying for families' private purchases.",
+    "whoQualifies": "Not applicable",
+    "homeschoolFit": "not_eligible",
+    "amount": "None",
+    "deadlines": [],
+    "nextStep": { "action": "Read CDE's homeschool FAQ", "url": "https://ed.cde.state.co.us/fs/resource-manager/view/f2073eae-8ee4-4e6c-9232-cdf50cff95bb" },
+    "sources": [
+      "https://ed.cde.state.co.us/fs/resource-manager/view/f2073eae-8ee4-4e6c-9232-cdf50cff95bb",
+      "https://leg.colorado.gov/laws/session-laws/SB26-023/181/download",
+      "https://ed.cde.state.co.us/fs/resource-manager/view/968be5fb-0da9-435a-a640-3ce02fa10d19"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P6M",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "The 'no funding' line is from CDE's FAQ. SB26-023 section 22-33-104.3(3)(a) is new and bans part-time programs from subsidizing private activities or purchases. Watch the 2027 session for ESA or voucher bills, and for Colorado's decision on the federal scholarship tax credit (see the us- entries)."
+  },
+  {
+    "id": "co-collegeinvest-529",
+    "title": "CollegeInvest 529 state tax deduction (college only)",
+    "kind": "tax",
+    "summary": "Colorado taxpayers can subtract contributions to a CollegeInvest 529 account from their state taxable income. For 2026 the limit is $26,200 per child for single filers and $39,200 for joint filers. Colorado does not count K-12 costs, including the homeschool costs newer federal rules allow, as qualified. If you withdraw for K-12, you must add that money back to your Colorado income.",
+    "whoQualifies": "Individuals, estates and trusts filing Colorado income tax who contribute to a CollegeInvest 529 plan.",
+    "homeschoolFit": "eligible",
+    "amount": "State income tax subtraction up to $26,200 per beneficiary (single) or $39,200 (joint) for tax year 2026",
+    "deadlines": [
+      { "label": "Contribute during the tax year to claim the subtraction", "recurring": "annual", "note": "We did not confirm whether Colorado allows contributions after Dec. 31 to count for the prior year. Check with the Colorado Department of Revenue." }
+    ],
+    "nextStep": { "action": "Read the Colorado Department of Revenue guide to the CollegeInvest subtraction", "url": "https://tax.colorado.gov/sites/default/files/2026-11/ITT_CollegeInvest_Contribution_Subtraction_Nov_2026.pdf" },
+    "sources": [
+      "https://tax.colorado.gov/sites/default/files/2026-11/ITT_CollegeInvest_Contribution_Subtraction_Nov_2026.pdf",
+      "https://www.collegeinvest.org/529-savings-plan-benefits/529-plan-tax-advantages/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "programYear": "Tax year 2026",
+    "notes": "The DOR guide (revised Nov 2026) says no subtraction is allowed for contributions meant for K-12 costs, and K-12 withdrawals must be added back. Federal law (from 2025-07-05) lets 529s pay for some homeschool costs, but for Colorado taxes, money used that way loses the state benefit. Watch for Colorado legislation that would change this."
+  },
+  {
+    "id": "co-check-out-state-parks",
+    "title": "Check Out Colorado State Parks library pass",
+    "kind": "pass",
+    "summary": "Many Colorado public libraries lend a free state park pass in a backpack with a park guide, binoculars and nature activities. Borrow it with your library card and visit any state park. It's a free field trip for families.",
+    "whoQualifies": "Library card holders in good standing at a participating Colorado library",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": { "action": "Search your library's catalog for \"Check Out Colorado State Parks\"", "url": "https://ed.cde.state.co.us/cdelib/checkoutcostateparks" },
+    "sources": [
+      "https://ed.cde.state.co.us/cdelib/checkoutcostateparks",
+      "https://www.coloradovirtuallibrary.org/resource-sharing/check-out-colorado-state-parks/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "programYear": "2026",
+    "notes": "Run by the Colorado State Library and Colorado Parks and Wildlife. Contact: parks@cde.state.co.us. The 7-day loan and the backpack contents come from the Colorado Virtual Library page, as summarized in search results; we did not load that page ourselves. Holds and reservation rules vary by library."
+  },
+  {
+    "id": "co-state-parks-free-days-pass",
+    "title": "Colorado state parks: free entry days and the $29 Keep Colorado Wild Pass",
+    "kind": "pass",
+    "summary": "All Colorado state parks are free to enter on Fresh Air Friday (Black Friday). Coloradans can add a $29 Keep Colorado Wild Pass when they register a vehicle, covering a year of entry to every state park. School and nonprofit groups pay $10 per vehicle for a day pass.",
+    "whoQualifies": "Everyone, for free days. The Keep Colorado Wild Pass is for Colorado residents registering a vehicle. Income-eligible residents can get a $14 Centennial pass.",
+    "homeschoolFit": "eligible",
+    "amount": "Free on free days; $29 a year with vehicle registration",
+    "deadlines": [
+      { "label": "Fresh Air Friday free entry to all state parks", "date": "2026-11-27", "note": "8 a.m.–10 p.m." },
+      { "label": "Keep Colorado Wild Pass at vehicle registration", "recurring": "annual", "note": "Added unless you opt out. Good for one year, or until the vehicle registration expires." }
+    ],
+    "nextStep": { "action": "See state park pass options", "url": "https://cpw.state.co.us/parks-passes" },
+    "sources": [
+      "https://cpw.state.co.us/event/2026/11/free-state-park-entry-fresh-air-friday",
+      "https://cpw.state.co.us/keep-colorado-wild-pass",
+      "https://cpw.state.co.us/parks-passes",
+      "https://cpw.state.co.us/event/events-and-festivals/2026/08/celebrate-colorado-day-visiting-state-parks-free"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P6M",
+    "confidence": "high",
+    "programYear": "2026",
+    "notes": "State parks were also free on Colorado Day, 2026-08-03 (the state's 150th birthday). We don't know if that repeats in 2027. The Keep Colorado Wild page says residents 16 and younger visit state parks free, but the main parks-passes page doesn't mention it. Confirm with CPW before publishing. The federal 4th-grade pass is in the us- entries."
+  },
+  {
+    "id": "co-youth-fishing",
+    "title": "Free fishing for kids under 16",
+    "kind": "pass",
+    "summary": "Kids under 16 can fish in Colorado without a license and keep a full bag limit. Teens 16–17 who are Colorado residents need a youth license, which costs $12.96. Fishing makes an easy outdoor science and nature lesson.",
+    "whoQualifies": "Anyone under 16. The youth license is for Colorado residents ages 16–17.",
+    "homeschoolFit": "eligible",
+    "amount": "Free under 16; $12.96 youth license ages 16–17",
+    "deadlines": [
+      { "label": "Fishing license year", "opens": "2026-03-01", "closes": "2027-03-31", "recurring": "annual", "note": "New licenses go on sale March 1 each year." }
+    ],
+    "nextStep": { "action": "Check CPW fishing license rules", "url": "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates" },
+    "sources": [
+      "https://cpw.state.co.us/activities/fishing/fishing-licenses-and-dates"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "A second-rod stamp is still needed to fish with a second line. Prices can change each license year."
+  },
+  {
+    "id": "co-scfd-free-days",
+    "title": "SCFD free days at Denver-area museums, zoos and gardens",
+    "kind": "program",
+    "summary": "The Scientific and Cultural Facilities District (SCFD) helps fund hundreds of free days and free programs each year at Denver-metro museums, zoos, gardens and arts groups. Some venues are free every day. They make good field trips for homeschoolers.",
+    "whoQualifies": "Open to the public. Venues are in the SCFD district around Denver, Boulder and nearby cities.",
+    "homeschoolFit": "eligible",
+    "amount": "Free on listed days",
+    "deadlines": [],
+    "nextStep": { "action": "Browse SCFD free days by date and city", "url": "https://scfd.org/find-culture/free-days/" },
+    "sources": [
+      "https://scfd.org/find-culture/free-days/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P6M",
+    "confidence": "medium",
+    "programYear": "2026",
+    "notes": "SCFD is a voter-approved sales tax district, not a state agency. Free days may exclude special exhibits and extras. The 2027 schedule wasn't posted as of 2026-11-20. Re-check in January, when the new year's free days bookmark comes out."
+  },
+  {
+    "id": "co-universal-preschool",
+    "title": "Colorado Universal Preschool (UPK)",
+    "kind": "program",
+    "summary": "Every Colorado child in the year before kindergarten can get up to 15 hours a week of free preschool at a licensed school, center or home-based provider. Families with lower incomes or certain qualifying factors may get more hours. Preschool isn't compulsory, so using UPK doesn't affect a family's later homeschool plans.",
+    "whoQualifies": "Colorado children in the year before kindergarten, as defined by their local school district. Children with an IEP are placed by their special education Administrative Unit.",
+    "homeschoolFit": "eligible",
+    "amount": "Up to 15 hours a week free; more hours for qualifying families",
+    "deadlines": [
+      { "label": "2027–28 pre-registration for returning families (continuity of care)", "date": "2026-12-01" },
+      { "label": "2027–28 family registration opens", "date": "2026-12-08" },
+      { "label": "First-round matches shared with families", "date": "2027-02-25" },
+      { "label": "Second-round matches shared with families", "date": "2027-03-23" },
+      { "label": "Direct enrollment with providers starts", "date": "2027-04-01" }
+    ],
+    "nextStep": { "action": "Register at upk.colorado.gov", "url": "https://cdec.colorado.gov/colorado-universal-preschool/family-info" },
+    "sources": [
+      "https://cdec.colorado.gov/colorado-universal-preschool/family-info"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P3M",
+    "confidence": "high",
+    "programYear": "2027–28",
+    "notes": "UPK pays licensed providers only. It does not pay parents to teach preschool at home. CDEC hasn't published the 2027–28 application cutoff for the first matching round. In the 2026 cycle it was Feb. 2, so expect early February 2027. Funding can be used only in the district-defined year before kindergarten."
+  },
+  {
+    "id": "co-online-public-schools",
+    "title": "Online public schools (not homeschooling)",
+    "kind": "other",
+    "summary": "Colorado has state-certified online public schools that serve students statewide, plus single-district online programs. They are free, but a child enrolled in one is a public school student, not a homeschooler. Public school testing and attendance rules apply.",
+    "whoQualifies": "Colorado K-12 students. Multi-district schools take students statewide; single-district programs serve their own district.",
+    "homeschoolFit": "changes_status",
+    "amount": "Free (public school)",
+    "deadlines": [],
+    "nextStep": { "action": "See CDE's list of online schools and programs", "url": "https://ed.cde.state.co.us/onlinelearning/schools" },
+    "sources": [
+      "https://ed.cde.state.co.us/onlinelearning",
+      "https://ed.cde.state.co.us/onlinelearning/schools",
+      "https://ed.cde.state.co.us/fs/resource-manager/view/f2073eae-8ee4-4e6c-9232-cdf50cff95bb"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "CDE's homeschool FAQ says a homeschool program is different from enrolling in an online or public school that lets a student learn at home. HB26-1428 (signed 2026-06-04) requires CDE to report to the Joint Budget Committee on online programs and part-time enrichment programs. Watch the 2027 session for changes. SB26-023's new limits on part-time homeschool programs (22-33-104.3(7)) don't apply to online schools."
+  }
+]

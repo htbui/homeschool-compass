@@ -1,0 +1,852 @@
+{
+  "key": "nps-westward-expansion",
+  "title": "Westward Expansion Through the National Parks",
+  "sourceTitle": "National Park Service lesson plans: park education lesson plans and Teaching with Historic Places lessons on exploration, the fur trade, Indian removal, the trails west, homesteading, ranching, and the Klondike Gold Rush",
+  "author": "National Park Service (park education staff and the Teaching with Historic Places program)",
+  "seller": "National Park Service",
+  "year": 2026,
+  "sourceUrl": "https://www.nps.gov/teachers/index.htm",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "NPS site Disclaimer, https://www.nps.gov/aboutus/disclaimer.htm (checked 2026-11-21; page last updated March 5, 2025), under 'Ownership': \"Copyright law does not protect 'any work of the U.S. Government' where 'a work prepared by an officer or employee of the U.S. Government as part of that person's official duties' (See, 17 U.S.C. §§ 101, 105). Thus, material created by the National Park Service and presented on this website, unless otherwise indicated, is generally considered in the public domain.\" For commercial republication it asks for a notice such as \"No protection is claimed in original U.S. Government works\" (in the attribution). It also says not all content is NPS-owned and that the Arrowhead is a registered trademark that \"may not be used without prior written permission\"; this plan uses no Arrowhead, logo or NPS branding and claims no endorsement. No AI-use restriction appears on the Disclaimer or the lesson pages. Authorship checked lesson by lesson on 2026-11-21 (lesson pages, and the TwHP PDFs' 'About This Lesson'). Used: park lesson plans published on nps.gov/teachers by Lewis and Clark NHP, Knife River Indian Villages NHS, Fort Union Trading Post NHS, Bent's Old Fort NHS, Fort Smith NHS, Kennesaw Mountain NBP, Fort Scott NHS, Fort Larned NHS, Whitman Mission NHS, Homestead NHP ('created by Homestead National Historical Park in partnership with the National Archives', also federal), Grant-Kohrs Ranch NHS and National Trails Intermountain Region, with no outside author credit or © notice; TwHP lessons Old Courthouse in St. Louis ('written by Diane James Weber, former education specialist, Jefferson National Expansion Memorial', edited by TwHP staff), Gold Fever! ('written by Marc K. Blackburn, park ranger') and Allegheny Portage Railroad (no outside author; TwHP/NPS). Third-party items inside lessons are only linked, never copied (e.g., 'Reprinted with permission, Seattle Post-Intelligencer' and University of Washington photos in Gold Fever!, a gallery image on the Trail of Tears booklet cover, a Royal Ontario Museum sketch in Primarily Me, Montana Historical Society photos and short book excerpts on the Grant-Kohrs cattle worksheet, PBS and state historical society readings). Skipped: TwHP Lewis and Clark Expedition (written by an NCSHPO historian and a Pomona College intern), Californio to American (high school teacher), Knife River TwHP (education consultant), Freeman School and Adeline Hornbek TwHP (lesson PDFs return 404, authorship unverifiable), Glorieta Pass (co-written by a non-NPS historian); Knife River 'The People: Pre-1845' (written by members of the MHA Nation); Whitman Mission Cayuse guide (made with the Tamastslikt Cultural Institute; needs a purchased audio tour); Pack Your Wagon (BLM lesson), Trading on the Santa Fe Trail (Kansas Historical Society), Traveling the Oregon and Santa Fe Trails and Routes West (third-party PDFs), Riding the Rails (museum consultant), Old Spanish Trail Road Trip (teacher, driven2teach.org); Traveling the National Road (text by non-NPS writers, foundation-funded); How the Early Railroads Changed New Mexico (taught by a park volunteer; authorship unclear); Chouteau Trade (readings all on state historical society sites).",
+  "attribution": "Built from lesson plans by the National Park Service (park education staff and the Teaching with Historic Places program, at the parks named on each lesson), https://www.nps.gov/teachers/index.htm. These are works of the U.S. Government, in the public domain in the United States (17 U.S.C. §105). No protection is claimed in original U.S. Government works. Freerange organized the lessons into a home course and wrote original steps, questions and answers, with AI assistance; the NPS lesson text is not reproduced, and documents and images owned by others are only linked on nps.gov. This is not official NPS material. Freerange is not affiliated with, and this plan is not endorsed by, the National Park Service.",
+  "subjects": [
+    "history",
+    "geography",
+    "civics"
+  ],
+  "gradeMin": 4,
+  "gradeMax": 8,
+  "philosophies": [
+    "unit_study",
+    "traditional"
+  ],
+  "lessonsPerWeek": 3,
+  "minutesPerLesson": 60,
+  "parentInvolvement": "medium",
+  "familyStyle": false,
+  "cover": "🐂",
+  "color": "#9A5B2E",
+  "description": "A course on how the United States grew west, built from the free lesson plans that National Park Service rangers wrote for the places where it happened. Pack and budget for Lewis and Clark, decode Jefferson's secret cipher, and vote with the Corps of Discovery on where to spend the winter. Then barter buffalo robes at Bent's Fort, follow the Trail of Tears, and ride an 1830s railroad over a mountain. Finish by filing a homestead claim, joining a cattle roundup, and outfitting for the Klondike. Each day your child works through one park lesson online with its maps, journals, and handouts, then does a short writing, math, or discussion activity. The course gives real weight to the American Indian nations whose homelands this was. Every lesson plan and handout is free on nps.gov. Best for grades 4–8; older students can take on the middle-school extensions.",
+  "includes": [
+    "26 lessons in 5 units, from the Louisiana Purchase to the Klondike Gold Rush",
+    "Link to the National Park Service lesson page for every lesson, plus its key handouts",
+    "Primary sources: Lewis and Clark's journals and maps, traders' memoirs, homestead papers, ranch artifacts and newspapers",
+    "Hands-on activities: budgeting, cipher codes, map-making, bartering, algebra with trade goods, letters home, and a mock land office",
+    "Discussion questions with answers, and parent notes on hard history"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: Jefferson Looks West, the Lewis and Clark Expedition",
+      "lessons": [
+        {
+          "title": "I'll Take This, and I'll Need That! Outfitting the Expedition",
+          "steps": [
+            "Brainstorm: what would you pack for two years in unmapped country? Make a list of ten items",
+            "Read the lesson's background on how Lewis and Jefferson planned and bought supplies",
+            "Use the Estimating Costs handout to compare the 1803 estimates with what Lewis actually spent",
+            "Plan a modern field trip with the Trip Planning sheet: list ten things you'd need and estimate their cost, then check real prices"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: I'll Take This, and I'll Need That! (Lewis and Clark NHP)",
+              "url": "https://www.nps.gov/teachers/classrooms/i-ll-take-this-and-i-ll-need-that.htm"
+            },
+            {
+              "label": "Estimating Costs handout (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/LEWI%20Education%20Estimating%20Costs.pdf"
+            },
+            {
+              "label": "Trip Planning handout (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/LEWI%20Education%20Trip%20Planning.pdf"
+            }
+          ],
+          "questions": [
+            "How much money did Congress approve for the expedition?",
+            "About how much did the expedition finally cost?",
+            "Why was the actual cost so different from the estimate?"
+          ],
+          "answers": [
+            "$2,500",
+            "About $38,722",
+            "The estimate was made before Lewis started buying; he needed far more supplies and Indian presents than planned, and the War Department covered other costs like boats"
+          ],
+          "notes": "Good practice with subtraction and percent for older students: by how many times did the cost exceed the estimate?"
+        },
+        {
+          "title": "To Code or Not to Code: Jefferson's Secret Cipher",
+          "steps": [
+            "Discuss: why might a president and an explorer need to send secret messages in 1803?",
+            "Read the lesson background on the cipher designed for Jefferson and Lewis",
+            "Use the Cipher Grid handout to code a short message, then trade with a sibling or parent to decode it",
+            "Try the More Ciphering handout for an extra challenge"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: To Code or Not to Code (Lewis and Clark NHP)",
+              "url": "https://www.nps.gov/teachers/classrooms/to-code-or-not-to-code.htm"
+            },
+            {
+              "label": "Cipher Grid handout (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/L&C%20Education%20Curriculum%20Cipher%20Grid%20Handout.pdf"
+            }
+          ],
+          "questions": [
+            "Who designed the cipher for Jefferson and Lewis?",
+            "Did the expedition ever need to use it?",
+            "What is a cipher?"
+          ],
+          "answers": [
+            "The mathematician Robert Patterson",
+            "No; the need never came up, though a practice message survives",
+            "A secret or disguised way of writing; a code"
+          ]
+        },
+        {
+          "title": "“With Great Pains and Accuracy”: Jefferson's Instructions",
+          "steps": [
+            "Read the lesson background on why Jefferson sent the expedition",
+            "Skim Jefferson's 1803 letter of instructions to Lewis and underline three things he asked Lewis to observe or record",
+            "Sort Jefferson's goals into three groups: route and maps, the people of the West, and nature (plants, animals, land, weather)",
+            "Write a short list of rules for meeting new people and seeing new places respectfully"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: “With Great Pains and Accuracy” (Lewis and Clark NHP)",
+              "url": "https://www.nps.gov/teachers/classrooms/-with-great-pains-and-accuracy.htm"
+            },
+            {
+              "label": "Thomas Jefferson's letter to Lewis (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/L&C%20Education%20Guide%20Thomas%20Jefferson%27s%20Letter%20to%20Lewis.pdf"
+            }
+          ],
+          "questions": [
+            "What water route did Jefferson hope the expedition would find?",
+            "Name two things Jefferson wanted Lewis to learn about the people they met.",
+            "How many new plants and animals did the expedition describe for the United States?"
+          ],
+          "answers": [
+            "A Northwest Passage, a direct water route across the continent",
+            "Any two of: their languages, politics, occupations, food, clothing, tools, health, customs and beliefs",
+            "About 178 plants and 122 animals"
+          ],
+          "notes": "The letter's spelling is from 1803. Read it aloud together and don't worry about every word."
+        },
+        {
+          "title": "Important Members of the Lewis and Clark Expedition",
+          "steps": [
+            "Warm up: name everyone you think was on the expedition",
+            "Work through the park's web-quest slides, choosing at least three people (for example York, Sacagawea, Toussaint Charbonneau, and Seaman the dog)",
+            "Fill in the Student Processing Sheet for each person",
+            "Present one person to your family as a short talk, poster, or comic"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Important Members of the Expedition (Knife River Indian Villages NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/important-members-of-the-lewis-and-clark-expedition.htm"
+            },
+            {
+              "label": "Web-quest slides (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/SLIDES%20-%20Important%20Members%20of%20the%20Lewis%20and%20Clark%20Expedition1-2025.pdf"
+            },
+            {
+              "label": "Student processing sheet (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Expedition%20Members%20Student%20Processing%20Sheet.pdf"
+            }
+          ],
+          "questions": [
+            "Who was York?",
+            "Why was Sacagawea important to the expedition?",
+            "Whose dog was Seaman?"
+          ],
+          "answers": [
+            "William Clark's enslaved servant, who made the whole journey and contributed as hunter and scout",
+            "She knew the land and the Shoshone language, helped get horses, and showed other nations the group was peaceful",
+            "Meriwether Lewis's"
+          ],
+          "notes": "York was enslaved and did not receive his freedom when the expedition ended. This is a good place to talk about who got credit and who didn't."
+        },
+        {
+          "title": "Gifts and Trading on the Lower Columbia",
+          "steps": [
+            "Read the lesson background on why the expedition carried trade goods instead of money",
+            "Look at the trade-items handouts and pick the three goods you think were most valuable",
+            "Play a trading game: give each family member items with set values and practice bargaining",
+            "Discuss why the Clatsop and Chinook people were tough traders"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Gifts and Trading (Lewis and Clark NHP)",
+              "url": "https://www.nps.gov/teachers/classrooms/gifts-and-trading.htm"
+            },
+            {
+              "label": "What Will You Take for That? handout (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Lewi%20Education%20Guide%20What%20Will%20You%20Take%20For%20That.pdf"
+            }
+          ],
+          "questions": [
+            "About what share of the expedition's supplies were trade goods and gifts?",
+            "Which color of beads did the coastal tribes value most?",
+            "What did Lewis trade away to get a sea otter robe?"
+          ],
+          "answers": [
+            "About two-thirds",
+            "Blue",
+            "Sacagawea's blue beaded belt"
+          ],
+          "notes": "The coastal nations had traded with European and American ships for years, so they knew the value of their goods."
+        },
+        {
+          "title": "Stepping Off the Map: William Clark, Mapmaker",
+          "steps": [
+            "Discuss how and why maps change over time, then review the cardinal directions",
+            "Compare Clark's map of the lower Columbia River with a map of the same area today and answer the Map Comparisons questions",
+            "Follow the written directions in Information for Filling in the Blanks to complete a blank map",
+            "Draw a map of your own street or yard using only directions, landmarks and paced distances"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Stepping Off the Map (Lewis and Clark NHP)",
+              "url": "https://www.nps.gov/teachers/classrooms/stepping-off-the-map.htm"
+            },
+            {
+              "label": "Clark's map of the lower Columbia (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/L&C%20Education%20Guide%20Clarks%20Map%20of%20the%20Lower%20Columbia.pdf"
+            },
+            {
+              "label": "Map Comparisons handout (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/L&C%20Education%20Guide%20Map%20Comparisons.pdf"
+            }
+          ],
+          "questions": [
+            "After which winter camp did the explorers truly 'step off the map'?",
+            "Which mapmakers' maps did the expedition carry?",
+            "What did Arrowsmith's map get wrong about the Rocky Mountains?"
+          ],
+          "answers": [
+            "Fort Mandan, in present-day North Dakota",
+            "Aaron Arrowsmith and Nicholas King (plus Alexander Mackenzie's records)",
+            "It showed them as a single line of mountains, when they are many ranges"
+          ]
+        },
+        {
+          "title": "“Cross and Examine”: The Vote for Winter Camp",
+          "steps": [
+            "Read the lesson background and Clark's record of everyone's vote on November 24, 1805",
+            "Tally the votes for each choice and make a bar graph",
+            "List the reasons the group chose the south side of the Columbia",
+            "Complete the Winter Encampment matching or fill-in-the-blank handout"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: “Cross and Examine” (Lewis and Clark NHP)",
+              "url": "https://www.nps.gov/teachers/classrooms/-cross-and-examine.htm"
+            },
+            {
+              "label": "Winter Encampment Matching (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/LEWI%20Education%20Winter%20Encampment%20Matching.pdf"
+            }
+          ],
+          "questions": [
+            "Which two people's opinions were recorded in the vote, even though they would not have been allowed to vote back home?",
+            "Give two reasons the group chose the south side of the river.",
+            "What did they name their winter fort?"
+          ],
+          "answers": [
+            "York, who was enslaved, and Sacagawea (recorded as 'Janey')",
+            "Any two of: plenty of elk to hunt, access to the ocean to make salt, a chance to watch for trade ships, and a milder climate",
+            "Fort Clatsop"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Traders on the Rivers and Plains",
+      "lessons": [
+        {
+          "title": "The Fur Trade at Fort Union",
+          "steps": [
+            "Hook: have you ever tried to buy something where you didn't speak the language? Talk about how you'd communicate",
+            "Read the student document on the trade process and its players, marking each step",
+            "Answer the questions in the student packet",
+            "Draw a flow chart showing a buffalo robe's journey from the hunter to a buyer back east"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Fort Union Fur Trade Overview (Fort Union Trading Post NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/forunifur.htm"
+            },
+            {
+              "label": "Student document (Word)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Copy%20of%20FortUnionFurTradeOverview_StudentDoc%20(1).docx"
+            }
+          ],
+          "questions": [
+            "For how many years did Fort Union operate as a trading post?",
+            "What did the Northern Plains nations mostly trade, and what did they receive?",
+            "About how many buffalo robes did Fort Union trade each year?"
+          ],
+          "answers": [
+            "39 years",
+            "Buffalo robes and other furs, for cloth, guns, blankets, beads and other goods",
+            "Over 25,000"
+          ]
+        },
+        {
+          "title": "Trade Goods at Bent's Fort",
+          "steps": [
+            "Brainstorm goods and services traded in the 1830s and 1840s for one minute",
+            "Play the trading-card game: start with some goods and trade for the ones you need",
+            "Read the Lewis Garrard Trade Goods narrative together",
+            "Write: what are the advantages and disadvantages of trading goods instead of using money?"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Trade Goods (Bent's Old Fort NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/beol-trade-goods.htm"
+            },
+            {
+              "label": "Lewis Garrard Trade Goods narrative (Word)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Lewis%20Garrard%20Trade%20Goods%20narrative.docx"
+            },
+            {
+              "label": "Trade goods price list (Word)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Lewis%20Garrard%20Trade%20Goods%20Price%20List.docx"
+            }
+          ],
+          "questions": [
+            "How old was Lewis Garrard when he set off for Bent's Fort, and in what year?",
+            "What book did Garrard write about his travels?",
+            "On which river was Bent's Fort built?"
+          ],
+          "answers": [
+            "Seventeen, in 1846",
+            "Wah-to-yah and the Taos Trail",
+            "The Arkansas River"
+          ]
+        },
+        {
+          "title": "Finding the Way: Navigation on the Plains",
+          "steps": [
+            "Read the lesson background on Bent's Fort and Josiah Gregg's journal",
+            "Write directions to a hidden spot in your house or yard using only words and simple symbols; have someone follow them",
+            "Read the reading text on navigation and isolation and list the tools travelers had",
+            "Discuss why travelers relied on Native guides and maps like Big Eagle's"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Geography of the Plains (Bent's Old Fort NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/beol-plains-geography.htm"
+            },
+            {
+              "label": "Navigation and Isolation reading (Word)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Geography%20of%20the%20Plains%20Navigation%20and%20Isolation%20reading%20text.docx"
+            }
+          ],
+          "questions": [
+            "What was Josiah Gregg's 1844 book called?",
+            "Which two cities did the Santa Fe Trail connect?",
+            "Name one thing about the Plains that made it hard to find your way."
+          ],
+          "answers": [
+            "Commerce of the Prairies",
+            "Independence, Missouri, and Santa Fe, New Mexico",
+            "Any of: few landmarks, flat open country, mirages, few trees, long distances between water"
+          ],
+          "notes": "The same park has six more lessons from Gregg's journal (rivers, mirages, climate, plants, animals, culture) if your child wants more."
+        },
+        {
+          "title": "Families Across Cultures at Bent's Fort",
+          "steps": [
+            "Look at the 1840s map of U.S., Texas and Mexican territory and find Bent's Fort and Taos",
+            "Read the Intercultural Kinship narrative from Garrard's journal",
+            "Make a two-column chart: advantages and drawbacks for a trader who married into a New Mexican or Cheyenne family",
+            "Answer the exit-ticket question in a short paragraph"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Intercultural Kinship (Bent's Old Fort NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/beol-intercultural-kinship.htm"
+            },
+            {
+              "label": "Intercultural Kinship narrative (Word)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Lewis%20Garrard%20Intercultural%20Kinship%20Narrative%20Text.docx"
+            }
+          ],
+          "questions": [
+            "Whom did William Bent marry?",
+            "Why might family ties help a merchant in the borderlands?",
+            "Name the three partners of Bent, St. Vrain & Company."
+          ],
+          "answers": [
+            "Owl Woman (Mestaaéhehe), daughter of the Cheyenne leader White Thunder",
+            "Relatives offered trust, trade partners, protection, language and local knowledge",
+            "Charles Bent, William Bent and Ceran St. Vrain"
+          ]
+        },
+        {
+          "title": "Equal Exchange: Algebra at the Trading Post",
+          "steps": [
+            "Warm up: if 1 rule followed (r) earns 1 minute of free time (m), what do 5 rules earn? Write it as an equation",
+            "Read the lesson background on the buffalo-robe trade at Bent's Fort",
+            "Complete the Equal Exchange activity page, writing each trade as an algebraic expression",
+            "Make up two trades of your own and have a parent solve them"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Equal Exchange (Bent's Old Fort NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/equal-exchange-lesson-plan.htm"
+            },
+            {
+              "label": "Equal Exchange activity page (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Equal_Exchange_Activity_Page_508.pdf"
+            }
+          ],
+          "questions": [
+            "Write the trade “1 buffalo robe for 2 chocolates” as an equation.",
+            "If a buffalo robe is worth $3, what is each chocolate worth?",
+            "Why didn't Cheyenne and Arapaho traders want coins or paper money?"
+          ],
+          "answers": [
+            "1b = 2c",
+            "$1.50",
+            "They wanted useful goods directly, traded by custom that built trust and respect"
+          ],
+          "notes": "This one is a middle-school math lesson; younger children can do it with counters instead of letters. A Spanish version of the activity page is on the lesson page."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Removal and the Military Frontier",
+      "lessons": [
+        {
+          "title": "The Trail of Tears at Fort Smith",
+          "steps": [
+            "Read the lesson background on Indian Removal and Fort Smith's role",
+            "Work through the Trail of Tears activity booklet: trace the land and water routes of each nation and do the vocabulary",
+            "Read the Cherokee story in the booklet and talk about why oral tradition matters",
+            "Draw or list the few belongings you would carry if forced to leave home"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Trail of Tears (Fort Smith NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/trail-of-tears-lesson-plan.htm"
+            },
+            {
+              "label": "Trail of Tears activity booklet (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Trail%20of%20Tears%20Classroom%20Activity%20Booklet_508.pdf"
+            }
+          ],
+          "questions": [
+            "Name the five nations most affected by the Indian Removal Act.",
+            "Which president signed the Indian Removal Act, and when?",
+            "Who invented a writing system for the Cherokee language?"
+          ],
+          "answers": [
+            "Cherokee, Chickasaw, Choctaw, Creek (Muscogee), and Seminole",
+            "Andrew Jackson, in 1830",
+            "Sequoyah"
+          ],
+          "notes": "This is painful history: thousands died on the forced marches. The booklet calls these nations the 'Five Civilized Tribes,' an old outsider label; today many say the 'Five Tribes.'"
+        },
+        {
+          "title": "The Cherokee Nation's Fight to Stay",
+          "steps": [
+            "Read the lesson background on the Cherokee Nation, the Dahlonega Gold Rush and the Supreme Court cases",
+            "Make a timeline from the 1820s to 1838 with the gold rush, the Removal Act, Cherokee Nation v. Georgia, Worcester v. Georgia, the Treaty of New Echota, and removal",
+            "Study the lesson's images of Cherokee homes and discuss what they show about Cherokee life",
+            "Write a paragraph: how did the Cherokee both adopt parts of white American culture and resist removal?"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: The Cherokee People and the Trail of Tears (Kennesaw Mountain NBP)",
+              "url": "https://www.nps.gov/teachers/classrooms/the-cherokee-people-ms-lesson.htm"
+            }
+          ],
+          "questions": [
+            "What did the Supreme Court decide in Worcester v. Georgia (1832)?",
+            "Why was the Treaty of New Echota so controversial?",
+            "Who was the principal chief who led legal resistance?"
+          ],
+          "answers": [
+            "That Georgia could not enforce its laws on the sovereign Cherokee Nation's lands",
+            "It was signed by a small group, including Major Ridge, who had no authority to sign for the Cherokee Nation",
+            "John Ross"
+          ],
+          "notes": "The lesson mentions that some Cherokee leaders, such as Major Ridge, enslaved people. It's honest history worth discussing."
+        },
+        {
+          "title": "Life at a Frontier Fort: Fort Scott in the 1840s",
+          "steps": [
+            "Read The Founding of Fort Scott and the Fort Scott history handout",
+            "Study the Western Frontier Military Road advertisement and answer its questions",
+            "Compare the 1848 sketch of the fort with a map of the site today",
+            "Choose a job at the fort and write a letter home describing your life there"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: We the People, Challenges of Life at a Frontier Fort (Fort Scott NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/frontierfort.htm"
+            },
+            {
+              "label": "Fort Scott history handout (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Fort-Scott-history_508.pdf"
+            },
+            {
+              "label": "Military Road ad and questions (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Military%20Road%20Ad%20and%20Questions_508.pdf"
+            }
+          ],
+          "questions": [
+            "Give two reasons the army built Fort Scott.",
+            "Why was the land west of Missouri called the 'permanent Indian frontier'?",
+            "What had changed in the country's size by the time the fort closed in the 1850s?"
+          ],
+          "answers": [
+            "Any two of: to keep peace between settlers and Native nations, to protect the trails west, to stop illegal liquor sales, and to explore",
+            "The government promised it as a permanent home for nations removed from the East",
+            "The country stretched to the Pacific, after Oregon and the Mexican War"
+          ],
+          "notes": "The handout quotes 1830s–40s officers who use harsh, biased words about the Osage. Talk about whose voices those are."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Roads, Rails, and Trails West",
+      "lessons": [
+        {
+          "title": "Over the Mountains: The Allegheny Portage Railroad",
+          "steps": [
+            "Open the Teaching with Historic Places lesson and read Setting the Stage",
+            "Find Philadelphia, Pittsburgh, Johnstown and Hollidaysburg on Map 1",
+            "Read Readings 1 and 2: a traveler's ride up the inclined planes, and the railroad's new technology",
+            "Build an inclined plane with a board, a toy car and string, and test how a pulley helps pull it up"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Allegheny Portage Railroad (Teaching with Historic Places)",
+              "url": "https://www.nps.gov/teachers/classrooms/23allegheny.htm"
+            },
+            {
+              "label": "Full lesson with readings and maps (PDF)",
+              "url": "https://www.nps.gov/teachers/classrooms/upload/TwHP-Lessons_23allegheny.pdf"
+            }
+          ],
+          "questions": [
+            "How many inclined planes did the Allegheny Portage Railroad have?",
+            "What canal was Pennsylvania's Main Line built to compete with?",
+            "What clever way did canal boats cross the mountains?",
+            "Why did the portage railroad become obsolete?"
+          ],
+          "answers": [
+            "Ten",
+            "The Erie Canal in New York",
+            "Sectional canal boats were split apart, loaded onto railroad cars, then put back together on the other side",
+            "In 1854 the Pennsylvania Railroad finished a route through the mountains that needed no inclined planes"
+          ]
+        },
+        {
+          "title": "Gateway to the West: The Old Courthouse in St. Louis",
+          "steps": [
+            "Read the lesson's opening newspaper notice calling Oregon emigrants to meet at the courthouse",
+            "Find St. Louis on a map and discuss why it was nicknamed the 'Gateway to the West'",
+            "Read Reading 1 on the 1849 railroad convention and Reading 2 on the Dred Scott trial",
+            "Hold a family mock trial or debate using the lesson's activity ideas"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: The Old Courthouse in St. Louis (Teaching with Historic Places)",
+              "url": "https://www.nps.gov/teachers/classrooms/9stlouis.htm"
+            },
+            {
+              "label": "Full lesson with readings (PDF)",
+              "url": "https://www.nps.gov/teachers/classrooms/upload/TwHP-Lessons_9stlouis.pdf"
+            }
+          ],
+          "questions": [
+            "Who founded St. Louis, and when?",
+            "At the 1849 railroad convention, which city did Senator Benton want as the starting point of a western railroad, and which did Stephen Douglas favor?",
+            "What did the Supreme Court decide in Dred Scott v. Sandford (1857)?"
+          ],
+          "answers": [
+            "Fur traders Pierre Laclède and Auguste Chouteau, in 1764",
+            "Benton wanted St. Louis; Douglas wanted Chicago",
+            "That enslaved people were not citizens and could not sue, and that Congress could not ban slavery in the territories"
+          ],
+          "notes": "The Dred Scott decision denied Black Americans' humanity in law. Read it as part of the fight over slavery in the West."
+        },
+        {
+          "title": "Pathways and Perspectives: The National Historic Trails",
+          "steps": [
+            "Look at the National Trails System map and find the trails that crossed the West",
+            "Choose one trail from the lesson (for example the Oregon, Santa Fe, Mormon Pioneer, California, or Trail of Tears) and complete its web-quest worksheet",
+            "Ask: whose land did this trail cross, and how did it feel to travelers and to the people already living there?",
+            "Make a short slideshow or poster and present it to your family (this can take two or three sittings)"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Pathways and Perspectives (National Trails, NPS)",
+              "url": "https://www.nps.gov/teachers/classrooms/nht_pathways_perspectives_lessons.htm"
+            },
+            {
+              "label": "Trail group worksheets (Word)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Eight%20Group%20Trail%20Worksheets.docx"
+            }
+          ],
+          "questions": [
+            "Name three national historic trails that crossed the West.",
+            "Name three kinds of people who traveled these trails.",
+            "What does it mean to look at a trail from more than one perspective?"
+          ],
+          "answers": [
+            "Any three of: Oregon, California, Santa Fe, Mormon Pioneer, Pony Express, Old Spanish, El Camino Real, Trail of Tears, Lewis and Clark",
+            "Any three of: traders, emigrants, Spanish settlers, American Indians, soldiers, missionaries",
+            "Seeing it through the eyes of the travelers and of the nations whose homelands it crossed"
+          ],
+          "notes": "This is a three- to five-day project for a class. At home, pick one or two trails and spread it over two sittings."
+        },
+        {
+          "title": "Primarily Me: Primary Sources at Whitman Mission",
+          "steps": [
+            "Read the lesson background on Whitman Mission and what primary sources are",
+            "Do the first challenge: study the 1847 sketch of the mission, then record what you see out your own window",
+            "Plan an oral history: choose a relative or neighbor and write five questions to ask them",
+            "Discuss: why is every primary source valuable but also incomplete?"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Primarily Me (Whitman Mission NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/primarily-me-primary-sources-from-whitman-mission.htm"
+            },
+            {
+              "label": "The eight Primarily Me challenges (Word)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Primarily%20Me%20.docx"
+            }
+          ],
+          "questions": [
+            "What is an oral history?",
+            "Why did some Cayuse families spend winters in the valley near the mission?",
+            "Why did the missionaries build a mill pond?"
+          ],
+          "answers": [
+            "What you learn by asking someone about their own experiences to understand history or culture",
+            "It was lower and warmer, near rivers for water",
+            "To power a grist mill to grind wheat into flour"
+          ],
+          "notes": "Whitman Mission was on the Oregon Trail. The 1847 killings there followed a measles epidemic that devastated the Cayuse. The park now tells the story from the Cayuse point of view too. Talk about it gently with younger children."
+        },
+        {
+          "title": "Guarding the Santa Fe Trail: Life at Fort Larned",
+          "steps": [
+            "Brainstorm: what was a fort for, and how did people in the 1860s cook, wash, travel, and send news?",
+            "Read the People of Fort Larned handout and answer its questions",
+            "Pick a role (soldier, laundress, surgeon, sutler, scout, interpreter) and write a letter home using the Letter to Home sheet",
+            "Compare that life with yours: what would you miss most?"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Life at a Frontier Fort (Fort Larned NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/life-at-a-frontier-fort-lesson-plan.htm"
+            },
+            {
+              "label": "People of Fort Larned handout (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/People%20of%20Fort%20Larned%20Handout%20and%20Questions.pdf"
+            },
+            {
+              "label": "Letter to Home assignment (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Letter%20to%20Home%20Assignment.pdf"
+            }
+          ],
+          "questions": [
+            "About how much was an infantry soldier paid each month?",
+            "Who was the sutler?",
+            "Which women at the fort were recognized by the government as employees?"
+          ],
+          "answers": [
+            "About $13",
+            "A civilian storekeeper who sold food, tobacco, and personal items to soldiers and traded with travelers",
+            "The laundresses"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Homesteads, Ranches, and the Last Frontier",
+      "lessons": [
+        {
+          "title": "Proving Up: Homestead Act Paperwork",
+          "steps": [
+            "Read the lesson background on the Homestead Act of 1862",
+            "List each step from filing a claim to 'proving up,' with its fees and requirements",
+            "Examine the homestead documents linked in the lesson (from the National Archives) and find the claimant's name, land, and dates",
+            "Act it out: one person is the land-office clerk, another the homesteader with two witnesses"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Homestead Act Paperwork (Homestead NHP)",
+              "url": "https://www.nps.gov/teachers/classrooms/homestead-act-paperwork.htm"
+            }
+          ],
+          "questions": [
+            "How many acres did the Homestead Act offer?",
+            "Who could file a claim?",
+            "What did 'proving up' require?"
+          ],
+          "answers": [
+            "160 acres",
+            "Anyone 21 or older or the head of a household who was a citizen or intended to become one, including women, immigrants and African Americans",
+            "Living on and farming the land for 5 years, then bringing two witnesses to the land office and paying a small fee"
+          ],
+          "notes": "The land given away had been taken from Plains nations. The next two lessons look at that side."
+        },
+        {
+          "title": "Living with the Land on the Plains",
+          "steps": [
+            "Read the lesson background on how Plains nations lived before and after the horse",
+            "Make a chart comparing earth-lodge nations and tipi-dwelling nations: homes, food, and travel",
+            "Discuss how the environment shaped each way of life",
+            "Draw an earth lodge or a tipi village and label how it fits its surroundings"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Land Use (Homestead NHP)",
+              "url": "https://www.nps.gov/teachers/classrooms/land-use.htm"
+            }
+          ],
+          "questions": [
+            "How did the horse change life on the Great Plains?",
+            "Name two nations that lived in earth lodges.",
+            "What crops did the earth-lodge nations grow?"
+          ],
+          "answers": [
+            "People could travel and hunt bison over much greater distances, and horses became a sign of wealth",
+            "Any two of: Pawnee, Arikara, Hidatsa, Mandan, Omaha, Oto, Ponca, Wichita",
+            "Corn, squash, and beans"
+          ]
+        },
+        {
+          "title": "Reservations: Why Were They Made?",
+          "steps": [
+            "Hook: who owns your desk, a farm, the land? Talk about being a steward",
+            "Read the park's page on American Indians and the reservations linked in the lesson",
+            "Study one primary source about reservation life and note what it tells you and what it leaves out",
+            "Write a diary entry as a young person living on a reservation in 1890"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: American Indian Reservations (Homestead NHP)",
+              "url": "https://www.nps.gov/teachers/classrooms/indres.htm"
+            }
+          ],
+          "questions": [
+            "What is a steward?",
+            "What is a reservation?",
+            "How did many Native nations' ideas about land differ from the settlers' and the U.S. government's?"
+          ],
+          "answers": [
+            "A person who manages or looks after something they don't own",
+            "Land set aside by the U.S. government for Native Americans to live on",
+            "Many believed land could be used and cared for but not owned, bought, or sold"
+          ],
+          "notes": "Reservations still exist and are home to sovereign nations today. Avoid treating Native peoples only in the past tense."
+        },
+        {
+          "title": "Cattle Drives and Roundups",
+          "steps": [
+            "Read the lesson background on the Open Range Cattle Era",
+            "Watch part of Grant-Kohrs Ranch's chuckwagon virtual field trip if available",
+            "Fill in the Cattle Drives versus Roundups worksheet with a Venn diagram",
+            "Discuss the jobs on a drive (trail boss, cook, wrangler, point riders) and why each mattered to the team"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Cattle Drives (Grant-Kohrs Ranch NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/cattle-drives-vs-roundups.htm"
+            },
+            {
+              "label": "Full lesson plan (PDF)",
+              "url": "https://www.nps.gov/teachers/classrooms/upload/Cattle-Drives-versus-Roundups-Elementary-School-Lesson-Plan-2.pdf"
+            },
+            {
+              "label": "Worksheet (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/Chuck%20Wagon%20Cattle%20Drives%20versus%20Roundups%20Worksheet1.pdf"
+            }
+          ],
+          "questions": [
+            "What is the difference between a cattle drive and a roundup?",
+            "About how long did a drive from Texas to Montana take?",
+            "What happened at the spring roundup and at the fall roundup?"
+          ],
+          "answers": [
+            "A drive moved cattle from one place to another; a roundup gathered the cattle within one range",
+            "About six months",
+            "In spring calves were gathered, branded and counted; in fall steers ready for market were picked out to ship"
+          ],
+          "notes": "Many cowboys were Black, Mexican, or Native American. The real West was more varied than the movies."
+        },
+        {
+          "title": "CSI: Cowboy Scene Investigation",
+          "steps": [
+            "Define 'artifact' and discuss what objects can tell us about people",
+            "Study the ranch's artifact cards one at a time: observe, guess what it was used for, and who used it",
+            "Write a hypothesis for each artifact and then read the answer",
+            "Choose three objects from your own home that would tell a future historian about your family"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: CSI, Cowboy Scene Investigation (Grant-Kohrs Ranch NHS)",
+              "url": "https://www.nps.gov/teachers/classrooms/csi-cowboy-scene-investigation.htm"
+            },
+            {
+              "label": "Artifact card 1 (PDF)",
+              "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/CSI%20Artifact%201.pdf"
+            }
+          ],
+          "questions": [
+            "What is an artifact?",
+            "Where is Grant-Kohrs Ranch, and what era does it represent?",
+            "About how many artifacts does the ranch preserve?"
+          ],
+          "answers": [
+            "An object made, modified, or used by humans",
+            "Deer Lodge, Montana; the Open Range Cattle Era, about 1865 to 1900",
+            "About 50,000"
+          ]
+        },
+        {
+          "title": "Gold Fever! Seattle and the Klondike Gold Rush",
+          "steps": [
+            "Open the Teaching with Historic Places lesson and read Setting the Stage",
+            "Read Reading 1 on the arrival of the S.S. Portland and Reading 2 on how Seattle sold itself",
+            "Look at the photo of the 'golden stairs' up Chilkoot Pass and imagine hauling your outfit",
+            "Do Activity 1: write a letter deciding whether to stay in Seattle or go north, with reasons"
+          ],
+          "links": [
+            {
+              "label": "Lesson plan: Gold Fever! (Teaching with Historic Places)",
+              "url": "https://www.nps.gov/teachers/classrooms/55goldfever.htm"
+            },
+            {
+              "label": "Full lesson with readings and photos (PDF)",
+              "url": "https://www.nps.gov/teachers/classrooms/upload/Twhp-Lessons_55goldfever.pdf"
+            }
+          ],
+          "questions": [
+            "What ship arrived in Seattle in July 1897 with more than a ton of gold?",
+            "What was an 'outfit'?",
+            "Of more than 100,000 people who set out for the Klondike, about how many reached Dawson City?",
+            "How did the gold rush change Seattle?"
+          ],
+          "answers": [
+            "The S.S. Portland",
+            "The supplies a stampeder bought for months in the north: clothing, food, tools",
+            "No more than 40,000",
+            "It brought a business boom; its population grew from about 43,000 in 1890 to over 237,000 by 1910"
+          ],
+          "notes": "This lesson closes the course: the Census declared the frontier closed in 1890, and many then looked north to Alaska and the Yukon."
+        }
+      ]
+    }
+  ]
+}

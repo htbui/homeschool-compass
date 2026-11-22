@@ -1,0 +1,361 @@
+{
+  "key": "our-little-norwegian-cousin",
+  "seller": "Mary Hazelton Wade",
+  "title": "Mari, Our Little Norwegian Cousin",
+  "sourceTitle": "Mari: Our Little Norwegian Cousin",
+  "author": "Mary Hazelton Wade",
+  "year": 1903,
+  "sourceUrl": "https://www.gutenberg.org/ebooks/42079",
+  "readUrl": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "Project Gutenberg eBook #42079, \"Mari: Our Little Norwegian Cousin\". The scanned title-page verso reads \"Copyright, 1903, By L. C. Page & Company (INCORPORATED)\" (L. C. Page & Company, Boston), so the book was published before 1930 and is in the public domain in the USA. www.gutenberg.org returned HTTP 503 from our machine on 2026-11-20, so readUrl and every lesson link point to the same Project Gutenberg HTML file on PGLAF's official mirror (https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm), checked 2026-11-20 (HTTP 200, and every #Page_ anchor used exists in the file). sourceUrl stays the canonical gutenberg.org ebook page. No text is reproduced; Freerange wrote the summaries, steps, questions and answers. No Project Gutenberg trademark or license text is used.",
+  "subjects": [
+    "geography",
+    "reading",
+    "history"
+  ],
+  "gradeMin": 2,
+  "gradeMax": 5,
+  "philosophies": [
+    "charlotte_mason",
+    "unit_study"
+  ],
+  "lessonsPerWeek": 2,
+  "minutesPerLesson": 30,
+  "parentInvolvement": "high",
+  "familyStyle": true,
+  "cover": "\ud83c\udfd4\ufe0f",
+  "color": "#2E5A88",
+  "description": "Mary Hazelton Wade's 1903 read-aloud from the \"Little Cousin\" series follows ten-year-old Mari through a year on a farm beside a Norwegian fjord: baking flat-bread, a magpie that steals her mother's brooch, a wedding by boat, skiing to her father's winter lumber camp, a visit with reindeer herders, and Christmas. Each sitting you read one chapter aloud, your child narrates it, finds the places on a map, and compares Mari's world in 1900 with Norway today. Parent notes flag the book's dated views, especially its chapter on the S\u00e1mi. The full text is free online.",
+  "includes": [
+    "11 lessons in 3 units, one chapter per lesson (the long legends chapter is split in two)",
+    "Link to the page where each chapter starts in the free full text",
+    "Narration, map work, and a then-and-now comparison every lesson",
+    "Hands-on extras: flat-bread, Norwegian fiddle music, a paper bridal crown, a Fastelavn twig",
+    "Comprehension questions with answers",
+    "Parent notes on dated views and stereotypes, especially about the S\u00e1mi"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: Summer on the Fjord (Chapters 1\u20134)",
+      "lessons": [
+        {
+          "title": "Chapter 1: The Farm",
+          "steps": [
+            "Read Chapter I, \"The Farm,\" aloud together",
+            "Narration: tell how Mari learned to make flat-bread and where the baby spent his day",
+            "Map work: find Norway, the North Sea, the city of Bergen, and the long, narrow bays called fjords along the west coast",
+            "Draw Mari's farm: the living-room house, the farm hands' house, and the storehouse raised up off the ground",
+            "Then and now: Mari's family had no store for many miles. Talk about where your family gets its food, and how far away it is"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 9)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_9"
+            }
+          ],
+          "pages": "pp. 9\u201320",
+          "questions": [
+            "What was Mari's flat-bread made of?",
+            "Why was the storehouse built higher than the other buildings?",
+            "Where did the baby stay while his mother worked?"
+          ],
+          "answers": [
+            "Barley meal grown on the farm, rolled very thin and baked on a hot flat stone",
+            "So rats and other wild creatures would have a hard time reaching the food",
+            "In a basket cradle hanging from a springy pole fastened to the wall"
+          ],
+          "notes": "Published in 1903. The book says Norwegian children always obey at once and that mothers never kiss babies; treat these as the author's generalizations, not facts about every family. Flatbr\u00f8d is still eaten in Norway; a simple barley or whole-wheat cracker bread makes a good kitchen follow-up."
+        },
+        {
+          "title": "Chapter 2: Visitors",
+          "steps": [
+            "Read Chapter II, \"Visitors,\" aloud together",
+            "Narration: tell who came to the farm in the cariole and why Mari's father had to lend horses",
+            "Map work: mark the farm by the fjord and the mountain summer pasture above it",
+            "Nature study: look up a magpie (picture or real) and notice its black, white, green, and purple feathers",
+            "Then and now: travellers once changed horses at farm \"posting-stations\"; today they drive, ride trains, or take ferries across the fjords"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 21)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_21"
+            }
+          ],
+          "pages": "pp. 21\u201335",
+          "questions": [
+            "How did Mari's father pay his taxes?",
+            "Where were Gretel and Henrik living for the summer?",
+            "Why did Ole leave the magpie's eggs alone?"
+          ],
+          "answers": [
+            "By carrying travellers to the next station with his horses, because the farm was a posting-station",
+            "Alone in the summer house on the mountain pasture, caring for the cows and making butter and cheese",
+            "He did not want the mother bird to come home and find her nest empty"
+          ],
+          "notes": "Summer mountain farms (seter or s\u00e6ter) are still part of Norwegian life in some valleys. If you can find Norwegian brown cheese (brunost), taste it; the book says it \"looked like soap.\""
+        },
+        {
+          "title": "Chapter 3: The Christening",
+          "steps": [
+            "Read Chapter III, \"The Christening,\" aloud together",
+            "Narration: tell what the family wore and what happened at the party after the church service",
+            "Art: draw Mari or her mother in holiday dress, with the embroidered stomacher and silver ornaments",
+            "Music: listen to a short recording of Norwegian fiddle music (a Hardanger fiddle if you can find one) and try a turning dance",
+            "Then and now: Norwegians still wear a bunad, the traditional costume, on Constitution Day, May 17"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 36)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_36"
+            }
+          ],
+          "pages": "pp. 36\u201345",
+          "questions": [
+            "What dish did neighbours bring to a mother with a new baby?",
+            "Why did the schoolmaster teach in the village only half the year?",
+            "Why was it still light when the party ended at ten o'clock?"
+          ],
+          "answers": [
+            "Cream porridge (fl\u00f6degrod)",
+            "Neither of his two villages was big enough to pay a teacher all year, so he split his time between them",
+            "It was near midsummer, when Norway has only a few hours of darkness"
+          ],
+          "notes": "The book compares the swaddled baby to \"an Indian pappoose,\" a dated phrase; a quick word about it is enough."
+        },
+        {
+          "title": "Chapter 4: The Lost Pin",
+          "steps": [
+            "Read Chapter IV, \"The Lost Pin,\" aloud together",
+            "Narration: tell how the children solved the mystery of the missing brooch",
+            "Map work: find Iceland and Newfoundland, and trace the Viking route across the North Atlantic",
+            "Nature study: look at a feather (or a down pillow) and talk about why eider down is so warm",
+            "Timeline: add \"Vikings reach North America, about AD 1000\""
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 46)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_46"
+            }
+          ],
+          "pages": "pp. 46\u201358",
+          "questions": [
+            "How did Ole and Mari find the brooch?",
+            "How does an eider duck line her nest?",
+            "What was the postman using for a sail?",
+            "What old books of Norse stories did Mari love to hear?"
+          ],
+          "answers": [
+            "They let the magpie fly free and watched it go to the old sheaf of straw on the barn pole, where it had hidden the brooch",
+            "With soft down she plucks from her own breast",
+            "A small pine tree standing up in his boat",
+            "The Eddas"
+          ],
+          "notes": "The postman's speech about belonging to \"a noble and a mighty race\" reflects the national pride of the time; talk about how every people has stories to be proud of. Archaeologists confirmed a Norse site at L'Anse aux Meadows in Newfoundland in the 1960s."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Celebrations and Old Stories (Chapters 5\u20137)",
+      "lessons": [
+        {
+          "title": "Chapter 5: The Birthday",
+          "steps": [
+            "Read Chapter V, \"The Birthday,\" aloud together",
+            "Narration: tell about Mari's tenth birthday party and the work Norwegian girls and boys were expected to learn",
+            "Map work: find Telemark (the book's \"Thelemarken\") and the North Cape at the top of Norway",
+            "Science: with a globe and a lamp, show why the far north has the midnight sun in summer and long nights in winter",
+            "Then and now: many of Norway's glaciers are shrinking; look at a photo of one today"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 59)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_59"
+            }
+          ],
+          "pages": "pp. 59\u201365",
+          "questions": [
+            "What flavoured and coloured Mari's birthday cake yellow?",
+            "Why can people at the North Cape see the sun at midnight in summer?",
+            "How are glaciers formed, according to Ole?"
+          ],
+          "answers": [
+            "Saffron",
+            "It is so far north that in summer the sun does not set",
+            "Snow high in the cold mountains turns to ice and slowly slides down into the valleys"
+          ]
+        },
+        {
+          "title": "Chapter 6: The Wedding",
+          "steps": [
+            "Read Chapter VI, \"The Wedding,\" aloud together",
+            "Narration: describe the bride, the boats, and the procession to the church",
+            "Art: make a paper bridal crown like Frigga's silver crown",
+            "Compare: how is this wedding like and unlike a wedding you have been to?"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 66)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_66"
+            }
+          ],
+          "pages": "pp. 66\u201371",
+          "questions": [
+            "How did the wedding party come to church, and why?",
+            "What was strewn on the church aisle?",
+            "How long did the wedding celebration last?"
+          ],
+          "answers": [
+            "By boats decorated with flowers, because Frigga's village had no church",
+            "Fresh juniper tips",
+            "A whole week"
+          ],
+          "notes": "The book says Mari could swim from age five and that the fjord was safe. Fjord water is very cold; remind children that open-water swimming needs an adult nearby."
+        },
+        {
+          "title": "Chapter 7, Part 1: Skis and the Making of the World",
+          "steps": [
+            "Read Chapter VII, \"Legends,\" from the beginning to the end of the creation story (about pp. 72\u201382)",
+            "Narration: tell why Mari's father had to go to the lumber camp, and retell the old Norse story of how the world began",
+            "Look at pictures of old wooden skis and compare them with modern ones",
+            "Timeline: add a \"myths\" strip and put the Norse creation story on it"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII (p. 72)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_72"
+            }
+          ],
+          "pages": "pp. 72\u201382",
+          "questions": [
+            "Why did Mari's father have to work in the lumber camp that winter?",
+            "What were the children's skis made of?",
+            "In the legend, what did the gods make the first man and woman from?"
+          ],
+          "answers": [
+            "Frost ruined the crops, so he had to earn money another way",
+            "Two wooden strips about six feet long, with pointed ends curving up",
+            "Two trees, an ash and an elm"
+          ],
+          "notes": "The creation myth is from the Eddas: the giant Ymir is killed and the world made from his body. Mari's father explains it as a story, not belief."
+        },
+        {
+          "title": "Chapter 7, Part 2: Ashiepattle and the Troll",
+          "steps": [
+            "Read the rest of Chapter VII, from the Ashiepattle story to the end (about pp. 82\u201391)",
+            "Narration: retell how Ashiepattle tricked the troll, step by step",
+            "Talk about it: why did quick thinking win where strength failed?",
+            "Read another Norwegian folk tale about Ashiepattle (Askeladden) from a library collection of Asbj\u00f8rnsen and Moe"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII, part 2 (p. 82)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_82"
+            }
+          ],
+          "pages": "pp. 82\u201391",
+          "questions": [
+            "Why did Ashiepattle's older brothers fail?",
+            "How did Ashiepattle frighten the troll the first time?",
+            "What happened at the farm after the story?"
+          ],
+          "answers": [
+            "They ran home in fright as soon as the troll appeared",
+            "He squeezed his cheese hard and threatened to squeeze the troll the same way",
+            "A fox was after the hens, and Mari's father shot it"
+          ],
+          "notes": "The troll's end (cutting open its own stomach) is told briefly but is grisly; soften it for young listeners if you like."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Winter in the North (Chapters 8\u201310)",
+      "lessons": [
+        {
+          "title": "Chapter 8: The Lumber Camp",
+          "steps": [
+            "Read Chapter VIII, \"The Lumber Camp,\" aloud together",
+            "Narration: describe the hut in the forest and the boys' adventure on the way to camp",
+            "Draw the life of a log: tree, axe, sledge, river, sawmill, boards",
+            "Then and now: Norway no longer floats logs down its rivers; trucks carry them now. Brown bears are now rare and protected in Norway"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 92)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_92"
+            }
+          ],
+          "pages": "pp. 92\u2013100",
+          "questions": [
+            "What kind of shelter did the lumbermen build?",
+            "Why was spring the most dangerous time for a lumberman?",
+            "Who shot the bear, and how did his school help?"
+          ],
+          "answers": [
+            "A rough log hut with the cracks stuffed with moss, a flat stone for a fireplace, and pole beds covered with moss",
+            "He had to float the logs down icy streams, break up log jams, and could freeze, slip between the logs, or be crushed",
+            "Henrik; he said his soldier training at school helped him stay calm and aim"
+          ],
+          "notes": "The bear hunt is tense and ends with the bear's death and a bear-steak supper."
+        },
+        {
+          "title": "Chapter 9: The S\u00e1mi and Their Reindeer (the book's \"The Lapps\")",
+          "steps": [
+            "Before reading: explain that the book uses the old name \"Lapps\"; the people call themselves S\u00e1mi, and that is the name to use",
+            "Read Chapter IX aloud together, pausing at the description of the people's looks and homes (see the note)",
+            "Narration: tell everything the reindeer gave the S\u00e1mi families in the story",
+            "Map work: find S\u00e1pmi, the S\u00e1mi homeland across northern Norway, Sweden, Finland, and Russia",
+            "Then and now: look up the S\u00e1mi flag and S\u00e1mi National Day (February 6); some S\u00e1mi still herd reindeer, often using snowmobiles, and Norway has a S\u00e1mi Parliament"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 101)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_101"
+            }
+          ],
+          "pages": "pp. 101\u2013110",
+          "questions": [
+            "What do reindeer eat in winter?",
+            "Name three things the S\u00e1mi in the story made or got from reindeer.",
+            "Why did the families move from place to place?"
+          ],
+          "answers": [
+            "Lichen, a small gray plant they dig out from under the snow",
+            "Any three of: clothing, food, milk and cheese, skins for tents and beds, slippers, horn knives and spoons, sinew thread, and pulling sledges",
+            "To find fresh feeding grounds for the reindeer, and to camp by rivers for salmon fishing in summer"
+          ],
+          "notes": "This chapter is the most dated in the book. A woodsman calls the S\u00e1mi \"queer,\" mocks their faces, and calls a home dirty; these are the prejudices of 1903, and the S\u00e1mi were treated unfairly in Norway for a long time afterward. Read it as one outsider's view, and balance it with a modern children's book or video by S\u00e1mi people."
+        },
+        {
+          "title": "Chapter 10: Holiday Frolics",
+          "steps": [
+            "Read Chapter X, \"Holiday Frolics,\" aloud together",
+            "Narration: tell how Mari's family kept Christmas and the spring holiday Fastelavn",
+            "Make a decorated twig (fastelavnsris) with paper streamers or feathers, or bake sweet buns together",
+            "Make a final \"Norway\" page: a map, Mari's farm, and three things you would like to see there"
+          ],
+          "links": [
+            {
+              "label": "Read the chapter (p. 111)",
+              "url": "https://gutenberg.pglaf.org/4/2/0/7/42079/42079-h/42079-h.htm#Page_111"
+            }
+          ],
+          "pages": "pp. 111\u2013116",
+          "questions": [
+            "What did the family put out for the birds at Christmas?",
+            "What were children allowed to do on Fastelavn?",
+            "What did Mari promise her mother at the end of the day?"
+          ],
+          "answers": [
+            "A fresh sheaf of wheat on the barn pole",
+            "Do as they pleased, eat buns and cakes, and playfully switch their mother with decorated birch twigs",
+            "To try harder than ever to be her little helper"
+          ],
+          "notes": "The book links Fastelavn to the old saying \"spare the rod and spoil the child\"; physical punishment of children is now against the law in Norway (since 1987). Today children decorate the twigs and eat cream buns."
+        }
+      ]
+    }
+  ]
+}

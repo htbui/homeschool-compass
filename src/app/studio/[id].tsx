@@ -9,7 +9,7 @@ import { SwitchRow } from '@/components/SwitchRow';
 import { AddToPlanSheet } from '@/components/market/AddToPlanSheet';
 import { money } from '@/components/market/ListingCard';
 import { normalizeUrl } from '@/lib/curriculum';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import { parseOutline } from '@/lib/importers';
 import { insightSentences, MIN_FAMILIES, type Insight } from '@/lib/insights';
 import { LICENSE_INFO, licenseName, ORIGINAL_LICENSES, SOURCE_LICENSES, type LicenseKind } from '@/lib/license';
@@ -623,7 +623,7 @@ function Publish({ pkg, update }: { pkg: CurriculumPackage; update: Update }) {
         {o.kind === 'owned_book' ? <T>📕 A lesson plan for “{o.title}”{o.publisher ? ` (${o.publisher})` : ''}, a book you own.</T> : null}
         {o.kind === 'open_web' ? (
           <T>
-            🌐 Adapted from “{o.title}”{o.author ? ` by ${o.author}` : ''} — {o.url} (retrieved {formatDate(o.retrievedAt.slice(0, 10), { month: 'short', day: 'numeric', year: 'numeric' })})
+            🌐 Adapted from “{o.title}”{o.author ? ` by ${o.author}` : ''} — {o.url} (retrieved {formatDate(localDateKey(o.retrievedAt), { month: 'short', day: 'numeric', year: 'numeric' })})
           </T>
         ) : null}
       </Card>

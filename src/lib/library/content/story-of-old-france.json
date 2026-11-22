@@ -1,0 +1,2187 @@
+{
+  "key": "story-of-old-france",
+  "seller": "H. A. Guerber",
+  "title": "The Story of Old France",
+  "sourceTitle": "The Story of Old France",
+  "author": "H. A. Guerber",
+  "year": 1910,
+  "sourceUrl": "https://archive.org/details/storyofoldfrance00guer",
+  "readUrl": "https://archive.org/details/storyofoldfrance00guer/page/n19/mode/1up",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "Published 1910 by American Book Company; the scan's title-page verso reads 'Copyright, 1910, by H. A. Guerber.' Published before 1931, so public domain in the USA. Not on Project Gutenberg (checked the PGLAF mirror's GUTINDEX.ALL on 2026-11-20; gutenberg.org itself returned 503). Lessons link to the Internet Archive scan storyofoldfrance00guer (Library of Congress copy, digitized 2010; archive.org metadata: 'The Library of Congress is unaware of any copyright restrictions for this item'); the loans API reports is_readable true and is_login_required false (checked 2026-11-21). Chapter start pages were matched to the scan's OCR. No text is reproduced; lesson steps, questions and answers are Freerange's own.",
+  "subjects": [
+    "history",
+    "geography"
+  ],
+  "gradeMin": 4,
+  "gradeMax": 8,
+  "philosophies": [
+    "classical",
+    "charlotte_mason"
+  ],
+  "lessonsPerWeek": 4,
+  "minutesPerLesson": 25,
+  "parentInvolvement": "medium",
+  "familyStyle": true,
+  "cover": "⚜️",
+  "color": "#3B5BA5",
+  "description": "H. A. Guerber's 1910 history tells the story of France in short chapters full of anecdotes, from the Gauls and Caesar through Clovis, Charlemagne, the crusades, Joan of Arc, the Wars of Religion, and Henry IV to the court of Louis XIV at Versailles. It suits grades 4–8 and works well for siblings together: each day you read one chapter aloud (or an older child reads it alone), your child narrates it back, finds the places on a map, and adds the dates to a timeline. The full scanned book is free online.",
+  "includes": [
+    "90 lessons in 11 units, one chapter per lesson",
+    "Link to the exact page where each chapter starts in the free scanned book",
+    "Narration prompt, map work, and timeline entry for each lesson",
+    "Comprehension questions with answers",
+    "Parent notes on legends told as history, dated attitudes, and violent episodes"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: Gaul and Rome (Chapters 1–10)",
+      "lessons": [
+        {
+          "title": "Chapter 1: France Long Ago",
+          "steps": [
+            "Read Chapter I, \"France Long Ago,\" aloud together (starts p. 11)",
+            "Narration: tell how the first people of France lived and how we know about them",
+            "Map work: Find France and its borders: the Rhine, the Alps, the Mediterranean, the Pyrenees, and the Atlantic",
+            "Timeline: Add \"Cave dwellers in France (long ago, no exact date)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter I (p. 11)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n19/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did the first settlers of France wear?",
+            "Why did early peoples put food and weapons in tombs?"
+          ],
+          "answers": [
+            "Animal skins pinned together with thorns, wooden skewers, or fishbones",
+            "They believed the dead would need them in a life after death"
+          ],
+          "notes": "Guerber calls early peoples 'savages'; talk about how archaeologists today describe Stone Age people as skilled and resourceful."
+        },
+        {
+          "title": "Chapter 2: How the Gauls Came into France",
+          "steps": [
+            "Read Chapter II, \"How the Gauls Came into France,\" aloud together (starts p. 13)",
+            "Narration: describe the Gauls: how they looked, dressed, and fought",
+            "Map work: Trace the Celts' journey from eastern Europe west to France and the British Isles",
+            "Timeline: Add \"Gauls settle in France (many centuries BC)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter II (p. 13)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n21/mode/1up"
+            }
+          ],
+          "questions": [
+            "What skills did the Gauls have that earlier settlers lacked?",
+            "What did Gallic women do in wartime?"
+          ],
+          "answers": [
+            "They worked metals and could spin and weave",
+            "They encouraged the men and sometimes fought beside them"
+          ]
+        },
+        {
+          "title": "Chapter 3: The Priests of the Gauls",
+          "steps": [
+            "Read Chapter III, \"The Priests of the Gauls,\" aloud together (starts p. 16)",
+            "Narration: tell who the Druids were and what the Gauls believed",
+            "Map work: Find Brittany, where great standing stones still stand",
+            "Timeline: Add \"Druids lead Gallic religion\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter III (p. 16)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n24/mode/1up"
+            }
+          ],
+          "questions": [
+            "What were the Gauls' priests called?",
+            "Which Christmas custom does Guerber trace back to the Gauls?"
+          ],
+          "answers": [
+            "Druids",
+            "Decorating houses with holly and mistletoe"
+          ],
+          "notes": "This chapter describes human sacrifice; preview it before reading aloud to young children. Much of what we know about the Druids comes from their Roman enemies."
+        },
+        {
+          "title": "Chapter 4: Sailor Stories",
+          "steps": [
+            "Read Chapter IV, \"Sailor Stories,\" aloud together (starts p. 20)",
+            "Narration: tell who came to trade with the Gauls and the tall tale sailors told about Hercules",
+            "Map work: Find Phoenicia, Rhodes, the Rhone River, and Marseilles",
+            "Timeline: Add \"Greeks found Marseilles (600 BC)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IV (p. 20)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n28/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which island is said to have given the Rhone River its name?",
+            "Which Greek-founded city became the most important in Gaul?"
+          ],
+          "answers": [
+            "Rhodes",
+            "Marseilles"
+          ],
+          "notes": "The Hercules story is a legend the book tells for fun."
+        },
+        {
+          "title": "Chapter 5: Conquests of the Gauls",
+          "steps": [
+            "Read Chapter V, \"Conquests of the Gauls,\" aloud together (starts p. 22)",
+            "Narration: tell how Gauls attacked Rome and how Rome began to take Gaul",
+            "Map work: Find Milan, Rome, and the Roman 'Province' (Provence) in southern France",
+            "Timeline: Add \"Gauls sack Rome (390 BC); Romans take the Province (125–120 BC)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V (p. 22)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n30/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did the Gallic chiefs tell Alexander the Great they feared?",
+            "What modern region still carries the name of the Roman 'Province'?"
+          ],
+          "answers": [
+            "Nothing except that the sky might fall",
+            "Provence"
+          ]
+        },
+        {
+          "title": "Chapter 6: Two Great Battles",
+          "steps": [
+            "Read Chapter VI, \"Two Great Battles,\" aloud together (starts p. 24)",
+            "Narration: tell how Marius stopped the Cimbri and Teutons",
+            "Map work: Find the Baltic Sea and Aix in southern France",
+            "Timeline: Add \"Marius defeats the Teutons and Cimbri (102–101 BC)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VI (p. 24)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n32/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where did the Cimbri and Teutons come from?",
+            "Why did tying themselves together with ropes not help the Cimbri?"
+          ],
+          "answers": [
+            "The shores of the Baltic Sea",
+            "It hampered their movements in battle"
+          ],
+          "notes": "The chapter includes grim details of battlefield trophies."
+        },
+        {
+          "title": "Chapter 7: Caesar in Gaul",
+          "steps": [
+            "Read Chapter VII, \"Caesar in Gaul,\" aloud together (starts p. 27)",
+            "Narration: tell the story of Vercingetorix and his stand against Caesar",
+            "Map work: Find Switzerland (the Helvetians' home) and Alesia in central France",
+            "Timeline: Add \"Caesar besieges Alesia; Vercingetorix surrenders (52 BC)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII (p. 27)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n35/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why do French children honor Vercingetorix?",
+            "How did Vercingetorix surrender?"
+          ],
+          "answers": [
+            "He bravely tried to free Gaul from Rome and is called the first French champion of liberty",
+            "He rode alone into Caesar's camp, threw down his arms, and sat at Caesar's feet"
+          ]
+        },
+        {
+          "title": "Chapter 8: Gaul under the Romans",
+          "steps": [
+            "Read Chapter VIII, \"Gaul under the Romans,\" aloud together (starts p. 31)",
+            "Narration: tell how Roman rule changed Gaul, and the story of Sabinus and his faithful wife",
+            "Map work: Find Lyons and the Roman roads radiating from it",
+            "Timeline: Add \"Gaul becomes a Roman province (50 BC)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VIII (p. 31)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n39/mode/1up"
+            }
+          ],
+          "questions": [
+            "Name two things the Romans brought to Gaul.",
+            "Where did Sabinus's wife hide him?"
+          ],
+          "answers": [
+            "Any two of: roads, cities, aqueducts, theaters, Latin language, Roman law, schools",
+            "In an underground tomb, where she cared for him for years"
+          ]
+        },
+        {
+          "title": "Chapter 9: The First Christian Martyrs",
+          "steps": [
+            "Read Chapter IX, \"The First Christian Martyrs,\" aloud together (starts p. 36)",
+            "Narration: tell how Christianity came to Lyons and how the first Christians were treated",
+            "Map work: Find Lyons on the Rhone",
+            "Timeline: Add \"First church in Gaul at Lyons (c. 150 AD); persecution (177 AD)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IX (p. 36)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n44/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who founded the earliest Christian church in Gaul?",
+            "Why did the poor welcome the new religion?"
+          ],
+          "answers": [
+            "Bishop Pothinus at Lyons",
+            "It taught that rich and poor, master and slave, are equal before God"
+          ],
+          "notes": "Describes martyrdoms; read ahead with sensitive listeners."
+        },
+        {
+          "title": "Chapter 10: The Patron Saint of France",
+          "steps": [
+            "Read Chapter X, \"The Patron Saint of France,\" aloud together (starts p. 38)",
+            "Narration: tell about Irenaeus, St. Denis, and St. Martin",
+            "Map work: Find Paris on its island in the Seine, Montmartre, and Tours",
+            "Timeline: Add \"St. Denis in Paris (3rd century); Emperor becomes Christian (312)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter X (p. 38)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n46/mode/1up"
+            }
+          ],
+          "questions": [
+            "What does the name Montmartre mean?",
+            "Who is the patron saint of France in this chapter?"
+          ],
+          "answers": [
+            "Martyrs' Hill",
+            "St. Denis"
+          ],
+          "notes": "The legend of St. Denis carrying his head is told as a legend."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: The Franks and the Merovingian Kings (Chapters 11–18)",
+      "lessons": [
+        {
+          "title": "Chapter 11: How the Franks came into Gaul",
+          "steps": [
+            "Read Chapter XI, \"How the Franks came into Gaul,\" aloud together (starts p. 41)",
+            "Narration: tell why Roman Gaul weakened and who the Franks were",
+            "Map work: Find the Rhine and Strasbourg; mark where the Franks crossed",
+            "Timeline: Add \"Julian restores order in Gaul (355 AD)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XI (p. 41)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n49/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did many Gallic peasants stop working?",
+            "Which Roman ruler built a palace in Paris?"
+          ],
+          "answers": [
+            "Heavy Roman taxes left them poor and discouraged",
+            "Julian"
+          ]
+        },
+        {
+          "title": "Chapter 12: The First Kings",
+          "steps": [
+            "Read Chapter XII, \"The First Kings,\" aloud together (starts p. 44)",
+            "Narration: tell about the Vandals, the Huns, and brave Genevieve",
+            "Map work: Find Toulouse, capital of the Visigoths, and Burgundy",
+            "Timeline: Add \"Vandals cross the Rhine (406); Attila defeated (451)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XII (p. 44)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n52/mode/1up"
+            }
+          ],
+          "questions": [
+            "What word for reckless destruction comes from a barbarian tribe?",
+            "Who encouraged Paris not to flee when Attila came?"
+          ],
+          "answers": [
+            "Vandalism",
+            "Genevieve"
+          ]
+        },
+        {
+          "title": "Chapter 13: Conversion and Conquests of Clovis",
+          "steps": [
+            "Read Chapter XIII, \"Conversion and Conquests of Clovis,\" aloud together (starts p. 49)",
+            "Narration: tell the story of the vase of Soissons and how Clovis became a Christian",
+            "Map work: Find Soissons, Reims, and Poitiers",
+            "Timeline: Add \"Clovis baptized (496); battle near Poitiers (507); Clovis dies (511)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XIII (p. 49)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n57/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who was Clovis's Christian wife?",
+            "Which city did Clovis make his capital?"
+          ],
+          "answers": [
+            "Clotilda",
+            "Paris"
+          ],
+          "notes": "Clovis is shown as violent even after his conversion; talk about the gap between a ruler's faith and deeds."
+        },
+        {
+          "title": "Chapter 14: Clotaire and his Relatives",
+          "steps": [
+            "Read Chapter XIV, \"Clotaire and his Relatives,\" aloud together (starts p. 53)",
+            "Narration: tell how Clovis's kingdom was divided among his sons and what Clotaire did",
+            "Map work: Find Metz, Orleans, Soissons, and Paris, the four capitals",
+            "Timeline: Add \"Kingdom divided among Clovis's sons (511)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XIV (p. 53)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n61/mode/1up"
+            }
+          ],
+          "questions": [
+            "Among how many sons was Clovis's kingdom divided?",
+            "Name the three kingdoms formed after Clotaire's death."
+          ],
+          "answers": [
+            "Four",
+            "Austrasia, Neustria, and Burgundy"
+          ],
+          "notes": "Contains family murders; you may summarize instead of reading every detail."
+        },
+        {
+          "title": "Chapter 15: Two Rival Queens",
+          "steps": [
+            "Read Chapter XV, \"Two Rival Queens,\" aloud together (starts p. 57)",
+            "Narration: tell the rivalry of Fredegonda and Brunhilda",
+            "Map work: Locate Austrasia and Neustria on a map of the Frankish kingdoms",
+            "Timeline: Add \"Rival queens (late 500s)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XV (p. 57)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n65/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which two queens were rivals?",
+            "Why does Guerber skip most later Merovingian kings?"
+          ],
+          "answers": [
+            "Fredegonda and Brunhilda",
+            "Their reigns were too much alike to describe in detail"
+          ],
+          "notes": "This chapter ends with a cruel execution; preview first."
+        },
+        {
+          "title": "Chapter 16: Good King Dagobert and his Successors",
+          "steps": [
+            "Read Chapter XVI, \"Good King Dagobert and his Successors,\" aloud together (starts p. 60)",
+            "Narration: tell what made Dagobert 'good' and who the 'do-nothing kings' were",
+            "Map work: Find St. Denis, north of Paris, where French kings were buried",
+            "Timeline: Add \"Dagobert king (628); Pepin of Heristal wins at Testry (687)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XVI (p. 60)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n68/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who was Dagobert's wise treasurer and goldsmith?",
+            "Who held the real power under the 'do-nothing kings'?"
+          ],
+          "answers": [
+            "Eloi (St. Eloi)",
+            "The mayors of the palace"
+          ]
+        },
+        {
+          "title": "Chapter 17: The Saracens Checked",
+          "steps": [
+            "Read Chapter XVII, \"The Saracens Checked,\" aloud together (starts p. 63)",
+            "Narration: tell how Charles Martel stopped the Saracen army",
+            "Map work: Find Spain, the Pyrenees, and Tours/Poitiers",
+            "Timeline: Add \"Battle of Tours (732)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XVII (p. 63)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n71/mode/1up"
+            }
+          ],
+          "questions": [
+            "What does Martel mean?",
+            "What did the Franks find when they entered the Saracen camp in the morning?"
+          ],
+          "answers": [
+            "The Hammer",
+            "It was empty, with treasure left behind"
+          ],
+          "notes": "The book's description of Islam reflects 1910 attitudes; explain that Muslim Spain was a center of learning."
+        },
+        {
+          "title": "Chapter 18: The End of the Merovingians",
+          "steps": [
+            "Read Chapter XVIII, \"The End of the Merovingians,\" aloud together (starts p. 65)",
+            "Narration: tell how Pepin the Short became king",
+            "Map work: Find Rome and the lands Pepin gave the Pope",
+            "Timeline: Add \"Pepin crowned king (751)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XVIII (p. 65)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n73/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why was Pepin called 'the Short'?",
+            "What happened to the last Merovingian king?"
+          ],
+          "answers": [
+            "He was small of stature",
+            "His long hair was cut and he was sent to a monastery"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Charlemagne and the Carolingians (Chapters 19–26)",
+      "lessons": [
+        {
+          "title": "Chapter 19: Charlemagne's Wars",
+          "steps": [
+            "Read Chapter XIX, \"Charlemagne's Wars,\" aloud together (starts p. 68)",
+            "Narration: tell about Charlemagne's wars and the story of Roland",
+            "Map work: Find Saxony, Lombardy, and the Pyrenees, where Roland fell",
+            "Timeline: Add \"Charlemagne sole king (771); Roland falls in the Pyrenees (778)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XIX (p. 68)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n76/mode/1up"
+            }
+          ],
+          "questions": [
+            "Against which people did Charlemagne fight most of his campaigns?",
+            "How did Roland call for help at Roncesvalles?"
+          ],
+          "answers": [
+            "The Saxons and other German tribes",
+            "He blew his horn"
+          ],
+          "notes": "The Song of Roland is a legend built on a real ambush."
+        },
+        {
+          "title": "Chapter 20: Charlemagne's Manner of Life",
+          "steps": [
+            "Read Chapter XX, \"Charlemagne's Manner of Life,\" aloud together (starts p. 73)",
+            "Narration: tell how Charlemagne loved learning and ran his lands",
+            "Map work: Find Aachen (Aix-la-Chapelle), Charlemagne's capital",
+            "Timeline: Add \"Palace school at Aachen\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XX (p. 73)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n81/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why were books so precious in Charlemagne's time?",
+            "According to the story, what unit of length came from Charlemagne?"
+          ],
+          "answers": [
+            "Each one had to be copied by hand",
+            "The foot (and his thumb for the inch)"
+          ],
+          "notes": "The foot-and-thumb story is a tradition, not proven history."
+        },
+        {
+          "title": "Chapter 21: Charlemagne, Emperor",
+          "steps": [
+            "Read Chapter XXI, \"Charlemagne, Emperor,\" aloud together (starts p. 77)",
+            "Narration: tell about Charlemagne's coronation and his last years",
+            "Map work: Shade Charlemagne's empire on a map of Europe",
+            "Timeline: Add \"Charlemagne crowned Emperor (Christmas Day, 800); dies (814)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXI (p. 77)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n85/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who crowned Charlemagne Emperor?",
+            "On what day was he crowned?"
+          ],
+          "answers": [
+            "The Pope, in Rome",
+            "Christmas Day, 800"
+          ]
+        },
+        {
+          "title": "Chapter 22: Feudalism",
+          "steps": [
+            "Read Chapter XXII, \"Feudalism,\" aloud together (starts p. 82)",
+            "Narration: explain lords, vassals, and castles in your own words",
+            "Map work: Draw a simple castle plan: moat, keep, courtyard, dungeons",
+            "Timeline: Add \"Louis the Pious (814–840)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXII (p. 82)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n90/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did nobles leave the court of Louis the Pious?",
+            "What was the strongest part of a castle?"
+          ],
+          "answers": [
+            "It was dull and devoted to religious services",
+            "The keep, or great tower"
+          ]
+        },
+        {
+          "title": "Chapter 23: Troublesome Sons",
+          "steps": [
+            "Read Chapter XXIII, \"Troublesome Sons,\" aloud together (starts p. 86)",
+            "Narration: tell how Louis the Pious's sons turned against him",
+            "Map work: Mark the three kingdoms of Lothair, Pepin, and Louis",
+            "Timeline: Add \"Sons rebel against Louis the Pious (830s)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXIII (p. 86)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n94/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Louis the Pious do penance for?",
+            "Who was Louis's second wife?"
+          ],
+          "answers": [
+            "The death of his nephew Bernard",
+            "Judith"
+          ]
+        },
+        {
+          "title": "Chapter 24: The Strassburg Oath",
+          "steps": [
+            "Read Chapter XXIV, \"The Strassburg Oath,\" aloud together (starts p. 89)",
+            "Narration: tell what the Strasbourg Oath was and why it matters",
+            "Map work: Find Strasbourg, Fontenay, and Lorraine (Lotharingia)",
+            "Timeline: Add \"Battle of Fontenay (841); Strasbourg Oath (842); Treaty of Verdun (843)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXIV (p. 89)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n97/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why is the Strasbourg Oath famous?",
+            "Which modern province is named after Lothair's land?"
+          ],
+          "answers": [
+            "It is the oldest written specimen of French and German",
+            "Lorraine"
+          ]
+        },
+        {
+          "title": "Chapter 25: The Normans Besiege Paris",
+          "steps": [
+            "Read Chapter XXV, \"The Normans Besiege Paris,\" aloud together (starts p. 92)",
+            "Narration: tell how Count Eudes defended Paris",
+            "Map work: Trace the Seine from the sea to Paris",
+            "Timeline: Add \"Siege of Paris (885)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXV (p. 92)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n100/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who defended Paris against the Normans?",
+            "Why was Charles the Fat a bad ruler?"
+          ],
+          "answers": [
+            "Eudes, Count of Paris",
+            "He was weak and cowardly and bought off the Normans"
+          ]
+        },
+        {
+          "title": "Chapter 26: The Last of the Carolingians",
+          "steps": [
+            "Read Chapter XXVI, \"The Last of the Carolingians,\" aloud together (starts p. 96)",
+            "Narration: tell about Rollo and how Normandy began",
+            "Map work: Find Normandy on the map",
+            "Timeline: Add \"Normandy given to Rollo (911); Hugh Capet king (987)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXVI (p. 96)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n104/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Rollo receive in 911?",
+            "What happened when Rollo's man kissed the king's foot?"
+          ],
+          "answers": [
+            "A large coastal province (Normandy) and the king's daughter",
+            "He raised the foot so suddenly that the king fell over backwards"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: The Early Capetians and the Crusades (Chapters 27–38)",
+      "lessons": [
+        {
+          "title": "Chapter 27: The Year One Thousand",
+          "steps": [
+            "Read Chapter XXVII, \"The Year One Thousand,\" aloud together (starts p. 99)",
+            "Narration: tell what people feared about the year 1000",
+            "Map work: Find the duchy around Paris that Hugh Capet ruled",
+            "Timeline: Add \"Year 1000\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXVII (p. 99)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n107/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which family of kings began with Hugh Capet?",
+            "What did a nobleman answer when Hugh asked, 'Who made you count?'"
+          ],
+          "answers": [
+            "The Capetians",
+            "'Who made you king?'"
+          ]
+        },
+        {
+          "title": "Chapter 28: Robert's Two Wives",
+          "steps": [
+            "Read Chapter XXVIII, \"Robert's Two Wives,\" aloud together (starts p. 101)",
+            "Narration: tell why King Robert was excommunicated",
+            "Map work: Find Orleans, where Robert was born",
+            "Timeline: Add \"Robert II reigns (996–1031)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXVIII (p. 101)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n109/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did the Pope order Robert to send away his wife Bertha?",
+            "What did excommunication mean for Robert?"
+          ],
+          "answers": [
+            "They were closely related cousins",
+            "He was barred from church and people shunned him"
+          ]
+        },
+        {
+          "title": "Chapter 29: The Wealth of the Clergy",
+          "steps": [
+            "Read Chapter XXIX, \"The Wealth of the Clergy,\" aloud together (starts p. 105)",
+            "Narration: tell how monasteries kept learning alive",
+            "Map work: Find Cluny in Burgundy",
+            "Timeline: Add \"Famine years around 1033; William conquers England (1066)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXIX (p. 105)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n113/mode/1up"
+            }
+          ],
+          "questions": [
+            "What was a scriptorium?",
+            "Why was the Church richer than the king?"
+          ],
+          "answers": [
+            "The room where monks copied books",
+            "People gave it their wealth while fearing the end of the world"
+          ]
+        },
+        {
+          "title": "Chapter 30: The First Crusade",
+          "steps": [
+            "Read Chapter XXX, \"The First Crusade,\" aloud together (starts p. 109)",
+            "Narration: tell how Peter the Hermit and the Pope started the first crusade",
+            "Map work: Trace the crusaders' route from France to Jerusalem",
+            "Timeline: Add \"Council of Clermont (1095); Jerusalem taken (1099)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXX (p. 109)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n117/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did the knights at Clermont put on to show they would go?",
+            "How were towns able to win charters during the crusades?"
+          ],
+          "answers": [
+            "A red cross (crux in Latin, which gave the crusades their name)",
+            "Nobles needed money and sold them freedoms"
+          ],
+          "notes": "The book takes the crusaders' side; mention that crusaders also massacred Muslims and Jews."
+        },
+        {
+          "title": "Chapter 31: A Love Story",
+          "steps": [
+            "Read Chapter XXXI, \"A Love Story,\" aloud together (starts p. 113)",
+            "Narration: tell about Louis VI 'the Fat' and the story of Abelard and Heloise",
+            "Map work: Find Paris and its schools on the Left Bank",
+            "Timeline: Add \"Louis VI reigns (1108–1137)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXI (p. 113)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n121/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Louis VI say when an enemy cried 'The king is taken'?",
+            "Who was Abelard?"
+          ],
+          "answers": [
+            "That in chess a king cannot be taken",
+            "A famous teacher in Paris who loved his student Heloise"
+          ],
+          "notes": "A romance with an elopement; you may summarize for younger children."
+        },
+        {
+          "title": "Chapter 32: The Second Crusade",
+          "steps": [
+            "Read Chapter XXXII, \"The Second Crusade,\" aloud together (starts p. 116)",
+            "Narration: tell about Louis VII, Eleanor of Aquitaine, and St. Bernard",
+            "Map work: Find Aquitaine and mark it as Eleanor's lands",
+            "Timeline: Add \"Second Crusade (1147–1149)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXII (p. 116)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n124/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which flower did Louis VI put on his coat of arms?",
+            "Why did Eleanor's divorce matter so much?"
+          ],
+          "answers": [
+            "The lily (fleur-de-lis)",
+            "Her lands went to England when she married Henry II"
+          ]
+        },
+        {
+          "title": "Chapter 33: More Crusades",
+          "steps": [
+            "Read Chapter XXXIII, \"More Crusades,\" aloud together (starts p. 119)",
+            "Narration: tell about Philip Augustus and Richard the Lion-hearted",
+            "Map work: Find Acre in the Holy Land",
+            "Timeline: Add \"Third Crusade (1189–1192)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXIII (p. 119)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n127/mode/1up"
+            }
+          ],
+          "questions": [
+            "What was 'Saladin's Tithe'?",
+            "Who was Saladin?"
+          ],
+          "answers": [
+            "A tax of one tenth of wealth to pay for the third crusade",
+            "The leader of the Turks and Saracens who took Jerusalem"
+          ],
+          "notes": "Guerber notes that Philip persecuted Jews 'like most Christians of his day'; discuss that this was wrong."
+        },
+        {
+          "title": "Chapter 34: The Battle of Bouvines",
+          "steps": [
+            "Read Chapter XXXIV, \"The Battle of Bouvines,\" aloud together (starts p. 123)",
+            "Narration: tell how Philip won Normandy back and won at Bouvines",
+            "Map work: Find Normandy and Bouvines (near Lille)",
+            "Timeline: Add \"Battle of Bouvines (1214)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXIV (p. 123)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n131/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Philip do with his crown before Bouvines?",
+            "Why did Philip take John's French lands?"
+          ],
+          "answers": [
+            "Put it on an altar and offered it to anyone worthier",
+            "John refused to answer for the death of his nephew Arthur"
+          ]
+        },
+        {
+          "title": "Chapter 35: Regency of Blanche of Castile",
+          "steps": [
+            "Read Chapter XXXV, \"Regency of Blanche of Castile,\" aloud together (starts p. 126)",
+            "Narration: tell how Blanche raised Louis IX and ruled for him",
+            "Map work: Find Castile in Spain",
+            "Timeline: Add \"Louis IX king (1226)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXV (p. 126)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n134/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Philip Augustus order after smelling the muddy streets?",
+            "What famous building did Philip begin?"
+          ],
+          "answers": [
+            "That the streets of Paris be paved",
+            "The Louvre"
+          ]
+        },
+        {
+          "title": "Chapter 36: The Sixth Crusade",
+          "steps": [
+            "Read Chapter XXXVI, \"The Sixth Crusade,\" aloud together (starts p. 129)",
+            "Narration: tell what happened to Louis IX in Egypt",
+            "Map work: Find Damietta and the Nile",
+            "Timeline: Add \"Louis captured at Mansura (1250)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXVI (p. 129)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n137/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did Louis attack Egypt first?",
+            "What did Louis offer for his own ransom?"
+          ],
+          "answers": [
+            "He believed Jerusalem could best be taken by first conquering Egypt",
+            "The city of Damietta"
+          ]
+        },
+        {
+          "title": "Chapter 37: The Reign of Louis IX",
+          "steps": [
+            "Read Chapter XXXVII, \"The Reign of Louis IX,\" aloud together (starts p. 132)",
+            "Narration: tell why Louis IX was called a just king",
+            "Map work: Find Vincennes near Paris",
+            "Timeline: Add \"Louis IX dies at Tunis (1270)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXVII (p. 132)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n140/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where did Louis sit to judge cases for the poor?",
+            "What school did Robert de Sorbon found?"
+          ],
+          "answers": [
+            "Under an oak in the forest of Vincennes",
+            "The Sorbonne"
+          ]
+        },
+        {
+          "title": "Chapter 38: Effect of the Crusades",
+          "steps": [
+            "Read Chapter XXXVIII, \"Effect of the Crusades,\" aloud together (starts p. 135)",
+            "Narration: list good changes the crusades brought to Europe",
+            "Map work: Mark Antioch on the map",
+            "Timeline: Add \"End of the crusades (late 1200s)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXVIII (p. 135)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n143/mode/1up"
+            }
+          ],
+          "questions": [
+            "Name two things France got from the crusades.",
+            "How did family names begin, according to Guerber?"
+          ],
+          "answers": [
+            "Any two of: mulberry trees, velvet, silk, cotton, windmills, chickens",
+            "People needed more than first names to tell men apart, so they added names like Johnson"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Philip the Fair and the Hundred Years' War (Chapters 39–48)",
+      "lessons": [
+        {
+          "title": "Chapter 39: The Battle of the Spurs",
+          "steps": [
+            "Read Chapter XXXIX, \"The Battle of the Spurs,\" aloud together (starts p. 138)",
+            "Narration: tell how the Flemish townsmen beat the French knights",
+            "Map work: Find Flanders and Courtrai",
+            "Timeline: Add \"Battle of the Spurs (1302)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XXXIX (p. 138)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n146/mode/1up"
+            }
+          ],
+          "questions": [
+            "What trophies did the Flemings hang in Courtrai cathedral?",
+            "Which English prince married Philip IV's daughter Isabella?"
+          ],
+          "answers": [
+            "Seven thousand spurs taken from the dead French knights",
+            "Edward (later Edward II)"
+          ]
+        },
+        {
+          "title": "Chapter 40: Death of the Knights Templar",
+          "steps": [
+            "Read Chapter XL, \"Death of the Knights Templar,\" aloud together (starts p. 142)",
+            "Narration: tell how Philip IV destroyed the Templars",
+            "Map work: Find the Temple in Paris",
+            "Timeline: Add \"Templars arrested (1307)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XL (p. 142)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n150/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did Philip want to destroy the Templars?",
+            "What nickname did Philip get for minting bad money?"
+          ],
+          "answers": [
+            "To seize their wealth",
+            "The False Coiner"
+          ],
+          "notes": "The book is honest that the confessions came from torture; a good place to talk about fair trials."
+        },
+        {
+          "title": "Chapter 41: The Beginning of the Hundred Years' War",
+          "steps": [
+            "Read Chapter XLI, \"The Beginning of the Hundred Years' War,\" aloud together (starts p. 145)",
+            "Narration: tell why Edward III claimed the French throne",
+            "Map work: Find Guienne (Gascony) and the English Channel",
+            "Timeline: Add \"Philip VI, first Valois king (1328)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLI (p. 145)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n153/mode/1up"
+            }
+          ],
+          "questions": [
+            "What law kept women from inheriting the French crown?",
+            "Why did Edward III claim France?"
+          ],
+          "answers": [
+            "The Salic Law",
+            "His mother Isabella was sister of the last kings"
+          ]
+        },
+        {
+          "title": "Chapter 42: The Siege of Calais",
+          "steps": [
+            "Read Chapter XLII, \"The Siege of Calais,\" aloud together (starts p. 148)",
+            "Narration: tell about Crecy and the six burghers of Calais",
+            "Map work: Find Crecy and Calais",
+            "Timeline: Add \"Battle of Crecy (1346); Calais surrenders (1347)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLII (p. 148)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n156/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who won his spurs at Crecy?",
+            "Who saved the six burghers of Calais?"
+          ],
+          "answers": [
+            "The Black Prince, Edward III's son",
+            "Queen Philippa, who begged Edward to spare them"
+          ]
+        },
+        {
+          "title": "Chapter 43: The Battle of Poitiers",
+          "steps": [
+            "Read Chapter XLIII, \"The Battle of Poitiers,\" aloud together (starts p. 154)",
+            "Narration: tell how King John was captured",
+            "Map work: Find Poitiers",
+            "Timeline: Add \"Battle of Poitiers (1356)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLIII (p. 154)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n162/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why was John II called 'the Good'?",
+            "Who was Charles the Bad?"
+          ],
+          "answers": [
+            "He was generous and meant well",
+            "The King of Navarre, who plotted for the throne"
+          ]
+        },
+        {
+          "title": "Chapter 44: Seven Years of Misery",
+          "steps": [
+            "Read Chapter XLIV, \"Seven Years of Misery,\" aloud together (starts p. 159)",
+            "Narration: tell about the Jacquerie and the troubles while John was a prisoner",
+            "Map work: Find Paris and mark the countryside around it",
+            "Timeline: Add \"Jacquerie revolt (1358); Treaty of Bretigny (1360)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLIV (p. 159)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n167/mode/1up"
+            }
+          ],
+          "questions": [
+            "What were French peasants nicknamed?",
+            "How long did the Jacquerie last?"
+          ],
+          "answers": [
+            "Jacques Bonhomme",
+            "About six weeks"
+          ],
+          "notes": "Describes violence on both sides of the peasant revolt."
+        },
+        {
+          "title": "Chapter 45: The Brave Du Guesclin",
+          "steps": [
+            "Read Chapter XLV, \"The Brave Du Guesclin,\" aloud together (starts p. 164)",
+            "Narration: tell about Bertrand du Guesclin",
+            "Map work: Find Brittany, Du Guesclin's home",
+            "Timeline: Add \"Charles V king (1364)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLV (p. 164)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n172/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did King John return to captivity in England?",
+            "What surname did Charles V earn?"
+          ],
+          "answers": [
+            "His son, a hostage, had escaped, and he felt honor bound",
+            "The Wise"
+          ]
+        },
+        {
+          "title": "Chapter 46: The Achievements of Charles V",
+          "steps": [
+            "Read Chapter XLVI, \"The Achievements of Charles V,\" aloud together (starts p. 167)",
+            "Narration: tell how Charles V won back land from England",
+            "Map work: Find La Rochelle",
+            "Timeline: Add \"English lose most French lands (1370s)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLVI (p. 167)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n175/mode/1up"
+            }
+          ],
+          "questions": [
+            "How did Charles V prepare for war without burdening people?",
+            "Which city was won back by a trick?"
+          ],
+          "answers": [
+            "He lowered taxes so cities could build walls and arm themselves",
+            "La Rochelle"
+          ]
+        },
+        {
+          "title": "Chapter 47: Charles VI",
+          "steps": [
+            "Read Chapter XLVII, \"Charles VI,\" aloud together (starts p. 172)",
+            "Narration: tell about the boy king and his uncles",
+            "Map work: Find Paris; mark the arsenal",
+            "Timeline: Add \"Charles VI king (1380)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLVII (p. 172)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n180/mode/1up"
+            }
+          ],
+          "questions": [
+            "What started the riot of the Maillotins?",
+            "What illness struck Charles VI?"
+          ],
+          "answers": [
+            "A tax collector demanded part of a poor woman's watercress money",
+            "Fits of madness"
+          ]
+        },
+        {
+          "title": "Chapter 48: Misrule in France",
+          "steps": [
+            "Read Chapter XLVIII, \"Misrule in France,\" aloud together (starts p. 178)",
+            "Narration: tell about the Ball of the Burning Men and the Armagnac–Burgundy feud",
+            "Map work: Find Burgundy and Armagnac",
+            "Timeline: Add \"Battle of Agincourt (1415)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLVIII (p. 178)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n186/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who saved the king at the masked ball?",
+            "Which two dukes became rivals?"
+          ],
+          "answers": [
+            "A court lady wrapped her cloak around him",
+            "The Duke of Burgundy and the Duke of Orleans"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: Joan of Arc (Chapters 49–53)",
+      "lessons": [
+        {
+          "title": "Chapter 49: The Disgraceful Treaty",
+          "steps": [
+            "Read Chapter XLIX, \"The Disgraceful Treaty,\" aloud together (starts p. 182)",
+            "Narration: tell what the Treaty of Troyes gave away",
+            "Map work: Find Rouen, Montereau, and Troyes",
+            "Timeline: Add \"Treaty of Troyes (1420)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XLIX (p. 182)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n190/mode/1up"
+            }
+          ],
+          "questions": [
+            "What happened at the bridge of Montereau?",
+            "Why was the Treaty of Troyes 'disgraceful'?"
+          ],
+          "answers": [
+            "The Duke of Burgundy was killed at a meeting with the Dauphin",
+            "It gave the French crown to the English king"
+          ]
+        },
+        {
+          "title": "Chapter 50: Joan to the Rescue",
+          "steps": [
+            "Read Chapter L, \"Joan to the Rescue,\" aloud together (starts p. 185)",
+            "Narration: tell about Joan of Arc's childhood and her voices",
+            "Map work: Find Domremy and Orleans",
+            "Timeline: Add \"Siege of Orleans (1428)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter L (p. 185)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n193/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where was Joan born?",
+            "Which city were the English besieging?"
+          ],
+          "answers": [
+            "Domremy",
+            "Orleans"
+          ]
+        },
+        {
+          "title": "Chapter 51: Orleans and Rheims",
+          "steps": [
+            "Read Chapter LI, \"Orleans and Rheims,\" aloud together (starts p. 189)",
+            "Narration: tell how Joan found the hidden king, freed Orleans, and led him to Rheims",
+            "Map work: Trace Joan's route from Chinon to Orleans to Rheims",
+            "Timeline: Add \"Orleans freed; Charles VII crowned at Rheims (1429)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LI (p. 189)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n197/mode/1up"
+            }
+          ],
+          "questions": [
+            "How did Charles test Joan?",
+            "Why was crowning at Rheims important?"
+          ],
+          "answers": [
+            "He hid in the crowd while a courtier sat on the throne",
+            "French kings were consecrated there"
+          ]
+        },
+        {
+          "title": "Chapter 52: Joan's Captivity and Martyrdom",
+          "steps": [
+            "Read Chapter LII, \"Joan's Captivity and Martyrdom,\" aloud together (starts p. 193)",
+            "Narration: tell how Joan was captured and what happened at Rouen",
+            "Map work: Find Compiegne and Rouen",
+            "Timeline: Add \"Joan burned at Rouen (1431)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LII (p. 193)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n201/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where was Joan captured?",
+            "How did Charles VII treat Joan after she was captured?"
+          ],
+          "answers": [
+            "At Compiegne",
+            "He did nothing to save her"
+          ],
+          "notes": "Joan's death at the stake is sad; read with care. She was later declared a saint (1920)."
+        },
+        {
+          "title": "Chapter 53: Charles's Successes",
+          "steps": [
+            "Read Chapter LIII, \"Charles's Successes,\" aloud together (starts p. 198)",
+            "Narration: tell how Charles VII finally drove out the English",
+            "Map work: Shade the land the English still held at the end (Calais)",
+            "Timeline: Add \"End of the Hundred Years' War (1453)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LIII (p. 198)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n206/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which merchant helped Charles VII with money and advice?",
+            "What was the only French city left to England?"
+          ],
+          "answers": [
+            "Jacques Coeur",
+            "Calais"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 7: Louis XI and the Italian Wars (Chapters 54–59)",
+      "lessons": [
+        {
+          "title": "Chapter 54: The Crafty King Louis XI",
+          "steps": [
+            "Read Chapter LIV, \"The Crafty King Louis XI,\" aloud together (starts p. 201)",
+            "Narration: describe Louis XI's character",
+            "Map work: Find Plessis-les-Tours, his castle",
+            "Timeline: Add \"Louis XI king (1461)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LIV (p. 201)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n209/mode/1up"
+            }
+          ],
+          "questions": [
+            "What was Louis XI's favorite saying?",
+            "What did he say about his cap?"
+          ],
+          "answers": [
+            "He who does not know how to dissimulate does not know how to reign",
+            "If it knew his secrets he would throw it into the fire"
+          ]
+        },
+        {
+          "title": "Chapter 55: Beginning of Louis XI's Reign",
+          "steps": [
+            "Read Chapter LV, \"Beginning of Louis XI's Reign,\" aloud together (starts p. 204)",
+            "Narration: tell about the League of the Public Weal and Charles the Bold",
+            "Map work: Shade the lands of the Duke of Burgundy",
+            "Timeline: Add \"League of the Public Weal (1465)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LV (p. 204)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n212/mode/1up"
+            }
+          ],
+          "questions": [
+            "What nickname did Louis XI earn?",
+            "Who was Louis XI's main rival?"
+          ],
+          "answers": [
+            "The universal spider",
+            "Charles the Bold, Duke of Burgundy"
+          ]
+        },
+        {
+          "title": "Chapter 56: Achievements of Louis XI",
+          "steps": [
+            "Read Chapter LVI, \"Achievements of Louis XI,\" aloud together (starts p. 209)",
+            "Narration: tell how Charles the Bold fell and what Louis gained",
+            "Map work: Find Granson, Morat, and Nancy",
+            "Timeline: Add \"Charles the Bold killed at Nancy (1477)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LVI (p. 209)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n217/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who defeated Charles the Bold at Granson and Morat?",
+            "Name one way Louis XI helped learning in France."
+          ],
+          "answers": [
+            "The Swiss",
+            "He welcomed scholars from Constantinople and set up printing presses"
+          ],
+          "notes": "Mentions torture cages; preview for young children."
+        },
+        {
+          "title": "Chapter 57: Charles VIII",
+          "steps": [
+            "Read Chapter LVII, \"Charles VIII,\" aloud together (starts p. 212)",
+            "Narration: tell about Charles VIII's march into Italy",
+            "Map work: Find Naples and the route over the Alps",
+            "Timeline: Add \"Charles VIII invades Italy (1494)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LVII (p. 212)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n220/mode/1up"
+            }
+          ],
+          "questions": [
+            "Whom did Charles VIII marry, bringing Brittany to the crown?",
+            "Which kingdom did Charles VIII want in Italy?"
+          ],
+          "answers": [
+            "Anne of Brittany",
+            "Naples"
+          ]
+        },
+        {
+          "title": "Chapter 58: Second Italian War",
+          "steps": [
+            "Read Chapter LVIII, \"Second Italian War,\" aloud together (starts p. 218)",
+            "Narration: tell about Louis XII and the knight Bayard",
+            "Map work: Find Milan and the Garigliano River",
+            "Timeline: Add \"Louis XII takes Milan (1500)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LVIII (p. 218)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n226/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Louis XII say about old enemies?",
+            "What did Bayard do at the Garigliano?"
+          ],
+          "answers": [
+            "The King of France does not avenge the injuries of the Duke of Orleans",
+            "Held a bridge almost single-handed against the Spanish"
+          ]
+        },
+        {
+          "title": "Chapter 59: Death of Louis XII",
+          "steps": [
+            "Read Chapter LIX, \"Death of Louis XII,\" aloud together (starts p. 221)",
+            "Narration: tell why Louis XII was called 'Father of the People'",
+            "Map work: Find Blois",
+            "Timeline: Add \"Louis XII dies (1515)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LIX (p. 221)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n229/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why was Louis XII called 'Father of the People'?",
+            "What did Louis say about his stinginess?"
+          ],
+          "answers": [
+            "He cared for his people's interests and kept taxes low",
+            "Better the courtiers laugh at it than his people weep"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 8: Francis I and the Renaissance (Chapters 60–64)",
+      "lessons": [
+        {
+          "title": "Chapter 60: Francis I",
+          "steps": [
+            "Read Chapter LX, \"Francis I,\" aloud together (starts p. 226)",
+            "Narration: describe Francis I and the battle of Marignano",
+            "Map work: Find Marignano near Milan",
+            "Timeline: Add \"Francis I king (1515)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LX (p. 226)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n234/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Louis XII predict about Francis?",
+            "Where did Francis sleep after the first day of fighting at Marignano?"
+          ],
+          "answers": [
+            "'This big fellow is going to spoil everything'",
+            "On a cannon"
+          ]
+        },
+        {
+          "title": "Chapter 61: Rivalry of Kings",
+          "steps": [
+            "Read Chapter LXI, \"Rivalry of Kings,\" aloud together (starts p. 230)",
+            "Narration: tell about the Field of the Cloth of Gold and Pavia",
+            "Map work: Find Calais and Pavia",
+            "Timeline: Add \"Field of the Cloth of Gold (1520); Pavia (1525)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXI (p. 230)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n238/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why was the meeting called the Field of the Cloth of Gold?",
+            "What happened to Francis at Pavia?"
+          ],
+          "answers": [
+            "The tents were made of gold cloth",
+            "He was defeated and captured"
+          ]
+        },
+        {
+          "title": "Chapter 62: Achievements of Francis I",
+          "steps": [
+            "Read Chapter LXII, \"Achievements of Francis I,\" aloud together (starts p. 236)",
+            "Narration: tell about the sack of Rome and the art Francis brought to France",
+            "Map work: Find Fontainebleau and Chambord",
+            "Timeline: Add \"Sack of Rome (1527)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXII (p. 236)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n244/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which Italian artist came to live in France?",
+            "Why did Francis refuse to keep the treaty of Madrid?"
+          ],
+          "answers": [
+            "Leonardo da Vinci",
+            "He said a king had no right to give up French land and it was forced on him"
+          ]
+        },
+        {
+          "title": "Chapter 63: The End of Francis I's Reign",
+          "steps": [
+            "Read Chapter LXIII, \"The End of Francis I's Reign,\" aloud together (starts p. 239)",
+            "Narration: tell about Francis's last wars and his alliance with Turkey",
+            "Map work: Find Tunis and Provence",
+            "Timeline: Add \"Cartier explores Canada (1534); Francis dies (1547)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXIII (p. 239)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n247/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did Francis's alliance with Turkey shock Europe?",
+            "What did Charles V say about languages?"
+          ],
+          "answers": [
+            "Christian kings were not expected to ally with the Muslim Turks",
+            "One is as many times a man as one knows languages"
+          ]
+        },
+        {
+          "title": "Chapter 64: The Reign of Henry II",
+          "steps": [
+            "Read Chapter LXIV, \"The Reign of Henry II,\" aloud together (starts p. 245)",
+            "Narration: tell about Henry II, Calais, and his tournament death",
+            "Map work: Find Calais, Metz, Toul, and Verdun",
+            "Timeline: Add \"France retakes Calais (1558); Henry II dies (1559)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXIV (p. 245)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n253/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which city did France win back from England?",
+            "How did Henry II die?"
+          ],
+          "answers": [
+            "Calais",
+            "From a lance wound in a tournament"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 9: The Wars of Religion (Chapters 65–72)",
+      "lessons": [
+        {
+          "title": "Chapter 65: A Young King and Queen",
+          "steps": [
+            "Read Chapter LXV, \"A Young King and Queen,\" aloud together (starts p. 250)",
+            "Narration: tell about Francis II and Mary Stuart",
+            "Map work: Find Scotland and Amboise",
+            "Timeline: Add \"Conspiracy of Amboise (1560)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXV (p. 250)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n258/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who was Francis II's wife?",
+            "Who really ruled for Francis II?"
+          ],
+          "answers": [
+            "Mary Stuart, Queen of Scots",
+            "Mary's uncles, the Guises"
+          ]
+        },
+        {
+          "title": "Chapter 66: Catherine's Regency",
+          "steps": [
+            "Read Chapter LXVI, \"Catherine's Regency,\" aloud together (starts p. 253)",
+            "Narration: tell how Catherine de' Medici tried to balance Catholics and Huguenots",
+            "Map work: Find Vassy and Bayonne",
+            "Timeline: Add \"Religious wars begin (1562)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXVI (p. 253)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n261/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who were the Huguenots?",
+            "What did Chancellor de L'Hopital urge?"
+          ],
+          "answers": [
+            "French Protestants",
+            "That people of different faiths live in peace as citizens"
+          ],
+          "notes": "Guerber is sympathetic to both sides at different moments; good chance to discuss religious freedom."
+        },
+        {
+          "title": "Chapter 67: The Forced Wedding",
+          "steps": [
+            "Read Chapter LXVII, \"The Forced Wedding,\" aloud together (starts p. 257)",
+            "Narration: tell about Jarnac and the marriage of Henry of Navarre and Marguerite",
+            "Map work: Find Navarre and Jarnac",
+            "Timeline: Add \"Battle of Jarnac (1569); royal wedding (1572)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXVII (p. 257)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n265/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who presented her son to the Huguenot army?",
+            "Whom did Henry of Navarre marry?"
+          ],
+          "answers": [
+            "Jeanne d'Albret, Queen of Navarre",
+            "Marguerite, the king's sister"
+          ]
+        },
+        {
+          "title": "Chapter 68: The Massacre of the Huguenots",
+          "steps": [
+            "Read Chapter LXVIII, \"The Massacre of the Huguenots,\" aloud together (starts p. 261)",
+            "Narration: tell what happened on St. Bartholomew's Day",
+            "Map work: Find the Louvre in Paris",
+            "Timeline: Add \"St. Bartholomew's Day Massacre (August 24, 1572)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXVIII (p. 261)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n269/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who pressed Charles IX into ordering the massacre?",
+            "Which Huguenot leader was killed first?"
+          ],
+          "answers": [
+            "His mother, Catherine de' Medici",
+            "Admiral Coligny"
+          ],
+          "notes": "A massacre; preview before reading aloud."
+        },
+        {
+          "title": "Chapter 69: Death of Charles IX",
+          "steps": [
+            "Read Chapter LXIX, \"Death of Charles IX,\" aloud together (starts p. 264)",
+            "Narration: tell how some governors refused to carry out the massacre",
+            "Map work: Find Bayonne",
+            "Timeline: Add \"Charles IX dies (1574)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXIX (p. 264)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n272/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did the governor of Bayonne reply?",
+            "How did Charles IX feel at the end of his life?"
+          ],
+          "answers": [
+            "He had found good citizens and soldiers but not one executioner",
+            "Haunted by remorse for the massacre"
+          ]
+        },
+        {
+          "title": "Chapter 70: An Effeminate King",
+          "steps": [
+            "Read Chapter LXX, \"An Effeminate King,\" aloud together (starts p. 267)",
+            "Narration: tell about Henry III",
+            "Map work: Find Poland and Venice",
+            "Timeline: Add \"Henry III king (1574); Holy League formed (1576)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXX (p. 267)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n275/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where was Henry III king before France?",
+            "What was the Holy League?"
+          ],
+          "answers": [
+            "Poland",
+            "A Catholic party led by the Guises"
+          ],
+          "notes": "The chapter title and descriptions reflect 1910 ideas about how men should behave; you can simply say Henry III was a weak king."
+        },
+        {
+          "title": "Chapter 71: The Battle of Coutras",
+          "steps": [
+            "Read Chapter LXXI, \"The Battle of Coutras,\" aloud together (starts p. 271)",
+            "Narration: tell about the War of the Three Henrys",
+            "Map work: Find Coutras",
+            "Timeline: Add \"Battle of Coutras (1587)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXI (p. 271)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n279/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who were the three Henrys?",
+            "Who won at Coutras?"
+          ],
+          "answers": [
+            "Henry III, Henry of Guise, and Henry of Navarre",
+            "Henry of Navarre"
+          ]
+        },
+        {
+          "title": "Chapter 72: The Murder of the Guises",
+          "steps": [
+            "Read Chapter LXXII, \"The Murder of the Guises,\" aloud together (starts p. 274)",
+            "Narration: tell about the Day of the Barricades and the deaths at Blois",
+            "Map work: Find Blois",
+            "Timeline: Add \"Day of the Barricades (1588); Henry III assassinated (1589)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXII (p. 274)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n282/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where was the Duke of Guise killed?",
+            "How did Henry III die?"
+          ],
+          "answers": [
+            "At the castle of Blois",
+            "He was stabbed by a monk"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 10: Henry IV and Richelieu (Chapters 73–80)",
+      "lessons": [
+        {
+          "title": "Chapter 73: Winning a Crown",
+          "steps": [
+            "Read Chapter LXXIII, \"Winning a Crown,\" aloud together (starts p. 280)",
+            "Narration: tell about Henry IV's childhood and the battle of Ivry",
+            "Map work: Find Pau and Ivry",
+            "Timeline: Add \"Battle of Ivry (1590)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXIII (p. 280)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n288/mode/1up"
+            }
+          ],
+          "questions": [
+            "What served as Henry IV's cradle?",
+            "What did Henry tell his men to follow at Ivry?"
+          ],
+          "answers": [
+            "A huge tortoise shell",
+            "His white plume"
+          ]
+        },
+        {
+          "title": "Chapter 74: Conversion of Henry IV",
+          "steps": [
+            "Read Chapter LXXIV, \"Conversion of Henry IV,\" aloud together (starts p. 285)",
+            "Narration: tell why Henry IV became Catholic and what the Edict of Nantes did",
+            "Map work: Find Nantes",
+            "Timeline: Add \"Henry IV enters Paris (1594); Edict of Nantes (1598)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXIV (p. 285)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n293/mode/1up"
+            }
+          ],
+          "questions": [
+            "What famous saying is credited to Henry IV?",
+            "What did the Edict of Nantes give the Huguenots?"
+          ],
+          "answers": [
+            "'Paris is well worth a mass'",
+            "Freedom of worship and equal rights"
+          ]
+        },
+        {
+          "title": "Chapter 75: Henry IV's Second Marriage",
+          "steps": [
+            "Read Chapter LXXV, \"Henry IV's Second Marriage,\" aloud together (starts p. 291)",
+            "Narration: tell how Henry IV and Sully rebuilt France",
+            "Map work: Find the canal joining the Seine and the Loire",
+            "Timeline: Add \"Quebec founded in Canada (1608)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXV (p. 291)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n299/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who was Henry IV's great minister?",
+            "Which famous tapestry workshop did Henry IV found?"
+          ],
+          "answers": [
+            "Sully",
+            "The Gobelins"
+          ]
+        },
+        {
+          "title": "Chapter 76: Death of Henry IV",
+          "steps": [
+            "Read Chapter LXXVI, \"Death of Henry IV,\" aloud together (starts p. 294)",
+            "Narration: tell about Henry IV as a father and his death",
+            "Map work: Find the Louvre and the street where he was killed",
+            "Timeline: Add \"Henry IV assassinated (1610)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXVI (p. 294)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n302/mode/1up"
+            }
+          ],
+          "questions": [
+            "What was the Spanish ambassador surprised to see?",
+            "Who killed Henry IV?"
+          ],
+          "answers": [
+            "The king on all fours giving his children rides",
+            "Ravaillac, a fanatic"
+          ]
+        },
+        {
+          "title": "Chapter 77: The Minority of Louis XIII",
+          "steps": [
+            "Read Chapter LXXVII, \"The Minority of Louis XIII,\" aloud together (starts p. 298)",
+            "Narration: tell how Marie de' Medici ruled for her son",
+            "Map work: Find Paris and the Louvre",
+            "Timeline: Add \"Louis XIII king (1610)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXVII (p. 298)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n306/mode/1up"
+            }
+          ],
+          "questions": [
+            "What saying came from the councilor's words to the queen?",
+            "Who were the queen's favorites?"
+          ],
+          "answers": [
+            "'The King of France never dies'",
+            "Concini and his wife Leonora"
+          ]
+        },
+        {
+          "title": "Chapter 78: The Rule of Favorites",
+          "steps": [
+            "Read Chapter LXXVIII, \"The Rule of Favorites,\" aloud together (starts p. 302)",
+            "Narration: tell how Concini fell and Richelieu rose",
+            "Map work: Find Luçon, Richelieu's bishopric",
+            "Timeline: Add \"Concini killed (1617); Richelieu chief minister (1624)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXVIII (p. 302)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n310/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Leonora say gave her power over the queen?",
+            "Why was Leonora put to death?"
+          ],
+          "answers": [
+            "The mastery of a strong mind over a weak one",
+            "She was accused of witchcraft"
+          ]
+        },
+        {
+          "title": "Chapter 79: Richelieu and Louis XIII",
+          "steps": [
+            "Read Chapter LXXIX, \"Richelieu and Louis XIII,\" aloud together (starts p. 307)",
+            "Narration: tell what Richelieu wanted for France",
+            "Map work: Find La Rochelle",
+            "Timeline: Add \"Siege of La Rochelle (1628)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXIX (p. 307)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n315/mode/1up"
+            }
+          ],
+          "questions": [
+            "Who was called 'His Gray Eminence'?",
+            "Why did Richelieu besiege La Rochelle?"
+          ],
+          "answers": [
+            "Brother Joseph, Richelieu's confessor",
+            "To take away the Huguenots' political power and fortress"
+          ]
+        },
+        {
+          "title": "Chapter 80: End of Louis XIII's Reign",
+          "steps": [
+            "Read Chapter LXXX, \"End of Louis XIII's Reign,\" aloud together (starts p. 312)",
+            "Narration: tell how Richelieu's work ended",
+            "Map work: Find Roussillon",
+            "Timeline: Add \"Louis XIV born (1638); Richelieu dies (1642)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXX (p. 312)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n320/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which region did Richelieu win from Spain?",
+            "Why did the birth of Louis XIV please Richelieu?"
+          ],
+          "answers": [
+            "Roussillon",
+            "It kept the crown from Gaston of Orleans"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 11: Louis XIV, the Sun King (Chapters 81–90)",
+      "lessons": [
+        {
+          "title": "Chapter 81: The Beginning of a Great Reign",
+          "steps": [
+            "Read Chapter LXXXI, \"The Beginning of a Great Reign,\" aloud together (starts p. 316)",
+            "Narration: tell how Anne of Austria and Mazarin ruled for young Louis XIV",
+            "Map work: Find Rocroi",
+            "Timeline: Add \"Battle of Rocroi (1643); Peace of Westphalia (1648)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXI (p. 316)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n324/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did courtiers say after Richelieu died and Mazarin took over?",
+            "Who won the battle of Rocroi?"
+          ],
+          "answers": [
+            "'After the lion comes the fox'",
+            "A 22-year-old French general later known as the great Conde"
+          ]
+        },
+        {
+          "title": "Chapter 82: The Wars of the Fronde",
+          "steps": [
+            "Read Chapter LXXXII, \"The Wars of the Fronde,\" aloud together (starts p. 320)",
+            "Narration: tell what the Fronde was and how it affected young Louis",
+            "Map work: Find Paris and its barricades",
+            "Timeline: Add \"Fronde (1648–1653)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXII (p. 320)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n328/mode/1up"
+            }
+          ],
+          "questions": [
+            "Where does the name Fronde come from?",
+            "Whose arrest started the first Fronde?"
+          ],
+          "answers": [
+            "Slings used by Paris street boys",
+            "Broussel, a member of the Parlement"
+          ]
+        },
+        {
+          "title": "Chapter 83: Death of Mazarin",
+          "steps": [
+            "Read Chapter LXXXIII, \"Death of Mazarin,\" aloud together (starts p. 324)",
+            "Narration: tell about Louis XIV's youth and his marriage",
+            "Map work: Find the Pyrenees, where the peace with Spain was signed",
+            "Timeline: Add \"Treaty of the Pyrenees (1659); Mazarin dies (1661)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXIII (p. 324)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n332/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did people wear wigs at Louis XIV's court?",
+            "Whom did Louis XIV marry?"
+          ],
+          "answers": [
+            "To imitate the king's long curls",
+            "Maria Theresa, a Spanish princess"
+          ]
+        },
+        {
+          "title": "Chapter 84: Versailles",
+          "steps": [
+            "Read Chapter LXXXIV, \"Versailles,\" aloud together (starts p. 328)",
+            "Narration: describe Versailles and how Louis ruled",
+            "Map work: Find Versailles, outside Paris",
+            "Timeline: Add \"Louis XIV rules alone (1661)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXIV (p. 328)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n336/mode/1up"
+            }
+          ],
+          "questions": [
+            "What did Louis answer when ministers asked whom to apply to?",
+            "How many hours a day did Louis work at being king?"
+          ],
+          "answers": [
+            "'To me'",
+            "About eight"
+          ]
+        },
+        {
+          "title": "Chapter 85: The Iron Mask",
+          "steps": [
+            "Read Chapter LXXXV, \"The Iron Mask,\" aloud together (starts p. 334)",
+            "Narration: tell about Fouquet's fall and the mystery of the Iron Mask",
+            "Map work: Find Vaux-le-Vicomte and the Bastille",
+            "Timeline: Add \"Fouquet arrested (1661)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXV (p. 334)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n342/mode/1up"
+            }
+          ],
+          "questions": [
+            "Why did Fouquet's party anger the king?",
+            "Is the Man in the Iron Mask's identity known?"
+          ],
+          "answers": [
+            "Its magnificence outshone the king's court",
+            "No, it is still a mystery"
+          ]
+        },
+        {
+          "title": "Chapter 86: Louis XIV's Early Campaigns",
+          "steps": [
+            "Read Chapter LXXXVI, \"Louis XIV's Early Campaigns,\" aloud together (starts p. 337)",
+            "Narration: tell about the Sun King and his first wars",
+            "Map work: Find the Spanish Netherlands (Belgium) and Holland",
+            "Timeline: Add \"War of Devolution (1667); Dutch War (1672)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXVI (p. 337)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n345/mode/1up"
+            }
+          ],
+          "questions": [
+            "How did Louis get the name 'Sun King'?",
+            "How did the Dutch stop Louis's army?"
+          ],
+          "answers": [
+            "He dressed as the sun in a pageant, covered in diamonds",
+            "They opened the dikes and flooded the land"
+          ]
+        },
+        {
+          "title": "Chapter 87: Madame de Maintenon",
+          "steps": [
+            "Read Chapter LXXXVII, \"Madame de Maintenon,\" aloud together (starts p. 343)",
+            "Narration: tell about Colbert, Madame de Maintenon, and the revocation of the Edict of Nantes",
+            "Map work: Find the Canal du Midi from the Mediterranean to the Atlantic",
+            "Timeline: Add \"Edict of Nantes revoked (1685)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXVII (p. 343)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n351/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which canal did Colbert help fund?",
+            "What happened when the Edict of Nantes was revoked?"
+          ],
+          "answers": [
+            "The canal joining the Mediterranean and the Atlantic (Canal du Languedoc)",
+            "Huguenots lost their rights and many fled France"
+          ]
+        },
+        {
+          "title": "Chapter 88: Later Wars of Louis XIV",
+          "steps": [
+            "Read Chapter LXXXVIII, \"Later Wars of Louis XIV,\" aloud together (starts p. 348)",
+            "Narration: tell how Louis's wars against Europe began his decline",
+            "Map work: Find the Rhine country (the Palatinate)",
+            "Timeline: Add \"War of the League of Augsburg (1688–1697)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXVIII (p. 348)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n356/mode/1up"
+            }
+          ],
+          "questions": [
+            "Which English king did Louis shelter?",
+            "Who led the League of Augsburg against Louis?"
+          ],
+          "answers": [
+            "James II",
+            "William of Orange"
+          ]
+        },
+        {
+          "title": "Chapter 89: The Spanish Succession",
+          "steps": [
+            "Read Chapter LXXXIX, \"The Spanish Succession,\" aloud together (starts p. 351)",
+            "Narration: explain why Europe fought over the Spanish throne",
+            "Map work: Find Spain and Blenheim",
+            "Timeline: Add \"War of the Spanish Succession (1701–1713)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter LXXXIX (p. 351)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n359/mode/1up"
+            }
+          ],
+          "questions": [
+            "What saying came from Louis's grandson becoming King of Spain?",
+            "Why did other nations oppose it?"
+          ],
+          "answers": [
+            "'There are no more Pyrenees'",
+            "They feared France and Spain would unite into one too-powerful kingdom"
+          ]
+        },
+        {
+          "title": "Chapter 90: The Age of Louis XIV",
+          "steps": [
+            "Read Chapter XC, \"The Age of Louis XIV,\" aloud together (starts p. 355)",
+            "Narration: tell about the great writers of Louis XIV's age and the king's last days",
+            "Map work: Mark Paris and Versailles once more",
+            "Timeline: Add \"Louis XIV dies (1715)\""
+          ],
+          "links": [
+            {
+              "label": "Read Chapter XC (p. 355)",
+              "url": "https://archive.org/details/storyofoldfrance00guer/page/n363/mode/1up"
+            }
+          ],
+          "questions": [
+            "Name two great writers of the Age of Louis XIV.",
+            "How did the king rebuke rude courtiers about Moliere?"
+          ],
+          "answers": [
+            "Any two of: Corneille, Racine, Moliere, La Fontaine, Madame de Sevigne, La Bruyere, Bossuet, Fenelon",
+            "He invited Moliere to breakfast with him in front of them"
+          ]
+        }
+      ]
+    }
+  ]
+}

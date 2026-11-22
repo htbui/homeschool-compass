@@ -1,0 +1,383 @@
+{
+  "key": "our-little-scotch-cousin",
+  "seller": "Blanche McManus",
+  "title": "Our Little Scotch Cousin",
+  "sourceTitle": "Our Little Scotch Cousin",
+  "author": "Blanche McManus",
+  "year": 1906,
+  "sourceUrl": "https://www.gutenberg.org/ebooks/43546",
+  "license": {
+    "kind": "public_domain"
+  },
+  "licenseEvidence": "Project Gutenberg eBook #43546. Title-page verso in the transcription reads \"Copyright, 1906 By L. C. Page & Company (INCORPORATED)\", so the book was published in the USA in 1906 and is in the public domain there (published before 1930). Blanche McManus's book carries no other license or restriction. www.gutenberg.org returned HTTP 503 (Retry-After) from our machine on 2026-11-20, so readUrl and every lesson link point to the same HTML file on gutenberg.pglaf.org, the Project Gutenberg Literary Archive Foundation's official mirror (checked 2026-11-20: every link returns 200 and every #Page_N anchor exists in the file; the mirror's robots.txt is absent, 404). No Project Gutenberg trademark or logo is used, and no text is reproduced: lessons use chapter titles, page numbers, and Freerange's own steps, questions, and answers.",
+  "attribution": "“Our Little Scotch Cousin” by Blanche McManus (L. C. Page & Company, 1906), in the public domain in the USA. Free full text: https://www.gutenberg.org/ebooks/43546 (mirror: https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm). Lesson plan organized by Freerange, with original steps, questions, and answers; not affiliated with or endorsed by Project Gutenberg.",
+  "subjects": [
+    "geography",
+    "history",
+    "reading"
+  ],
+  "gradeMin": 2,
+  "gradeMax": 5,
+  "philosophies": [
+    "charlotte_mason",
+    "unit_study"
+  ],
+  "lessonsPerWeek": 3,
+  "minutesPerLesson": 25,
+  "parentInvolvement": "high",
+  "familyStyle": true,
+  "cover": "🏰",
+  "color": "#2E5A88",
+  "description": "Blanche McManus's 1906 read-aloud follows Donald Gordon of Edinburgh, his chum Sandy, and his cousins Janet and Marjorie through a year in Scotland: a found collie pup named Rob Roy, scones and porridge, Edinburgh Castle and Holyrood, Greyfriars Bobby, Sir Walter Scott's Abbotsford, a Highland birthday with a shepherd and his collies, Hogmanay, Loch Katrine, Robert Burns's cottage, and the river Clyde. Each day you read a short section aloud, your child narrates it, follows the places on a map of Scotland, and compares 1906 with today. It suits siblings together in grades 2–5, and the full text is free online.",
+  "includes": [
+    "12 lessons in 4 units, each one short read-aloud of about 5 to 13 pages",
+    "Link to the exact page where each reading starts in the free Project Gutenberg text",
+    "Narration, map work, and a then-and-now comparison for every lesson",
+    "Comprehension questions with answers",
+    "Parent notes on dated views, legends told as fact, and things that have changed since the book was written"
+  ],
+  "readUrl": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm",
+  "units": [
+    {
+      "title": "Unit 1: Home in Edinburgh (Chapters I–II)",
+      "lessons": [
+        {
+          "title": "Lesson 1: The Finding of Rob Roy",
+          "steps": [
+            "Read Chapter I, \"The Finding of 'Rob Roy'\" aloud together (pp. 1–13)",
+            "Narration: tell how Donald found the puppy and what the family did to find its owner",
+            "Map work: Find Scotland, Edinburgh, and the Highlands on a map of Great Britain",
+            "Then and now: Afternoon tea with scones and shortbread is still loved in Scotland. Bake shortbread or scones together"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter I (from p. 1)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_1"
+            }
+          ],
+          "pages": "pp. 1–13",
+          "questions": [
+            "What did Donald's father say they must do before Donald could keep the pup?",
+            "What kind of dog was the pup?",
+            "Where did Uncle Alan make his fortune?"
+          ],
+          "answers": [
+            "Advertise in the paper and tell the police, in case the owner was looking",
+            "A collie",
+            "In copper mines in America"
+          ],
+          "notes": "Uncle Alan's tales of living \"among real Indians\" are mentioned in passing; it is a chance to talk about Native nations as real, present-day peoples."
+        },
+        {
+          "title": "Lesson 2: Porridge, Short Days, and School",
+          "steps": [
+            "Read Chapter II, \"School-days and Holidays,\" to the schools and universities aloud together (pp. 14–19)",
+            "Narration: tell about Donald's breakfast, why winter days are so short in Scotland, and how Scots value schooling",
+            "Map work: Find Edinburgh's latitude and compare it with your own; use a globe and a flashlight to show why far-north days are short in winter",
+            "Then and now: Andrew Carnegie, mentioned here, also built libraries across the United States; is there a Carnegie library near you?"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter II (from p. 14)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_14"
+            }
+          ],
+          "pages": "pp. 14–19",
+          "questions": [
+            "What was written around the rim of Donald's porridge bowl?",
+            "Why is it still dark at eight in the morning in a Scottish winter?",
+            "Where does the word marmalade come from?"
+          ],
+          "answers": [
+            "\"There's mair in the kitchen\"",
+            "Scotland is so far north that winter days are very short",
+            "From the Portuguese marmelada, a quince jam"
+          ]
+        },
+        {
+          "title": "Lesson 3: Games, French Words, and Golf",
+          "steps": [
+            "Read Chapter II, from recess to the end of the chapter aloud together (pp. 20–27)",
+            "Narration: tell about beezee, the Scots words that came from French, and a trip to the golf links",
+            "Map work: Find St. Andrews, Gullane, Newhaven, and the Firth of Forth",
+            "Then and now: Golf began in Scotland and St. Andrews is still called the home of golf. Trains now run on Sundays almost everywhere in Scotland"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter II (from p. 20)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_20"
+            }
+          ],
+          "pages": "pp. 20–27",
+          "questions": [
+            "What American game is beezee like?",
+            "Why are there French words in Scots speech?",
+            "What is a Newhaven fishwife?"
+          ],
+          "answers": [
+            "Baseball",
+            "Scotland and France were old friends; Mary, Queen of Scots, was half French and brought French people and customs",
+            "A fisherwoman from the fishing town of Newhaven who carried and sold fish in a big basket"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Seeing the Sights (Chapters III–IV)",
+      "lessons": [
+        {
+          "title": "Lesson 4: Edinburgh Castle and the Highland Piper",
+          "steps": [
+            "Read Chapter III, \"A Walk in Edinburgh,\" to the Dogs' Cemetery aloud together (pp. 28–40)",
+            "Narration: describe the piper's uniform and what the children saw inside Edinburgh Castle",
+            "Map work: Find Edinburgh Castle on its rock, Princes Street Gardens, and the Old Town and New Town",
+            "Then and now: James VI joined the crowns in 1603; today Scotland also has its own Parliament again (since 1999), and the king is Charles III"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter III (from p. 28)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_28"
+            }
+          ],
+          "pages": "pp. 28–40",
+          "questions": [
+            "What does a tartan show?",
+            "What is a sporran?",
+            "How did Scotland and England come to share a king?"
+          ],
+          "answers": [
+            "Which clan the wearer belongs to",
+            "The bag that hangs in front of the kilt",
+            "James VI of Scotland, Mary's son, also became James I of England"
+          ],
+          "notes": "Look at pictures of several clan tartans and design one for your family."
+        },
+        {
+          "title": "Lesson 5: Down the Royal Mile to Holyrood",
+          "steps": [
+            "Read Chapter III, from the Canongate to the end of the chapter aloud together (pp. 41–46)",
+            "Narration: tell what the children saw along the old street and at Holyrood Palace",
+            "Map work: Follow the Royal Mile (the Canongate) from the castle down to Holyrood Palace",
+            "Then and now: Holyrood is still the monarch's official home in Scotland and is open to visitors"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter III (from p. 41)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_41"
+            }
+          ],
+          "pages": "pp. 41–46",
+          "questions": [
+            "What marks the place where the old Tolbooth stood?",
+            "Who lived at Holyrood Palace?",
+            "What was odd about the portraits of the Scottish kings?"
+          ],
+          "answers": [
+            "A heart shape set in the stones of the pavement",
+            "Mary, Queen of Scots",
+            "They were painted from the artist's imagination, so they all look alike"
+          ],
+          "notes": "The murder of Rizzio and Mary's beheading are mentioned briefly; keep it simple for young listeners."
+        },
+        {
+          "title": "Lesson 6: Princes Street and Greyfriars Bobby",
+          "steps": [
+            "Read Chapter IV, \"Another Walk in Edinburgh and a Visit to Abbotsford,\" to the train to Melrose aloud together (pp. 47–52)",
+            "Narration: retell the story of Greyfriars Bobby and describe the Scottish stones in the shops",
+            "Map work: Find Princes Street, the Scott Monument, and Greyfriars Kirkyard",
+            "Then and now: Bobby's statue and fountain still stand on Candlemaker Row; visitors rub his nose for luck"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IV (from p. 47)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_47"
+            }
+          ],
+          "pages": "pp. 47–52",
+          "questions": [
+            "What are cairngorms?",
+            "What did the girls buy for their mother?",
+            "What did Greyfriars Bobby do for twelve years?"
+          ],
+          "answers": [
+            "Yellow-brown stones found in Scotland, set in brooches and sword handles",
+            "A brooch with an amethyst and a pen with a cairngorm in the handle",
+            "He stayed by his master's grave every day"
+          ],
+          "notes": "The book calls the cairngorm a topaz; it is really smoky quartz."
+        },
+        {
+          "title": "Lesson 7: The Border, Melrose, and Abbotsford",
+          "steps": [
+            "Read Chapter IV, from the train to the end of the chapter aloud together (pp. 52–57)",
+            "Narration: tell about the Border raids and Sir Walter Scott's home",
+            "Map work: Find the Border between Scotland and England, the river Tweed, Melrose, and Abbotsford",
+            "Then and now: Abbotsford is now a museum run by a trust; the Scott family no longer lives there"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter IV (from p. 52)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_52"
+            }
+          ],
+          "pages": "pp. 52–57",
+          "questions": [
+            "What happened in the Border lands in the old days?",
+            "Where did Sir Walter Scott live?",
+            "Where is Scott buried?"
+          ],
+          "answers": [
+            "English and Scots raided each other's farms, stealing cattle and burning homes",
+            "At Abbotsford, beside the Tweed",
+            "In Dryburgh Abbey"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: A Highland Birthday (Chapter V)",
+      "lessons": [
+        {
+          "title": "Lesson 8: North to the Highlands",
+          "steps": [
+            "Read Chapter V, \"The Gathering of the Clans,\" to the arrival at Skylemore aloud together (pp. 58–63)",
+            "Narration: tell what the family saw from the train",
+            "Map work: Trace the trip north across the Forth Bridge past Stirling Castle and Bannockburn",
+            "Then and now: The Forth Bridge (opened 1890) is now a World Heritage Site and trains still cross it"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V (from p. 58)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_58"
+            }
+          ],
+          "pages": "pp. 58–63",
+          "questions": [
+            "Why do Scots wear tweed?",
+            "Why does Harris tweed smell smoky?",
+            "What happened at Bannockburn?"
+          ],
+          "answers": [
+            "It is a rainy country, and thick wool cloth keeps them warm and dry",
+            "Crofters weave it by hand beside their peat fires",
+            "Robert Bruce defeated the English there"
+          ],
+          "notes": "Skylemore is a made-up estate; the real places are on the way there."
+        },
+        {
+          "title": "Lesson 9: The Shepherd and the Party",
+          "steps": [
+            "Read Chapter V, from the birthday breakfast to the end of the chapter aloud together (pp. 64–73)",
+            "Narration: tell about Marjorie's presents, Auld Wullie and his collies, and the party",
+            "Map work: Find the Western Isles and the Highlands, where Gaelic is spoken",
+            "Then and now: Gaelic is still spoken in the Highlands and Islands, and many children now go to Gaelic-language schools"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter V (from p. 64)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_64"
+            }
+          ],
+          "pages": "pp. 64–73",
+          "questions": [
+            "What was in Sandy's mysterious package?",
+            "What do sheep-dog trials test?",
+            "How is the sword dance danced?"
+          ],
+          "answers": [
+            "His pet chicken (his \"tewky\")",
+            "Which dog can handle the sheep best",
+            "The dancer steps in and out between two crossed swords on the floor without touching them"
+          ],
+          "notes": "Watch a short video of a sheep-dog trial or a Highland sword dance."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Customs and Summer Travels (Chapters VI–VII)",
+      "lessons": [
+        {
+          "title": "Lesson 10: Hogmanay and Other Customs",
+          "steps": [
+            "Read Chapter VI, \"Some Scotch Customs\" aloud together (pp. 74–82)",
+            "Narration: tell how the family welcomed the New Year and describe two other Scottish customs",
+            "Map work: Find Mercat Cross on the Royal Mile in Edinburgh",
+            "Then and now: Hogmanay is still Scotland's biggest holiday, and \"Auld Lang Syne\" is sung at midnight around the world"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VI (from p. 74)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_74"
+            }
+          ],
+          "pages": "pp. 74–82",
+          "questions": [
+            "What is first-footing?",
+            "Who was Donald's first-foot?",
+            "What is haggis?"
+          ],
+          "answers": [
+            "Being the first person to enter a house after midnight on New Year, bringing a gift such as shortbread",
+            "Uncle Clarke",
+            "An old Scottish pudding of meat and meal boiled in a bag"
+          ],
+          "notes": "The St. Patrick's Day fight between Scottish and Irish boys is described as fun, but it reflects old prejudice between groups. Talk about why it isn't something to copy."
+        },
+        {
+          "title": "Lesson 11: Loch Katrine and the Trossachs",
+          "steps": [
+            "Read Chapter VII, \"Summer Holidays,\" to the end of the picnic aloud together (pp. 83–87)",
+            "Narration: tell about the picnic and the stories told at Loch Katrine",
+            "Map work: Find the Trossachs, Loch Katrine, Ben Venue, and Ellen's Isle",
+            "Then and now: Loch Katrine is now part of a national park, and a steamship named after Sir Walter Scott still carries visitors"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII (from p. 83)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_83"
+            }
+          ],
+          "pages": "pp. 83–87",
+          "questions": [
+            "Who was the Lady of the Lake?",
+            "What did Rob Roy and his men do for the lairds?",
+            "What song did everyone sing at the end of the picnic?"
+          ],
+          "answers": [
+            "Ellen, in Sir Walter Scott's poem, who lived on the little island",
+            "Protected their cattle and property from raiders, for pay",
+            "\"Annie Laurie\""
+          ],
+          "notes": "Rob Roy MacGregor was a real outlaw and cattleman; the book's link between his band and the Black Watch regiment is a simplified story."
+        },
+        {
+          "title": "Lesson 12: Robert Burns and the River Clyde",
+          "steps": [
+            "Read Chapter VII, from Burns's cottage to the end of the book aloud together (pp. 88–95)",
+            "Narration: tell about Burns's birthplace and the trip down the Clyde",
+            "Map work: Find Ayr, Glasgow, the Clyde, Oban, the Isle of Skye, and the Shetland Isles; mark every place from the book on one map of Scotland",
+            "Then and now: The Clyde shipyards were once the biggest in the world; few ships are built there now. Burns Night (January 25) is still celebrated with haggis and poems"
+          ],
+          "links": [
+            {
+              "label": "Read Chapter VII (from p. 88)",
+              "url": "https://gutenberg.pglaf.org/4/3/5/4/43546/43546-h/43546-h.htm#Page_88"
+            }
+          ],
+          "pages": "pp. 88–95",
+          "questions": [
+            "What kind of house was Burns born in?",
+            "Why did Sandy think Glasgow was the best city?",
+            "What famous animals come from the Shetland Isles?"
+          ],
+          "answers": [
+            "A small clay cottage with a thatched roof",
+            "It was bigger, richer, and busier, with ships from all over the world",
+            "Shetland ponies"
+          ],
+          "notes": "Read a short Burns poem such as \"To a Mouse\" (with a glossary) to finish the book."
+        }
+      ]
+    }
+  ]
+}

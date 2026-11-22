@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 
 import { EsaBadge, VerifiedBadge } from '@/components/market/SellerBadges';
 import { badgeIssues, emptyBadgeDraft, ESA_EXPLAINER, ESA_PROGRAM_STATES, stateList, stateName, VERIFIED_EXPLAINER, type Badge, type BadgeApplication, type BadgeDraft } from '@/lib/creators';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import { STATE_LAWS } from '@/lib/states';
 import { cloudEnabled } from '@/services/cloud';
 import { applyForBadge, myBadges, withdrawApplication, type MyBadges } from '@/services/creatorApi';
@@ -111,7 +111,7 @@ export default function BadgeApplicationScreen() {
           {pending && app ? (
             <Card>
               <T v="heading">⏳ Waiting for review</T>
-              <T v="caption" muted>Sent {formatDate(app.createdAt.slice(0, 10), { month: 'short', day: 'numeric' })} as {app.legalName}{app.states.length ? ` · ${app.states.map(stateName).join(', ')}` : ''}. A Freerange moderator usually answers within a few days.</T>
+              <T v="caption" muted>Sent {formatDate(localDateKey(app.createdAt), { month: 'short', day: 'numeric' })} as {app.legalName}{app.states.length ? ` · ${app.states.map(stateName).join(', ')}` : ''}. A Freerange moderator usually answers within a few days.</T>
               {!editing ? (
                 <Row wrap style={{ justifyContent: 'flex-end' }}>
                   <Button size="sm" kind="ghost" title="Withdraw" loading={busy === 'withdraw'} onPress={withdraw} />

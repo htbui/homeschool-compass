@@ -1,0 +1,282 @@
+[
+  {
+    "id": "az-homeschool-affidavit",
+    "title": "Homeschool affidavit of intent",
+    "kind": "legal",
+    "summary": "To homeschool in Arizona, file an affidavit of intent with your county school superintendent within 30 days of starting. You file once, not every year. Within the same 30 days, also send proof of age, usually a certified copy of the birth certificate. If you stop homeschooling, tell the county within 30 days.",
+    "whoQualifies": "Parents or custodians of children ages 6 to 16 who are taught at home. Families using an ESA do not file this affidavit.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [
+      { "label": "File affidavit of intent", "note": "Within 30 days after homeschool instruction begins (A.R.S. 15-802(C)). File again within 30 days if you stop and later restart." },
+      { "label": "Send birth certificate or other proof of age", "note": "Within 30 days after home instruction begins (A.R.S. 15-828(B))." },
+      { "label": "Notify county when homeschooling ends", "note": "Within 30 days after homeschool instruction ends (A.R.S. 15-802(C))." }
+    ],
+    "nextStep": { "action": "Get the affidavit form from your county school superintendent", "url": "https://www.schools.pima.gov/schools/home-school-information" },
+    "sources": [
+      "https://www.azleg.gov/ars/15/00802.htm",
+      "https://www.azleg.gov/ars/15/00828.htm",
+      "https://www.mohave.gov/media/u1oi4o1g/2026-affidavit-of-intent-home-school-master.pdf",
+      "https://www.schools.pima.gov/schools/home-school-information"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "The affidavit must list the child's name, birth date, the homeschool's address, and the custodians' names, phone numbers and addresses (15-802(B)(2)). The birth certificate rule is in 15-828(B), not 15-802. It asks for a certified copy. Without one, families may send other reliable proof of age plus an affidavit explaining why. File in the county where you live; each county has its own form. County forms are typically notarized. The statute does not say 'notarized', so confirm with the county. Missing the affidavit is a petty offense (15-802(E))."
+  },
+  {
+    "id": "az-delay-until-age-8",
+    "title": "Choosing to start homeschool at age 8",
+    "kind": "legal",
+    "summary": "Arizona lets homeschool parents wait to start formal instruction until the child turns 8. If your child is under 8 on September 1 and you want to wait, file an affidavit of intent that says so.",
+    "whoQualifies": "Homeschool families with a child who has not turned 8 by September 1 of the school year.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [
+      { "label": "File the 'not starting yet' affidavit", "note": "Under the usual affidavit rules (A.R.S. 15-802(B)(3)), file with the county school superintendent. Ask the county about timing." }
+    ],
+    "nextStep": { "action": "Ask your county school superintendent for the affidavit form", "url": "https://www.schools.pima.gov/schools/home-school-information" },
+    "sources": [
+      "https://www.azleg.gov/ars/15/00802.htm",
+      "https://www.azleg.gov/ars/15/00821.htm",
+      "https://www.schools.pima.gov/schools/home-school-information"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "Kindergarten is not required. A public-school child is kindergarten-eligible at 5 by September 1 and first-grade-eligible at 6 (15-821(C)). The exact filing timing for the 'delay' affidavit is not spelled out. Confirm it with the county."
+  },
+  {
+    "id": "az-esa",
+    "title": "Empowerment Scholarship Account (ESA)",
+    "kind": "funding",
+    "summary": "Arizona's ESA puts state money into a ClassWallet account for each child. You can spend it on approved education costs like curriculum, tutoring, online classes, therapies, and private school tuition. Any Arizona resident child who could enroll in public school (K–12, or preschool for children with disabilities) can apply. A family that signs the ESA contract does not file a homeschool affidavit. Legally, the child is then an ESA student, not a homeschooler.",
+    "whoQualifies": "Any Arizona resident eligible to enroll in a public preschool program for children with disabilities, kindergarten, or grades 1–12 (universal eligibility since 2022–23).",
+    "homeschoolFit": "changes_status",
+    "amount": "About 90% of the state's per-student funding. Most general-education awards are about $7,000–$9,000 a year. Awards for students with disabilities can be much higher.",
+    "deadlines": [
+      { "label": "Applications accepted", "opens": "2026-07-01", "closes": "2027-06-30", "note": "By law, ADE takes applications from July 1 to June 30 each year (A.R.S. 15-2403(H)). The 2026–27 window is open. ADE aims to send an award letter within 30 days of a complete application." },
+      { "label": "Funding starts by quarter", "note": "Funding depends on the quarter the contract is signed (Q1 Jul–Sep, Q2 Oct–Dec, Q3 Jan–Mar). Applications completed from March 31 to July 1 start on July 1. In 2025–26, Q1 money arrived July 15–31 and Q2 money October 15–31." },
+      { "label": "Annual renewal", "recurring": "annual", "note": "Accounts must be renewed every year (A.R.S. 15-2402(F))." }
+    ],
+    "nextStep": { "action": "Apply on ADE's ESA site", "url": "https://www.azed.gov/esa" },
+    "sources": [
+      "https://www.azleg.gov/ars/15/02401-01.htm",
+      "https://www.azleg.gov/ars/15/02402.htm",
+      "https://www.azleg.gov/ars/15/02403.htm",
+      "https://www.azleg.gov/ars/15/00802.htm",
+      "https://www.azed.gov/esa",
+      "https://www.azed.gov/esa/esa-support",
+      "https://www.azed.gov/sites/default/files/2025/06/ESA%202025-2026%20Handbook.pdf",
+      "https://www.azed.gov/sites/default/files/2026-09/ESA%20FY26%20Q4%20Executive%20_%20%20Legislative%20Report.pdf",
+      "https://outschool.com/esa-guides/arizona-empowerment-scholarship"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P3M",
+    "confidence": "medium",
+    "programYear": "2026–27",
+    "notes": "Statutes were read in full. azed.gov blocks automated fetching (Cloudflare challenge), so ADE details come from search excerpts. Re-check them in a browser. Amount: by statute, 90% of base support level plus additional assistance, figured as if the child attended a charter school (15-2402(C)). The FY26 Q4 ADE report says about three-quarters of awards were $7,000–$9,000. No official 2026–27 amount table was found. In the ESA contract, the parent agrees to: teach reading, grammar, math, social studies and science; not enroll in a district or charter school; not file a homeschool affidavit (15-2402(B)(5)); and not take an STO scholarship the same year. The signed contract counts as compulsory attendance (15-2402(I)). ClassWallet set-up takes about 3–5 weeks after signing. Supplemental materials may no longer need receipts as of July 2026 (Outschool, unverified). Check the 2026–27 Parent Handbook. ESA money is not taxable income to the parent (15-2402(L)). About 110,000 students were enrolled for 2026–27 as of November 2026."
+  },
+  {
+    "id": "az-sto-tax-credit-scholarships",
+    "title": "Private school tax-credit scholarships (STOs)",
+    "kind": "tax",
+    "summary": "School tuition organizations give scholarships for private school tuition, paid for by donors who get a state tax credit. These scholarships go to students at private schools, so independent homeschoolers generally can't use them. Any Arizona taxpayer can donate and claim the credit, but you can't direct the money to your own child.",
+    "whoQualifies": "Scholarships: students at qualified nongovernmental (private) schools. Donor credit: any Arizona taxpayer.",
+    "homeschoolFit": "not_eligible",
+    "amount": "Donor credit: up to $500 single / $1,000 married filing jointly (base amounts in statute, indexed for inflation each year)",
+    "deadlines": [
+      { "label": "Donate for tax year 2026", "date": "2027-04-15", "note": "Gifts made by the 15th day of the 4th month after the tax year can count for the prior year (A.R.S. 43-1089). For calendar-year filers that's normally April 15." }
+    ],
+    "nextStep": { "action": "Read the statute's rules on this credit", "url": "https://www.azleg.gov/ars/43/01089.htm" },
+    "sources": [
+      "https://www.azleg.gov/ars/43/01089.htm",
+      "https://www.azleg.gov/ars/43/01601.htm",
+      "https://www.azleg.gov/ars/15/02402.htm"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "A 'qualified school' is a nongovernmental primary or secondary school (or a preschool for pupils with disabilities) that meets anti-discrimination and fingerprinting rules (43-1601). The statute does not expressly exclude homeschools. But STOs fund tuition, and 15-802 treats a homeschool as different from a private school. Check how ADOR and STOs treat homeschoolers. The current year's inflation-adjusted credit cap (above $500/$1,000) was not checked; get it from ADOR. Arizona also has a separate 'switcher' STO credit (43-1089.03) with different limits, not reviewed here. ESA families can't take an STO scholarship in the same year (15-2402(B)(3))."
+  },
+  {
+    "id": "az-public-school-tax-credit",
+    "title": "Public school tax credit (extracurricular fees and donations)",
+    "kind": "tax",
+    "summary": "Arizona taxpayers get a dollar-for-dollar state credit for fees or donations paid to an Arizona public or charter school. These cover things like sports, band, field trips for competitions, and SAT/ACT/AP test fees. Any taxpayer can donate to a school and claim it. A homeschooler on a public school team might also be able to claim the activity fees.",
+    "whoQualifies": "Any Arizona taxpayer who pays fees or makes cash contributions to an Arizona public school (district, charter, or career technical education district).",
+    "homeschoolFit": "eligible",
+    "amount": "Up to $200 single or head of household / $400 married filing jointly",
+    "deadlines": [
+      { "label": "Pay or donate for tax year 2026", "date": "2027-04-15", "note": "Payments made by the 15th day of the 4th month after the tax year can count for the prior year (A.R.S. 43-1089.01). For calendar-year filers that's normally April 15." }
+    ],
+    "nextStep": { "action": "Read the credit rules, then ask your local public school about giving", "url": "https://www.azleg.gov/ars/43/01089-01.htm" },
+    "sources": [
+      "https://www.azleg.gov/ars/43/01089-01.htm",
+      "https://www.azleg.gov/ars/15/00802-01.htm"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "Statute confirmed. The definition of extracurricular fees mentions fees schools 'may require enrolled students' to pay. Whether fees paid by a homeschooler playing under 15-802.01 qualify is unclear; check with ADOR. Unused credit carries forward 5 years. Arizona has no homeschool expense credit or deduction. None was found in Title 43 sections reviewed or in any source; confirm with ADOR's credit list."
+  },
+  {
+    "id": "az-interscholastic-activities",
+    "title": "Public school sports and interscholastic activities",
+    "kind": "access",
+    "summary": "A homeschooled child may try out for interscholastic activities, like sports, at the public school whose attendance area they live in. They play on the same terms as enrolled students. The parent must give written proof that the child is passing each course and making progress.",
+    "whoQualifies": "Homeschooled children living in the public school's attendance area. A child who was enrolled in a public, private, or charter school earlier in the same school year can't participate for the rest of that year.",
+    "homeschoolFit": "eligible",
+    "amount": "Same fees as enrolled students",
+    "deadlines": [],
+    "nextStep": { "action": "Contact the athletic director at your zoned public school", "url": "https://www.azleg.gov/ars/15/00802-01.htm" },
+    "sources": [
+      "https://www.azleg.gov/ars/15/00802-01.htm",
+      "https://aiaonline.org/files/65/article-15-student-eligibility-rules.pdf"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "Districts can't contract with an activity-supervising body that bars homeschoolers. AIA bylaws were not readable (PDF), so AIA-specific paperwork wasn't checked. This law covers homeschoolers only. Bills to extend sports access to ESA students (SB 1564 in 2023, SB 1004 prefiled for 2026) were not confirmed as law. No A.R.S. 15-802.02 exists on azleg.gov as of 2026-11-20. ESA families should check with the school."
+  },
+  {
+    "id": "az-public-school-classes",
+    "title": "Taking individual public school classes",
+    "kind": "access",
+    "summary": "No Arizona law makes public schools let homeschoolers take single classes, and none forbids it. Each district decides. Some allow part-time enrollment and some don't.",
+    "whoQualifies": "Depends on the district's policy.",
+    "homeschoolFit": "varies",
+    "amount": "Varies by district",
+    "deadlines": [],
+    "nextStep": { "action": "Ask your school district about part-time enrollment", "url": "https://www.ed.gov/birth-grade-12-education/education-choice/state-regulation-of-private-and-home-schools/arizona-state-regulation-of-private-and-home-schools" },
+    "sources": [
+      "https://www.azleg.gov/ars/15/00802-01.htm",
+      "https://www.ed.gov/birth-grade-12-education/education-choice/state-regulation-of-private-and-home-schools/arizona-state-regulation-of-private-and-home-schools",
+      "https://responsiblehomeschooling.org/?p=766"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "There is no statute on part-time enrollment for homeschoolers. That much comes from reading 15-802 and 15-802.01 plus secondary summaries. Whether part-time enrollment changes the child's legal status (homeschool vs. public school student) is not addressed. Check district policy. Arizona Online Instruction (15-808) is a full public-school option and would change status."
+  },
+  {
+    "id": "az-testing",
+    "title": "Standardized testing",
+    "kind": "testing",
+    "summary": "Arizona does not require homeschooled children to take standardized tests. If your child later enrolls in a public school, the school will test them to choose the right grade.",
+    "whoQualifies": "All homeschooled children.",
+    "homeschoolFit": "eligible",
+    "amount": "Free (no testing required)",
+    "deadlines": [],
+    "nextStep": { "action": "Read the law on testing", "url": "https://www.azleg.gov/ars/15/00745.htm" },
+    "sources": [
+      "https://www.azleg.gov/ars/15/00745.htm"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "No statute was found that gives homeschoolers a right to sit for state tests at the district. ESA students follow ESA rules on testing. Some ESA students may have to take a norm-referenced test; check the 2026–27 ESA Handbook."
+  },
+  {
+    "id": "az-special-education",
+    "title": "Special education evaluations and services",
+    "kind": "special_ed",
+    "summary": "For federal special education, Arizona counts homeschooled children the same as private school children. Your public school district must find and evaluate children who may have disabilities (\"child find\"), free. Homeschoolers can get a share of federal 'equitable services', but they have no personal right to a full program unless they enroll.",
+    "whoQualifies": "Homeschooled children with a suspected or known disability, ages 3–21.",
+    "homeschoolFit": "eligible",
+    "amount": "Free evaluation; equitable services vary by district",
+    "deadlines": [],
+    "nextStep": { "action": "Ask your district's special education office for a child find evaluation", "url": "https://www.azleg.gov/ars/15/00763.htm" },
+    "sources": [
+      "https://www.azleg.gov/ars/15/00763.htm",
+      "https://www.azleg.gov/legtext/57leg/2R/laws/0102.htm",
+      "https://www.azag.gov/opinions/i00-012-r00-015"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "A.R.S. 15-763(C) counts homeschooled pupils as private school pupils for federal services. 15-763(D) says federal funds must serve homeschool and private pupils the same way. Laws 2026, Ch. 102 (HB 2621, signed 2026-06-04) added 15-768: in unorganized territory, the nearest adjoining district handles child find and evaluation. Homeschoolers keep IDEA identification, evaluation, and equitable-services rights. A 2000 Attorney General opinion says districts don't have to give homeschoolers full special education services. An ESA is the main state funding path for therapies, but it changes legal status."
+  },
+  {
+    "id": "az-dual-enrollment",
+    "title": "Community college and dual enrollment",
+    "kind": "dual_enrollment",
+    "summary": "Arizona law says homeschooled students may fully take part in dual enrollment and earn college credit. Community colleges may not turn away a student under 18 because of age or because they aren't in a public school. Homeschoolers are also exempt from the under-18 test-score admission rules.",
+    "whoQualifies": "Homeschooled high-school-age students (freshman through senior for dual enrollment) who meet course prerequisites.",
+    "homeschoolFit": "eligible",
+    "amount": "Varies by college. Tuition is set by each college district and agreement.",
+    "deadlines": [
+      { "label": "College registration deadlines", "note": "Set by each community college; check your local college." }
+    ],
+    "nextStep": { "action": "Contact your local community college's early college office", "url": "https://www.maricopa.edu/degrees-certificates/early-college/dual-enrollment/course-placement-chart" },
+    "sources": [
+      "https://www.azleg.gov/ars/15/01821-01.htm",
+      "https://www.azleg.gov/ars/15/01805-01.htm",
+      "https://www.azleg.gov/ars/15/01821.htm",
+      "https://www.maricopa.edu/degrees-certificates/early-college/dual-enrollment/course-placement-chart"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "15-1821.01(7): homeschoolers are exempt from the full-time-enrollment check and may fully participate. 15-1805.01(C): homeschoolers are exempt from 15-1805.01(B) (the under-18 test-score/placement criteria). Colleges may cap under-18 students at about 6 credit hours a semester. Maricopa's page says all under-18 students must show college readiness (GPA 2.0 or EdReady). Whether that applies to homeschoolers despite the exemption is unclear; ask Maricopa. Dual-enrollment courses are usually run through partner high schools. Homeschool access to a specific course may depend on the college district."
+  },
+  {
+    "id": "az-state-parks-annual-pass",
+    "title": "Arizona State Parks annual pass and school-group visits",
+    "kind": "pass",
+    "summary": "The Arizona State Parks annual day-use pass costs $200 and covers up to four people at all state parks, weekends and holidays included. Some parks waive entry fees for Arizona education groups with a reservation. Ask whether your homeschool group counts.",
+    "whoQualifies": "Anyone can buy the pass. Field-trip fee waivers are for preschool/K–12 school groups. Homeschool groups should ask the park.",
+    "homeschoolFit": "varies",
+    "amount": "$200 per year (annual day-use pass, up to 4 people)",
+    "deadlines": [
+      { "label": "Book school-group visits ahead", "note": "Reservations required at parks like Red Rock. Oracle asks for two weeks' notice." }
+    ],
+    "nextStep": { "action": "Buy a pass or plan a group visit", "url": "https://azstateparks.com/passes-and-gift-cards" },
+    "sources": [
+      "https://azstateparks.com/passes-and-gift-cards",
+      "https://azstateparks.com/fee-schedule",
+      "https://azstateparks.com/red-rock/group-planning/school-groups",
+      "https://azstateparks.com/oracle/environmental-education/field-trip-programs",
+      "https://azstateparks.com/agency-rules-regulations"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "The pass excludes camping, needs photo ID, can't be transferred, and expires one year after purchase. The old $75 standard pass ended in February 2025. No Arizona State Parks library checkout pass or youth/4th-grade pass was found. Red Rock waives fees for 'Arizona education groups'; whether homeschool co-ops qualify is unconfirmed. McFarland State Historic Park's kids' program names homeschool groups."
+  },
+  {
+    "id": "az-culture-pass",
+    "title": "Act One Culture Pass (free museum admission through libraries)",
+    "kind": "pass",
+    "summary": "Many Arizona public libraries lend free Culture Passes. Each pass admits two people once to a participating museum, zoo, garden, or arts venue. Check one out with your library card and use it within about 7 days.",
+    "whoQualifies": "Library cardholders at participating Arizona libraries. Rules vary by library.",
+    "homeschoolFit": "eligible",
+    "amount": "Free (general admission for 2 people)",
+    "deadlines": [
+      { "label": "Use the pass after checkout", "note": "Usually within 7 days. Many libraries limit it to one pass per household per week." }
+    ],
+    "nextStep": { "action": "Ask your local library for Culture Pass availability", "url": "https://www.library.pima.gov/culturepasses/" },
+    "sources": [
+      "https://www.library.pima.gov/culturepasses/",
+      "https://mesalibrary.org/find/culture-passes",
+      "https://www.scottsdalelibrary.org/borrow/culture-pass",
+      "https://www.raisingarizonakids.com/2025/04/act-ones-culture-passes/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P6M",
+    "confidence": "medium",
+    "notes": "This is run by Act One, a Phoenix nonprofit sponsored by SRP. It is not a state agency program and not from the Arizona Commission on the Arts. Library counts vary by source (about 150–175). Venue lists change; for example, Boyce Thompson Arboretum left in November 2024. Act One's own site was not fetched. Details come from library pages seen in search results."
+  }
+]

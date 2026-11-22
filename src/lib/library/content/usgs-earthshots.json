@@ -1,0 +1,972 @@
+{
+ "key": "usgs-earthshots",
+ "seller": "U.S. Geological Survey",
+ "title": "Earthshots: Our Changing Planet from Space",
+ "sourceTitle": "Earthshots: Satellite Images of Environmental Change (USGS EROS Center), with the USGS Remote Sensing Classroom",
+ "author": "U.S. Geological Survey (Earth Resources Observation and Science (EROS) Center)",
+ "year": 2026,
+ "sourceUrl": "https://eros.usgs.gov/image-gallery/earthshots",
+ "license": {
+  "kind": "public_domain"
+ },
+ "licenseEvidence": "USGS Copyrights and Credits (usgs.gov/information-policies-and-instructions/copyrights-and-credits, fetched live 2026-11-21): \"USGS-authored or produced data and information are considered to be in the U.S. Public Domain.\" It warns that some non-USGS photographs, images, or graphics are used with permission and \"are generally marked as being copyrighted,\" that people shown in USGS multimedia may have publicity rights, and asks for credit such as \"Credit: U.S. Geological Survey\"; the USGS identifier is trademarked. USGS Policies and Notices (usgs.gov/policies-and-notices) lists no AI, scraping, or derivative-use restriction; eros.usgs.gov has no robots.txt of its own (it redirects to usgs.gov/centers/eros). Earthshots pages are written and published by the USGS EROS Center on eros.usgs.gov; every page used was fetched 2026-11-21 (HTTP 200) and checked: none carries a copyright notice, outside author, or 'courtesy' credit in its text. Their images are Landsat (USGS/NASA), declassified ARGON/Corona satellite photos, USGS aerial photos, and NAIP (USDA) imagery; one page mentions ASTER images from NASA's Terra satellite. Images are only linked, never copied. Skipped: the Earthshots 'NDVI' page, which credits analysis by a scientist with ASRC Federal InuTeq, a USGS contractor. The Remote Sensing Classroom interactive is a USGS EROS page, only linked. No text is reproduced; Freerange wrote all steps, questions, and answers.",
+ "attribution": "Based on Earthshots: Satellite Images of Environmental Change (https://eros.usgs.gov/image-gallery/earthshots) and the Remote Sensing Classroom by the U.S. Geological Survey Earth Resources Observation and Science (EROS) Center. Credit: U.S. Geological Survey. These USGS-produced pages are U.S. Government works in the public domain (17 U.S.C. § 105). The pages' text and images are not reproduced; Freerange organized them into daily lessons and wrote original steps, activities, questions, and answers, with AI assistance. This is not an official USGS product, and USGS has not reviewed it. Freerange is not affiliated with the USGS, and the U.S. Geological Survey does not endorse Freerange or this lesson plan.",
+ "subjects": [
+  "science",
+  "geography"
+ ],
+ "gradeMin": 5,
+ "gradeMax": 9,
+ "philosophies": [
+  "unit_study",
+  "traditional"
+ ],
+ "lessonsPerWeek": 2,
+ "minutesPerLesson": 40,
+ "parentInvolvement": "medium",
+ "familyStyle": true,
+ "cover": "🛰️",
+ "color": "#2C5F8A",
+ "description": "See fifty years of change on Earth through the eyes of the Landsat satellites. This course follows Earthshots, the U.S. Geological Survey's free online collection of before-and-after satellite images, from the shrinking Aral Sea and Lake Powell's 'bathtub ring' to wandering rivers, retreating glaciers, Mount Pinatubo, Yellowstone's 1988 fires, center-pivot farms in Kansas and the palm-shaped islands of Dubai. Each lesson your student reads one or two short USGS pages, steps through the images from oldest to newest, marks the place on a world map, and does a quick hands-on activity: making a vortex street in a pan, growing a salt 'bathtub ring', or measuring a glacier's retreat. It suits grades 5 to 9, and every page is free on eros.usgs.gov.",
+ "includes": [
+  "30 lessons in 6 units, from how satellites see to people changing the land",
+  "Links to the free USGS Earthshots pages and image viewers for every lesson",
+  "A world map journal and a before-and-after sketch for every place",
+  "Hands-on activities and quick math with real numbers (lake levels, populations, crack growth)",
+  "Questions with answers for every lesson",
+  "A final project: present your own Earthshot"
+ ],
+ "units": [
+  {
+   "title": "Unit 1: Reading Earth from Space",
+   "lessons": [
+    {
+     "title": "Lesson 1: What Is Remote Sensing?",
+     "steps": [
+      "Read USGS's short answer to \"What is remote sensing and what is it used for?\"",
+      "Work through the interactive Land Change with Landsat introduction in the USGS Remote Sensing Classroom",
+      "Go outside and 'remote sense' your yard: from an upstairs window or a high spot, sketch a map of what you see without walking over to it",
+      "Start an Earthshots journal: a world map on the first page, where you'll mark every place this course visits"
+     ],
+     "links": [
+      {
+       "label": "USGS FAQ: What is remote sensing?",
+       "url": "https://www.usgs.gov/faqs/what-remote-sensing-and-what-it-used"
+      },
+      {
+       "label": "Remote Sensing Classroom: Land Change with Landsat (interactive)",
+       "url": "https://eros.usgs.gov/remote-sensing-classroom/intro"
+      }
+     ],
+     "questions": [
+      "What is remote sensing?",
+      "Name two things remote sensing is used for.",
+      "How can a ship 'see' the ocean floor without going to the bottom?"
+     ],
+     "answers": [
+      "Learning about a place by measuring the light (radiation) it reflects or gives off, from far away, usually from a satellite or airplane",
+      "Any two of: mapping large fires, tracking clouds and weather, watching volcanoes and dust storms, tracking city growth and changes to farms and forests, mapping the ocean floor",
+      "With sonar"
+     ]
+    },
+    {
+     "title": "Lesson 2: False Color and Oregon's Forests",
+     "steps": [
+      "Read Logging in Oregon, then Interpret the Images and Colorful Composites",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find one river or road that stays the same in every image and use it as your landmark",
+      "In your journal, make a color key: what do tan, light green and dark green mean in these images?"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Logging in Oregon, USA",
+       "url": "https://eros.usgs.gov/earthshots/logging-oregon-usa"
+      },
+      {
+       "label": "Earthshots: Interpret the Images",
+       "url": "https://eros.usgs.gov/earthshots/interpret-the-images"
+      },
+      {
+       "label": "Earthshots: Colorful Composites",
+       "url": "https://eros.usgs.gov/earthshots/colorful-composites"
+      }
+     ],
+     "questions": [
+      "Why are Earthshots images called 'false color'?",
+      "In the Oregon close-ups, what do tan, light green and dark green show?",
+      "About how long does a Douglas fir forest in western Oregon take to grow back to a closed canopy?"
+     ],
+     "answers": [
+      "They mix infrared light, which our eyes can't see, with visible light, so the colors aren't what you'd see with your eyes",
+      "Tan is fresh clearcuts, light green is young regrowing forest, and dark green is older, taller forest",
+      "About 15 to 20 years"
+     ]
+    },
+    {
+     "title": "Lesson 3: Tricks of Light: Ridges, Valleys and Cloud Swirls",
+     "steps": [
+      "Read Can You Tell the Ridges from the Valleys?, then look at the two Elburz Mountains images",
+      "Turn a printout or your screen upside down and see if the mountains 'flip'",
+      "Read Selkirk Island and A Note on the Images about the Karman vortex street",
+      "Stir a pan of water with a little pepper on top and drag a spoon through it to make your own vortex street"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Can You Tell the Ridges from the Valleys?",
+       "url": "https://eros.usgs.gov/earthshots/can-you-tell-the-ridges-the-valleys"
+      },
+      {
+       "label": "Earthshots: Selkirk Island, Chile",
+       "url": "https://eros.usgs.gov/earthshots/selkirk-island-chile"
+      },
+      {
+       "label": "Earthshots: A Note on the Images",
+       "url": "https://eros.usgs.gov/earthshots/note-the-images"
+      }
+     ],
+     "questions": [
+      "What is relief inversion?",
+      "Why are Landsat images lit from the south and east?",
+      "What made the swirls in the clouds off Selkirk Island?"
+     ],
+     "answers": [
+      "An optical illusion where ridges look like valleys (and craters like mountains) because the image is lit from below instead of from above",
+      "They are all taken in the morning, when the sun is to the east and south",
+      "Wind carrying a cloud layer past the tall, steep island, which slowed the air near it and made it spin into a 'Karman vortex street'"
+     ]
+    },
+    {
+     "title": "Lesson 4: Where the Pictures Live: USGS EROS",
+     "steps": [
+      "Read USGS EROS Center, Sioux Falls, SD, and compare its 1958 and 2022 photos",
+      "Skim USGS's Landsat Satellite Missions page and list the Landsat satellites and their launch years on a timeline",
+      "Find Sioux Falls, South Dakota on a map and explain why it's a good place to catch satellite signals"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: USGS EROS Center, Sioux Falls, SD",
+       "url": "https://eros.usgs.gov/earthshots/usgs-eros-center"
+      },
+      {
+       "label": "USGS: Landsat Satellite Missions",
+       "url": "https://www.usgs.gov/landsat-missions/landsat-satellite-missions"
+      }
+     ],
+     "questions": [
+      "What does the EROS Center keep?",
+      "Why was EROS built near Sioux Falls?",
+      "What are the round domes beside the EROS building for?"
+     ],
+     "answers": [
+      "The Landsat archive (and other land data, including historical aerial photos)",
+      "It is near the center of North America, so its antennas can receive Landsat data from anywhere over the 48 states",
+      "They are radomes protecting the antennas that receive data from Landsat and send it commands"
+     ],
+     "notes": "The Landsat program is run jointly by USGS and NASA. This course uses only USGS pages."
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Shrinking Lakes and Seas",
+   "lessons": [
+    {
+     "title": "Lesson 5: The Aral Sea",
+     "steps": [
+      "Read Aral Sea, Kazakhstan and Uzbekistan, then Where Is the Water? and Kok-Aral Dam",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "On a map of Central Asia, trace the Amu Darya and Syr Darya from the mountains to the sea",
+      "Lay out a 10 x 10 grid of squares and shade 10 of them: that's how much of the 1960 sea is left"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Aral Sea",
+       "url": "https://eros.usgs.gov/earthshots/aral-sea-kazakhstan-and-uzbekistan"
+      },
+      {
+       "label": "Earthshots: Where Is the Water?",
+       "url": "https://eros.usgs.gov/earthshots/where-the-water"
+      },
+      {
+       "label": "Earthshots: Kok-Aral Dam",
+       "url": "https://eros.usgs.gov/earthshots/kok-aral-dam"
+      }
+     ],
+     "questions": [
+      "What is a terminal lake?",
+      "Where did the Aral Sea's water go?",
+      "What did the Kok-Aral Dam do for the North Aral Sea?"
+     ],
+     "answers": [
+      "A lake with no outlet, so water leaves only by evaporating (or seeping into the ground)",
+      "It is taken from the rivers that feed the sea to irrigate cropland before it can get there",
+      "It stopped the North Aral's decline and by 2011 brought its saltiness back to 1960s levels"
+     ],
+     "notes": "The Aral Sea was once the 4th largest lake in the world; it is now about 10 percent of its 1960 size."
+    },
+    {
+     "title": "Lesson 6: Lake Chad",
+     "steps": [
+      "Read Lake Chad, West Africa, then Seasonal Variations",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find Chad, Niger, Nigeria and Cameroon, the four countries that touch the lake",
+      "Graph it: rain falls June to September, but the lake rises in November. Draw a bar chart of rainy months and an arrow to when the water arrives"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Lake Chad, West Africa",
+       "url": "https://eros.usgs.gov/earthshots/lake-chad-west-africa"
+      },
+      {
+       "label": "Earthshots: Seasonal Variations",
+       "url": "https://eros.usgs.gov/earthshots/seasonal-variations"
+      }
+     ],
+     "questions": [
+      "How much smaller is Lake Chad than in the 1960s?",
+      "Why is satellite imagery so important for watching Lake Chad?",
+      "Why does the lake rise during the dry season?"
+     ],
+     "answers": [
+      "Less than a tenth of its 1960s area",
+      "Conflict and insecurity in the region make it hard to measure water levels on the ground",
+      "Water from the summer rains takes months to travel down the Chari River system to the lake"
+     ]
+    },
+    {
+     "title": "Lesson 7: The Dead Sea",
+     "steps": [
+      "Read Dead Sea, Israel, Jordan, West Bank, then Rates of Decline",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Make a vertical number line from 0 down to minus 430 meters and mark sea level, Death Valley (about minus 86 m) and the Dead Sea",
+      "Float an egg in plain water, then stir in salt until it floats, to see why people float so easily in the Dead Sea"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Dead Sea",
+       "url": "https://eros.usgs.gov/earthshots/dead-sea-israel-jordan-west-bank"
+      },
+      {
+       "label": "Earthshots: Rates of Decline",
+       "url": "https://eros.usgs.gov/earthshots/rates-of-decline"
+      }
+     ],
+     "questions": [
+      "What makes the Dead Sea's surface special?",
+      "Why is the Dead Sea dropping?",
+      "What new hazard forms as the water retreats?"
+     ],
+     "answers": [
+      "It is the lowest natural land or water surface on Earth, more than 400 meters below sea level",
+      "Water from the Jordan River and other tributaries is used upstream, and industries evaporate seawater in ponds; with no outlet, little water comes back",
+      "Sinkholes in the salty seabed left behind"
+     ],
+     "notes": "The place names on this page cross a disputed border; it's a good chance to talk about how maps show disputed areas."
+    },
+    {
+     "title": "Lesson 8: The Great Salt Lake",
+     "steps": [
+      "Read Great Salt Lake, Utah, then Great Salt Lake Causeway",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Notice the color difference across the railroad causeway and explain it",
+      "Use the page's table to graph the lake's elevation in 1963, 1986, 2022 and 2026"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Great Salt Lake, Utah",
+       "url": "https://eros.usgs.gov/earthshots/great-salt-lake-utah"
+      },
+      {
+       "label": "Earthshots: Great Salt Lake Causeway",
+       "url": "https://eros.usgs.gov/earthshots/great-salt-lake-causeway"
+      }
+     ],
+     "questions": [
+      "Why are the lake's two arms different colors?",
+      "When did the lake reach its highest recorded level, and its record lows?",
+      "Why is a shrinking Great Salt Lake a health worry?"
+     ],
+     "answers": [
+      "The rock causeway splits the lake, so the north arm, with no rivers flowing into it, is much saltier than the south arm",
+      "Highest in 1986; record lows in 2021 and 2022",
+      "Exposed lake beds can blow toxic dust onto nearby people and animals"
+     ]
+    },
+    {
+     "title": "Lesson 9: Lake Powell",
+     "steps": [
+      "Read Lake Powell, Utah and Arizona, then Lake Powell's Bathtub Ring",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find Glen Canyon Dam and trace the Colorado River down to Lake Mead and the Grand Canyon",
+      "Fill a clear cup with salty water, let some evaporate for a few days, and look for your own 'bathtub ring'"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Lake Powell",
+       "url": "https://eros.usgs.gov/earthshots/lake-powell-utah-and-arizona-usa"
+      },
+      {
+       "label": "Earthshots: Lake Powell's Bathtub Ring",
+       "url": "https://eros.usgs.gov/earthshots/lake-powells-bathtub-ring"
+      }
+     ],
+     "questions": [
+      "What made Lake Powell?",
+      "What is the 'bathtub ring'?",
+      "How full was Lake Powell in November 2024?"
+     ],
+     "answers": [
+      "Glen Canyon Dam on the Colorado River, finished in 1963",
+      "A pale band of minerals left on the canyon walls above the water when the lake is below full",
+      "About 38 percent"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Rivers, Deltas and Dams",
+   "lessons": [
+    {
+     "title": "Lesson 10: The Nile River Delta",
+     "steps": [
+      "Read Nile River Delta, Egypt, then Cairo's Urban Growth",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Draw the triangle (Greek letter delta) shape of the Nile Delta and label Cairo",
+      "Discuss why you can't see the pyramids at Landsat's 30-meter resolution: measure 30 meters outdoors to feel how big one pixel is"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Nile River Delta, Egypt",
+       "url": "https://eros.usgs.gov/earthshots/nile-river-delta-egypt"
+      },
+      {
+       "label": "Earthshots: Cairo's Urban Growth",
+       "url": "https://eros.usgs.gov/earthshots/cairos-urban-growth"
+      }
+     ],
+     "questions": [
+      "Which way does the Nile flow?",
+      "In these false-color images, what does red show?",
+      "About how many people lived in Cairo in 2023?"
+     ],
+     "answers": [
+      "South to north",
+      "Vegetation (the irrigated fields)",
+      "Just over 22 million"
+     ]
+    },
+    {
+     "title": "Lesson 11: The Wandering Mamoré River",
+     "steps": [
+      "Read Mamoré River, Bolivia, then Point Bars and Oxbow Lakes",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Draw the four stages of an oxbow lake forming: a bend, a tighter loop, a cutoff, a separate lake",
+      "Make a sand-tray river with a slow trickle from a hose or watering can and watch where sand builds up"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Mamoré River, Bolivia",
+       "url": "https://eros.usgs.gov/earthshots/mamore-river-bolivia"
+      },
+      {
+       "label": "Earthshots: Point Bars",
+       "url": "https://eros.usgs.gov/earthshots/point-bars"
+      },
+      {
+       "label": "Earthshots: Oxbow Lakes",
+       "url": "https://eros.usgs.gov/earthshots/oxbow-lakes"
+      }
+     ],
+     "questions": [
+      "Why does the Mamoré meander so much?",
+      "What is a point bar?",
+      "How does an oxbow lake form?"
+     ],
+     "answers": [
+      "It has no dams or levees and carries a lot of sediment from the eroding Andes",
+      "A sandy deposit on the inside bend of a river",
+      "A meander loops back on itself, the river cuts straight across, and the old curve is left as a separate lake"
+     ]
+    },
+    {
+     "title": "Lesson 12: The Huang He (Yellow River) Delta",
+     "steps": [
+      "Read Huang He Delta, China, then Delta Shifts",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find the Loess Plateau and the Bohai Sea on a map of China",
+      "Shake a jar of muddy water and time how long it takes to settle; talk about why the Huang He is yellow"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Huang He Delta, China",
+       "url": "https://eros.usgs.gov/earthshots/huang-he-delta-china"
+      },
+      {
+       "label": "Earthshots: Delta Shifts",
+       "url": "https://eros.usgs.gov/earthshots/delta-shifts"
+      }
+     ],
+     "questions": [
+      "Why is the Huang He called the Yellow River?",
+      "How many times has its lower course shifted since 1855?",
+      "Why does the river show up so well in Landsat images?"
+     ],
+     "answers": [
+      "It carries huge amounts of fine yellow sediment (mica, quartz and feldspar) picked up from a soft, wind-blown soil plateau",
+      "11 times (the latest in 1976)",
+      "Its heavy sediment load reflects a lot of light"
+     ]
+    },
+    {
+     "title": "Lesson 13: The Atchafalaya Delta",
+     "steps": [
+      "Read Atchafalaya Delta, Louisiana, USA",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find where the Atchafalaya branches off the Mississippi and follow it to the Gulf",
+      "List the four causes of land loss on the Louisiana coast that the page names"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Atchafalaya Delta, Louisiana, USA",
+       "url": "https://eros.usgs.gov/earthshots/atchafalaya-delta-louisiana-usa"
+      }
+     ],
+     "questions": [
+      "Why is the Atchafalaya Delta growing when nearby coast is shrinking?",
+      "About how much of the Mississippi and Red Rivers' combined flow does the Atchafalaya carry?",
+      "Name two reasons coastal Louisiana matters to the whole country."
+     ],
+     "answers": [
+      "The Atchafalaya still brings plenty of fresh water and sediment to build land",
+      "About 30 percent",
+      "Any two of: over 30 percent of U.S. commercial fisheries, five of the top 20 ports, and a fifth of the nation's oil and gas moves through its wetlands"
+     ]
+    },
+    {
+     "title": "Lesson 14: The Niger River Inland Delta",
+     "steps": [
+      "Read Annual Change about the Niger River Inland Delta in Mali",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find Mali, the Niger River and the Sahara on a map; notice that this delta is far from any ocean",
+      "Make a chart of good and bad flood years from the images (1984 and 2011 were low)"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Annual Change (Niger River Inland Delta)",
+       "url": "https://eros.usgs.gov/earthshots/annual-change"
+      }
+     ],
+     "questions": [
+      "What are the main ways people make a living in the inland delta?",
+      "Why can a low-flood year be a disaster?",
+      "What could reduce the delta's water in the future?"
+     ],
+     "answers": [
+      "Livestock, fishing and farming (especially rice)",
+      "Too little water means lost livestock and fish, and the effects can last for years",
+      "More water use upstream, less rain in the Sahel, and dams planned upstream such as the Fomi Dam"
+     ],
+     "notes": "Black stripes across some images come from a broken part on Landsat 7 (its Scan Line Corrector failed in 2003)."
+    },
+    {
+     "title": "Lesson 15: The Three Gorges Dam",
+     "steps": [
+      "Read Three Gorges Dam, China, then Big Dam, Big Changes",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Make a two-column list of the dam's benefits and its costs",
+      "Hold a family debate: was the dam worth it?"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Three Gorges Dam, China",
+       "url": "https://eros.usgs.gov/earthshots/three-gorges-dam-china"
+      },
+      {
+       "label": "Earthshots: Big Dam, Big Changes",
+       "url": "https://eros.usgs.gov/earthshots/big-dam-big-changes"
+      }
+     ],
+     "questions": [
+      "What is the Three Gorges Dam the world's largest of?",
+      "Name two benefits of the dam.",
+      "Name two downsides."
+     ],
+     "answers": [
+      "Hydroelectric power plant",
+      "Any two of: hydropower, easier navigation for big ships, flood control, irrigation water in droughts",
+      "Any two of: over a million people relocated, less sediment reaching delta wetlands, more landslides, possibly more fault activity"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Ice on the Move",
+   "lessons": [
+    {
+     "title": "Lesson 16: Columbia Glacier, Alaska",
+     "steps": [
+      "Read Columbia Glacier, Alaska, USA, then Mélange",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find Prince William Sound and the Chugach Mountains on a map",
+      "Use the map scale to mark 20 kilometers from your home: that's how far the glacier's end has retreated since 1980"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Columbia Glacier, Alaska, USA",
+       "url": "https://eros.usgs.gov/earthshots/columbia-glacier-alaska-usa"
+      },
+      {
+       "label": "Earthshots: Mélange",
+       "url": "https://eros.usgs.gov/earthshots/melange"
+      }
+     ],
+     "questions": [
+      "What is a tidewater glacier?",
+      "What is an ice mélange?",
+      "Why does ice from tidewater glaciers matter far away?"
+     ],
+     "answers": [
+      "A glacier that flows all the way down into the sea",
+      "A jumble of floating icebergs and ice chunks in front of a glacier",
+      "Land ice flowing into the ocean raises sea level (and icebergs can endanger ships)"
+     ]
+    },
+    {
+     "title": "Lesson 17: Breiðamerkurjökull, Iceland",
+     "steps": [
+      "Read Breiðamerkurjökull Glacier, Iceland, then Jökulsárlón Lagoon",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Freeze water in a long tray, tilt it on a towel and watch it melt from the low end to see a glacier tongue retreat",
+      "Find Vatnajökull on a map of Iceland"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Breiðamerkurjökull Glacier, Iceland",
+       "url": "https://eros.usgs.gov/earthshots/breidamerkurjokull-glacier-iceland"
+      },
+      {
+       "label": "Earthshots: Jökulsárlón Lagoon",
+       "url": "https://eros.usgs.gov/earthshots/jokulsarlon-lagoon"
+      }
+     ],
+     "questions": [
+      "Since about when has this glacier been retreating?",
+      "What is a proglacial lake?",
+      "Why does the lagoon have tides?"
+     ],
+     "answers": [
+      "Since about 1930",
+      "A lake that forms at the edge of a glacier as it retreats",
+      "A channel connects it to the Atlantic Ocean"
+     ]
+    },
+    {
+     "title": "Lesson 18: The Snows of Kilimanjaro",
+     "steps": [
+      "Read Mount Kilimanjaro, Tanzania, then Snowfall, Sunshine, or Warm Air?",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Put two ice cubes in the sun, one on white paper and one on black paper, and time which melts first",
+      "Find Kilimanjaro and the equator on a map"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Mount Kilimanjaro, Tanzania",
+       "url": "https://eros.usgs.gov/earthshots/mount-kilimanjaro-tanzania"
+      },
+      {
+       "label": "Earthshots: Snowfall, Sunshine, or Warm Air?",
+       "url": "https://eros.usgs.gov/earthshots/snowfall-sunshine-or-warm-air"
+      }
+     ],
+     "questions": [
+      "How can there be glaciers so close to the equator?",
+      "Why do glaciers need fresh snow?",
+      "What clue suggests the ice is melting from sunshine rather than warm air?"
+     ],
+     "answers": [
+      "Kilimanjaro is almost 20,000 feet high, so its peak is cold enough",
+      "To add new ice and to make a bright white shield that reflects sunshine",
+      "The glaciers have sharp edges and vertical walls; warm air would melt them evenly into rounded shapes"
+     ]
+    },
+    {
+     "title": "Lesson 19: Ice Shelves and Ice Tongues: Brunt and Petermann",
+     "steps": [
+      "Read Brunt Ice Shelf, Antarctica, and Halloween Crack",
+      "Read Petermann Glacier, Greenland, and 2012 Break",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Measure a crack's growth: Halloween Crack was 35 km long in March 2017 and 60 km in October 2018; how fast did it grow per month?"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Brunt Ice Shelf, Antarctica",
+       "url": "https://eros.usgs.gov/earthshots/brunt-ice-shelf-antarctica"
+      },
+      {
+       "label": "Earthshots: Halloween Crack",
+       "url": "https://eros.usgs.gov/earthshots/halloween-crack"
+      },
+      {
+       "label": "Earthshots: Petermann Glacier, Greenland",
+       "url": "https://eros.usgs.gov/earthshots/petermann-glacier-greenland"
+      },
+      {
+       "label": "Earthshots: 2012 Break",
+       "url": "https://eros.usgs.gov/earthshots/2012-break"
+      }
+     ],
+     "questions": [
+      "What is calving?",
+      "Which research station sits near Halloween Crack?",
+      "What makes Petermann Glacier's tongue special?"
+     ],
+     "answers": [
+      "Ice breaking off the end of a glacier or ice shelf to make icebergs",
+      "Halley Research Station",
+      "At about 70 km long, it's the longest floating glacier in the Northern Hemisphere"
+     ],
+     "notes": "Calving is normal; what scientists watch is whether it speeds up. Answer to the math: about 25 km in 19 months, roughly 1.3 km a month."
+    }
+   ]
+  },
+  {
+   "title": "Unit 5: Volcanoes, Fire and Storms",
+   "lessons": [
+    {
+     "title": "Lesson 20: Mount Pinatubo, Philippines",
+     "steps": [
+      "Read Mount Pinatubo, Philippines, then Eruption",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find the Philippines and the island of Luzon on a map",
+      "Compare the east and west sides of the mountain in the images: which recovered faster, and why?"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Mount Pinatubo, Philippines",
+       "url": "https://eros.usgs.gov/earthshots/mount-pinatubo-philippines"
+      },
+      {
+       "label": "Earthshots: Eruption",
+       "url": "https://eros.usgs.gov/earthshots/eruption"
+      }
+     ],
+     "questions": [
+      "What made the 1991 eruption even worse?",
+      "Why did the east side recover faster?",
+      "What is a lahar?"
+     ],
+     "answers": [
+      "Typhoon Yunya hit the same day, and its rain sent mudflows of volcanic debris down the mountain",
+      "It mostly got falling ash, which wind and rain washed away; the west side was hit by pyroclastic flows",
+      "A mudflow of volcanic debris and water"
+     ]
+    },
+    {
+     "title": "Lesson 21: Kīlauea, Hawai‘i",
+     "steps": [
+      "Read Kīlauea, Hawaii, USA, then Pu‘u ‘Ō‘ō and 2018 Eruption",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find the Island of Hawai‘i and mark Kīlauea and Mauna Loa",
+      "Make a timeline from 1983 (Pu‘u ‘Ō‘ō begins) to August 4, 2018 (flow ends)"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Kīlauea, Hawaii, USA",
+       "url": "https://eros.usgs.gov/earthshots/kilauea-hawaii-usa"
+      },
+      {
+       "label": "Earthshots: Pu‘u ‘Ō‘ō",
+       "url": "https://eros.usgs.gov/earthshots/puu-oo"
+      },
+      {
+       "label": "Earthshots: 2018 Eruption",
+       "url": "https://eros.usgs.gov/earthshots/2018-eruption"
+      }
+     ],
+     "questions": [
+      "Why do old lava flows look like dark curtains on the coast?",
+      "What is laze?",
+      "How much land did the 2018 lava cover?"
+     ],
+     "answers": [
+      "They are dark rock from many past flows draped down the volcano's slopes to the sea",
+      "A harmful gas plume made when lava pours into seawater (lava + haze)",
+      "About 13.7 square miles (35.5 square kilometers)"
+     ],
+     "notes": "The USGS Hawaiian Volcano Observatory, mentioned on the 2018 page, is a good next step for volcano fans."
+    },
+    {
+     "title": "Lesson 22: Yellowstone's 1988 Fires",
+     "steps": [
+      "Read Yellowstone National Park, USA, then Fire and Recovery",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Shade a park outline: about 36 percent of Yellowstone burned. Color roughly a third of it",
+      "List what grows back first after a fire"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Yellowstone National Park, USA",
+       "url": "https://eros.usgs.gov/earthshots/yellowstone-national-park-usa"
+      },
+      {
+       "label": "Earthshots: Fire and Recovery",
+       "url": "https://eros.usgs.gov/earthshots/fire-and-recovery"
+      }
+     ],
+     "questions": [
+      "What weather made the 1988 fires so big?",
+      "What finally stopped the fires?",
+      "Why did grass do so well right after the fires?"
+     ],
+     "answers": [
+      "A very dry summer with high temperatures and dry cold fronts bringing wind and lightning but no rain",
+      "Snow in September",
+      "Nutrients were released, there was less shade, and less competition from other plants; very little soil was heated enough to kill seeds and roots"
+     ]
+    },
+    {
+     "title": "Lesson 23: Mapping a Wildfire: Cougar Creek",
+     "steps": [
+      "Read Cougar Creek Fire, Washington, USA, then Burn Mapping",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find Mount Adams on a map of Washington",
+      "Talk with a parent about your family's wildfire plan, or look up your area's fire danger rating"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Cougar Creek Fire, Washington, USA",
+       "url": "https://eros.usgs.gov/earthshots/cougar-creek-fire-washington-usa"
+      },
+      {
+       "label": "Earthshots: Burn Mapping",
+       "url": "https://eros.usgs.gov/earthshots/burn-mapping"
+      }
+     ],
+     "questions": [
+      "What started the Cougar Creek Fire?",
+      "Why do scientists map burn severity after a fire?",
+      "Which two kinds of light are compared to make a burn map?"
+     ],
+     "answers": [
+      "Lightning, on August 10, 2015",
+      "Burned slopes with no plants can cause mudslides and debris flows, so teams need to know where to protect people and land",
+      "Near-infrared (reflected by healthy plants) and shortwave infrared (reflected by ash and bare soil)"
+     ]
+    },
+    {
+     "title": "Lesson 24: Hurricane Katrina",
+     "steps": [
+      "Read Hurricane Katrina, New Orleans, Louisiana, USA, then St. Bernard Parish",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Find New Orleans, Lake Pontchartrain and the Mississippi River on a map",
+      "Draw the '<' shape of the levees and show how it funneled the storm surge"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Hurricane Katrina",
+       "url": "https://eros.usgs.gov/earthshots/hurricane-katrina-new-orleans-louisiana-usa"
+      },
+      {
+       "label": "Earthshots: St. Bernard Parish",
+       "url": "https://eros.usgs.gov/earthshots/st-bernard-parish"
+      }
+     ],
+     "questions": [
+      "When did Katrina make landfall, and how strong was it?",
+      "How much of the New Orleans area flooded?",
+      "Why are people working to bring back marshlands?"
+     ],
+     "answers": [
+      "The morning of August 29, 2005, as a strong category 3 storm",
+      "About 75 percent",
+      "Marshes help defend the coast from storms"
+     ],
+     "notes": "About 2,000 people died in this storm; be ready for questions. The page calls the Gulf of Mexico the 'Gulf of America', the U.S. Government's name for it since 2025; many maps and countries still use Gulf of Mexico."
+    }
+   ]
+  },
+  {
+   "title": "Unit 6: People Change the Land",
+   "lessons": [
+    {
+     "title": "Lesson 25: Las Vegas Grows",
+     "steps": [
+      "Read Las Vegas, Nevada, USA, then Las Vegas Impervious Surfaces",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Graph the population table on the page from 1965 to 2024",
+      "Walk your block and list impervious surfaces (roofs, roads, driveways); pour a cup of water on grass and on pavement and compare"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Las Vegas, Nevada, USA",
+       "url": "https://eros.usgs.gov/earthshots/las-vegas-nevada-usa"
+      },
+      {
+       "label": "Earthshots: Las Vegas Impervious Surfaces",
+       "url": "https://eros.usgs.gov/earthshots/las-vegas-impervious-surfaces"
+      }
+     ],
+     "questions": [
+      "About how many people lived in the Las Vegas area in 1965 and in 2024?",
+      "What is an impervious surface?",
+      "Why do more impervious surfaces mean worse flooding?"
+     ],
+     "answers": [
+      "About 150,000 in 1965 and about 3,000,000 in 2024",
+      "A surface that doesn't let rain soak in, such as a road, roof or parking lot",
+      "Rain runs off quickly into streams instead of soaking into the ground"
+     ]
+    },
+    {
+     "title": "Lesson 26: Circles in Kansas",
+     "steps": [
+      "Read Garden City, Kansas, USA, then A Closer Look at Garden City",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Count the center-pivot circles in one section of an image and estimate how many fit in a square mile",
+      "Find the High Plains (Ogallala) Aquifer on a map and list the eight states it lies under"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Garden City, Kansas, USA",
+       "url": "https://eros.usgs.gov/earthshots/garden-city-kansas-usa"
+      },
+      {
+       "label": "Earthshots: A Closer Look at Garden City",
+       "url": "https://eros.usgs.gov/earthshots/closer-look-garden-city"
+      }
+     ],
+     "questions": [
+      "What makes the circles?",
+      "Where does the irrigation water come from?",
+      "What is the area southwest of town that has no circles?"
+     ],
+     "answers": [
+      "Center-pivot irrigation sprinklers that turn around a central point",
+      "The High Plains (Ogallala) Aquifer, underground",
+      "The Sandsage Bison Range and Wildlife Area, a native prairie reserve"
+     ]
+    },
+    {
+     "title": "Lesson 27: Rain Forest to Farmland in Rondônia",
+     "steps": [
+      "Read Rondônia, Brazil, then Deforestation Causes in Brazil",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Look for the 'fishbone' pattern and draw it: a road with clearings branching off",
+      "Graph the cleared-area table: 1978, 1988, 1998, 2003"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Rondônia, Brazil",
+       "url": "https://eros.usgs.gov/earthshots/rondonia-brazil"
+      },
+      {
+       "label": "Earthshots: Deforestation Causes in Brazil",
+       "url": "https://eros.usgs.gov/earthshots/deforestation-causes-brazil"
+      }
+     ],
+     "questions": [
+      "What makes the 'fishbone' pattern?",
+      "What is the main reason the forest is cleared?",
+      "How much rain forest had been cleared in Rondônia by 2003?"
+     ],
+     "answers": [
+      "Forest is cut first along roads, then the clearing fans out from them",
+      "To make cropland and pasture",
+      "67,764 square kilometers, an area larger than West Virginia"
+     ]
+    },
+    {
+     "title": "Lesson 28: Iron Mines of the Mesabi Range",
+     "steps": [
+      "Read Mesabi Range, Minnesota, USA, then Pit Lakes",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Test a magnet on an iron nail, then on sand from a playground; look for black iron grains",
+      "Find the Mesabi Range and Lake Superior on a map of Minnesota"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Mesabi Range, Minnesota, USA",
+       "url": "https://eros.usgs.gov/earthshots/mesabi-range-minnesota-usa"
+      },
+      {
+       "label": "Earthshots: Pit Lakes",
+       "url": "https://eros.usgs.gov/earthshots/pit-lakes"
+      }
+     ],
+     "questions": [
+      "How much of the country's iron ore came from the Mesabi Range for most of the 1900s?",
+      "What is bigger than the open-pit mines in the images?",
+      "What is a pit lake, and why does the Canisteo pit lake worry nearby towns?"
+     ],
+     "answers": [
+      "About 60 percent",
+      "The tailings ponds",
+      "An old mine pit that fills with rain and groundwater; it could rise enough to flood the towns"
+     ]
+    },
+    {
+     "title": "Lesson 29: Building New Land in Dubai",
+     "steps": [
+      "Read Dubai, United Arab Emirates, then Palm Jumeirah",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Draw Palm Jumeirah: a trunk, 17 fronds and a crescent breakwater",
+      "Discuss: why would a country with oil plan for a future without it?"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Dubai, United Arab Emirates",
+       "url": "https://eros.usgs.gov/earthshots/dubai-united-arab-emirates"
+      },
+      {
+       "label": "Earthshots: Palm Jumeirah",
+       "url": "https://eros.usgs.gov/earthshots/palm-jumeirah"
+      }
+     ],
+     "questions": [
+      "Why is Dubai building a tourism economy?",
+      "How much coastline did Palm Jumeirah add?",
+      "What does a breakwater do?"
+     ],
+     "answers": [
+      "Its oil won't last forever, so it is diversifying",
+      "About 56 kilometers (35 miles)",
+      "It shelters the island from waves"
+     ]
+    },
+    {
+     "title": "Lesson 30: Monarchs from Space, and Your Own Earthshot",
+     "steps": [
+      "Read Monarch Butterflies, Mexico, then Degraded Habitats",
+      "Step through the page's images from oldest to newest (use the arrows or the slider on the image viewer) and list three things that changed",
+      "Trace the monarch migration from your home (or Canada) to central Mexico and measure the distance",
+      "Final project: pick any Earthshots place not in this course, study its images, and present the change to your family with a map, a before-and-after sketch and three facts"
+     ],
+     "links": [
+      {
+       "label": "Earthshots: Monarch Butterflies, Mexico",
+       "url": "https://eros.usgs.gov/earthshots/monarch-butterflies-mexico"
+      },
+      {
+       "label": "Earthshots: Degraded Habitats",
+       "url": "https://eros.usgs.gov/earthshots/degraded-habitats"
+      },
+      {
+       "label": "Browse all Earthshots places",
+       "url": "https://eros.usgs.gov/image-gallery/earthshots"
+      }
+     ],
+     "questions": [
+      "Why do monarchs need oyamel fir forests?",
+      "Do the same monarchs make the trip south every year?",
+      "Besides forest loss in Mexico, what else is hurting monarchs?"
+     ],
+     "answers": [
+      "The short needles let them cluster, and the forest keeps temperatures above freezing and the air humid",
+      "No. The great-grandchildren of the overwintering monarchs make the next trip south",
+      "Less milkweed in the U.S. (from farming and herbicides) and extreme weather"
+     ],
+     "notes": "The page says monarchs 'hibernate'; biologists usually say they overwinter, resting in clusters but not truly hibernating. Plant milkweed if you can!"
+    }
+   ]
+  }
+ ]
+}

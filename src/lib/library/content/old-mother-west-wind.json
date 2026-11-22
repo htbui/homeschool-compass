@@ -1,0 +1,449 @@
+{
+ "key": "old-mother-west-wind",
+ "seller": "Thornton W. Burgess",
+ "title": "Old Mother West Wind",
+ "sourceTitle": "Old Mother West Wind",
+ "author": "Thornton W. Burgess",
+ "year": 1910,
+ "sourceUrl": "https://www.gutenberg.org/ebooks/2557",
+ "readUrl": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm",
+ "license": {
+  "kind": "public_domain"
+ },
+ "licenseEvidence": "Project Gutenberg eBook #2557 (released March 2001, updated 2018). First published 1910 by Little, Brown and Company, Boston; the Library of Congress scan of the 1914 printing on the Internet Archive (oldmotherwestwin00burg_1, checked 2026-11-21; metadata: 'Boston : Little, Brown, and company', 'The Library of Congress is unaware of any copyright restrictions on this item') shows the notice 'Copyright ... By Little, Brown, and Company. All rights reserved.' Published in the USA before 1931, so in the public domain there. www.gutenberg.org returned HTTP 503 (Retry-After) from our machine on 2026-11-20 and 2026-11-21, so readUrl and every lesson link point to the same HTML file on gutenberg.pglaf.org, the Project Gutenberg Literary Archive Foundation's official mirror (checked 2026-11-21: the file returns 200 and every chapter anchor used exists in it; the mirror has no robots.txt). No Project Gutenberg trademark or logo is used, and no text is reproduced: lessons use chapter titles and Freerange's own steps, questions, and answers.",
+ "subjects": [
+  "reading",
+  "science"
+ ],
+ "gradeMin": 0,
+ "gradeMax": 3,
+ "philosophies": [
+  "charlotte_mason",
+  "nature_forest"
+ ],
+ "lessonsPerWeek": 3,
+ "minutesPerLesson": 20,
+ "parentInvolvement": "high",
+ "familyStyle": true,
+ "cover": "🍃",
+ "color": "#6A994E",
+ "description": "Thornton W. Burgess's first book, from 1910: sixteen gentle bedtime stories about the Merry Little Breezes, Old Mother West Wind's children, and their friends on the Green Meadows, Johnny Chuck, Reddy Fox, Peter Rabbit, Jimmy Skunk, Grandfather Frog and the rest. Each sitting is one short story read aloud, a narration, and a little nature study about the real animal in it: what is true, and what is just story. It's a lovely first read-aloud for little ones and siblings together, and the full text is free online.",
+ "includes": [
+  "16 lessons in 3 units, one story per lesson",
+  "Link to each story in the free full text",
+  "A nature-study activity about the real animals and birds in every story",
+  "Narration prompts and questions with answers",
+  "Parent notes on 'why' tales versus real animal facts, and on a few 1910-era details"
+ ],
+ "units": [
+  {
+   "title": "Unit 1: The Green Meadows (Stories 1–5)",
+   "lessons": [
+    {
+     "title": "Chapter 1: Mrs. Redwing's Speckled Egg",
+     "steps": [
+      "Read Chapter I, “Mrs. Redwing's Speckled Egg,” aloud together",
+      "Narration: tell who the Merry Little Breezes are and how they saved Mrs. Redwing's nest",
+      "Nature study: Look up a Red-winged Blackbird. Listen to its 'conk-la-ree' call online, then look for one in a marsh or cattail patch near you. Draw the male's red shoulder patches"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter I",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0001"
+      }
+     ],
+     "questions": [
+      "Who are the Merry Little Breezes?",
+      "How did the Breezes keep Tommy Brown away from the nest?",
+      "Where do Red-winged Blackbirds build their nests?"
+     ],
+     "answers": [
+      "Old Mother West Wind's children, the little winds she carries in her big bag",
+      "They kept blowing his straw hat away so he chased it and forgot the nest",
+      "In cattails, reeds and bulrushes in marshes and wet places"
+     ],
+     "notes": "Farmer Brown hunts Johnny Chuck with a gun in this first chapter, a normal farm scene in 1910. Taking wild birds' eggs, which Tommy Brown tries to do, is against the law today."
+    },
+    {
+     "title": "Chapter 2: Why Grandfather Frog Has No Tail",
+     "steps": [
+      "Read Chapter II, “Why Grandfather Frog Has No Tail,” aloud together",
+      "Narration: tell Grandfather Frog's story of the vain Frog King and his tail",
+      "Nature study: Find frog eggs or tadpoles in a pond in spring, or look at pictures of a frog's life cycle. Draw the four stages: egg, tadpole, tadpole with legs, frog"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter II",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0002"
+      }
+     ],
+     "questions": [
+      "What lesson does Grandfather Frog's story teach?",
+      "What are baby frogs called?",
+      "What really happens to a tadpole's tail?"
+     ],
+     "answers": [
+      "Not to be vain about what nature gave us, and to do something useful",
+      "Tadpoles (pollywogs)",
+      "Its body slowly absorbs the tail as the tadpole grows legs and becomes a frog"
+     ],
+     "notes": "This is a 'why' tale, a made-up story to explain something in nature. Ask your child which part is true (tadpoles lose their tails) and which is pretend (the Frog King)."
+    },
+    {
+     "title": "Chapter 3: How Reddy Fox Was Surprised",
+     "steps": [
+      "Read Chapter III, “How Reddy Fox Was Surprised,” aloud together",
+      "Narration: tell how Johnny Chuck got lost and how he chased Reddy Fox home",
+      "Nature study: Learn about woodchucks (groundhogs): what they eat, where they dig their burrows, and why their hair stands up when they are scared or angry"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter III",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0003"
+      }
+     ],
+     "questions": [
+      "Why did Johnny Chuck get lost?",
+      "What surprised Reddy Fox?",
+      "What do woodchucks eat?"
+     ],
+     "answers": [
+      "He wandered far from home looking for clover, then fell asleep",
+      "Johnny Chuck, who was much smaller, turned and chased him instead of running away",
+      "Plants: clover, grasses and garden greens"
+     ]
+    },
+    {
+     "title": "Chapter 4: Why Jimmy Skunk Wears Stripes",
+     "steps": [
+      "Read Chapter IV, “Why Jimmy Skunk Wears Stripes,” aloud together",
+      "Narration: tell how Old Dame Nature found out who broke Mrs. Grouse's eggs",
+      "Nature study: Look at a picture of a striped skunk and a Ruffed Grouse. Talk about why a skunk's bold black-and-white coat is really a warning to other animals"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter IV",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0004"
+      }
+     ],
+     "questions": [
+      "What clues showed that Jimmy Skunk broke the eggs?",
+      "What was his punishment in the story?",
+      "What does a real skunk's striped coat tell other animals?"
+     ],
+     "answers": [
+      "Long black hairs among the shells, yellow egg yolk on his whiskers, and he was sleepy from being out all night",
+      "His all-black coat became black and white so he could always be seen at night",
+      "Stay away, or it will spray"
+     ],
+     "notes": "A 'why' story again. Real skunks do sometimes eat birds' eggs; that part is true. Point out how the animals used clues like detectives."
+    },
+    {
+     "title": "Chapter 5: The Wilful Little Breeze",
+     "steps": [
+      "Read Chapter V, “The Wilful Little Breeze,” aloud together",
+      "Narration: tell how the little Breeze who wouldn't go home ended up saving the Bob White family",
+      "Nature study: Learn about the Northern Bobwhite, a small quail that sleeps on the ground in a circle with its family. Listen to its 'bob-WHITE' whistle"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter V",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0005"
+      }
+     ],
+     "questions": [
+      "Why was the little Breeze left behind?",
+      "What were Reddy Fox and Hooty the Owl planning?",
+      "How did the Bob Whites escape?"
+     ],
+     "answers": [
+      "He wouldn't get into Old Mother West Wind's bag when she called",
+      "To catch the Bob White family sleeping in the Brown Pasture",
+      "The little Breeze woke Mr. Bob White, who moved his family to hide under a juniper tree"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Mischief by the Laughing Brook (Stories 6–10)",
+   "lessons": [
+    {
+     "title": "Chapter 6: Reddy Fox Goes Fishing",
+     "steps": [
+      "Read Chapter VI, “Reddy Fox Goes Fishing,” aloud together",
+      "Narration: tell how Reddy Fox tried to catch a fish and what happened when he fell asleep",
+      "Nature study: Compare a fox and a mink: which one swims well? Look at a picture of a mink and notice its thick, waterproof brown fur"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter VI",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0006"
+      }
+     ],
+     "questions": [
+      "Who showed Reddy Fox how to catch a fish?",
+      "Why did Johnny Chuck stay home?",
+      "Do mink really catch fish?"
+     ],
+     "answers": [
+      "Billy Mink",
+      "His mother had told him not to play with Reddy Fox",
+      "Yes; mink are good swimmers and eat fish, frogs and crayfish"
+     ],
+     "notes": "Mother Fox waits with a switch for a spanking at the end, a common punishment in 1910 stories. You can talk about other ways families handle disobeying."
+    },
+    {
+     "title": "Chapter 7: Jimmy Skunk Looks for Beetles",
+     "steps": [
+      "Read Chapter VII, “Jimmy Skunk Looks for Beetles,” aloud together",
+      "Narration: tell whose houses Jimmy Skunk pulled apart while looking for beetles",
+      "Nature study: Go on a beetle hunt: carefully lift a log or flat stone, look at what lives underneath, then put it back exactly as it was"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter VII",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0007"
+      }
+     ],
+     "questions": [
+      "Whose homes did Jimmy Skunk disturb?",
+      "What trick did Peter Rabbit play?",
+      "Do real skunks eat beetles?"
+     ],
+     "answers": [
+      "Mr. Toad's (under the bark), Striped Chipmunk's (the old stump), and Mr. Black Snake's (under the flat stone)",
+      "He told Jimmy to pull a 'string' that was really Mr. Black Snake's tail",
+      "Yes; insects, beetle grubs and other small creatures are a big part of a skunk's food"
+     ],
+     "notes": "Always roll logs and stones toward you so anything underneath runs away from your hands, and put them back the way you found them."
+    },
+    {
+     "title": "Chapter 8: Billy Mink's Swimming Party",
+     "steps": [
+      "Read Chapter VIII, “Billy Mink's Swimming Party,” aloud together",
+      "Narration: tell about the diving and underwater swimming contests at the Smiling Pool",
+      "Nature study: Learn about the animals that came to the party: mink, muskrat, otter, frog and kingfisher. Which ones can swim underwater? Watch for bubbles next time you are by a pond"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter VIII",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0008"
+      }
+     ],
+     "questions": [
+      "Who dove into the pool besides the three swimmers?",
+      "How could everyone tell where the swimmers were underwater?",
+      "How does a kingfisher catch its food?"
+     ],
+     "answers": [
+      "Grandfather Frog and Mr. Kingfisher",
+      "Rows of bubbles rose from the air they breathed out",
+      "It dives headfirst into the water to catch small fish"
+     ]
+    },
+    {
+     "title": "Chapter 9: Peter Rabbit Plays a Joke",
+     "steps": [
+      "Read Chapter IX, “Peter Rabbit Plays a Joke,” aloud together",
+      "Narration: tell Peter Rabbit's joke on Johnny Chuck and how it turned on Peter",
+      "Nature study: Compare a rabbit's long jumping legs with a woodchuck's short digging legs. Try jumping like each one"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter IX",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0009"
+      }
+     ],
+     "questions": [
+      "What did Happy Jack Squirrel drop on Johnny Chuck?",
+      "What was on the other side of the mossy log?",
+      "Why could Peter hide in Jimmy Skunk's house?"
+     ],
+     "answers": [
+      "Nuts",
+      "Reddy Fox, fast asleep",
+      "The doorway was too small for Reddy Fox to get in"
+     ]
+    },
+    {
+     "title": "Chapter 10: How Sammy Jay Was Found Out",
+     "steps": [
+      "Read Chapter X, “How Sammy Jay Was Found Out,” aloud together",
+      "Narration: tell how Old Mother West Wind found Happy Jack's stolen nuts",
+      "Nature study: Watch for Blue Jays and squirrels in fall. Both really do hide nuts and acorns to eat later. Listen for a jay's harsh 'jay! jay!' call"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter X",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0010"
+      }
+     ],
+     "questions": [
+      "Where did Sammy Jay hide the stolen nuts?",
+      "How did Old Mother West Wind find them?",
+      "What does the story say a jay's call sounds like now?"
+     ],
+     "answers": [
+      "In Blacky the Crow's old nest in the Great Pine",
+      "She blew a stick out of the bottom of the nest and the nuts fell out",
+      "'Thief! Thief! Thief!'"
+     ],
+     "notes": "Real Blue Jays help plant oak trees: they bury thousands of acorns and forget some, which sprout."
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Parties, Tricks and a Race (Stories 11–16)",
+   "lessons": [
+    {
+     "title": "Chapter 11: Jerry Muskrat's Party",
+     "steps": [
+      "Read Chapter XI, “Jerry Muskrat's Party,” aloud together",
+      "Narration: tell how Jerry Muskrat's party went wrong and how Little Joe Otter fixed it",
+      "Nature study: Learn about muskrats: where they live, what their houses look like, and how their flat tails help them swim"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XI",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0011"
+      }
+     ],
+     "questions": [
+      "Why weren't the land animals having fun at first?",
+      "How did Little Joe Otter help?",
+      "How did Happy Jack Squirrel make a sail?"
+     ],
+     "answers": [
+      "They couldn't swim, so they could only watch",
+      "He pushed a big log like a ship and gave the land animals rides",
+      "He held up his big bushy tail and the Breezes blew him along"
+     ],
+     "notes": "A good talk about being a kind host: thinking about what all your guests can do."
+    },
+    {
+     "title": "Chapter 12: Bobby Coon and Reddy Fox Play Tricks",
+     "steps": [
+      "Read Chapter XII, “Bobby Coon and Reddy Fox Play Tricks,” aloud together",
+      "Narration: tell the night of tricks and how Jimmy Skunk turned them around",
+      "Nature study: Learn which animals in the story are out at night (nocturnal): raccoon, fox, skunk, owl, nighthawk and whip-poor-will. Go outside at dusk and listen"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XII",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0012"
+      }
+     ],
+     "questions": [
+      "What trick did Bobby Coon and Reddy Fox play on Johnny Chuck?",
+      "How did Jimmy Skunk pay them back?",
+      "What does nocturnal mean?"
+     ],
+     "answers": [
+      "They rolled a big stone over his doorway",
+      "He helped Johnny roll the stone onto Reddy's doorway, and he and Hooty stuffed Bobby Coon's tree full of sticks and leaves",
+      "Active at night and sleeping in the day"
+     ]
+    },
+    {
+     "title": "Chapter 13: Johnny Chuck Finds the Best Thing in the World",
+     "steps": [
+      "Read Chapter XIII, “Johnny Chuck Finds the Best Thing in the World,” aloud together",
+      "Narration: tell what each animal thought the Best Thing in the World was, and what it really was",
+      "Nature study: Make a list of the favorite food of each animal in the story. Check whether each one is really what that animal eats"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XIII",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0013"
+      }
+     ],
+     "questions": [
+      "What did Peter Rabbit think the Best Thing would be?",
+      "Why didn't Johnny Chuck go looking?",
+      "What is the Best Thing in the World?"
+     ],
+     "answers": [
+      "Piles of carrots and cabbages",
+      "He was happy with his home, the sunshine and the blue sky",
+      "Contentment: being happy with what you have and not wanting what others have"
+     ]
+    },
+    {
+     "title": "Chapter 14: Little Joe Otter's Slippery Slide",
+     "steps": [
+      "Read Chapter XIV, “Little Joe Otter's Slippery Slide,” aloud together",
+      "Narration: tell how the slide was made and how the friends rescued Peter Rabbit",
+      "Nature study: Watch a video of river otters sliding down a mud or snow bank. Otters really do this, and seem to do it for fun"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XIV",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0014"
+      }
+     ],
+     "questions": [
+      "What did they make the slide out of?",
+      "Why was Peter Rabbit in trouble in the water?",
+      "How did they save him?"
+     ],
+     "answers": [
+      "Mud patted down smooth on the bank",
+      "He couldn't swim",
+      "Joe Otter and Billy Mink held his ears, Jerry Muskrat carried him on his back, and they pulled him onto the bank"
+     ],
+     "notes": "Billy Mink pushes Peter in as a joke; a good moment to talk about why pushing someone into water is never safe."
+    },
+    {
+     "title": "Chapter 15: The Tale of Tommy Trout Who Didn't Mind",
+     "steps": [
+      "Read Chapter XV, “The Tale of Tommy Trout Who Didn't Mind,” aloud together",
+      "Narration: tell what Mrs. Trout told the little trouts and what happened to Tommy",
+      "Nature study: Look at pictures of a brook trout and a pickerel. Notice the pickerel's long jaws full of teeth, made for catching smaller fish"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XV",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0015"
+      }
+     ],
+     "questions": [
+      "What did Mrs. Trout tell the little trouts?",
+      "What happened to Tommy Trout?",
+      "What lesson does the story teach?"
+     ],
+     "answers": [
+      "To stay inside their safe little pool while she was gone",
+      "He swam out past the Big Rock and Mr. Pickerel swallowed him",
+      "To mind (obey) right away when you are told to stay safe"
+     ],
+     "notes": "This short story ends sadly: Tommy is eaten. It is the food chain at work. Read it ahead if your child is sensitive."
+    },
+    {
+     "title": "Chapter 16: Spotty the Turtle Wins a Race",
+     "steps": [
+      "Read Chapter XVI, “Spotty the Turtle Wins a Race,” aloud together",
+      "Narration: tell how Spotty the Turtle won the race",
+      "Nature study: Learn about the spotted turtle, a small pond turtle with yellow spots. Turtles are slow on land but good swimmers. Compare the story with Aesop's Tortoise and the Hare"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XVI",
+       "url": "https://gutenberg.pglaf.org/2/5/5/2557/2557-h/2557-h.htm#link2HCH0016"
+      }
+     ],
+     "questions": [
+      "How did Spotty get to the pond so fast?",
+      "Why did Billy Mink slow down?",
+      "What did Spotty do with the three hickory nuts?"
+     ],
+     "answers": [
+      "He held onto the end of Reddy Fox's tail",
+      "He thought he could just swim across the pond and still win",
+      "He buried two in the mud and carried one back to win"
+     ],
+     "notes": "Spotty wins partly by a trick. Ask your child whether that was fair."
+    }
+   ]
+  }
+ ]
+}

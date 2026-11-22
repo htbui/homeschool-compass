@@ -1,0 +1,425 @@
+{
+ "key": "mother-west-winds-children",
+ "seller": "Thornton W. Burgess",
+ "title": "Mother West Wind's Children",
+ "sourceTitle": "Mother West Wind's Children",
+ "author": "Thornton W. Burgess",
+ "year": 1911,
+ "sourceUrl": "https://www.gutenberg.org/ebooks/20877",
+ "readUrl": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm",
+ "license": {
+  "kind": "public_domain"
+ },
+ "licenseEvidence": "Project Gutenberg eBook #20877. Title-page verso in the transcription reads 'Copyright, 1911, by Thornton W. Burgess. All rights reserved' (Grosset & Dunlap printing 'By arrangement with Little, Brown and Company'), so the book was published in the USA in 1911 and is in the public domain there (published before 1931). www.gutenberg.org returned HTTP 503 (Retry-After) from our machine on 2026-11-20 and 2026-11-21, so readUrl and every lesson link point to the same HTML file on gutenberg.pglaf.org, the Project Gutenberg Literary Archive Foundation's official mirror (checked 2026-11-21: the file returns 200 and every chapter anchor used exists in it; the mirror has no robots.txt). No Project Gutenberg trademark or logo is used, and no text is reproduced: lessons use chapter titles and Freerange's own steps, questions, and answers.",
+ "subjects": [
+  "reading",
+  "science"
+ ],
+ "gradeMin": 0,
+ "gradeMax": 3,
+ "philosophies": [
+  "charlotte_mason",
+  "nature_forest"
+ ],
+ "lessonsPerWeek": 3,
+ "minutesPerLesson": 20,
+ "parentInvolvement": "high",
+ "familyStyle": true,
+ "cover": "🐸",
+ "color": "#7FB069",
+ "description": "Thornton W. Burgess's 1911 sequel to Old Mother West Wind: fifteen more Green Meadows stories, many of them Grandfather Frog's 'why' tales from when the world was young, explaining why Danny Meadow Mouse's tail is short, why Peter Rabbit's ears are long, how Striped Chipmunk got his cheek pockets, and why Bobby Coon washes his food. Each sitting is one story read aloud, a narration, and a short nature study that sorts the true animal facts from the make-believe. Siblings can share it, and the full text is free online.",
+ "includes": [
+  "15 lessons in 3 units, one story per lesson",
+  "Link to each story in the free full text",
+  "A nature-study activity in every lesson: owls, toads, chipmunks, witch hazel, pollen and more",
+  "Narration prompts and questions with answers",
+  "Parent notes on what is true and what is pretend, and on teasing, fighting and other talking points"
+ ],
+ "units": [
+  {
+   "title": "Unit 1: Grandfather Frog's 'Why' Stories (Stories 1–5)",
+   "lessons": [
+    {
+     "title": "Chapter 1: Danny Meadow Mouse Learns Why His Tail Is Short",
+     "steps": [
+      "Read Chapter I, “Danny Meadow Mouse Learns Why His Tail Is Short,” aloud together",
+      "Narration: tell Grandfather Frog's story of Mr. Meadow Mouse, Mr. Wharf Rat and the bag of acorns",
+      "Nature study: Look at pictures of a meadow vole (Danny's real name) and a house mouse. Compare their tails. Look for little runways in tall grass where voles travel"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter I",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap01"
+      }
+     ],
+     "questions": [
+      "Who really stole the acorns?",
+      "Why was Mr. Meadow Mouse punished too?",
+      "Why do real meadow mice stay under the long grass?"
+     ],
+     "answers": [
+      "Mr. Wharf Rat",
+      "He kept quiet to protect the real thief, which helped wrongdoing go on",
+      "To hide from hawks, owls, foxes and other hunters"
+     ],
+     "notes": "A 'why' tale. Its lesson, that protecting someone who does wrong is wrong too, is worth talking through. The story is hard on rats; they are clever animals, not wicked ones."
+    },
+    {
+     "title": "Chapter 2: Why Reddy Fox Has No Friends",
+     "steps": [
+      "Read Chapter II, “Why Reddy Fox Has No Friends,” aloud together",
+      "Narration: tell how Reddy Fox sent everyone away from the midnight feast and who ended up with the food",
+      "Nature study: Learn how quietly owls fly: their soft feathers make almost no sound. Compare that with how loud a pigeon's or crow's wings are"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter II",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap02"
+      }
+     ],
+     "questions": [
+      "How did Reddy Fox get rid of everyone?",
+      "Who really took the chicken, the duck and the trout?",
+      "Who were the only ones happy at the end, and why?"
+     ],
+     "answers": [
+      "He sent each one off on a made-up errand to fetch more food",
+      "Hooty the Owl, hiding in the Lone Pine",
+      "Peter Rabbit, Jumper the Hare and Jerry Muskrat, because they had done no harm and had their cabbage and clams"
+     ],
+     "notes": "Several animals bring food they stole from farms and nests; the story treats that as mischief. It's a good talk about greed and honesty."
+    },
+    {
+     "title": "Chapter 3: Why Peter Rabbit's Ears Are Long",
+     "steps": [
+      "Read Chapter III, “Why Peter Rabbit's Ears Are Long,” aloud together",
+      "Narration: tell how Mr. Rabbit's curiosity and gossip got him long ears and long hind legs",
+      "Nature study: Find out what a rabbit's long ears are really for: hearing danger from far away and keeping cool. Sit still outside and count how many sounds you can hear"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter III",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap03"
+      }
+     ],
+     "questions": [
+      "What was Mr. Rabbit's big fault?",
+      "Who helped Mother Nature stretch his ears and legs?",
+      "What are real rabbits' ears good for?"
+     ],
+     "answers": [
+      "He was nosy, listened to other people's business and told stories that weren't true",
+      "Mr. North Wind",
+      "Hearing faraway sounds of danger, and letting off heat to keep cool"
+     ]
+    },
+    {
+     "title": "Chapter 4: Reddy Fox Disobeys",
+     "steps": [
+      "Read Chapter IV, “Reddy Fox Disobeys,” aloud together",
+      "Narration: tell how Reddy's barking at the moon brought Bowser the Hound, and how Mother Fox saved him",
+      "Nature study: Learn how foxes throw dogs off their trail: walking along stone walls, doubling back, crossing water. Look at fox tracks in snow or mud, which go in a neat straight line"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter IV",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap04"
+      }
+     ],
+     "questions": [
+      "What did Reddy keep doing after promising not to?",
+      "Why didn't Reddy run straight home?",
+      "How did Mother Fox fool Bowser?"
+     ],
+     "answers": [
+      "Barking at the moon from the Lone Pine every night",
+      "That would show Bowser and Farmer Brown where the fox family lived",
+      "She led him away, ran along a stone wall that doesn't hold scent well, and jumped into an apple tree"
+     ]
+    },
+    {
+     "title": "Chapter 5: Striped Chipmunk's Pockets",
+     "steps": [
+      "Read Chapter V, “Striped Chipmunk's Pockets,” aloud together",
+      "Narration: tell how Mr. Chipmunk got pockets in his cheeks",
+      "Nature study: Watch a chipmunk in fall stuffing its cheeks with seeds. Count how many sunflower seeds you can hold in your hand, then find out how many a chipmunk can carry (it can be dozens)"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter V",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap05"
+      }
+     ],
+     "questions": [
+      "Why was it so hard for Mr. Chipmunk to gather his nuts?",
+      "Who had stolen some of his nuts?",
+      "What did Mother Nature give him as a reward?"
+     ],
+     "answers": [
+      "He was small, couldn't climb well, and the bigger squirrels pushed him aside",
+      "Mr. Red Squirrel",
+      "Cheek pockets, so he could carry more at once"
+     ],
+     "notes": "Real chipmunks have stretchy cheek pouches and store food underground for winter. Red squirrels really do raid other animals' stores."
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Boasts, Secrets and a Brave Fight (Stories 6–10)",
+   "lessons": [
+    {
+     "title": "Chapter 6: Reddy Fox, the Boaster",
+     "steps": [
+      "Read Chapter VI, “Reddy Fox, the Boaster,” aloud together",
+      "Narration: tell about the contest of stunts and how Johnny Chuck beat Reddy Fox",
+      "Nature study: Compare a woodchuck's strong digging claws with a fox's paws. Look for a groundhog burrow with its mound of dirt at the door"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter VI",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap06"
+      }
+     ],
+     "questions": [
+      "What stunt did each friend win?",
+      "What did Reddy Fox boast about?",
+      "What did Johnny Chuck find he did best?"
+     ],
+     "answers": [
+      "Peter Rabbit jumping, Happy Jack climbing, Little Joe Otter swimming, and Jimmy Skunk his 'perfume'",
+      "That he could run faster than anyone and wasn't afraid of anything",
+      "Digging"
+     ]
+    },
+    {
+     "title": "Chapter 7: Johnny Chuck's Secret",
+     "steps": [
+      "Read Chapter VII, “Johnny Chuck's Secret,” aloud together",
+      "Narration: tell how Johnny Chuck's secret got passed all around the Green Meadows",
+      "Nature study: Play a game of 'telephone' as a family and see how a message changes. Then look at how woodchucks hide a back door to their burrows"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter VII",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap07"
+      }
+     ],
+     "questions": [
+      "Whom did Johnny Chuck tell first?",
+      "What was Grandfather Frog's message?",
+      "What did Johnny Chuck do with the home everyone knew about?"
+     ],
+     "answers": [
+      "Jimmy Skunk",
+      "Whisper a secret to a friend and you shout it in the ear of the whole world",
+      "He filled it in and secretly made another"
+     ]
+    },
+    {
+     "title": "Chapter 8: Johnny Chuck's Great Fight",
+     "steps": [
+      "Read Chapter VIII, “Johnny Chuck's Great Fight,” aloud together",
+      "Narration: tell how Johnny Chuck stood up for Peter Rabbit's baby brother",
+      "Nature study: Learn about baby rabbits: how small they are, and why they hold very still in the grass. If you find one, leave it where it is"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter VIII",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap08"
+      }
+     ],
+     "questions": [
+      "What was Reddy Fox doing to the baby rabbit?",
+      "How did Peter Rabbit help?",
+      "Why did the others not help at first?"
+     ],
+     "answers": [
+      "Frightening him, knocking him over and nipping his ears",
+      "He brought Bowser the Hound, who then chased Reddy Fox away",
+      "They were all afraid of Reddy Fox because he was bigger"
+     ],
+     "notes": "This chapter has a real fight with scratching and biting, told for children. A good talk about standing up to bullies, and about getting help from a grown-up."
+    },
+    {
+     "title": "Chapter 9: Mr. Toad's Old Suit",
+     "steps": [
+      "Read Chapter IX, “Mr. Toad's Old Suit,” aloud together",
+      "Narration: tell what Mr. Toad does with his old suit, and how he became Mother Nature's gardener",
+      "Nature study: Look for toads in the garden at dusk. Find out that toads really do shed their skin and eat it, and that they eat slugs and insects that harm plants"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter IX",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap09"
+      }
+     ],
+     "questions": [
+      "What did Mr. Toad say he did with his old suit?",
+      "Why did he wear his old suit over his new one?",
+      "Why is a toad a good garden friend?"
+     ],
+     "answers": [
+      "Swallowed it",
+      "He was busy working in his garden and didn't want to spoil the new one",
+      "It eats slugs, insects and other garden pests"
+     ],
+     "notes": "This 'why' tale is built on a true fact: toads shed their outer skin and usually eat it. Wash hands after touching a toad."
+    },
+    {
+     "title": "Chapter 10: Grandfather Frog Gets Even",
+     "steps": [
+      "Read Chapter X, “Grandfather Frog Gets Even,” aloud together",
+      "Narration: tell Billy Mink's trick and how Grandfather Frog paid him back",
+      "Nature study: Sit quietly by a pond and watch a frog. How long can it sit still? Notice how its eyes stick up so it can see while almost under water"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter X",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap10"
+      }
+     ],
+     "questions": [
+      "What trick did Billy Mink play?",
+      "How did Grandfather Frog get even?",
+      "What do real tadpoles do when a mink comes?"
+     ],
+     "answers": [
+      "He kicked up the lily pad from underneath and flipped Grandfather Frog into the water",
+      "He asked the Merry Little Breezes to push a big stick off the Big Rock onto Billy Mink and Little Joe Otter",
+      "Hide in the mud at the bottom"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Bushes, Breezes and Owls (Stories 11–15)",
+   "lessons": [
+    {
+     "title": "Chapter 11: The Disappointed Bush",
+     "steps": [
+      "Read Chapter XI, “The Disappointed Bush,” aloud together",
+      "Narration: tell the year of the little bush that bloomed in the fall",
+      "Nature study: Find a witch hazel shrub (in many parks and woods). It really does bloom with yellow ribbon-like flowers in fall or winter, and its seed pods shoot seeds with a snap"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XI",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap11"
+      }
+     ],
+     "questions": [
+      "When did the little bush finally bloom?",
+      "What happened when its seed pods opened?",
+      "What is the bush called?"
+     ],
+     "answers": [
+      "In the fall, after all the other bushes had lost their flowers and leaves",
+      "They popped and shot out shiny brown seeds",
+      "Witch hazel"
+     ],
+     "notes": "The witch hazel lotion in medicine cabinets is made from this shrub, as the story says. Grown-ups only for applying it."
+    },
+    {
+     "title": "Chapter 12: Why Bobby Coon Washes His Food",
+     "steps": [
+      "Read Chapter XII, “Why Bobby Coon Washes His Food,” aloud together",
+      "Narration: tell Grandfather Frog's story of King Bear, Mr. Coon and the mustard",
+      "Nature study: Watch a video of a raccoon 'washing' food. Scientists think raccoons dip and rub food to feel it better with their sensitive paws, not to clean it"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XII",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap12"
+      }
+     ],
+     "questions": [
+      "Why was King Bear no longer king?",
+      "What did Mother Nature put on the stolen corn?",
+      "What three things does the story say came from Mr. Coon's lesson?"
+     ],
+     "answers": [
+      "He became fat, lazy and selfish",
+      "Wild mustard juice",
+      "Raccoons wash their food, travel at night, and sleep through the winter"
+     ],
+     "notes": "Real raccoons don't truly hibernate; they sleep a lot in cold weather but wake up. Bears also aren't true deep hibernators, though they sleep much of the winter."
+    },
+    {
+     "title": "Chapter 13: The Merry Little Breezes Have a Busy Day",
+     "steps": [
+      "Read Chapter XIII, “The Merry Little Breezes Have a Busy Day,” aloud together",
+      "Narration: tell how the Breezes helped Peter Rabbit, Jimmy Skunk and the flowers",
+      "Nature study: Shake a ripe flower over dark paper to see its pollen (the 'gold' in the story). Find a wind-pollinated plant like grass or pine, and a bee-pollinated flower"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XIII",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap13"
+      }
+     ],
+     "questions": [
+      "How did a Breeze help Peter Rabbit?",
+      "What 'gold' did the Breezes carry?",
+      "What did the Breezes learn?"
+     ],
+     "answers": [
+      "It carried the smell of a carrot field to his nose and led him there",
+      "Pollen",
+      "That working for some good in the world is the greatest fun of all"
+     ],
+     "notes": "The story shows the wind carrying pollen for all flowers; in fact many flowers need bees and other insects, while grasses and many trees use the wind. Pollen can trigger allergies, so skip the shaking if someone sneezes."
+    },
+    {
+     "title": "Chapter 14: Why Hooty the Owl Does Not Play on the Green Meadows",
+     "steps": [
+      "Read Chapter XIV, “Why Hooty the Owl Does Not Play on the Green Meadows,” aloud together",
+      "Narration: tell how Mr. Owl was punished, and how Mother Nature took pity on him",
+      "Nature study: Learn about owls' huge eyes, keen ears and silent soft feathers. Listen to a Great Horned Owl's hoot online, then listen outside at night"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XIV",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap14"
+      }
+     ],
+     "questions": [
+      "Why were the meadow people afraid of Mr. Owl long ago?",
+      "What was his first punishment?",
+      "What did Mother Nature give him later?"
+     ],
+     "answers": [
+      "He was fierce and greedy and hunted them even for fun",
+      "His eyes couldn't bear daylight, so he could only fly at night",
+      "Big eyes for seeing in the dark, large ears, and soft feathers for silent flight"
+     ],
+     "notes": "The story calls the owl wicked for hunting; real owls are not bad, they are predators that need to eat. Many owls do hunt by day."
+    },
+    {
+     "title": "Chapter 15: Danny Meadow Mouse Learns to Laugh",
+     "steps": [
+      "Read Chapter XV, “Danny Meadow Mouse Learns to Laugh,” aloud together",
+      "Narration: tell how old Mr. Toad helped Danny stop being a cry-baby",
+      "Nature study: Look for toads and meadow voles in the yard or a field edge. Then make a page in your nature notebook for every animal friend you met in this book"
+     ],
+     "links": [
+      {
+       "label": "Read Chapter XV",
+       "url": "https://gutenberg.pglaf.org/2/0/8/7/20877/20877-h/20877-h.htm#chap15"
+      }
+     ],
+     "questions": [
+      "Why did no one want to play with Danny?",
+      "How did Mr. Toad get Danny to stop crying?",
+      "What did everyone call Danny in the end?"
+     ],
+     "answers": [
+      "He cried at everything, so others teased him",
+      "He laughed so hard and looked so funny that Danny started laughing too",
+      "Laughing Dan"
+     ],
+     "notes": "The other animals tease Danny with cruel rhymes ('Cry-baby Danny'). A good moment to talk about teasing, and about feelings: crying is fine, and laughter helps too."
+    }
+   ]
+  }
+ ]
+}

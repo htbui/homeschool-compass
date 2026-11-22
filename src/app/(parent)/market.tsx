@@ -9,7 +9,7 @@ import { ListingCard, money } from '@/components/market/ListingCard';
 import { ReviewSheet } from '@/components/market/ReviewSheet';
 import { SellSheet } from '@/components/market/SellSheet';
 import { followedCreators } from '@/lib/creators';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import {
   FORMAT_LABEL,
   gradeNumber,
@@ -479,7 +479,7 @@ function LibraryRow({ purchase: p, listing, onPlan, onReview }: { purchase: Purc
         <Pill text={p.giftFrom ? `🎁 Gift from ${p.giftFrom}` : p.status === 'free' ? 'Free' : `${money(p.price)}${p.demo ? ' · demo' : ''}`} tone={p.giftFrom ? 'success' : undefined} />
       </Row>
       <T v="caption" muted>
-        {p.seller} · {formatDate(p.purchasedAt.slice(0, 10), { month: 'short', day: 'numeric', year: 'numeric' })}
+        {p.seller} · {formatDate(localDateKey(p.purchasedAt), { month: 'short', day: 'numeric', year: 'numeric' })}
         {p.price > 0 ? ` · ${p.fundingSource === 'esa' ? 'ESA / state funds' : p.fundingSource === 'tax' ? 'tax records' : 'family budget'} · in your expenses` : ''}
         {p.bundleId ? ' · part of a bundle' : ''}
         {p.listPrice && p.listPrice > p.price ? ` · saved ${money(Math.round((p.listPrice - p.price) * 100) / 100)}` : ''}

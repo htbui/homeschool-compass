@@ -4,7 +4,7 @@ import { View } from 'react-native';
 
 import { PasswordField } from '@/components/PasswordField';
 import { passwordProblems, validEmail as isEmail } from '@/lib/authLinks';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import { cloudEnabled } from '@/services/cloud';
 import { changeEmail, changePassword, createInvite, joinFamily, leaveFamily, pull, push, resolveConflict, sendPasswordReset, signIn, signOut, signUp } from '@/services/sync';
 import { STATUS_LABEL, useAccount } from '@/store/useAccount';
@@ -184,7 +184,7 @@ function SignedIn() {
           {acct.familyId ? (
             <T muted>
               Syncing “{acct.familyName ?? family?.familyName}” across your devices
-              {acct.lastSyncedAt ? ` · last synced ${formatDate(acct.lastSyncedAt.slice(0, 10), { month: 'short', day: 'numeric' })} at ${new Date(acct.lastSyncedAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}` : ''}.
+              {acct.lastSyncedAt ? ` · last synced ${formatDate(localDateKey(acct.lastSyncedAt), { month: 'short', day: 'numeric' })} at ${new Date(acct.lastSyncedAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}` : ''}.
             </T>
           ) : family ? (
             <T muted>Setting up your family in the cloud…</T>

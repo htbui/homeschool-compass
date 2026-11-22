@@ -1,0 +1,342 @@
+{
+  "key": "wikijunior-dinosaurs",
+  "seller": "Wikijunior (Wikibooks contributors)",
+  "title": "Wikijunior Dinosaurs",
+  "sourceTitle": "Wikijunior Dinosaurs",
+  "author": "Wikibooks contributors",
+  "year": 2006,
+  "sourceUrl": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs",
+  "license": { "kind": "cc_by_sa", "version": "4.0" },
+  "licenseEvidence": "Wikibooks:Copyrights (en.wikibooks.org/wiki/Wikibooks:Copyrights, checked 2026-11-20): 'Most of Wikibooks' text is dual licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (\"CC BY-SA 4.0\") and the GNU Free Documentation License (GFDL)' and 'Wikibooks content can be copied, modified, and redistributed if and only if the copied version is made available on the same terms to others and acknowledgment of the authors of the work used is included'. Wikimedia Foundation Terms of Use §7 (checked 2026-11-14 for wikijunior-bugs, unchanged): the licenses 'do allow commercial uses'; reusers attribute by hyperlink or URL to the pages reused and mark changes. No clause bars AI use, derivatives, commercial use, or linking. Pages were read through the MediaWiki API with a descriptive User-Agent (book first created 2006-01-01). 'Wikibooks' is a Wikimedia trademark, so no logos are used and no endorsement is implied. This plan uses only page titles, links, and Freerange's own steps and questions; no text or images (Commons images carry their own licenses). Skipped: the Anatosaurus page (listed on the contents page but never written), the Authors and About pages as lessons, and the off-site DinoData link.",
+  "attribution": "Wikijunior Dinosaurs is adapted from “Wikijunior Dinosaurs” (https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs) by Wikibooks contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Each lesson links to the page it uses; the full list of authors is in each page's history. Changes: pages grouped into daily lessons, with new steps, questions and notes, by Freerange. This adapted lesson plan is also released under CC BY-SA 4.0 (ShareAlike). Not endorsed by or affiliated with the Wikimedia Foundation or the Wikibooks community.",
+  "subjects": ["science"],
+  "gradeMin": 2,
+  "gradeMax": 5,
+  "philosophies": ["unit_study", "charlotte_mason", "unschooling"],
+  "lessonsPerWeek": 3,
+  "minutesPerLesson": 30,
+  "parentInvolvement": "medium",
+  "familyStyle": true,
+  "cover": "🦕",
+  "color": "#6B8E23",
+  "description": "A kid-written field guide to dinosaurs and the sea and sky reptiles that lived beside them, by Wikijunior volunteers. Every creature page answers the same questions: what did it look like, what did it eat, when and where did it live, how was it found, and what do scientists still not know. Each day you read one page together, add the animal to a fold-out timeline and a world map, and do a short hands-on activity like measuring a T. rex in the driveway or making a fossil in clay. The book is free to read on Wikibooks; it's a volunteer work in progress, so parent notes point out the few places where it is out of date.",
+  "includes": [
+    "22 lessons in 4 units, from the first fossils to the end of the dinosaurs",
+    "Link to the free Wikibooks page for every lesson",
+    "A running deep-time timeline and a fossil-find world map",
+    "Hands-on activities: life-size measuring, clay fossils, a crater experiment, and a feather-or-scale debate",
+    "Questions with answers for every lesson",
+    "Parent notes flagging outdated facts and dates in the volunteer-written pages"
+  ],
+  "units": [
+    {
+      "title": "Unit 1: Deep Time and Fossils",
+      "lessons": [
+        {
+          "title": "Lesson 1: Welcome to the Age of Dinosaurs",
+          "steps": [
+            "Read the Introduction together, including the imaginary walk in a prehistoric forest",
+            "Make a list of every dinosaur question you have; keep it in your dinosaur notebook and tick questions off as the book answers them",
+            "Start a long paper timeline (a roll of receipt paper works well) and mark Triassic, Jurassic and Cretaceous on it"
+          ],
+          "links": [{ "label": "Read: Introduction", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Introduction" }],
+          "questions": ["Did any people ever see a living Stegosaurus?", "Name the three periods of the Mesozoic Era, the age of dinosaurs."],
+          "answers": ["No. People appeared millions of years after the big dinosaurs died out", "Triassic, Jurassic and Cretaceous"],
+          "notes": "Every creature page in this book follows the same six questions (look, food, when, where, discovery, what we still need to learn). Point that pattern out now; children can use it later to write their own page."
+        },
+        {
+          "title": "Lesson 2: Fossils",
+          "steps": [
+            "Read the Fossils page together",
+            "Act out the steps of fossilization: an animal dies, is buried in mud, minerals replace bone, rock wears away",
+            "Press a shell, leaf or toy dinosaur foot into clay or salt dough to make a 'trace fossil', and let it dry",
+            "Find two of the 'fossil hotspots' on a world map and start your fossil-find map"
+          ],
+          "links": [{ "label": "Read: Fossils", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Fossils" }],
+          "questions": ["How does a bone turn into a fossil?", "What is a trace fossil? Give two examples.", "What should you do if you think you've found a fossil?"],
+          "answers": ["It is buried in mud or sand, the soft parts rot away, and over a very long time minerals soak in and replace the bone, turning it to stone", "A fossil of something an animal left behind rather than its body, such as footprints, eggshells, nests or droppings (coprolites)", "Don't dig it up yourself; take it or a photo to a museum or college so experts can look at it"],
+          "notes": "The page's list of trace fossils also lists skeletons and plants, which are body fossils, not trace fossils. Ask your child to spot the two that don't belong."
+        },
+        {
+          "title": "Lesson 3: Life Before the Dinosaurs, Part 1 (Precambrian to Ordovician)",
+          "steps": [
+            "Read the opening and the Precambrian, Cambrian and Ordovician sections",
+            "Draw Anomalocaris, a trilobite and a giant orthocone in your notebook",
+            "Add the Paleozoic periods to the left end of your timeline, before the dinosaurs"
+          ],
+          "links": [{ "label": "Read: Prehistoric Creatures Before the Dinosaurs", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Prehistoric_Creatures_Before_the_Dinosaurs" }],
+          "questions": ["Where did all life live during the Cambrian and Ordovician periods?", "Which animals are called 'the beetles of the Paleozoic'?", "What does Anomalocaris mean?"],
+          "answers": ["In the seas and oceans; nothing lived on land yet", "Trilobites", "Abnormal shrimp"],
+          "notes": "The page calls the Precambrian a 'period'; geologists treat it as a much longer span of time than a period. The dates on this page are rough."
+        },
+        {
+          "title": "Lesson 4: Life Before the Dinosaurs, Part 2 (Silurian to Permian)",
+          "steps": [
+            "Finish the page: the Silurian, Devonian, Carboniferous and Permian sections",
+            "Discuss why insects could grow so big in the Carboniferous",
+            "Add the Great Dying at the end of the Permian to your timeline in red"
+          ],
+          "links": [{ "label": "Read: Prehistoric Creatures Before the Dinosaurs", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Prehistoric_Creatures_Before_the_Dinosaurs" }],
+          "questions": ["In which period did plants and small creatures first reach land?", "Why might Carboniferous insects have grown so huge?", "How much life died out in the extinction at the end of the Permian?"],
+          "answers": ["The Silurian", "There was more oxygen in the air than today", "About 90 percent"],
+          "notes": "Dimetrodon, mentioned here, is often sold in dinosaur toy sets, but it lived long before the dinosaurs and is more closely related to mammals."
+        },
+        {
+          "title": "Lesson 5: Pangaea, the Supercontinent",
+          "steps": [
+            "Read the Pangaea page together",
+            "Cut the continents out of a printed world map and try to fit them back together into one supercontinent",
+            "Notice how well South America and Africa fit, and talk about why"
+          ],
+          "links": [{ "label": "Read: Pangaea", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Pangaea" }],
+          "questions": ["What was Pangaea?", "What were the two continents Pangaea split into?", "What was the ocean around Pangaea called?"],
+          "answers": ["A supercontinent made of almost all of today's land joined together", "Laurasia in the north and Gondwana in the south", "Panthalassa"],
+          "notes": "The page says Pangaea formed in the Mesozoic; it actually formed earlier, near the end of the Paleozoic (about 335 to 300 million years ago), and broke apart during the Mesozoic."
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Triassic and Jurassic Giants",
+      "lessons": [
+        {
+          "title": "Lesson 6: The First Dinosaurs: Herrerasaurus and Plateosaurus",
+          "steps": [
+            "Read both pages together",
+            "Find Argentina and Germany on your map and mark where each was found",
+            "Make a two-column chart: hunter or plant-eater, two legs or four, how big"
+          ],
+          "links": [
+            { "label": "Read: Herrerasaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Herrerasaurus" },
+            { "label": "Read: Plateosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Plateosaurus" }
+          ],
+          "questions": ["Who was Herrerasaurus named after?", "What did Plateosaurus eat?", "How can scientists tell that a Plateosaurus once survived an attack?"],
+          "answers": ["Victorino Herrera, the local man who found the first fossil in Argentina", "Plants, such as ferns and cycads", "Some of its bones have bite marks that healed"]
+        },
+        {
+          "title": "Lesson 7: Allosaurus",
+          "steps": [
+            "Read the Allosaurus page together",
+            "Measure 12 meters (38 feet) outdoors with a tape or string and stand at each end",
+            "Compare Allosaurus's arms with a T. rex's arms in a quick sketch"
+          ],
+          "links": [{ "label": "Read: Allosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Allosaurus" }],
+          "questions": ["What does the name Allosaurus mean?", "Who was 'Big Al'?", "What was the first Allosaurus fossil mistaken for?"],
+          "answers": ["Different lizard", "A nearly complete teenage Allosaurus skeleton found in 1991", "A petrified horse hoof"],
+          "notes": "The page gives Allosaurus's time as 154 to 115 million years ago; most sources now say about 155 to 145 million years ago, in the Late Jurassic. The 'What do we need to learn?' list contradicts itself about group hunting; that's a nice example of scientists not yet agreeing."
+        },
+        {
+          "title": "Lesson 8: Apatosaurus and Brontosaurus",
+          "steps": [
+            "Read the Apatosaurus page, then the Brontosaurus page",
+            "Retell the story of the wrong head and how the name Brontosaurus came back in 2015",
+            "Discuss: how do scientists fix mistakes?"
+          ],
+          "links": [
+            { "label": "Read: Apatosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Apatosaurus" },
+            { "label": "Read: Brontosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Brontosaurus" }
+          ],
+          "questions": ["Why do scientists think Apatosaurus swallowed stones?", "Whose head was put on the first Brontosaurus skeleton by mistake?", "What did scientists decide about Brontosaurus in 2015?"],
+          "answers": ["It couldn't chew, so stones (gastroliths) in its stomach helped grind up plants", "A Camarasaurus head", "That Brontosaurus really was a separate kind of dinosaur after all"]
+        },
+        {
+          "title": "Lesson 9: Stegosaurus",
+          "steps": [
+            "Read the Stegosaurus page together",
+            "Model the plates: lay a dark and a light paper square in the sun, then feel which warms faster, and talk about the 'solar panel' idea",
+            "Draw a Stegosaurus with its tail spikes and plates"
+          ],
+          "links": [{ "label": "Read: Stegosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Stegosaurus" }],
+          "questions": ["Name two ideas for what the back plates were for.", "How did Stegosaurus defend itself?", "What was the famous fossil nicknamed 'Spike'?"],
+          "answers": ["Any two of: controlling body temperature, showing off to mates or rivals, scaring enemies, protection", "With the heavy spikes on its tail", "The most complete Stegosaurus skeleton ever found, discovered in Colorado in 1992"]
+        },
+        {
+          "title": "Lesson 10: Brachiosaurus",
+          "steps": [
+            "Read the Brachiosaurus page together",
+            "Work out how many of you, standing on each other's shoulders, would reach its head (it was about 13 m tall)",
+            "Compare it with a giraffe: what is the same and what is different?"
+          ],
+          "links": [{ "label": "Read: Brachiosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Brachiosaurus" }],
+          "questions": ["Which legs were longer on Brachiosaurus, front or back?", "Why can't Brachiosaurus have lived underwater?", "What modern animal is it compared to?"],
+          "answers": ["The front legs", "The water pressure would have stopped it from breathing", "The giraffe"],
+          "notes": "The page says Brachiosaurus was found in 1900; Elmer Riggs found it in Colorado in 1900 and named it in 1903."
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Cretaceous Land Dinosaurs",
+      "lessons": [
+        {
+          "title": "Lesson 11: Iguanodon and Tenontosaurus",
+          "steps": [
+            "Read both pages together",
+            "Retell how the thumb spike was first put on Iguanodon's nose",
+            "Look at a picture of a modern iguana's teeth and talk about why the name was chosen"
+          ],
+          "links": [
+            { "label": "Read: Iguanodon", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Iguanodon" },
+            { "label": "Read: Tenontosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Tenontosaurus" }
+          ],
+          "questions": ["What does Iguanodon mean, and why?", "Where was Iguanodon's spike first placed by mistake?", "Which predator may have hunted Tenontosaurus?"],
+          "answers": ["Iguana tooth, because its teeth looked like a modern iguana's", "On its nose, like a rhino horn", "Deinonychus"],
+          "notes": "The Iguanodon page says it lived until 65 million years ago and in Australia; most scientists now say Iguanodon lived about 126 to 113 million years ago, mainly in Europe. The Tenontosaurus page also calls it a hadrosaur, which it was not; it was an iguanodont."
+        },
+        {
+          "title": "Lesson 12: Spinosaurus and Nigersaurus",
+          "steps": [
+            "Read both pages together",
+            "Find Egypt, Morocco and Niger on your map; both dinosaurs lived in Cretaceous Africa",
+            "Draw Spinosaurus fishing, and Nigersaurus mowing low plants with its wide mouth"
+          ],
+          "links": [
+            { "label": "Read: Spinosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Spinosaurus" },
+            { "label": "Read: Nigersaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Nigersaurus" }
+          ],
+          "questions": ["What clue shows Spinosaurus ate fish?", "What happened to the first Spinosaurus fossils?", "How often did Nigersaurus replace its teeth?"],
+          "answers": ["A barb from a giant sawfish was found stuck in a Spinosaurus jaw; its cone-shaped teeth were good for holding fish", "They were destroyed when the museum in Munich was bombed during a war", "About every 14 days"],
+          "notes": "The Spinosaurus page says the museum was bombed in World War I; it was World War II (1944). It also calls the period 'Early Cretaceous' while giving dates that run into the Late Cretaceous."
+        },
+        {
+          "title": "Lesson 13: Velociraptor",
+          "steps": [
+            "Read the Velociraptor page together",
+            "Compare the real animal with movie 'raptors': make a chart of size, feathers and tail",
+            "Find Mongolia on your map and mark the 'fighting dinosaurs' fossil"
+          ],
+          "links": [{ "label": "Read: Velociraptor", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Velociraptor" }],
+          "questions": ["What does Velociraptor mean?", "Did Velociraptor have feathers or bare scaly skin?", "What famous fossil shows Velociraptor fighting another dinosaur?"],
+          "answers": ["Swift thief", "Feathers", "A Velociraptor locked in a fight with a Protoceratops, both buried by a collapsing sand dune"],
+          "notes": "The page gives two different heights (about 1 meter and about 0.5 meters at the hip); the smaller figure is closer. Claims about jumping 10 feet and running 40 mph are guesses, not known facts."
+        },
+        {
+          "title": "Lesson 14: The Duck-Billed Dinosaurs",
+          "steps": [
+            "Read the Edmontosaurus, Edmontosaurus annectens and Parasaurolophus pages",
+            "Blow across a bottle or through a cardboard tube to hear how Parasaurolophus's hollow crest might have made sounds",
+            "Mark Alberta, Canada on your map"
+          ],
+          "links": [
+            { "label": "Read: Edmontosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Edmontosaurus" },
+            { "label": "Read: Edmontosaurus annectens (Anatosaurus)", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Edmontosaurus_annectens" },
+            { "label": "Read: Parasaurolophus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Parasaurolophus" }
+          ],
+          "questions": ["What is a hadrosaur?", "What made Parasaurolophus different from other hadrosaurs?", "Did hadrosaurs live in swamps eating sea grass?"],
+          "answers": ["A duck-billed dinosaur", "Its long, trombone-like head crest", "No; early pictures showed that, but we now know they lived on land"],
+          "notes": "These three pages are short stubs; read them in one sitting. The Anatosaurus page says over 1,000 teeth: hadrosaurs had hundreds of teeth stacked in rows, so the number is plausible."
+        },
+        {
+          "title": "Lesson 15: Armor and Domes: Ankylosaurus and Pachycephalosaurus",
+          "steps": [
+            "Read both pages together",
+            "Design your own armored dinosaur and label its defenses",
+            "Discuss why Ankylosaurus was hard to flip over"
+          ],
+          "links": [
+            { "label": "Read: Ankylosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Ankylosaurus" },
+            { "label": "Read: Pachycephalosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Pachycephalosaurus" }
+          ],
+          "questions": ["What did Ankylosaurus have at the end of its tail?", "Which part of Ankylosaurus was even made of bone?", "How thick was Pachycephalosaurus's skull?"],
+          "answers": ["A big bony club", "Its eyelids", "Up to about 10 inches (25 cm)"]
+        },
+        {
+          "title": "Lesson 16: Triceratops",
+          "steps": [
+            "Read the Triceratops page together",
+            "List the three ideas for what the frill was for, and vote on the one you find most convincing",
+            "Draw Triceratops and label its beak, horns and frill"
+          ],
+          "links": [{ "label": "Read: Triceratops", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Triceratops" }],
+          "questions": ["What does Triceratops mean?", "How do we know Triceratops ate plants close to the ground?", "What marks have been found on many Triceratops fossils?"],
+          "answers": ["Three-horned face", "It had flat chopping teeth and a heavy head that would have been hard to lift high", "Tyrannosaurus tooth marks"],
+          "notes": "The page calls male Triceratops 'bulls' and compares them to antelopes; that's a comparison, not a relationship."
+        },
+        {
+          "title": "Lesson 17: Tyrannosaurus rex",
+          "steps": [
+            "Read the Tyrannosaurus page together",
+            "Measure 12 meters (about 40 feet) in a driveway or park with chalk and walk it",
+            "Hold your arms tucked like a T. rex and try to touch your hands together",
+            "Debate: hunter, scavenger, or both? Use evidence from the page"
+          ],
+          "links": [{ "label": "Read: Tyrannosaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Tyrannosaurus" }],
+          "questions": ["What does Tyrannosaurus rex mean?", "Who found the first T. rex fossil?", "What evidence shows T. rex sometimes hunted live animals?"],
+          "answers": ["Tyrant lizard king", "Barnum Brown", "Healed T. rex bite marks on Edmontosaurus and Triceratops bones, so the prey survived an attack"],
+          "notes": "The page says about 3,000 T. rex fossils have been found; scientists know of only a few dozen T. rex specimens. Barnum Brown found the first named skeleton in 1902; it was named in 1905."
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Seas, Skies and the End of the Dinosaurs",
+      "lessons": [
+        {
+          "title": "Lesson 18: Sea Reptiles: Ichthyosaurs and Plesiosaurs",
+          "steps": [
+            "Read both pages together",
+            "Learn about Mary Anning, the young fossil hunter who found the first plesiosaur, from a library book or encyclopedia",
+            "Make a chart: dinosaur or not? Add every sea and sky reptile from this unit to the 'not' side"
+          ],
+          "links": [
+            { "label": "Read: Ichthyosaur", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Ichthyosaur" },
+            { "label": "Read: Plesiosaur", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Plesiosaur" }
+          ],
+          "questions": ["Were ichthyosaurs and plesiosaurs dinosaurs?", "What modern animal did ichthyosaurs look like?", "Who discovered the first plesiosaur, and where?"],
+          "answers": ["No, they were sea reptiles that lived at the same time", "Dolphins", "Mary Anning, in England, in 1821"],
+          "notes": "The plesiosaur page discusses the Loch Ness Monster; there is no scientific evidence it exists, which makes a good talk about evidence. Plesiosaurs breathed air, so a hidden population in a lake is not realistic."
+        },
+        {
+          "title": "Lesson 19: Mosasaurus",
+          "steps": [
+            "Read the Mosasaurus page together",
+            "Trace the order of discovery on a mini timeline: 1764, 1778, 1798, 1808, 1829",
+            "Compare Mosasaurus with a living monitor lizard, such as a Komodo dragon"
+          ],
+          "links": [{ "label": "Read: Mosasaurus", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Mosasaurus" }],
+          "questions": ["Which living animals are mosasaurs related to?", "What were the first Mosasaurus fossils thought to be?", "Where did Mosasaurus live?"],
+          "answers": ["Monitor lizards", "A whale (later a crocodile)", "In the seas of the late Cretaceous, such as the Western Interior Seaway over North America"],
+          "notes": "The page mentions the Jurassic World films, which are rated PG-13."
+        },
+        {
+          "title": "Lesson 20: Pterosaurs",
+          "steps": [
+            "Read the Pterosaurs page together",
+            "Measure an 11-meter wingspan (Quetzalcoatlus) outdoors and compare it with a small plane",
+            "Make a paper pterosaur glider and test which wing shape flies best"
+          ],
+          "links": [{ "label": "Read: Pterosaurs", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Pterosaurs" }],
+          "questions": ["Were pterosaurs dinosaurs or birds?", "How do we know pterosaurs walked on four legs?", "Which pterosaur was the largest?"],
+          "answers": ["Neither; they were flying reptiles, close relatives of dinosaurs", "From fossil footprints", "Quetzalcoatlus"],
+          "notes": "The page's sentence on the two groups is mixed up: the early rhamphorhynchoids had long tails, and the later pterodactyloids had short tails and often crests."
+        },
+        {
+          "title": "Lesson 21: The K-T Event",
+          "steps": [
+            "Read the K-T Event page together",
+            "Crater experiment: drop pebbles of different sizes into a tray of flour dusted with cocoa and measure the craters",
+            "Find the Yucatán Peninsula in Mexico on your map and mark the Chicxulub crater",
+            "Add the extinction to the end of your timeline"
+          ],
+          "links": [{ "label": "Read: K-T Event", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/K-T_Event" }],
+          "questions": ["What are the two main explanations for the K-T event?", "What rare metal in rocks supports the asteroid idea?", "How would dust in the air harm plant-eaters and then meat-eaters?"],
+          "answers": ["An asteroid striking Earth, and huge volcanic eruptions", "Iridium", "Dust blocked sunlight, plants died, plant-eaters starved, and then meat-eaters had nothing to eat"],
+          "notes": "Scientists now usually call this the K-Pg (Cretaceous-Paleogene) extinction and date it to about 66 million years ago. Most think the asteroid was the main cause, possibly made worse by the volcanoes."
+        },
+        {
+          "title": "Lesson 22: Extinction, Birds, and Your Own Page",
+          "steps": [
+            "Read the Extinction page together, then skim the Glossary",
+            "Watch a backyard bird and list the ways it is like a dinosaur",
+            "Choose any dinosaur not in this book and write your own page answering the book's six questions",
+            "Review your dinosaur question list from Lesson 1: which ones did you answer?"
+          ],
+          "links": [
+            { "label": "Read: Extinction", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Extinction" },
+            { "label": "Read: Glossary of Basic Terms", "url": "https://en.wikibooks.org/wiki/Wikijunior:Dinosaurs/Glossary_of_Basic_Terms" }
+          ],
+          "questions": ["What does extinct mean?", "Which group of dinosaurs do many scientists think is still alive today?", "Name two ways birds are like dinosaurs."],
+          "answers": ["A whole kind of animal or plant has died out, with none left alive", "Birds", "Any two of: scaly feet with claws, laying eggs, walking on two back legs"],
+          "notes": "The glossary says a paleontologist studies dinosaurs; paleontologists study all ancient life, including plants and early animals."
+        }
+      ]
+    }
+  ]
+}

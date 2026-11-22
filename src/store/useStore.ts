@@ -3,7 +3,7 @@ import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 
 import { doneFor, setDoneFor, setVersionPick, withLessons } from '@/lib/curriculum';
-import { fromMinutes, schoolYearLabel, todayKey } from '@/lib/dates';
+import { fromMinutes, schoolYearLabel, todayKey, localDateKey } from '@/lib/dates';
 import type { SentGift } from '@/lib/gifts';
 import { uid } from '@/lib/id';
 import { applyPlanUpdate } from '@/lib/planUpdate';
@@ -402,7 +402,7 @@ export const useStore = create<Store>()(
           const have = s.expenses.some((x) => x.id === id || x.purchaseId === p.id);
           const expense: Expense | undefined =
             p.price > 0 && !have
-              ? { id, purchaseId: p.id, date: p.purchasedAt.slice(0, 10), vendor: p.seller, description: p.title, amount: p.price, category: 'curriculum', fundingSource: p.fundingSource, approvedVendor: p.esaEligible }
+              ? { id, purchaseId: p.id, date: localDateKey(p.purchasedAt), vendor: p.seller, description: p.title, amount: p.price, category: 'curriculum', fundingSource: p.fundingSource, approvedVendor: p.esaEligible }
               : undefined;
           return { purchases: [p, ...s.purchases.filter((x) => x.id !== p.id)], expenses: expense ? [expense, ...s.expenses] : s.expenses };
         }),

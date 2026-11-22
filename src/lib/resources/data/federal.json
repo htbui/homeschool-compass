@@ -1,0 +1,398 @@
+[
+  {
+    "id": "us-529-k12-expenses",
+    "title": "529 plans for K–12 costs (expanded by the 2025 tax law)",
+    "kind": "tax",
+    "summary": "A 529 savings plan can now pay tax-free for more K–12 costs, not just tuition. Covered costs include curriculum, books, online materials, some tutoring, standardized and AP test fees, dual enrollment fees, and therapies for students with disabilities. The yearly K–12 limit is $20,000 per child starting in 2026 (it was $10,000).",
+    "whoQualifies": "Any 529 account beneficiary, but only for costs tied to enrollment or attendance at an elementary or secondary public, private, or religious school. The federal law does not mention homeschools.",
+    "homeschoolFit": "varies",
+    "amount": "Up to $20,000 per child per year in tax-free K–12 withdrawals (from 2026)",
+    "deadlines": [
+      {
+        "label": "Expanded K–12 expense list applies to withdrawals made after July 4, 2025",
+        "date": "2025-07-04",
+        "note": "Per IRS VITA training materials; the $20,000 cap applies to tax years starting after Dec. 31, 2025."
+      },
+      {
+        "label": "Annual K–12 limit resets each calendar (tax) year",
+        "recurring": "annual",
+        "note": "No application deadline; the yearly K–12 limit counts withdrawals per tax year."
+      }
+    ],
+    "nextStep": {
+      "action": "Read the IRS summary of K–12 529 expenses, then check your state's homeschool law and your 529 plan's rules",
+      "url": "https://www.irs.gov/taxtopics/tc313"
+    },
+    "sources": [
+      "https://www.law.cornell.edu/uscode/text/26/529",
+      "https://www.irs.gov/taxtopics/tc313",
+      "https://apps.irs.gov/app/vita/content/00/00_03_015.jsp",
+      "https://www.law.cornell.edu/uscode/text/26/530",
+      "https://my529.org/2025/07/federal-changes-to-qualified-education-expenses/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P6M",
+    "confidence": "medium",
+    "notes": "Statute (26 U.S.C. 529(c)(7), as amended by P.L. 119-21) covers expenses 'in connection with enrollment or attendance at' an elementary or secondary public, private, or religious school. Neither the statute nor IRS Topic 313 (updated Nov. 9, 2026) mentions homeschooling, and 529 itself does not define 'school'. Practical reading: homeschool costs likely qualify only where state law treats the homeschool as a private school; where homeschooling is a separate legal category, treat withdrawals as risky until the IRS says otherwise. Tutoring counts only if outside the home and the tutor is unrelated to the student and is a licensed teacher, has taught at an eligible institution, or is a subject-matter expert — so a parent cannot be the paid tutor. State income tax treatment varies: some states may not follow the expanded federal list and may recapture state deductions. High confidence on the expense list and $20,000 cap; homeschool treatment is unresolved and needs a tax professional or future IRS guidance. Note: Treasury has said it will issue guidance on the meaning of 'school' under section 530(b)(3) (Coverdell); watch for spillover to 529."
+  },
+  {
+    "id": "us-federal-scholarship-tax-credit",
+    "title": "Federal Scholarship Tax Credit (Education Freedom Tax Credit, IRC §25F)",
+    "kind": "funding",
+    "summary": "Starting in 2027, people who donate to approved scholarship-granting organizations (SGOs) get a federal tax credit of up to $1,700. SGOs then give K–12 scholarships to students. It only works in states that opt in; families apply to an SGO in their state.",
+    "whoQualifies": "Students eligible to enroll in a public school whose household income is no more than 300% of area median income, in a state that has opted in. Donors: US individual taxpayers.",
+    "homeschoolFit": "varies",
+    "amount": "Donor credit up to $1,700 per taxpayer per year; scholarship amounts set by each SGO",
+    "deadlines": [
+      {
+        "label": "Credit begins for donations made on or after this date",
+        "date": "2027-01-01"
+      },
+      {
+        "label": "States must file an advance election (Form 15714) for 2027",
+        "date": "2027-01-01",
+        "note": "Per proposed regulations REG-117199-25 (Oct. 2026)."
+      },
+      {
+        "label": "States must submit their SGO list to finish ('perfect') the 2027 election",
+        "date": "2027-02-15",
+        "note": "Per proposed regulations; a state that doesn't submit its list in time is effectively out for 2027."
+      }
+    ],
+    "nextStep": {
+      "action": "Check whether your state is on the IRS participating-states list, then look for approved SGOs in your state",
+      "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states"
+    },
+    "sources": [
+      "https://www.law.cornell.edu/uscode/text/26/25F",
+      "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states",
+      "https://www.irs.gov/charities-non-profits/federal-scholarship-tax-credit-fstc",
+      "https://public-inspection.federalregister.gov/2026-20277.pdf",
+      "https://www.irs.gov/newsroom/more-than-half-the-us-states-signed-up-to-participate-in-the-federal-scholarship-tax-credit-program-enacted-under-the-one-big-beautiful-bill",
+      "https://www.kjzz.org/politics/2026-08-25/arizona-public-school-advocates-are-split-over-trumps-1-700-big-beautiful-school-voucher",
+      "https://whiteboardadvisors.com/what-tuesdays-elections-mean-for-school-choice-and-the-federal-scholarship-tax-credit/",
+      "https://news.ballotpedia.org/2026/11/10/democrats-still-divided-on-federal-scholarship-tax-credit-gain-control-of-five-governorships/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P3M",
+    "confidence": "medium",
+    "programYear": "2027",
+    "notes": "STATE STATUS (IRS list 'as of Nov. 13, 2026', page updated Nov. 16, 2026; 31 states): Colorado YES, Texas YES, Florida YES, Arizona NO. Arizona: Gov. Hobbs vetoed several 2026 opt-in bills (KJZZ, Aug. 2026). Colorado: governor-elect Phil Weiser reportedly said he would opt Colorado out (Whiteboard Advisors, Nov. 5, 2026). Texas: governorship flipped to a Democrat (Gina Hinojosa) in Nov. 2026 (Ballotpedia/Whiteboard). Under the proposed regs, a state can't revoke a completed election, but a state that made only an advance election can drop out by not submitting its SGO list by Feb. 15, 2027 — so CO and TX participation for 2027 could still change if the outgoing governor hasn't submitted the list before the new one takes office. Re-check the IRS list in Feb–Mar 2027. HOMESCHOOL: §25F(c)(4) defines eligible expenses by reference to §530(b)(3)(A) (Coverdell), not §529(c)(7). Those expenses must be tied to enrollment or attendance at a public, private, or religious school, and §530(b)(3)(B) defines 'school' 'as determined under State law'. The proposed regs adopt that definition and say Treasury will issue more guidance on 'school'. So homeschool expenses likely qualify only where state law treats the homeschool as a school (e.g., a private school); independent homeschoolers elsewhere probably can't use scholarships. Covered expense types under 530(b)(3)(A) include tuition, fees, academic tutoring, special-needs services, books, supplies, equipment, and computer technology. Proposed regs: comments due ~Dec. 2026, hearing Dec. 15, 2026 — final rules may change details."
+  },
+  {
+    "id": "us-summer-ebt-sun-bucks",
+    "title": "Summer EBT (SUN Bucks) grocery benefit",
+    "kind": "funding",
+    "summary": "In participating states, Summer EBT gives $120 per eligible school-age child for groceries during summer break. Kids in families on SNAP, TANF, or FDPIR are usually enrolled automatically. Others can apply if their state participates.",
+    "whoQualifies": "School-age children in households getting SNAP, TANF, FDPIR, or certain other income-based benefits (automatic). Also children at a school offering the school lunch or breakfast program whose income qualifies for free or reduced-price meals.",
+    "homeschoolFit": "varies",
+    "amount": "$120 per eligible child per summer (2026 level)",
+    "deadlines": [
+      {
+        "label": "Summer 2027 enrollment and application windows",
+        "recurring": "annual",
+        "note": "Set by each state; not yet announced. Check your state agency in spring 2027."
+      }
+    ],
+    "nextStep": {
+      "action": "Check the USDA map to see if your state participates and how to apply",
+      "url": "https://www.fns.usda.gov/sebt/participating"
+    },
+    "sources": [
+      "https://www.fns.usda.gov/sebt/participating",
+      "https://www.fna.usda.gov/sebt/household",
+      "https://www.fns.usda.gov/summer/sunbucks",
+      "https://communityimpact.com/austin/south-central-austin/texas-legislature/2025/06/26/texas-will-not-join-federal-summer-meals-program-after-gov-abbott-vetoes-60m-in-funding"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P3M",
+    "confidence": "medium",
+    "programYear": "Summer 2026 (2027 TBD)",
+    "notes": "STATE STATUS for summer 2026 (USDA participating-areas map, updated Aug. 14, 2026): Colorado participating, Arizona participating, Texas NOT participating, Florida NOT participating. Texas: Gov. Abbott vetoed state admin funding in June 2025, cancelling a planned 2027 start; no 2027 revival found (Legislature meets in 2027). 2027 participation for all four states is not yet published — re-check spring 2027. HOMESCHOOL: USDA's household page says school-age kids in SNAP/TANF/FDPIR households qualify automatically, with no school-enrollment requirement stated — so homeschooled kids in those households should qualify. The other route requires attending a school that runs the school meals program, which an independent homeschooler doesn't. Whether a state lets a homeschooled child apply by income alone varies — check the state agency. USDA now brands the agency 'Food and Nutrition Administration' (fna.usda.gov). If Summer EBT isn't offered, free Summer Food Service Program meal sites serve all kids 18 and under."
+  },
+  {
+    "id": "us-every-kid-outdoors",
+    "title": "Every Kid Outdoors – free 4th grade pass to federal lands",
+    "kind": "pass",
+    "summary": "US fourth graders, including homeschoolers, get a free annual pass to national parks, forests, wildlife refuges and other federal lands and waters. The child does a short online activity, then prints a paper pass. It covers the whole family in one car at most sites.",
+    "whoQualifies": "US fourth-grade students or the home-school equivalent.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [
+      {
+        "label": "2026–27 pass expires",
+        "date": "2027-08-31",
+        "recurring": "annual",
+        "note": "A new pass year starts each school year."
+      }
+    ],
+    "nextStep": {
+      "action": "Do the activity and print your pass on the Every Kid Outdoors site",
+      "url": "https://www.everykidoutdoors.gov/rules.htm"
+    },
+    "sources": [
+      "https://www.everykidoutdoors.gov/rules.htm",
+      "https://www.everykidoutdoors.gov/educators.htm",
+      "https://www.nps.gov/portals/kids/every-kid-outdoors.htm"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "Covers entrance fees only: kids under 16 plus up to 3 adults (per-person sites) or one non-commercial passenger vehicle (per-vehicle sites). Not parking, camping, boats or tours. Bring the printed paper pass — a photo on a phone is not accepted. The paper pass can be turned into a digital pass on recreation.gov, and swapped for a plastic pass at some sites. Homeschool co-op leaders can print passes for a group via the educator page."
+  },
+  {
+    "id": "us-nps-fee-free-days",
+    "title": "National Park fee-free days",
+    "kind": "pass",
+    "summary": "On a handful of days each year, the National Park Service waives entrance fees at parks that charge them. Starting in 2026, free days apply only to US citizens and residents.",
+    "whoQualifies": "US citizens and residents visiting NPS sites that charge entrance fees.",
+    "homeschoolFit": "eligible",
+    "amount": "Free entrance (other fees like timed-entry reservations may still apply)",
+    "deadlines": [
+      {
+        "label": "2027 fee-free dates",
+        "recurring": "annual",
+        "note": "Not yet published. 2026 dates were Feb 16, May 25, Jun 14, Jul 3–5, Aug 25, Sep 17, Oct 27, Nov 11. 2027 dates are expected to be similar but are unconfirmed."
+      }
+    ],
+    "nextStep": {
+      "action": "Check the NPS fee-free days page for the current list",
+      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm"
+    },
+    "sources": [
+      "https://www.nps.gov/planyourvisit/fee-free-parks.htm"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P6M",
+    "confidence": "high",
+    "programYear": "2026",
+    "notes": "Weekday free days are a good fit for homeschool field trips. Re-check in early 2027 for the new list."
+  },
+  {
+    "id": "us-nps-junior-ranger",
+    "title": "National Park Service Junior Ranger program",
+    "kind": "program",
+    "summary": "Most national park sites offer a free Junior Ranger activity booklet. Kids complete it during their visit, take a pledge, and usually get a badge. It's a ready-made field-trip lesson.",
+    "whoQualifies": "Anyone; designed for kids and families.",
+    "homeschoolFit": "eligible",
+    "amount": "Free (park entrance fees may apply)",
+    "deadlines": [],
+    "nextStep": {
+      "action": "Ask at the park visitor center or check the park's website for its Junior Ranger booklet",
+      "url": "https://www.nps.gov/kids/become-a-junior-ranger.htm"
+    },
+    "sources": [
+      "https://www.nps.gov/kids/become-a-junior-ranger.htm"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "Designed for in-person visits; most parks can't mail booklets. Some parks offer themed national programs (e.g., Junior Ranger Angler, Night Explorer). Pairs well with the Every Kid Outdoors pass."
+  },
+  {
+    "id": "us-idea-equitable-services",
+    "title": "Special education services for homeschoolers (IDEA equitable services)",
+    "kind": "special_ed",
+    "summary": "Under federal special education law (IDEA), children with disabilities placed by their parents in private schools may get some services from the school district through a 'services plan'. Homeschooled children count as private school children only if state law treats homeschools as private schools. Services are not guaranteed for each child.",
+    "whoQualifies": "Homeschooled children with disabilities, only in states that recognize homeschools as private schools.",
+    "homeschoolFit": "varies",
+    "amount": "Free (services funded from a limited district share of federal IDEA money)",
+    "deadlines": [],
+    "nextStep": {
+      "action": "Read the federal Q&A, then check your state's entry on whether homeschools count as private schools",
+      "url": "https://sites.ed.gov/idea/idea-files/questions-and-answers-on-serving-children-with-disabilities-placed-by-their-parents-in-private-schools/"
+    },
+    "sources": [
+      "https://www.oregon.gov/ode/learning-options/schooltypes/private/Documents/privateschoolsqa.pdf",
+      "https://sites.ed.gov/idea/idea-files/questions-and-answers-on-serving-children-with-disabilities-placed-by-their-parents-in-private-schools/",
+      "https://www.cde.ca.gov/sp/Se/ideaeqservices.asp"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "Source: OSEP QA 22-01 (US Dept. of Education, revised Feb. 2022), Questions I-1 to I-3, read via an Oregon-hosted copy (ed.gov blocked automated fetch). I-1: status of homeschooled children is 'determined under State law'. I-3: if a homeschooled child attends public school part-time, state law decides whether they're treated as private-school (equitable services) or public-school (FAPE); full-time public enrollment brings full FAPE. Parentally placed private school children have no individual right to all the services they'd get in public school (34 CFR 300.130–300.144). Each state entry should say whether its homeschools are treated as private schools."
+  },
+  {
+    "id": "us-idea-child-find",
+    "title": "Free special education evaluations (IDEA Child Find)",
+    "kind": "special_ed",
+    "summary": "Public school districts must find and evaluate children who may have disabilities, including homeschooled children. Generally the district where you live does the evaluation, free of charge. Parents can say no to an evaluation, and the district can't override that for a homeschooled child.",
+    "whoQualifies": "Children suspected of having a disability, including homeschooled children.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": {
+      "action": "Contact your local school district's special education office and ask for a Child Find evaluation",
+      "url": "https://sites.ed.gov/idea/idea-files/questions-and-answers-on-serving-children-with-disabilities-placed-by-their-parents-in-private-schools/"
+    },
+    "sources": [
+      "https://www.oregon.gov/ode/learning-options/schooltypes/private/Documents/privateschoolsqa.pdf",
+      "https://www.nysed.gov/sites/default/files/programs/special-education/usdoe-parentally-placed-guidance-from-osep.pdf"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "OSEP QA 22-01, Question I-2: generally the LEA where the child resides does child find, including initial evaluations and reevaluations, for homeschooled children. ED's March 2011 guide: if a homeschool parent declines consent for an evaluation, the district may not use consent-override procedures. Getting an evaluation does not change homeschool status. What services follow depends on state law (see us-idea-equitable-services)."
+  },
+  {
+    "id": "us-fafsa-homeschool",
+    "title": "Federal student aid (FAFSA) for homeschool graduates",
+    "kind": "access",
+    "summary": "Homeschool graduates can get federal college aid like Pell Grants and federal loans. On the FAFSA, the student picks 'Homeschooled' for high school completion. Colleges may accept the student's self-certification.",
+    "whoQualifies": "Students who finished secondary school in a homeschool that state law treats as a home school or private school. If the state issues and requires a homeschool completion credential, the student must have it.",
+    "homeschoolFit": "eligible",
+    "amount": "Varies by aid type",
+    "deadlines": [
+      {
+        "label": "FAFSA filing for each award year",
+        "recurring": "annual",
+        "note": "Federal and state/college deadlines differ; check studentaid.gov and each college."
+      }
+    ],
+    "nextStep": {
+      "action": "Read the Department of Education's homeschool rules in the FSA Handbook, then file the FAFSA",
+      "url": "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol1/ch1-school-determined-requirements"
+    },
+    "sources": [
+      "https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol1/ch1-school-determined-requirements"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "The handbook says homeschooled students are not considered to have a diploma or equivalent, but they are still eligible under the homeschool rule. A GED is not required. Individual colleges may ask for transcripts or other proof for admission even though federal aid allows self-certification."
+  },
+  {
+    "id": "us-junior-duck-stamp",
+    "title": "Junior Duck Stamp art and conservation contest",
+    "kind": "program",
+    "summary": "A free US Fish and Wildlife Service art contest and conservation curriculum for grades K–12. Students paint a native duck or goose and enter their state contest. National winners get scholarships.",
+    "whoQualifies": "K–12 students in public, private, tribal, or home schools, or non-formal groups, in the US and territories.",
+    "homeschoolFit": "eligible",
+    "amount": "Free to enter; national prizes $1,000 / $500 / $200, plus $200 for best conservation message",
+    "deadlines": [
+      {
+        "label": "State contest entry deadline (2026–27 contest)",
+        "recurring": "annual",
+        "note": "Each state sets its own postmark deadline; see your state coordinator. National judging is usually in April."
+      }
+    ],
+    "nextStep": {
+      "action": "Download the contest rules and find your state coordinator",
+      "url": "https://www.fws.gov/program/junior-duck-stamp/junior-duck-stamp-contest-information"
+    },
+    "sources": [
+      "https://www.fws.gov/sites/default/files/documents/2026-10/junior-duck-stamp-brochure-2026-2027-contest-rules-regulations_1.pdf",
+      "https://www.fws.gov/program/junior-duck-stamp/junior-duck-stamp-contest-information"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "programYear": "2026–27",
+    "notes": "Rules brochure (Oct. 2026) explicitly includes home schools and mentions homeschool curriculum tools. Grades 7–12 must submit a reference form. Students enter in their state of legal residence. Monetary prizes need a Social Security or visa number."
+  },
+  {
+    "id": "us-congressional-award",
+    "title": "Congressional Award (youth achievement medals)",
+    "kind": "program",
+    "summary": "Young people set and meet goals in public service, personal development, physical fitness, and expedition/exploration to earn bronze, silver, and gold certificates and medals. Gold medals are presented in Washington, DC. It works well as a self-directed homeschool project.",
+    "whoQualifies": "US youth ages 14 to 24 (can register at 13½).",
+    "homeschoolFit": "eligible",
+    "amount": "$35 one-time registration fee",
+    "deadlines": [],
+    "nextStep": {
+      "action": "Read the program requirements and register",
+      "url": "https://www.congressionalaward.org/the-program/"
+    },
+    "sources": [
+      "https://www.congressionalaward.org/the-program/",
+      "https://www.congressionalaward.org/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "Run by a nonprofit established by Congress, not a federal agency. The program page says it's open to all youth regardless of circumstance but doesn't mention homeschoolers by name; nothing suggests they're excluded. Hour and month requirements are in the Program Book (not checked)."
+  },
+  {
+    "id": "us-library-of-congress-teachers",
+    "title": "Library of Congress primary sources for teaching",
+    "kind": "program",
+    "summary": "The Library of Congress offers free primary source sets, lesson plans, and teacher guides on US history, government, and culture. Each set includes original documents, photos, and maps with background notes.",
+    "whoQualifies": "Anyone; resources are free online.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": {
+      "action": "Browse primary source sets by topic",
+      "url": "https://www.loc.gov/programs/teachers/classroom-materials/primary-source-sets/"
+    },
+    "sources": [
+      "https://www.loc.gov/programs/teachers/classroom-materials/primary-source-sets/",
+      "https://www.loc.gov/education/",
+      "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "loc.gov blocked direct page loads during research; details confirmed from search results showing the official loc.gov pages. Sets include K–2 PDFs and state-specific sets."
+  },
+  {
+    "id": "us-smithsonian-learning-lab",
+    "title": "Smithsonian Learning Lab",
+    "kind": "program",
+    "summary": "A free Smithsonian website with over a million images, videos, and artifacts from its museums. Families can build and share their own collections, and kids can complete assignments with their own accounts.",
+    "whoQualifies": "Anyone; free account needed to save or create collections.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": {
+      "action": "Create a free account and search the collections",
+      "url": "https://learninglab.si.edu/"
+    },
+    "sources": [
+      "https://learninglab.si.edu/",
+      "https://www.si.edu/newsdesk/releases/smithsonian-releases-learning-lab-everyone-discover-and-use-digital-museum-resources"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "medium",
+    "notes": "The site returned a temporary Smithsonian error during research; details come from search results of official si.edu pages. Re-check that the site is up and that account sign-up for kids (date of birth required) works as described."
+  },
+  {
+    "id": "us-nasa-noaa-stem",
+    "title": "NASA and NOAA free science learning resources",
+    "kind": "program",
+    "summary": "NASA publishes free, grade-banded activities, videos, and student challenges about space, Earth, and aviation. NOAA offers free lessons, data activities, and printables on weather, oceans, climate, and marine life.",
+    "whoQualifies": "Anyone; free online.",
+    "homeschoolFit": "eligible",
+    "amount": "Free",
+    "deadlines": [],
+    "nextStep": {
+      "action": "Start with NASA's student pages by grade, then browse NOAA's education resources by topic",
+      "url": "https://www.nasa.gov/learning-resources/for-students-grades-k-4/"
+    },
+    "sources": [
+      "https://www.nasa.gov/learning-resources/for-students-grades-k-4/",
+      "https://www.noaa.gov/education"
+    ],
+    "lastChecked": "2026-11-20",
+    "checkedBy": "Freerange research",
+    "reviewInterval": "P1Y",
+    "confidence": "high",
+    "notes": "NASA has separate student pages for higher grade bands under nasa.gov/learning-resources. NOAA's education site has topic collections, classroom-ready data, and regional education contacts. Individual NASA student challenges have their own eligibility rules and deadlines; check each one for homeschool eligibility."
+  }
+]

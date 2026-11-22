@@ -11,6 +11,13 @@ export function fromDateKey(key: DateKey): Date {
   return new Date(y, m - 1, d);
 }
 
+/** The local calendar day of a timestamp (an ISO string in UTC). Date-only strings pass through. */
+export function localDateKey(stamp: string): DateKey {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(stamp)) return stamp;
+  const d = new Date(stamp);
+  return Number.isNaN(d.getTime()) ? stamp.slice(0, 10) : toDateKey(d);
+}
+
 export function todayKey(): DateKey {
   return toDateKey(new Date());
 }

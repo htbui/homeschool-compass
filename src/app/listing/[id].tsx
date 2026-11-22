@@ -11,7 +11,7 @@ import { ReportSheet } from '@/components/market/ReportSheet';
 import { ReviewSheet } from '@/components/market/ReviewSheet';
 import { EsaBadge, VerifiedBadge } from '@/components/market/SellerBadges';
 import { stateList, storefrontId } from '@/lib/creators';
-import { formatDate } from '@/lib/dates';
+import { formatDate, localDateKey } from '@/lib/dates';
 import {
   CONDITION_LABEL,
   gradeRangeLabel,
@@ -343,7 +343,7 @@ export default function ListingDetail() {
                   </Row>
                   <T v="caption" muted>
                     {r.mine ? 'You' : r.author}
-                    {r.childGrade ? ` · used with ${r.childGrade}` : ''} · {formatDate(r.createdAt.slice(0, 10), { month: 'short', day: 'numeric', year: 'numeric' })}
+                    {r.childGrade ? ` · used with ${r.childGrade}` : ''} · {formatDate(localDateKey(r.createdAt), { month: 'short', day: 'numeric', year: 'numeric' })}
                     {r.verified ? ' · ✓ Verified purchase' : ''}
                   </T>
                   {r.progress ? (
