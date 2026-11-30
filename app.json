@@ -58,6 +58,12 @@
       "typedRoutes": true,
       "reactCompiler": true
     },
-    "description": "Freerange: Homeschooling Outside The Box. A flexible homeschool planner for every kid, with a curriculum marketplace, a creator studio, and a local community."
+    "description": "Freerange: Homeschooling Outside The Box. A flexible homeschool planner for every kid, with a curriculum marketplace, a creator studio, and a local community.",
+    "owner": "freerange-homeschool",
+    "extra": {
+      "eas": {
+        "projectId": "01b011f0-b228-48df-8b80-84b5cb032d76"
+      }
+    }
   }
 }
