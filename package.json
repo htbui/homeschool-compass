@@ -61,7 +61,8 @@
     "library:gen": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./scripts/ts-hooks.mjs scripts/gen-seed.ts",
     "web:local": "EXPO_PUBLIC_FREERANGE_LOCAL_ONLY=1 expo start --web --port 8082",
     "test:e2e:cloud": "node e2e/cloud.mjs && export BASE_URL=${BASE_URL:-http://localhost:8081} && node e2e/market-cloud.mjs && W=390 H=844 node e2e/market-cloud.mjs && node e2e/ux-market-cloud.mjs && W=390 H=844 node e2e/ux-market-cloud.mjs && node e2e/studio_community-cloud.mjs && W=390 H=844 node e2e/studio_community-cloud.mjs && node e2e/compass-cloud.mjs && W=390 H=844 node e2e/compass-cloud.mjs && node e2e/ux-studio_community-cloud.mjs && W=390 H=844 node e2e/ux-studio_community-cloud.mjs && node e2e/ux-compass-cloud.mjs && W=390 H=844 node e2e/ux-compass-cloud.mjs && node e2e/roles-cloud.mjs && W=390 H=844 node e2e/roles-cloud.mjs && node e2e/resources-cloud.mjs && W=390 H=844 node e2e/resources-cloud.mjs",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "deploy:web": "EXPO_PUBLIC_SUPABASE_URL=https://vkavqwbjwrijpmgbnfna.supabase.co EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_J-zLY1QvyUPM7wYCiUpC0w_aeaDU7BK expo export -p web --output-dir dist && eas deploy --prod"
   },
   "private": true
 }
